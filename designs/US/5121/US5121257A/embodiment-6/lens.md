@@ -13,7 +13,7 @@
 - f_number: 3.6
 - half_field_deg: 19.4
 - magnification: -0.2205
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -26,7 +26,7 @@ elements with spherical surfaces only. The focal length is 100 mm at f/3.6, with
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is at the e line too.
 
 ## System
 
@@ -73,3 +73,4 @@ Materials are index / Abbe number.
 - The patent prints the magnification 0.2205 without a sign and no object distance. The object
   distance and the last thickness are calculated from it.
 - Stop: the patent only says that it lies between the second and the third lens group.
+- Index: The text says that the refractive index is at the e line.

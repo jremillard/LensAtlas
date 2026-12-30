@@ -12,7 +12,7 @@
 - focal_length_mm: 10
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.83
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ is 10 mm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 830 nm, see the notes. The Abbe number is that of the d line.
 
 ## System
 
@@ -65,3 +65,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Index: The text says that the refractive index of this example is at 830 nm and the Abbe number at
+  the d line.

@@ -12,7 +12,7 @@
 - magnification: -0.986
 - numerical_aperture: 0.07
 - object_field_mm: 4.0
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -26,7 +26,7 @@ objective in front. All lengths are scaled so that object and image are 100 apar
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is at the e line too.
 
 ## System
 
@@ -70,3 +70,6 @@ Materials are index / Abbe number.
 - Stop: not marked. In a relay lens telecentric on both sides it lies in the middle lens.
 - The patent calls surfaces 1 to 9 r_11 to r_19.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: the patent does not say for which light it is. All 5 glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.5749 is the glass with 1.57250 at the d
+  line.

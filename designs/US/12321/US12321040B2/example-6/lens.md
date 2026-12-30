@@ -12,7 +12,7 @@
 - focal_length_mm: 5.927
 - f_number: 2.43
 - half_field_deg: 22.8
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -27,7 +27,8 @@ diagonal are different.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - XY polynomial: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of C x^m y^n, with r² = x² + y².
@@ -38,7 +39,7 @@ diagonal are different.
 - Stop: surface 3.
 - Entrance pupil diameter 2.4391.
 - Fields, field angle in deg as (x, y): (0, 0), (18.5872, 14.1557).
-- Wavelengths: 0.5876 um. The main one is 0.5876 um.
+- Wavelengths: 0.5461 um. The main one is 0.5461 um.
 - Image: surface 15, plane.
 
 ## Prescription
@@ -147,3 +148,6 @@ Materials are index / Abbe number.
   field; it is lost at 76% of it. The coefficients are printed with only 5 decimals, and rounding of
   that size is enough to move or lose the rays at the edge.
 - A second AI compared the numbers with the source. What it found is corrected here: two notes.
+- Index: the patent does not say for which light it is. 4 of the 5 materials are known glasses and
+  plastics that have this index at the e line (546.1 nm), none at the d line: 1.519 is the glass
+  with 1.51680 at the d line.

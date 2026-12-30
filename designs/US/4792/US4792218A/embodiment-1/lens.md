@@ -12,7 +12,7 @@
 - focal_length_mm: 260.076
 - f_number: 1.45
 - half_field_deg: 24.6
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 - magnification: -0.055556
 
@@ -26,7 +26,8 @@ f/1.45, with a half field of 24.6 degrees, at a magnification of -0.055555555555
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -87,3 +88,4 @@ Materials are index / Abbe number.
 - The object is the screen. Its distance is not printed; it is calculated from the magnification of
   -18 from the tube to the screen. The image then falls near surface 14, where the picture on the
   tube is.
+- Index: The text says that the refractive index is at the e line.

@@ -11,7 +11,7 @@
 - object: finite
 - focal_length_mm: 141.1
 - f_number: 1.1
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -25,7 +25,7 @@ them stand in front of the tube. The table runs from the screen to the tube.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is as printed.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -90,3 +90,4 @@ Materials are index / Abbe number; a number alone is the index.
 - Object: the distance of the screen is not printed. It is calculated from the printed
   magnification.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: The text says that the refractive index is at the e line.

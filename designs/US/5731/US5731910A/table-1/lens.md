@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 9
 - object: finite
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -22,7 +22,7 @@ distances. The table gives 9 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is at the e line too.
 - The surfaces are in the order of the patent.
 
 ## System
@@ -88,3 +88,6 @@ Materials are index / Abbe number.
 - The table was read by an AI from the text of the patent office, because the program could not read
   it. The printed values were calculated from it with a separate paraxial program. A second AI then
   compared this file with the patent.
+- Index: the patent does not say for which light it is. Both glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.60994 is the glass with 1.60738 at the
+  d line.

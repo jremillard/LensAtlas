@@ -12,7 +12,7 @@
 - focal_length_mm: 1.0
 - f_number: 5.7
 - half_field_deg: 17.7
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -26,7 +26,8 @@ a focal length of 1 mm. The table runs from the screen to the film.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -77,3 +78,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: the patent does not say for which light it is. All 7 glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.51825 is the glass with 1.51633 at the
+  d line.

@@ -12,7 +12,7 @@
 - focal_length_mm: 141 to 266.99
 - f_number: 4.2 to 4.5
 - half_field_deg: 21.3 to 11.6
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ surfaces only. The focal length is 141 to 266.99 mm at f/4.2 to 4.5, with a half
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -92,3 +93,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 265.471). The
   patent means something else, or the number was misread.
+- Index: the patent does not say for which light it is. All 7 glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.60548 is the glass with 1.60311 at the
+  d line.

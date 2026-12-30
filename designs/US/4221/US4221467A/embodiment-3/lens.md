@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - f_number: 2.8
 - half_field_deg: 27.5
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ with a half field of 27.5 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -72,3 +73,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Field: the text gives F/2.8 and a full angle of about 55 degrees for the lenses of this invention,
   not for this table alone.
+- Index: the patent does not say for which light it is. All 5 glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.61934 is the glass with 1.61700 at the
+  d line.

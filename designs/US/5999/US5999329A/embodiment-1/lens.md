@@ -12,7 +12,7 @@
 - focal_length_mm: 6.15 to 17.5
 - f_number: 3.96 to 7.12
 - half_field_deg: 26.86 to 10.12
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ half field of 26.86 to 10.12 degrees. The table gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -83,3 +84,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Index: The text says that the refractive index is at the e line.

@@ -12,7 +12,7 @@
 - focal_length_mm: 58.862
 - f_number: 4.2
 - half_field_deg: 31.2
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ focal length is 58.862 mm at f/4.2, with a half field of 31.2 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is at the e line too.
 
 ## System
 
@@ -78,3 +78,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Index: The text says that the refractive index is at the e line.

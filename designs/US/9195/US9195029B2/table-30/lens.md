@@ -12,7 +12,7 @@
 - focal_length_mm: 5.183
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -24,7 +24,8 @@ has 6 elements and 12 aspheric surfaces. The focal length is 5.183 mm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -101,3 +102,6 @@ Materials are index / Abbe number.
   are printed to only 3 decimals.
 - **Doubtful value** `bf` (calculated 1.39605): printed 1.40308 is the table's own sum 0.556 + 0.300
   + 0.547; the paraxial focus of the rounded radii and indices is 0.007 shorter.
+- Index: the patent does not say for which light it is. 2 of the 3 materials are known glasses and
+  plastics that have this index at the e line (546.1 nm), none at the d line: 1.519 is the glass
+  with 1.51680 at the d line.

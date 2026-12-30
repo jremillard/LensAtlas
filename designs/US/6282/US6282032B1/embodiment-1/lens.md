@@ -12,7 +12,7 @@
 - focal_length_mm: 1 to 18.5
 - f_number: 1.54 to 1.85
 - half_field_deg: 37.4 to 2.35
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ aspheric surface. The focal length is 1 to 18.5 mm at f/1.54 to 1.85, with a hal
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -132,3 +133,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 18.7411). The
   printed spaces are rounded, and the values change quickly with them.
+- Index: the patent does not say for which light it is. All 22 glasses are in the glass catalogs
+  with this index at the e line (546.1 nm), none at the d line: 1.48915 is the glass with 1.48749 at
+  the d line.

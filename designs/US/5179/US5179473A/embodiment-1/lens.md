@@ -12,7 +12,7 @@
 - focal_length_mm: 67.38 to 121.29
 - f_number: 4.04 to 5.08
 - half_field_deg: 15 to 8.4
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -25,7 +25,8 @@ of 15 to 8.4 degrees. The table gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -81,3 +82,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Index: the patent does not say for which light it is. All 5 glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.69979 is the glass with 1.69680 at the
+  d line.

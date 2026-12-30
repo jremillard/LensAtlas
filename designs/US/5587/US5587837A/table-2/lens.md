@@ -12,7 +12,7 @@
 - focal_length_mm: 37.084
 - f_number: not given
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -24,7 +24,8 @@ has 6 elements with spherical surfaces only. The focal length is 37.084 mm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is that of the d
+  line.
 
 ## System
 
@@ -77,9 +78,12 @@ Materials are index / Abbe number.
 - The eyepiece is listed from the display to the eye. The exit pupil is 2.5 inches behind surface 11
   and the display 0.500547 in front of surface 1.
 - Converted from inches.
-- Stop: the pupil is at the observer's eye, 2.5 inches (63.5 mm) behind surface 11 as printed in
-  the patent. The lens is traced towards the eye with parallel light, so this place is not used.
+- Stop: the pupil is at the observer's eye, 2.5 inches (63.5 mm) behind surface 11 as printed in the
+  patent. The lens is traced towards the eye with parallel light, so this place is not used.
 - Field: the patent gives a half angle of 18.8 degrees. It is the apparent field at the observer's
   eye. The lens is traced towards the eye with parallel light, so this value is not used.
 - Aperture: the patent gives F-number 4.64. It belongs to the pupil at the observer's eye, so it is
   not used either.
+- Index: the patent does not say for which light it is. All 3 glasses are in the glass catalogs with
+  this index at the e line (546.1 nm), none at the d line: 1.694011 is the glass with 1.69100 at the
+  d line.

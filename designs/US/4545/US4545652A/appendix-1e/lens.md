@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - f_number: 1.4
 - half_field_deg: 23.5
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
@@ -24,7 +24,7 @@ The focal length is 1 mm at f/1.4, with a half field of 23.5 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), see the notes. The Abbe number is as printed.
 
 ## System
 
@@ -72,3 +72,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints this lens as prior art: Zeiss Double Gauss.
+- Index: the patent does not say for which light it is. 5 of the 6 glasses are in the glass catalogs
+  with this index at the e line (546.1 nm), none at the d line: 1.6942 is the glass with 1.68893 at
+  the d line.
