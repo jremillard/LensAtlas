@@ -171,7 +171,7 @@ FIRST = {  # the first columns of all tables that a prescription can have
 
 
 def gradient_problems(row):
-    """Radial (N0, N1 ...), spherical (also center) or general (term and value)."""
+    """Radial (N0, N1 ...), spherical (center with N0 or D0 ...) or general (term and value)."""
     where = f"Prescription: gradient {row['gradient']}"
     names = row.keys() - {"gradient", "wavelength (um)"}
     if "term" in names or "value" in names:
@@ -179,6 +179,9 @@ def gradient_problems(row):
             yield f"{where} needs the columns term and value and no others"
         elif not GRADIENT.fullmatch(row["term"]):
             yield f"{where} has the unknown term {row['term']}"
+    elif {"D0", "center"} <= names:
+        if any(n != "center" and not re.fullmatch(r"D\d+", n) for n in names):
+            yield f"{where} has the columns {sorted(names)}"
     elif "N0" not in names or any(n != "center" and not re.fullmatch(r"N\d+", n) for n in names):
         yield f"{where} has the columns {sorted(names)}"
     for name in names - {"term"}:
