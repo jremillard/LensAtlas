@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 4 | 0 | 9.7729E-04 | -4.1226E-08 | 1.0008E-08 |
+| 4 | 0 | 9.7729E-05 | -4.1226E-08 | 1.0008E-08 |
 
 ## Expected results
 
@@ -85,8 +85,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints 9.7729 x 10^-4 for A4 of surface 4. It is 9.7729 x 10^-5: with it the light
+  spots over the whole picture shrink from between 1.5 and 17 mm to between 0.05 and 0.15 mm at all
+  three positions.
 - The patent prints 6.28188 mm for the image distance at the first position. The other two positions
   agree to four digits, but here the light comes together at 6.640 mm, with a focal length of 28.95
-  mm (printed 29.0). One of the numbers for this position is a misprint. The last thickness of this
-  position is the calculated one.
+  mm (printed 29.0). The printed 6.28188 is the number of d9 at the second position, so it was
+  printed twice by mistake. The last thickness of this position is the calculated one.
 - The table was read by an AI from the text of the patent and traced before it was taken.

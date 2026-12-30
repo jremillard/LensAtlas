@@ -1,4 +1,4 @@
-# Rear converter behind a telephoto lens, 15 elements, 1.6748 mm, f/5.35936
+# Rear converter behind a telephoto lens, 15 elements, 1.6748 mm, f/5.3594
 
 - lens: US6577451B2/embodiment-7
 - source: US6577451B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.6748
-- f_number: 5.359360000000001
-- half_field_deg: 13.1
+- f_number: 5.3594
+- half_field_deg: 7.91
 - wavelength_um: 0.5461
 - reading: AI
 
@@ -32,7 +32,7 @@ surfaces spherical.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 13.1 degrees.
+- Half field: 7.91 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,5 +91,7 @@ Materials are index / Abbe number.
 - All lengths are given for a main lens with a focal length of 1. The text names 150 mm for film of
   4.5 x 6 cm and 200 mm for 6 x 8 cm.
 - The focal length of both together is the printed magnification, 1.6748. The F-number is that of
-  the main lens, 3.2, times the magnification. The half field is that of the main lens alone.
+  the main lens, 3.2, times the magnification. The half field is calculated: 13.1 degrees are
+  printed for the main lens alone, and the same picture behind a lens 1.6748 times longer covers
+  7.91 degrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.

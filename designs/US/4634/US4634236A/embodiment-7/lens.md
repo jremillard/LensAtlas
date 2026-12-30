@@ -36,8 +36,8 @@ negative, positive and positive power. 11 elements, all surfaces spherical.
 | position | focal length | F-number | d3 | d9 | d17 | d20 |
 |---|---|---|---|---|---|---|
 | 1 | 35.88 | 3.6 | 0.75 | 32.712 | 4.55 | 43.0156 |
-| 2 | 49.83 | not given | 7.942 | 20.519 | 15.267 | 43.0147 |
-| 3 | 102.78 | 4.1 | 27.815 | 0.309 | 40.241 | 43.0133 |
+| 2 | 49.83 | 4.1 | 7.942 | 20.519 | 15.267 | 43.0147 |
+| 3 | 102.78 | 4.6 | 27.815 | 0.309 | 40.241 | 43.0133 |
 
 ## Prescription
 
@@ -91,5 +91,4 @@ Materials are index / Abbe number.
 - The table only says that the diaphragm stands between surfaces 11 and 12.
 - The patent does not print the distance of the image. The last thickness is calculated: 43.016,
   43.015, 43.013 mm at the 3 positions. It stays the same, which supports the table.
-- The F-number of the middle position is not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
