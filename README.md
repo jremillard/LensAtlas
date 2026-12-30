@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **43,193 lenses** from 9,822 sources.
+There are **43,165 lenses** from 9,822 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -31,9 +31,9 @@ There are **43,193 lenses** from 9,822 sources.
 | &emsp;3x to 6x | 3,243 | 681 | 2,562 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,835 | 201 | 1,634 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,513 | 287 | 1,226 | 7 to 37 | 0.73 to 31,804 |
-| **Camera lenses, normal field** | 5,582 | 2,478 | 3,104 | 1 to 45 | 0.12 to 3,000 |
+| **Camera lenses, normal field** | 5,579 | 2,478 | 3,101 | 1 to 45 | 0.12 to 3,000 |
 | &emsp;F-number not given | 445 | 145 | 300 | 1 to 42 | 0.8 to 250 |
-| &emsp;f/2 or faster | 1,933 | 869 | 1,064 | 1 to 32 | 0.12 to 300 |
+| &emsp;f/2 or faster | 1,930 | 869 | 1,061 | 1 to 32 | 0.12 to 300 |
 | &emsp;f/2 to f/4 | 2,562 | 1,094 | 1,468 | 1 to 40 | 0.19 to 400 |
 | &emsp;slower than f/4 | 642 | 370 | 272 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 3,105 | 358 | 2,747 | 2 to 30 | 0.19 to 194 |
@@ -66,13 +66,13 @@ There are **43,193 lenses** from 9,822 sources.
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
 | **Eyepieces and headset displays** | 892 | 276 | 616 | 1 to 12 | 0.98 to 614 |
 | **Laser scanning** | 992 | 592 | 400 | 1 to 11 | 1 to 1,176 |
-| **Other** | 5,683 | 2,189 | 3,494 | 1 to 42 | 0.072 to 64,433 |
+| **Other** | 5,658 | 2,189 | 3,469 | 1 to 42 | 0.072 to 64,433 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 27,869 |
+| even aspheres | 27,841 |
 | odd aspheres | 1,649 |
-| conics | 789 |
+| conics | 788 |
 | Forbes polynomials | 46 |
 | freeform polynomials | 887 |
 | cylinders and toroids | 809 |
@@ -82,11 +82,11 @@ There are **43,193 lenses** from 9,822 sources.
 | mirrors | 1,964 |
 | tilted or decentered parts | 1,173 |
 | several zoom or focus positions | 16,399 |
-| object at a finite distance | 8,257 |
+| object at a finite distance | 8,235 |
 | infrared, beyond 2 um | 184 |
 | extreme ultraviolet | 119 |
 
-How they were read: 26,552 by a program from patent tables, 77 from the LensLibrary, 16564 by an AI from the source.
+How they were read: 26,552 by a program from patent tables, 77 from the LensLibrary, 16536 by an AI from the source.
 
 <!-- end of lenses -->
 
