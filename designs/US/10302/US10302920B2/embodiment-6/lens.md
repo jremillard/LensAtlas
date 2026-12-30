@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.633 mm
+# Miniature camera lens, 7 elements, 4.633 mm, f/2.4
 
 - lens: US10302920B2/embodiment-6
 - source: US10302920B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.633
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4
+- half_field_deg: 70
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical
-image capturing system". It has 7 elements and 12 aspheric surfaces. The focal length is 4.633 mm.
+image capturing system". It has 7 elements and 12 aspheric surfaces. The focal length is 4.633 mm at
+f/2.4, with a half field of 70 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ image capturing system". It has 7 elements and 12 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: 0.1 behind surface 3, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 70 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -88,3 +89,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The F-number and the field were added in the second check from the text of the patent.

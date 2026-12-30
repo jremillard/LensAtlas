@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 8.299 mm
+# Miniature camera lens, 5 elements, 8.299 mm, f/2.8
 
 - lens: US10409033B2/embodiment-7
 - source: US10409033B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8.299
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 17.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It
-has 5 elements and 10 aspheric surfaces. The focal length is 8.299 mm.
+has 5 elements and 10 aspheric surfaces. The focal length is 8.299 mm at f/2.8, with a half field of
+17.7 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 5 elements and 10 aspheric surfaces. The focal length is 8.299 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 17.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,3 +85,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The F-number and the field were added in the second check from the text of the patent.

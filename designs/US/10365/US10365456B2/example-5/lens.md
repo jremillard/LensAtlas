@@ -1,4 +1,4 @@
-# Camera lens, 7 elements
+# Camera lens, 7 elements, 4.522 mm
 
 - lens: US10365456B2/example-5
 - source: US10365456B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
+- focal_length_mm: 4.522
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 36.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Lens module". It has 7
-elements with spherical surfaces only. The patent prints no focal length; the table gives 4.522 mm.
+elements with spherical surfaces only. The focal length is 4.522 mm, with a half field of 36.8
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements with spherical surfaces only. The patent prints no focal length; the ta
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.05 in front of surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 36.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,12 +62,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 0 | -3.6E-02 | 7E-03 | -6.3E-02 | 7.3E-02 | -6.3E-02 | 1.2E-02 |
+| 1 | 0 | -1.6E-02 | 7E-03 | -6.3E-02 | 7.3E-02 | -6.3E-02 | 1.2E-02 |
 | 2 | 0 | -1.41E-01 | 2.45E-01 | -3.69E-01 | 2.86E-01 | -1.25E-01 | 1.8E-02 |
 | 3 | 0 | -2.55E-01 | 5.26E-01 | -6.43E-01 | 4.74E-01 | -1.71E-01 | 2.1E-02 |
-| 4 | -10.054 | -1.2E-01 | 3.24E-01 | 3.54E-01 | 2.2E-01 | -4.8E-02 | 0 |
+| 4 | -10.054 | -1.2E-01 | 3.24E-01 | -3.54E-01 | 2.2E-01 | -4.8E-02 | 0 |
 | 5 | 0 | -1.03E-01 | 6E-03 | -2.8E-02 | 2.2E-02 | -2E-02 | 1.5E-02 |
-| 6 | 0 | -6.8E-02 | -2.6E-02 | 1.1E-02 | 1.8E-02 | 2.3E-02 | -9E-03 |
+| 6 | 0 | -6.8E-02 | -2.6E-02 | 1.1E-02 | -1.8E-02 | 2.3E-02 | -9E-03 |
 | 7 | -2.42 | -2.1E-02 | 3.2E-02 | -1.6E-02 | 1.1E-02 | 1E-03 | -1E-03 |
 | 8 | -0.992 | -1.8E-02 | 2.9E-02 | -1.1E-02 | -1E-03 | 2E-03 | 0 |
 | 9 | 0.398 | 6.7E-02 | 7E-03 | -2E-03 | 1E-03 | -1E-03 | 0 |
@@ -80,6 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 4.522 | mm | 0.0181 | printed | text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.503 | mm | 0.09 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -88,5 +90,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 4.522 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- The stop was added in the second check from the text of the patent.
+- Three misprints of the aspheric table were corrected: the 8th-order term of surface 4 (printed
+  0.354) and the 10th-order term of surface 6 (printed 0.018) lack their minus signs, as examples 2
+  and 3 show, and the 4th-order term of surface 1 is printed as -0.036 instead of -0.016. With all
+  three real rays focus sharply over the whole field.
+- The focal length is printed in the text; the half field is half of the angle ANG that follows from
+  condition 8 of Table 15 (ANG divided by the focal length).

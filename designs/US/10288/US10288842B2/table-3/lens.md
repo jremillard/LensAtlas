@@ -31,7 +31,7 @@ elements and 8 aspheric surfaces. The patent prints no focal length; the table g
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 3 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -79,3 +79,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 5.245 mm follows from the table.
+- The stop was added in the second check from the text of the patent. The table marks surface 3 as
+  the stop (St).

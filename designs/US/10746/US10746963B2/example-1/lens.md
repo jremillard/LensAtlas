@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 18.28 mm
+# Camera lens, 7 elements, 18.28 mm, f/2.51
 
 - lens: US10746963B2/example-1
 - source: US10746963B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 18.28
-- f_number: not given
-- half_field_deg: 19
+- f_number: 2.51
+- half_field_deg: 38.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Ricoh Company, Ltd. from the patent "Image-forming lens, and imaging apparatus and
 information device using the image-forming lens". It has 7 elements and 3 aspheric surfaces. The
-focal length is 18.28 mm, with a half field of 19 degrees.
+focal length is 18.28 mm at f/2.51, with a half field of 38.3 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ focal length is 18.28 mm, with a half field of 19 degrees.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 19.0 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,8 +62,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -0.16558 | -9.88622E-06 | 0 | -3.19806E-09 | 1.97408E-11 |
-| 12 | -0.16558 | 1.59985E-04 | 0 | -2.65881E-08 | 1.97333E-10 |
+| 3 | 0 | -9.88622E-06 | -1.42073E-07 | -3.19806E-09 | 1.97408E-11 |
+| 12 | -0.16558 | 1.59985E-04 | 1.84355E-06 | -2.65881E-08 | 1.97333E-10 |
 | 14 | -0.21279 | 1.80877E-05 | 1.25436E-07 | 5.41982E-10 | 1.54602E-11 |
 
 ## Expected results
@@ -83,3 +83,6 @@ Materials are index / Abbe number.
 - The field is the one the patent names for the invention as a whole, not next to the table.
 - The space after surface 6, 14 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- The F-number and the field were added in the second check from the text of the patent.
+- In the aspheric table K and A6 of surface 3 and A6 of surface 12 were misread and were corrected
+  in the second check.

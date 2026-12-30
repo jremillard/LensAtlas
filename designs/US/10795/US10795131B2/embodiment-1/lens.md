@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.764
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 40.42
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Communication Technologies (Changzhou) Co., Ltd. from the patent
-"Camera optical lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.764 mm.
+"Camera optical lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.764 mm,
+with a half field of 40.42 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC Communication Technologies (Changzhou) Co., Ltd. 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.425 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter 2.09.
+- Half field: 40.42 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,7 +73,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.764 | mm | 0.0151 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 3.764 | mm | 0.0151 | printed | text.md |
 
 ## Printed but not compared
 
@@ -83,4 +84,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- Stop, field and focal length were added in the second check from the tables and the text of the
+  patent. The table gives 3.773 mm with the d line indices; the printed 3.764 mm fits light of about
+  550 nm, for which the index is higher, and the printed focal lengths of the lenses differ in the
+  same way.

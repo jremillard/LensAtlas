@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements
+# Miniature camera lens, 8 elements, 0.928 mm, f/2.4
 
 - lens: US10234661B2/table-2
 - source: US10234661B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 0.928
+- f_number: 2.4
+- half_field_deg: 105
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by HON HAI PRECISION INDUSTRY CO., LTD. from the patent "Wide-angle lens".
-It has 8 elements and 10 aspheric surfaces. The patent prints no focal length; the table gives 0.92 mm.
+It has 8 elements and 10 aspheric surfaces. The focal length is 0.928 mm at f/2.4, with a half field
+of 105 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ It has 8 elements and 10 aspheric surfaces. The patent prints no focal length; t
 
 - Object at infinity.
 - Stop: 5.1495 behind surface 8, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 105 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,6 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 0.928 | mm | 0.00995 | printed | text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.94 | mm | 0.018 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -84,5 +86,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 0.92 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- The F-number, the field and the focal length were added in the second check from the text of the
+  patent.

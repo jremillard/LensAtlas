@@ -1,4 +1,4 @@
-# Camera lens, 7 elements
+# Camera lens, 7 elements, f/1.56
 
 - lens: US10976523B2/embodiment-2
 - source: US10976523B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: not given
-- f_number: not given
+- f_number: 1.56
 - half_field_deg: 39.15
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens assembly". It
-has 7 elements with spherical surfaces only. The patent prints no focal length; the table gives 4 mm, with a half field of 39.15
-degrees.
+has 7 elements with spherical surfaces only. The patent prints no focal length; the table gives 4 mm
+at f/1.56, with a half field of 39.15 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ degrees.
 
 - Object at infinity.
 - Stop: 0.1 behind surface 4, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.15 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -106,3 +106,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 4 mm follows from the table.
+- The F-number was added in the second check from the text of the patent. The F-number is f/EPD in
+  the table of conditions.

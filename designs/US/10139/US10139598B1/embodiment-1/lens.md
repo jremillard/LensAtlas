@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, f/1.8
+# Miniature camera lens, 7 elements, 3.963 mm, f/1.8
 
 - lens: US10139598B1/embodiment-1
 - source: US10139598B1
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
+- focal_length_mm: 3.963
 - f_number: 1.8
-- half_field_deg: not given
+- half_field_deg: 38.975
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 8 aspheric surfaces. The patent prints no focal length; the table gives 3.98 mm at f/1.8.
+7 elements and 8 aspheric surfaces. The focal length is 3.963 mm at f/1.8, with a half field of
+38.975 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter 2.211.
-- Field: not given in the lens table.
+- Stop: -0.392 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.975 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,6 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 3.963 | mm | 0.0212 | printed | text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.395 | mm | 0.08 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -88,7 +90,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
-- Focal length: 3.98 mm follows from the table. The entrance pupil is this divided by the printed
-  F-number, 1.8.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- Stop, field and focal length were added in the second check from the tables and the text of the
+  patent. The table gives 3.980 mm with the d line indices; the printed 3.963 mm fits light of about
+  550 nm, for which the index is higher, and the printed focal lengths of the lenses differ in the
+  same way.

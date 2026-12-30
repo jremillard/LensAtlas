@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements
+# Zoom lens, 7 elements, 3.732 to 10.543 mm, f/3 to 6.15
 
 - lens: US9829688B2/embodiment-3
 - source: US9829688B2
@@ -7,10 +7,10 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
+- focal_length_mm: 3.732 to 10.543
+- f_number: 3 to 6.15
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Zoom lens". It has 7 elements
-and 7 aspheric surfaces. The patent prints no focal length; the table gives 3.733 mm.
+and 7 aspheric surfaces. The focal length is 3.732 to 10.543 mm at f/3 to 6.15. The table gives 3
+positions.
 
 ## Conventions
 
@@ -31,10 +32,18 @@ and 7 aspheric surfaces. The patent prints no focal length; the table gives 3.73
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 9.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d6 | d8 | d15 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | not given | 3 | not given | 0.6963 | 8.4422 | 1.6895 | 5.161 |
+| 2 | not given | 4.28 | not given | 0.5579 | 4.6489 | 9.1949 | 1.592 |
+| 3 | not given | 6.15 | not given | 0.5697 | 0.5719 | 1.5276 | 13.32 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,18 +54,18 @@ and 7 aspheric surfaces. The patent prints no focal length; the table gives 3.73
 | 3 | infinity | 4.2 | 1.8348 / 42.7 |  |
 | 4 | infinity | 0.463 | air |  |
 | 5 | -6.429 | 0.399 | 1.5253 / 55.95 | element 2, asphere |
-| 6 | 7.89 | 0.696 | air |  |
+| 6 | 7.89 | d6 | air |  |
 | 7 | 5.694 | 0.883 | 1.7144 / 28.76 | element 3, asphere |
-| 8 | 46.47 | 8.442 | air |  |
+| 8 | 46.47 | d8 | air |  |
 | 9 | infinity | 0.297 | air | stop |
 | 10 | 9.572 | 3.491 | 1.4875 / 70.2 | element 4, asphere |
 | 11 | -5.952 | 0.096 | air | asphere |
 | 12 | 5.372 | 2.263 | 1.497 / 81.6 | element 5 |
 | 13 | -8.893 | 0.088 | air |  |
 | 14 | 47.477 | 0.436 | 1.9036 / 31.3 | element 6 |
-| 15 | 3.767 | 1.689 | air | asphere |
+| 15 | 3.767 | d15 | air | asphere |
 | 16 | 16.637 | 1.505 | 1.5253 / 55.95 | element 7, asphere |
-| 17 | 41.987 | 5.161 | air | asphere, to the image |
+| 17 | 41.987 | d17 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -74,7 +83,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf | paraxial focus from the last surface of the table |  | 5.161 | mm | 0.075 | printed | last thickness of the lens table in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 5.161 | mm | 0.03 | printed | last thickness of the lens table in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.592 | mm | 0.03 | printed | last thickness of the lens table in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 13.32 | mm | 0.03 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
 
@@ -83,4 +94,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 3.733 mm follows from the table.
+- The positions were added in the second check: the printed image distance follows from the spaces
+  at each of them. The focal lengths printed in Table 10 (3.99, 6.7 and 11.26 mm) are those of the
+  second embodiment again; this table gives 3.732, 6.277 and 10.543 mm, so the printed ones are not
+  used.
+- The stop was added in the second check: the table marks it (ST).

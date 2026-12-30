@@ -31,7 +31,7 @@ a half field of 41.14 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 8.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 41.143 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -140,3 +140,5 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - The space after surface 70, 74 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- The stop was added in the second check from the text of the patent. The table marks surface 8, a
+  lens face, as the aperture regulation surface S.

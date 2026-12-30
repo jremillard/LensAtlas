@@ -32,7 +32,7 @@ f/2.2, with a half field of 40.56 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: -0.15 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40.557 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -53,7 +53,7 @@ f/2.2, with a half field of 40.56 degrees.
 | 10 | 7.6242 | 0.2333 | air | asphere |
 | 11 | 1.5407 | 0.7258 | 1.546 / 56.093 | element 6, asphere |
 | 12 | 1.2941 | 0.33 | air | asphere |
-| 13 | infinity | 0.21 | air | stop |
+| 13 | infinity | 0.21 | 1.517 |  |
 | 14 | infinity | 0.72 | air | to the image |
 
 Materials are index / Abbe number.
@@ -102,3 +102,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The stop was added in the second check from the text of the patent. The table has the stop in a
+  row of its own in front of surface 1, with the space -0.15.
+- Surfaces 13 and 14 are the filter VII, whose material the table does not print. The index 1.517 of
+  ordinary filter glass is taken: with it the paraxial focus lies at the printed 0.72 mm, without it
+  at 0.65 mm.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.91 mm
+# Miniature camera lens, 7 elements, 3.91 mm, f/1.76
 
 - lens: US10942334B2/table-31
 - source: US10942334B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.91
-- f_number: not given
+- f_number: 1.76
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 11 aspheric surfaces. The focal length is 3.91 mm.
+assembly". It has 7 elements and 11 aspheric surfaces. The focal length is 3.91 mm at f/1.76.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 11 aspheric surfaces. The focal length is 3.91 
 
 - Object at infinity.
 - Stop: 0.0713 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.35.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | 2 | -16.4815 | -6.319E-02 | 1.1604E-02 | 9.7205E-02 | -3.2132E-01 | 5.4132E-01 | -5.6494E-01 | 3.5854E-01 |
 | 3 | -7.9765 | -1.3608E-01 | 1.8562E-01 | -3.9985E-01 | 1.5701E+00 | -3.8963E+00 | 5.7667E+00 | -5.0323E+00 |
 | 4 | -3.4895 | -7.954E-02 | -2.591E-02 | 1.0713E+00 | -5.2608E+00 | 1.6271E+01 | -3.2328E+01 | 3.9608E+01 |
-| 5 | 37.5886 | -7.924E-02 | 1.6525E-01 | -1.3571E+00 | 5.3378E+00 | -1.1373E+01 | 2.0927E+01 | -1.9571E+01 |
+| 5 | 37.5886 | -7.924E-02 | 1.6525E-01 | -1.3571E+00 | 5.3378E+00 | -1.3373E+01 | 2.0927E+01 | -1.9571E+01 |
 | 6 | -99 | -2.2401E-01 | 4.203E-01 | -1.9596E+00 | 5.6196E+00 | -1.0869E+01 | 1.3811E+01 | -1.0781E+01 |
 | 7 | -62.8799 | -3.0103E-01 | 5.6466E-01 | -1.9663E+00 | 4.639E+00 | -7.452E+00 | 7.9855E+00 | -5.2942E+00 |
 | 8 | 47.7653 | -1.8959E-01 | 2.3251E-01 | -2.5152E-01 | -1.855E-01 | 9.5978E-01 | -1.4359E+00 | 1.1311E+00 |
@@ -117,3 +117,9 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element1` (calculated
   3.93656). The patent means something else, or the number was misread.
+- The F-number and the field were added in the second check from the text of the patent. The
+  F-number is f/EPD in the table of conditions; the image height is ImgH, half of the diagonal of
+  the sensor.
+- The patent prints A12 of surface 5 as -1.1373E+01. This is a misprint for -1.3373E+01: this one
+  digit makes the blur 25 to 100 times smaller over the whole field, and no other single change
+  does.

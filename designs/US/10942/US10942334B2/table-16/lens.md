@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.91 mm
+# Miniature camera lens, 7 elements, 3.91 mm, f/1.62
 
 - lens: US10942334B2/table-16
 - source: US10942334B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.91
-- f_number: not given
+- f_number: 1.62
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.91 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.91 mm at f/1.62.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.91 
 
 - Object at infinity.
 - Stop: 0.08135 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.34.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -117,3 +117,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element1` (calculated
   4.17418). The patent means something else, or the number was misread.
+- The F-number and the field were added in the second check from the text of the patent. The
+  F-number is f/EPD in the table of conditions; the image height is ImgH, half of the diagonal of
+  the sensor.

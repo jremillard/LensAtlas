@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system".
-It has 6 elements and 12 aspheric surfaces. The focal length is 1.75 mm at f/2.28, with a half
-field of 63.26 degrees.
+It has 6 elements and 12 aspheric surfaces. The focal length is 1.75 mm at f/2.28, with a half field
+of 63.26 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ field of 63.26 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.3155 behind surface 2, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 63.26 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 - Focal length: the table gives 1.759 mm and the patent prints 1.75. The cause is not known; real
   rays focus sharply at the printed image plane. The tolerance of the expected value is wide enough
   for this.
+- The stop was added in the second check from the text of the patent. The text says only that the
+  stop lies between the first and the second lens.

@@ -1,4 +1,4 @@
-# Wide-angle lens, 9 elements, 6.165 mm
+# Wide-angle lens, 9 elements, 6.165 mm, f/1.2
 
 - lens: US10353183B2/table-5
 - source: US10353183B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.165
-- f_number: not given
+- f_number: 1.2
 - half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
-capturing system". It has 9 elements and 16 aspheric surfaces. The focal length is 6.165 mm, with a
-half field of 50 degrees.
+capturing system". It has 9 elements and 16 aspheric surfaces. The focal length is 6.165 mm at
+f/1.2, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ half field of 50 degrees.
 
 - Object at infinity.
 - Stop: -0.664 behind surface 3, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 49.9999 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The F-number was added in the second check from the text of the patent.

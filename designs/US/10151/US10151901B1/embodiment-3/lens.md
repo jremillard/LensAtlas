@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.937 mm, f/2.13
+# Miniature camera lens, 7 elements, 3.937 mm, f/2.18
 
 - lens: US10151901B1/embodiment-3
 - source: US10151901B1
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.937
-- f_number: 2.13
-- half_field_deg: not given
+- f_number: 2.18
+- half_field_deg: 37.375
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.937 mm at f/2.13.
+7 elements and 14 aspheric surfaces. The focal length is 3.937 mm at f/2.18, with a half field of
+37.375 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.375 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.937 | mm | 0.0157 | printed | lens table of Embodiment 3 in text.md |
+| f | focal length |  | 3.937 | mm | 0.0157 | printed | text.md |
 
 ## Printed but not compared
 
@@ -91,3 +92,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop, field and focal length were added in the second check from the tables and the text of the
+  patent.

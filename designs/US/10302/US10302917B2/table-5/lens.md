@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements
+# Miniature camera lens, 6 elements, 1.46 mm, f/2.48
 
 - lens: US10302917B2/table-5
 - source: US10302917B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 1.46
+- f_number: 2.48
+- half_field_deg: 72.83
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ACE SOLUTECH CO., LTD. from the patent "Super wide-angle lens and imaging
-device including the same". It has 6 elements and 12 aspheric surfaces. The patent prints no focal length; the table gives 1.465 mm.
+device including the same". It has 6 elements and 12 aspheric surfaces. The focal length is 1.46 mm
+at f/2.48, with a half field of 72.83 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ device including the same". It has 6 elements and 12 aspheric surfaces. The pate
 
 - Object at infinity.
 - Stop: 0.02 behind surface 4, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 72.83 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,6 +78,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 1.46 | mm | 0.00683 | printed | text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.36088 | mm | 0.029 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -85,6 +87,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - The field is the one the patent names for the invention as a whole, not next to the table.
-- Focal length: 1.465 mm follows from the table.
+- The F-number, the field and the focal length were added in the second check from the text of the
+  patent.

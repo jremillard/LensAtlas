@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 4.15 mm
+# Miniature camera lens, 5 elements, 4.15 mm, f/1.36
 
 - lens: US10921559B2/embodiment-6
 - source: US10921559B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.15
-- f_number: not given
+- f_number: 1.36
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera lens assembly".
-It has 5 elements and 10 aspheric surfaces. The focal length is 4.15 mm.
+It has 5 elements and 10 aspheric surfaces. The focal length is 4.15 mm at f/1.36.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 4.15 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -100,3 +100,5 @@ Materials are index / Abbe number.
 - Focal length: the table gives 4.088 mm and the patent prints 4.15. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.
+- The F-number was added in the second check from the text of the patent. The F-number is f/EPD in
+  Table 19.

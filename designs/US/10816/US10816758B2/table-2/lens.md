@@ -5,20 +5,21 @@
 - example: Table 2, in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.851
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 38.905
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 5 elements and 9 aspheric surfaces. The focal length is 3.851 mm.
+has 5 elements and 9 aspheric surfaces. The focal length is 3.851 mm, with a half field of 38.905
+degrees.
 
 ## Conventions
 
@@ -32,9 +33,9 @@ has 5 elements and 9 aspheric surfaces. The focal length is 3.851 mm.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.4 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter 1.88777.
+- Half field: 38.905 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -50,7 +51,7 @@ has 5 elements and 9 aspheric surfaces. The focal length is 3.851 mm.
 | 7 | -10.151 | 0.276 | 1.636 / 24 | element 4, asphere |
 | 8 | -3.639 | 0.605 | air | asphere |
 | 9 | 3.32 | 0.732 | 1.535 / 56.1 | element 5, asphere |
-| 10 | 1.675 | 0.4747 | air |  |
+| 10 | 1.675 | 0.4747 | air | asphere |
 | 11 | infinity | 0.21 | air | stop |
 | 12 | infinity | 0.32 | air | to the image |
 
@@ -67,6 +68,7 @@ Materials are index / Abbe number.
 | 7 | 64.754 | -4.0209E-01 | 7.3864E-01 | -7.8048E-01 | -7.6512E-01 | 2.7553E+00 | -2.7069E+00 | 3.0174E-01 |
 | 8 | -70 | -5.1848E-01 | 9.3481E-01 | -1.2344E+00 | 1.1037E+00 | -4.417E-01 | -7.4175E-02 | 1.1931E-01 |
 | 9 | -31.45 | -2.7684E-01 | 1.5675E-01 | -4.3113E-02 | 6.0007E-03 | -5.5872E-05 | -1.3744E-04 | 2.5455E-05 |
+| 10 | -9.4498 | -1.1394E-01 | 4.4911E-02 | -1.3163E-02 | 2.0917E-03 | -7.1745E-05 | -3.0548E-05 | 2.9186E-06 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -79,12 +81,13 @@ Materials are index / Abbe number.
 | 7 | 1.2852E+00 | -6.2319E-01 |
 | 8 | -2.9831E-02 | 1.1258E-03 |
 | 9 | -2.0767E-06 | 6.5573E-08 |
+| 10 | 3.4987E-07 | -4.3254E-08 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.851 | mm | 0.0154 | printed | lens table of Table 2 in text.md |
+| f | focal length |  | 3.851 | mm | 0.0154 | printed | text.md |
 
 ## Printed but not compared
 
@@ -94,4 +97,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- Stop, field and focal length were added in the second check from the tables and the text of the
+  patent.
+- The aspheric terms of surface 10 were lost, because the patent calls its row "R1" a second time;
+  they were added in the second check. With them real rays focus sharply over the whole field,
+  somewhat better with the printed constant read as 1 + K than as K.

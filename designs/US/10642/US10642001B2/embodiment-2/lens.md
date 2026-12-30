@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.423
 - f_number: 2
-- half_field_deg: 39.5
+- half_field_deg: 39.45
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC Acoustic Technologies (Shenzhen) Co., Ltd. from the patent "Camera
 lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.423 mm at f/2, with a half
-field of 39.5 degrees.
+field of 39.45 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ field of 39.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: -0.24 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 39.5 degrees.
+- Half field: 39.45 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.423 | mm | 0.0137 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 3.423 | mm | 0.0137 | printed | text.md |
 | f_element2 | focal length of element 2 in air |  | -9.546 | mm | 0.0764 | printed | lens table of Embodiment 2 in text.md |
 | f_element3 | focal length of element 3 in air |  | -16.502 | mm | 0.132 | printed | lens table of Embodiment 2 in text.md |
 | f_element5 | focal length of element 5 in air |  | -2.579 | mm | 0.0206 | printed | lens table of Embodiment 2 in text.md |
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element3` (calculated
   -14.7159). The patent means something else, or the number was misread.
+- Stop, field and focal length were added in the second check from the tables and the text of the
+  patent.

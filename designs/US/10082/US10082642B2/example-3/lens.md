@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 1.09 mm
+# Camera lens, 7 elements, 1.09 mm, f/9.19
 
 - lens: US10082642B2/example-3
 - source: US10082642B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.09
-- f_number: not given
-- half_field_deg: not given
+- f_number: 9.19
+- half_field_deg: 99.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has 7
-elements with spherical surfaces only. The focal length is 1.09 mm.
+elements with spherical surfaces only. The focal length is 1.09 mm at f/9.19, with a half field of
+99.5 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ elements with spherical surfaces only. The focal length is 1.09 mm.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 99.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -75,3 +76,4 @@ Materials are index / Abbe number.
 - Focal length: the table gives 1.095 mm and the patent prints 1.09. The cause is not known; real
   rays focus sharply at the printed image plane. The tolerance of the expected value is wide enough
   for this.
+- The F-number and the field were added in the second check from the text of the patent.

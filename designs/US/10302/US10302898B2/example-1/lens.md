@@ -32,7 +32,7 @@ f/1.44, with a half field of 33.01 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 33.01 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -91,3 +91,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The stop was added in the second check from the text of the patent. The table marks it.

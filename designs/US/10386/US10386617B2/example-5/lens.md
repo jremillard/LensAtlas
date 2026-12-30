@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 397.04
 - f_number: 4.08
-- half_field_deg: not given
+- half_field_deg: 1.575
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by OLYMPUS CORPORATION from the patent "Image forming lens system and image pickup
 apparatus including the same". It has 21 elements and one aspheric surface. The focal length is
-397.04 mm at f/4.08.
+397.04 mm at f/4.08, with a half field of 1.575 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ apparatus including the same". It has 21 elements and one aspheric surface. The 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 17 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 1.575 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 17, 20 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- The stop and the field were added in the second check from the text of the patent. The table marks
+  the stop.

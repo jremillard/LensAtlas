@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 6.14 mm
+# Miniature camera lens, 5 elements, 6.14 mm, f/2.58
 
 - lens: US10120164B2/example-8
 - source: US10120164B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.14
-- f_number: not given
+- f_number: 2.58
 - half_field_deg: 21.6
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Imaging lens assembly".
-It has 5 elements and 10 aspheric surfaces. The focal length is 6.14 mm, with a half field of 21.6
-degrees.
+It has 5 elements and 10 aspheric surfaces. The focal length is 6.14 mm at f/2.58, with a half field
+of 21.6 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ degrees.
 
 - Object at infinity.
 - Stop: 0.07195 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 21.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -86,3 +86,4 @@ Materials are index / Abbe number.
 - Focal length: the table gives 6.298 mm and the patent prints 6.14. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.
+- The F-number was added in the second check from the text of the patent.

@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | 2 | 0 | 2.25513E-04 | 5.62684E-06 | -3.11498E-07 | 2.96319E-08 | -9.92939E-10 | 1.49463E-11 |
 | 10 | 0 | 2.67595E-04 | -7.23834E-08 | 0 | 0 | 0 | 0 |
-| 11 | 8.02127 | 6.35106E-04 | 1.02195E-05 | -9.60305E-08 | 0 | 0 | 0 |
+| 11 | 8.02127 | 6.35106E-04 | 1.02195E-05 | -9.60305E-08 | 6.19345E-09 | 0 | 0 |
 
 ## Expected results
 
@@ -78,3 +78,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The coefficient A10 of surface 11 was lost and was added in the second check.

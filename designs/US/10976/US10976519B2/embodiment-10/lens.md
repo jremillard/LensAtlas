@@ -33,7 +33,7 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.88 
 - Object at infinity.
 - Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 3.65.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -111,3 +111,5 @@ Materials are index / Abbe number.
 - Focal length: the table gives 3.842 mm and the patent prints 3.88. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.
+- The field was added in the second check from the text of the patent. The image height is ImgH,
+  half of the diagonal of the sensor.

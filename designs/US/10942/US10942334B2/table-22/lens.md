@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.82 mm
+# Miniature camera lens, 7 elements, 3.82 mm, f/1.74
 
 - lens: US10942334B2/table-22
 - source: US10942334B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.82
-- f_number: not given
+- f_number: 1.74
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.82 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.82 mm at f/1.74.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 3.82 
 
 - Object at infinity.
 - Stop: 0.06885 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.36.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | 7 | 99 | -3.0373E-01 | 5.7895E-01 | -1.9464E+00 | 4.0577E+00 | -5.6361E+00 | 4.8159E+00 | -1.5019E+00 |
 | 8 | -99 | -1.809E-01 | -2.173E-01 | 2.5574E+00 | -9.4381E+00 | 1.8761E+01 | -2.2527E+01 | 1.6492E+01 |
 | 9 | 51.2127 | -1.6898E-01 | -2.892E-02 | 1.3734E+00 | -4.3093E+00 | 6.6017E+00 | -6.209E+00 | 3.963E+00 |
-| 10 | -78.7624 | -1.8094E-01 | -1.1353E-01 | 7.5605E-01 | 1.2196E+00 | 5.9388E-01 | 4.9136E-01 | -7.3783E-01 |
+| 10 | -78.7624 | -1.8094E-01 | -1.1353E-01 | 7.5605E-01 | -1.2196E+00 | 5.9388E-01 | 4.9136E-01 | -7.3783E-01 |
 | 11 | 44.5943 | -9.45E-03 | -2.5279E-01 | 3.0755E-01 | 1.1036E-01 | -8.5286E-01 | 1.0697E+00 | -6.4076E-01 |
 | 12 | -13.4666 | -2.057E-02 | -3.717E-02 | 1.7938E-01 | -2.8558E-01 | 2.3254E-01 | -1.0782E-01 | 2.8998E-02 |
 | 13 | -1.3098 | -3.0751E-01 | 3.4077E-01 | -3.1625E-01 | 2.3588E-01 | -1.1315E-01 | 3.3205E-02 | -5.8E-03 |
@@ -120,3 +120,8 @@ Materials are index / Abbe number.
 - Focal length: the table gives 3.773 mm and the patent prints 3.82. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.
+- The F-number and the field were added in the second check from the text of the patent. The
+  F-number is f/EPD in the table of conditions; the image height is ImgH, half of the diagonal of
+  the sensor.
+- The patent prints A10 of surface 10 as 1.2196E+00. The minus sign is missing: with it the blur is
+  5 to 30 times smaller over the whole field.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.868
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 36.17
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Optical camera lens". It has
-5 elements and 10 aspheric surfaces. The focal length is 3.868 mm.
+5 elements and 10 aspheric surfaces. The focal length is 3.868 mm, with a half field of 36.17
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Optical c
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.215 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter 1.61.
+- Half field: 36.17 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,7 +73,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.868 | mm | 0.0155 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 3.868 | mm | 0.0155 | printed | text.md |
 
 ## Printed but not compared
 
@@ -83,4 +84,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- Stop, field and focal length were added in the second check from the tables and the text of the
+  patent. The table gives 3.876 mm with the d line indices; the printed 3.868 mm fits light of about
+  550 nm, for which the index is higher, and the printed focal lengths of the lenses differ in the
+  same way.

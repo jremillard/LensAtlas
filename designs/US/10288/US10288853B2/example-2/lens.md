@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by KONICA MINOLTA, INC. from the patent "Zoom lens and image pickup device". It has 13
-elements and 7 aspheric surfaces. The focal length is 5.43 to 15.51 mm at f/2.06 to 2.87. The table
-gives 3 positions.
+elements and 7 aspheric surfaces. The focal length is 5.43 to 15.51 mm at f/2.06 to 2.87, with a
+half field of 41 to 16.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -106,3 +106,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The stop was added in the second check from the text of the patent. The table marks it (S).

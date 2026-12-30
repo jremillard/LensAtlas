@@ -70,8 +70,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 18 | -89.945 | 1.057 | 1.90366 / 31.31 | element 10 |
 | 19 | 7.459 | 4.867 | 1.497 / 81.61 | element 11 |
 | 20 | -24.493 | d20 | air |  |
-| 21 | 30.345 | 2.867 | 1.58313 / 59.38 | element 12 |
-| 22 | -51.375 | d22 | air |  |
+| 21 | 30.345 | 2.867 | 1.58313 / 59.38 | element 12, asphere |
+| 22 | -51.375 | d22 | air | asphere |
 | 23 | -72.731 | 1 | 1.83481 / 42.72 | element 13 |
 | 24 | 20.048 | 1.834 | 1.6727 / 32.17 | element 14 |
 | 25 | 73.09 | d25 | air |  |
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 | 11 | 0 | -4.13799E-05 | -1.90824E-07 | -8.43392E-09 |
 | 16 | 0 | -3.83814E-05 | -1.45574E-08 | 4.00546E-09 |
 | 17 | 0 | 3.32806E-05 | 3.50436E-07 | 2.45802E-09 |
+| 21 | 0 | -8.40535E-05 | -2.14381E-06 | 0 |
+| 22 | 0 | -8.48713E-05 | -2.02828E-06 | 0 |
 
 ## Expected results
 
@@ -108,3 +110,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The aspheric rows of surfaces 21 and 22 were lost and were added in the second check.

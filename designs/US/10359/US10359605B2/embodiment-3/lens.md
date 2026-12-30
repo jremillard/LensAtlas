@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.975 mm, f/2.05
+# Miniature camera lens, 7 elements, 3.963 mm, f/2.05
 
 - lens: US10359605B2/embodiment-3
 - source: US10359605B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.975
+- focal_length_mm: 3.963
 - f_number: 2.05
-- half_field_deg: not given
+- half_field_deg: 37.495
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.975 mm at f/2.05.
+7 elements and 14 aspheric surfaces. The focal length is 3.963 mm at f/2.05, with a half field of
+37.495 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.01 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 37.495 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.975 | mm | 0.0159 | printed | lens table of Embodiment 3 in text.md |
+| f | focal length |  | 3.963 | mm | 0.0159 | printed | text.md |
 
 ## Printed but not compared
 
@@ -91,3 +92,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop, field and focal length were added in the second check from the tables and the text of the
+  patent. The table gives 3.975 mm with the d line indices; the printed 3.963 mm fits light of about
+  550 nm, for which the index is higher, and the printed focal lengths of the lenses differ in the
+  same way.

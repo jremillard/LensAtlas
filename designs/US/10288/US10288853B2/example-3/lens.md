@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.24 to 14.97
 - f_number: 1.87 to 2.88
-- half_field_deg: not given
+- half_field_deg: 42 to 17.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by KONICA MINOLTA, INC. from the patent "Zoom lens and image pickup device". It has 13
-elements and 7 aspheric surfaces. The focal length is 5.24 to 14.97 mm at f/1.87 to 2.88. The table
-gives 3 positions.
+elements and 7 aspheric surfaces. The focal length is 5.24 to 14.97 mm at f/1.87 to 2.88, with a
+half field of 42 to 17.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d11 | d19 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.24 | 1.87 | not given | 1.29 | 10.284 | 7.718 | 2.834 | 3.22 |
-| 2 | 9 | 2.18 | not given | 7.506 | 4.068 | 5.23 | 3.465 | 5.074 |
-| 3 | 14.97 | 2.88 | not given | 9.574 | 2 | 0.5 | 4.677 | 8.592 |
+| 1 | 5.24 | 1.87 | 42 | 1.29 | 10.284 | 7.718 | 2.834 | 3.22 |
+| 2 | 9 | 2.18 | 27.7 | 7.506 | 4.068 | 5.23 | 3.465 | 5.074 |
+| 3 | 14.97 | 2.88 | 17.5 | 9.574 | 2 | 0.5 | 4.677 | 8.592 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -106,3 +106,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The stop was added in the second check from the text of the patent. The table marks it (S).
+- The half fields come from the line "W" of the zoom table; the program had not read it.

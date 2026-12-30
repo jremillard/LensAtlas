@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 2.63
 - f_number: 2.2
-- half_field_deg: not given
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 6 elements and
-12 aspheric surfaces. The focal length is 2.63 mm at f/2.2.
+12 aspheric surfaces. The focal length is 2.63 mm at f/2.2, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -92,3 +92,4 @@ Materials are index / Abbe number.
 - Focal length: the table gives 2.643 mm and the patent prints 2.63. The cause is not known; real
   rays focus sharply at the printed image plane. The tolerance of the expected value is wide enough
   for this.
+- The field was added in the second check from the text of the patent.

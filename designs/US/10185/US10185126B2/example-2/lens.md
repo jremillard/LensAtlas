@@ -1,4 +1,4 @@
-# Camera lens, 7 elements
+# Camera lens, 7 elements, 1.85 mm, f/2.05
 
 - lens: US10185126B2/example-2
 - source: US10185126B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 1.85
+- f_number: 2.05
+- half_field_deg: 75
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 7 elements and 2 aspheric surfaces. The patent prints no focal length; the table gives 1.857 mm.
+has 7 elements and 2 aspheric surfaces. The focal length is 1.85 mm at f/2.05, with a half field of
+75 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 7 elements and 2 aspheric surfaces. The patent prints no focal length; the t
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +70,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 1.85 | mm | 0.00842 | printed | text.md |
 | bf | paraxial focus from the last surface of the table |  | 1.07 | mm | 0.037 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -77,5 +79,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 1.857 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- The F-number, the field and the focal length were added in the second check from the text of the
+  patent.

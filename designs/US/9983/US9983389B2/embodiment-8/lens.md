@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 1.9 mm, f/2.57
+# Camera lens, 7 elements, 1.9 mm, f/1.87
 
 - lens: US9983389B2/embodiment-8
 - source: US9983389B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.9
-- f_number: 2.57
-- half_field_deg: not given
+- f_number: 1.87
+- half_field_deg: 95
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly and electronic
 apparatus including the same". It has 7 elements and 6 aspheric surfaces. The focal length is 1.9 mm
-at f/2.57.
+at f/1.87, with a half field of 95 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ at f/2.57.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,3 +89,6 @@ Materials are index / Abbe number.
 - The field is the one the patent names for the invention as a whole, not next to the table.
 - The space after surface 18 of the patent is variable. The lens is given at one setting only, the
   first that the patent prints.
+- The stop, the F-number and the field were added in the second check from the text of the patent.
+  The table marks surface 9 as the stop (ST). The program had taken the F-number of the next
+  embodiment; the right one is printed above the table.

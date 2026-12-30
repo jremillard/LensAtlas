@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, f/1.78
+# Miniature camera lens, 7 elements, f/1.778
 
 - lens: US10641992B2/embodiment-2
 - source: US10641992B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: not given
-- f_number: 1.78
-- half_field_deg: not given
+- f_number: 1.778
+- half_field_deg: 39.97
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The patent prints no focal length; the table gives 4.144 mm at f/1.78.
+7 elements and 14 aspheric surfaces. The patent prints no focal length; the table gives 4.144 mm at
+f/1.778, with a half field of 39.97 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter 2.331.
-- Field: not given in the lens table.
+- Stop: -0.412 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.97 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,3 +92,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 4.144 mm follows from the table. The entrance pupil is this divided by the printed
   F-number, 1.778.
+- Stop, field and focal length were added in the second check from the tables and the text of the
+  patent.

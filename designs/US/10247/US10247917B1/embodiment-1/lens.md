@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, f/1.8
+# Miniature camera lens, 7 elements, 3.57 mm, f/1.805
 
 - lens: US10247917B1/embodiment-1
 - source: US10247917B1
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: 1.8
-- half_field_deg: not given
+- focal_length_mm: 3.57
+- f_number: 1.805
+- half_field_deg: 38.745
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The patent prints no focal length; the table gives 3.547 mm at f/1.8.
+7 elements and 14 aspheric surfaces. The focal length is 3.57 mm at f/1.805, with a half field of
+38.745 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter 1.965.
-- Field: not given in the lens table.
+- Stop: -0.29 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.745 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,13 +74,14 @@ Materials are index / Abbe number.
 | 10 | 4.4834 | -1.8428E-01 | 3.4455E-01 | -4.7596E-01 | 3.9897E-01 | -2.1132E-01 | 6.2367E-02 | -7.488E-03 |
 | 11 | -2.1424 | -7.8746E-02 | 3.9998E-02 | -1.1179E-01 | 8.7039E-02 | -3.5947E-02 | 7.408E-03 | -5.3705E-04 |
 | 12 | -2.2182 | 1.1872E-01 | -2.2002E-01 | 1.3346E-01 | -4.8749E-02 | 1.1031E-02 | -1.4203E-03 | 7.9463E-05 |
-| 13 | 4.2189 | -2.6508E-01 | 1.0834E-01 | -2.6602E-02 | 7.1938E-03 | -1.8446E-03 | 2.6415E-04 | -1.4549E-05 |
+| 13 | -4.2189 | -2.6508E-01 | 1.0834E-01 | -2.6602E-02 | 7.1938E-03 | -1.8446E-03 | 2.6415E-04 | -1.4549E-05 |
 | 14 | -9.1396 | -1.6583E-01 | 7.8474E-02 | -3.1146E-02 | 7.8798E-03 | -1.1119E-03 | 7.7275E-05 | -2.0528E-06 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 3.57 | mm | 0.0288 | printed | text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.375 | mm | 0.071 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -88,7 +90,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
-- Focal length: 3.547 mm follows from the table. The entrance pupil is this divided by the printed
-  F-number, 1.805.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- Stop, field and focal length were added in the second check from the tables and the text of the
+  patent.
+- The patent prints K = +4.2189 for surface 13. This is a misprint for -4.2189: with the printed
+  sign light from the outer half of the field does not get through, with the minus sign it focuses
+  sharply over the whole field.

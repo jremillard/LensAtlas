@@ -34,7 +34,7 @@ device, and image forming method". It has 6 elements and 12 aspheric surfaces. T
 - Object at infinity.
 - Stop: 0.4695 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 23.0 degrees.
+- Half field: 23 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -103,3 +103,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The F-number and the field were added in the second check from the text of the patent.

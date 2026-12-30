@@ -1,17 +1,17 @@
-# Camera lens, 7 elements, 3.97731 mm
+# Camera lens, 6 elements, 3.97731 mm, f/1.8
 
 - lens: US10746973B2/embodiment-3
 - source: US10746973B2
 - example: Embodiment 3, in text.md
 - type: camera lens
-- elements: 7
+- elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.97731
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 80
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A camera lens by ABILITY OPTO-ELECTRONICS TECHNOLOGY CO. LTD. from the patent "Optical image
 capturing system having six lenses, visible light image plane, and infrared light image plane". It
-has 7 elements with spherical surfaces only. The focal length is 3.97731 mm.
+has 6 elements with spherical surfaces only. The focal length is 3.97731 mm at f/1.8, with a half
+field of 80 degrees.
 
 ## Conventions
 
@@ -30,9 +31,9 @@ has 7 elements with spherical surfaces only. The focal length is 3.97731 mm.
 ## System
 
 - Object at infinity.
-- Stop: 0.158 behind surface 5, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 5.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 80 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -52,7 +53,7 @@ has 7 elements with spherical surfaces only. The focal length is 3.97731 mm.
 | 11 | -67.22912907 | 0.855 | air |  |
 | 12 | -17.27056372 | 8.61 | 2.002 / 19.32 | element 6 |
 | 13 | -50.79940648 | 0.2 | air |  |
-| 14 | infinity | 1.2 | 1.517 / 64.13 | element 7 |
+| 14 | infinity | 1.2 | 1.517 / 64.13 |  |
 | 15 | infinity | 0.803 | air |  |
 | 16 | infinity | -0.001 | air | to the image |
 
@@ -76,3 +77,6 @@ Materials are index / Abbe number.
 - Focal length: the table gives 3.941 mm and the patent prints 3.97731. The cause is not known; real
   rays focus sharply at the printed image plane. The tolerance of the expected value is wide enough
   for this.
+- The F-number and the field were added in the second check from the text of the patent.
+- The stop was added in the second check from the text of the patent. The table marks surface 5 as
+  the stop.

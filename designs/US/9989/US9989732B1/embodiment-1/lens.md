@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.26
 - f_number: 2.4
-- half_field_deg: not given
+- half_field_deg: 117.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Lens assembly". It has 8
-elements and 8 aspheric surfaces. The focal length is 1.26 mm at f/2.4.
+elements and 8 aspheric surfaces. The focal length is 1.26 mm at f/2.4, with a half field of 117.5
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 8 aspheric surfaces. The focal length is 1.26 mm at f/2.4.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 117.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,3 +90,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 1.25298). The
   patent means something else, or the number was misread.
+- The field was added in the second check from the text of the patent.

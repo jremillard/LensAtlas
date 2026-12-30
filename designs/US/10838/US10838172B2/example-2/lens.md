@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.415
 - f_number: not given
-- half_field_deg: 23
+- half_field_deg: 28
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly,
 device, and image forming method". It has 4 elements and 7 aspheric surfaces. The focal length is
-5.415 mm, with a half field of 23 degrees.
+5.415 mm, with a half field of 28 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ device, and image forming method". It has 4 elements and 7 aspheric surfaces. Th
 - Object at infinity.
 - Stop: 0.0625 behind surface 6, the middle of the space.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 23.0 degrees.
+- Half field: 28 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,3 +80,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The field was added in the second check from the text of the patent.

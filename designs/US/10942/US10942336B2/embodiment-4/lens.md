@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.18 mm, f/2
+# Miniature camera lens, 7 elements, 4.18 mm, f/1.79
 
 - lens: US10942336B2/embodiment-4
 - source: US10942336B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.18
-- f_number: 2
+- f_number: 1.79
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Camera lens assembly".
-It has 7 elements and 14 aspheric surfaces. The focal length is 4.18 mm at f/2.
+It has 7 elements and 14 aspheric surfaces. The focal length is 4.18 mm at f/1.79.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 4.18 mm at f/2.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.26.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -109,7 +109,9 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
 - Focal length: the table gives 4.262 mm and the patent prints 4.18. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.
+- The F-number and the field were added in the second check from the text of the patent. The
+  F-number is f/EPD in Table 22 (the program had taken F/2 from the introduction); the image height
+  is ImgH, half of the diagonal of the sensor.

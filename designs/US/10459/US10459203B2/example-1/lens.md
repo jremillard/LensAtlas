@@ -32,7 +32,7 @@ half field of 39.21 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.06825 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.2135 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -109,3 +109,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The stop was added in the second check from the text of the patent. The text says only that the
+  stop lies between the second and the third lens.
