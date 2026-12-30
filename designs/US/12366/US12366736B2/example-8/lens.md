@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 1.76 mm, f/2.2
+# Wide-angle lens, 6 elements, 1.76 mm, f/2.2
 
 - lens: US12366736B2/example-8
 - source: US12366736B2
 - example: Example 8, in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.76
 - f_number: 2.2
-- half_field_deg: not given
+- half_field_deg: 60.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by TOKYO VISIONARY OPTICS Co., Ltd. from the patent "Imaging lens". It has 6
-elements and 12 aspheric surfaces. The focal length is 1.76 mm at f/2.2.
+A wide-angle lens by TOKYO VISIONARY OPTICS Co., Ltd. from the patent "Imaging lens". It has 6
+elements and 12 aspheric surfaces. The focal length is 1.76 mm at f/2.2, with a half field of 60.4
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 12 aspheric surfaces. The focal length is 1.76 mm at f/2.2.
 ## System
 
 - Object at infinity.
-- Stop: 0.02495 behind surface 4, the middle of the space.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 60.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

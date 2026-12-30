@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.79
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 41.92
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image pickup
 apparatus having the same". It has 8 elements and 8 aspheric surfaces. The focal length is 8.79 mm
-at f/2.88.
+at f/2.88, with a half field of 41.92 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ at f/2.88.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.92 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

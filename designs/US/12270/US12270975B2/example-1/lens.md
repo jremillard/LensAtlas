@@ -29,16 +29,16 @@ apparatus". It has 6 elements with spherical surfaces only. The focal length is 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 1 | air |  |
+| 1 | infinity | 1 | air | stop |
 | 2 | infinity | 1.1 | 1.51872 / 64.17 |  |
 | 3 | infinity | 0.5 | air |  |
 | 4 | 7.554 | 1.322 | 1.7231 / 29.5 | element 1 |

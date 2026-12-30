@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 72.1 to 193.99
 - f_number: 2.89 to 2.93
-- half_field_deg: 10 to 9.99
+- half_field_deg: 16.405 to 6.09
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by SIGMA CORPORATION from the patent "Large aperture ratio telephoto zoom lens". It has
 20 elements and 4 aspheric surfaces. The focal length is 72.1 to 193.99 mm at f/2.89 to 2.93, with a
-half field of 10 to 9.99 degrees. The table gives 3 positions.
+half field of 16.41 to 6.09 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ half field of 10 to 9.99 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d7 | d10 | d12 | d26 | d30 | d32 | d38 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 72.1 | 2.89 | 10 | 2 | 20.6835 | 20.9485 | 35.1953 | 9.1811 | 9.2674 | 7.4198 | 1.001099 |
-| 2 | 117.98 | 2.88 | 16.405 | 36.0413 | 11.6711 | 9.3714 | 21.7428 | 7.9196 | 10.7125 | 7.2374 | 1.001003 |
-| 3 | 193.99 | 2.93 | 9.995 | 65.842 | 7.9435 | 1.0765 | 3.967 | 3 | 19.8672 | 3 | 1.002093 |
+| 1 | 72.1 | 2.89 | 16.405 | 2 | 20.6835 | 20.9485 | 35.1953 | 9.1811 | 9.2674 | 7.4198 | 1.001099 |
+| 2 | 117.98 | 2.88 | 9.995 | 36.0413 | 11.6711 | 9.3714 | 21.7428 | 7.9196 | 10.7125 | 7.2374 | 1.001003 |
+| 3 | 193.99 | 2.93 | 6.09 | 65.842 | 7.9435 | 1.0765 | 3.967 | 3 | 19.8672 | 3 | 1.002093 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -110,7 +110,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 72.1 | mm | 0.288 | printed | lens table of Example 7 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.051 | printed | lens table of Example 7 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 10.0 deg, position 1 | 21.63 | mm | 0.433 | printed | lens table of Example 7 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 16.405 deg, position 1 | 21.63 | mm | 0.433 | printed | lens table of Example 7 in text.md |
 | f_2 | focal length | position 2 | 117.98 | mm | 0.472 | printed | lens table of Example 7 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 0.9994 | mm | 0.059 | printed | lens table of Example 7 in text.md |
 | f_3 | focal length | position 3 | 193.99 | mm | 0.776 | printed | lens table of Example 7 in text.md |
@@ -125,5 +125,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 12.7885). The
-  patent means something else, or the number was misread.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.84
 - f_number: 2.41
-- half_field_deg: not given
+- half_field_deg: 26.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by TOKYO VISIONARY OPTICS Co., Ltd. from the patent "Imaging lens". It has 5
-elements and 12 aspheric surfaces. The focal length is 5.84 mm at f/2.41.
+elements and 12 aspheric surfaces. The focal length is 5.84 mm at f/2.41, with a half field of 26.3
+degrees.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ elements and 12 aspheric surfaces. The focal length is 5.84 mm at f/2.41.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 26.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.5907 | air |  |
+| 1 | infinity | -0.5907 | air | stop |
 | 2 | 1.5346 | 0.8559 | 1.544 / 55.86 | element 1, asphere |
 | 3 | 8.7385 | 0.1171 | air | asphere |
 | 4 | 6.167 | 0.24 | 1.661 / 20.37 | element 2, asphere |

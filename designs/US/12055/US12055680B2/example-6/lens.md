@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.69 mm
+# Miniature camera lens, 7 elements, 4.69 mm, f/1.03
 
 - lens: US12055680B2/example-6
 - source: US12055680B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.69
-- f_number: not given
+- f_number: 1.03
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.69 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.69 mm at f/1.03.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.69 
 
 - Object at infinity.
 - Stop: 1.2275 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.24.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,13 +85,13 @@ Materials are index / Abbe number.
 | 5 | 1.238E-03 | -7.7E-05 |
 | 6 | 1.166E-03 | -1.3E-04 |
 | 7 | 5.911E-03 | -5.2E-04 |
-| 8 | -5.01105E-02 | 3.562E-03 |
-| 9 | -3.89705E-02 | 2.583E-03 |
+| 8 | -5.011E-02 | 3.562E-03 |
+| 9 | -3.897E-02 | 2.583E-03 |
 | 10 | -1.113E-02 | 6.39E-04 |
-| 11 | -2.93005E-03 | 1.57E-04 |
-| 12 | 1.80005E-04 | -7.1E-06 |
-| 13 | 2.59005E-05 | -6.9E-07 |
-| 14 | 7.42005E-07 | -1.1E-08 |
+| 11 | -2.93E-03 | 1.57E-04 |
+| 12 | 1.8E-04 | -7.1E-06 |
+| 13 | 2.59E-05 | -6.9E-07 |
+| 14 | 7.42E-07 | -1.1E-08 |
 
 ## Expected results
 
@@ -117,3 +117,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 4.65034). The
   patent means something else, or the number was misread.
+- Aperture: the patent prints f/EPD = 1.03 in its table of conditions. Real rays with the printed
+  table reach the focus up to about F/1.5 only; rays nearer to the edge do not.

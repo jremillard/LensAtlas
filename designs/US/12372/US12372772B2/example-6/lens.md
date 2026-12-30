@@ -8,10 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.887
 - f_number: 8.25
-- half_field_deg: 77.5
+- half_field_deg: 79.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 An endoscope objective by FUJIFILM Corporation from the patent "Objective optical system for
 endoscope and endoscope". It has 6 elements with spherical surfaces only. The focal length is 0.887
-mm at f/8.25, with a half field of 77.5 degrees.
+mm at f/8.25, with a half field of 79.3 degrees.
 
 ## Conventions
 
@@ -29,10 +29,10 @@ mm at f/8.25, with a half field of 77.5 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Object at a distance of 12 from surface 1.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 77.5 degrees.
+- Half field: 79.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

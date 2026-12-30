@@ -32,7 +32,7 @@ mm at f/2.88, with a half field of 39.62 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.4 behind surface 8, the middle of the space.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.62 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -48,7 +48,7 @@ mm at f/2.88, with a half field of 39.62 degrees.
 | 5 | -7.034 | 0.35 | 1.6398 / 34.5 | element 3 |
 | 6 | 9.868 | 1.78 | 1.883 / 40.8 | element 4 |
 | 7 | -8.501 | 0.8 | air |  |
-| 8 | 8 | 0.8 | air |  |
+| 8 | infinity | 0.8 | air | stop |
 | 9 | 9.932 | 3.16 | 1.55332 / 71.7 | element 5, asphere |
 | 10 | -11.3 | 0.55 | air | asphere |
 | 11 | -11.094 | 0.35 | 1.69895 / 30.1 | element 6 |

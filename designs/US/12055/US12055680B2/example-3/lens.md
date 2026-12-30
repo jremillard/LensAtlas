@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.69 mm
+# Miniature camera lens, 7 elements, 4.69 mm, f/1.2
 
 - lens: US12055680B2/example-3
 - source: US12055680B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.69
-- f_number: not given
+- f_number: 1.2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.69 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.69 mm at f/1.2.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.69 
 
 - Object at infinity.
 - Stop: 0.9658 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.41.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -117,3 +117,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 4.64898),
   `f_element1` (calculated 6.81457). The patent means something else, or the number was misread.
+- Aperture: the patent prints f/EPD = 1.2 in its table of conditions. Real rays with the printed
+  table reach the focus up to about F/1.5 only; rays nearer to the edge do not.

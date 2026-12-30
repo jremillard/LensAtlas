@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.22
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 82.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical lens group". It
-has 6 elements and 10 aspheric surfaces. The focal length is 1.22 mm.
+has 6 elements and 10 aspheric surfaces. The focal length is 1.22 mm, with a half field of 82.5
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 6 elements and 10 aspheric surfaces. The focal length is 1.22 mm.
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 82.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
