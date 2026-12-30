@@ -1,4 +1,4 @@
-# Zoom projection lens, 14 elements, 1 to 1.2646 mm
+# Zoom projection lens, 14 elements, 1 to 1.2646 mm, f/1.74
 
 - lens: US6480340B1/embodiment-2
 - source: US6480340B1
@@ -10,6 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 1.2646
+- f_number: 1.74
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -29,15 +30,15 @@ positions.
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d6 | d12 | d15 | d18 | d27 |
-|---|---|---|---|---|---|---|
-| 1 | 1 | 0.24813 | 0.62723 | 0.25188 | 0.20833 | 0.06404514 |
-| 2 | 1.1251 | 0.18003 | 0.46595 | 0.43824 | 0.25065 | 0.0654121 |
-| 3 | 1.2646 | 0.12543 | 0.28551 | 0.51793 | 0.406 | 0.06851878 |
+| position | focal length | F-number | d6 | d12 | d15 | d18 | d27 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.74 | 0.24813 | 0.62723 | 0.25188 | 0.20833 | 0.06404514 |
+| 2 | 1.1251 | not given | 0.18003 | 0.46595 | 0.43824 | 0.25065 | 0.0654121 |
+| 3 | 1.2646 | not given | 0.12543 | 0.28551 | 0.51793 | 0.406 | 0.06851878 |
 
 ## Prescription
 
@@ -96,4 +97,5 @@ Materials are index / Abbe number.
   or another number, is misprinted.
 - The numbers are for a focal length of 1 at the wide end, as the printed ratios of the group focal
   lengths show. The distance to the screen is not printed; the lens is given here for a far screen.
+- The F-number 1.74 is told in the text, for the wide end.
 - The table was read by an AI from the text of the patent and traced before it was taken.

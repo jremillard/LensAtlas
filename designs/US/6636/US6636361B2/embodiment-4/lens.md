@@ -97,4 +97,6 @@ Materials are index / Abbe number.
 
 - The radii of the aspheric surfaces are printed as curvature 1/r and are turned into radii here:
   surface 7.
+- The text says that the stop stands between the second and the third lens group. Its place is only
+  in the drawing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -1,9 +1,9 @@
-# Zoom lens, 14 elements, 13.39818 to 13.433 mm, f/2.89
+# Wide-angle lens, 14 elements, 13.39818 to 13.433 mm, f/2.89
 
 - lens: US6621645B2/example-2
 - source: US6621645B2
 - example: Example 2, in text.md
-- type: zoom lens
+- type: wide-angle lens
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A zoom lens by Nikon Corporation from the patent "Super wide-angle lens and photographing apparatus
+A wide-angle lens by Nikon Corporation from the patent "Super wide-angle lens and photographing apparatus
 having the same". It has 14 elements and 2 aspheric surfaces. The focal length is 13.39818 to 13.433
 mm at f/2.89, with a half field of 59.45 degrees. The table gives 4 positions.
 
