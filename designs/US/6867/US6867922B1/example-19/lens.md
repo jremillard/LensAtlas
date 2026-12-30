@@ -30,7 +30,7 @@ and 8 aspheric surfaces correct the rest, so 14 lenses are enough. All lenses ar
 ## System
 
 - Object at a distance of 159.91 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 53.5 behind surface 18, calculated.
 - Numerical aperture at the object 0.1625.
 - Field: image heights up to 13.65.
 - Image plane at the printed distance, the last thickness.
@@ -73,7 +73,7 @@ SiO2 is fused silica with the index 1.5602.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 0 | 5.655433E-09 | -9.761116E-13 | -5.760406E-17 | -8.900881E-21 | 6.01889E-25 | 1.2266E-28 | -4.790467E-33 |
-| 2 | 0 | -6.971343E-08 | 1.596973E-12 | -1.156489E-16 | -6.146567E-21 | 3.857142E-25 | 1.130926E-128 | -3.918967E-33 |
+| 2 | 0 | -6.971343E-08 | 1.596973E-12 | -1.156489E-16 | -6.146567E-21 | 3.857142E-25 | 1.130926E-28 | -3.918967E-33 |
 | 8 | 2.062997 | 3.046348E-07 | -2.473855E-11 | -1.369273E-15 | -2.096578E-18 | 5.848018E-22 | -2.847819E-25 | -6.295862E-31 |
 | 9 | 0 | -1.273407E-07 | -5.39202E-11 | 2.383841E-14 | -4.688497E-18 | -3.461126E-22 | -1.331753E-25 | 9.443424E-30 |
 | 10 | -5.185475 | -1.153426E-07 | -6.068909E-11 | 2.95814E-14 | -4.936248E-18 | -1.811705E-22 | -9.26087E-26 | 5.901073E-29 |
@@ -95,6 +95,10 @@ SiO2 is fused silica with the index 1.5602.
 
 ## Notes
 
+- Stop: the patent does not print where it is in this lens. The text says that the lenses are
+  telecentric on the side of the wafer. A ray that arrives parallel to the axis was traced back from
+  the wafer. It crosses the axis 53.5 mm behind surface 18, so the stop is taken there.
+- Correction: for surface 2 the constant F is printed as 1.130926e-128, which is 1.130926E-28.
 - Correction: for surface 27 the constant G is printed as 1.144600E-28; 1.744600E-28 is used. The
   path difference falls from 2.6 waves to 0.02.
 - The last thickness is not printed. It is the printed length of 1000 mm from mask to wafer minus

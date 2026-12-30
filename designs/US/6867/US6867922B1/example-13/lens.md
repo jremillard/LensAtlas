@@ -30,7 +30,7 @@ and 3 aspheric surfaces correct the rest, so 26 lenses are enough. All lenses ar
 ## System
 
 - Object at a distance of 110.304 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 2.9 behind surface 40, calculated.
 - Numerical aperture at the object 0.1625.
 - Field: image heights up to 13.65.
 - Image plane at the printed distance, the last thickness.
@@ -114,6 +114,9 @@ SiO2 is fused silica with the index 1.5602.
 
 ## Notes
 
+- Stop: the patent does not print where it is in this lens. The text says that the lenses are
+  telecentric on the side of the wafer. A ray that arrives parallel to the axis was traced back from
+  the wafer. It crosses the axis 2.9 mm behind surface 40, so the stop is taken there.
 - Correction: the distance behind surface 34 is printed as 11.670; 14.670 is used. The radius of
   surface 16 is printed as -184258, without a decimal point; -184.258 is used. With both,
   magnification and length are exactly as printed.

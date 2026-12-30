@@ -31,7 +31,7 @@ and calcium fluoride, which keeps the colors together.
 ## System
 
 - Object at a distance of 90.862 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 1.6 behind surface 30, calculated.
 - Numerical aperture at the object 0.1625.
 - Field: image heights up to 13.65.
 - Image plane at the printed distance, the last thickness.
@@ -91,7 +91,7 @@ SiO2 is fused silica with the index 1.5602; CaF2 is calcium fluoride with the in
 |---|---|---|---|---|---|---|---|
 | 3 | -9.872706 | 6.624928E-08 | -9.29237E-12 | 3.284321E-16 | -3.612644E-20 | 5.160574E-24 | -2.667799E-28 |
 | 8 | 1.812763 | 1.1075E-07 | -1.441387E-11 | -1.675187E-15 | -4.421521E-20 | 4.516444E-23 | -3.633179E-27 |
-| 13 | -4.06755 | 1.555436E-08 | -7.163034E-13 | -1.829797E-17 | 3.589327E-22 | -8.977418E-26 | -3.648511E-30 |
+| 13 | -4.06755 | 1.555436E-08 | -7.163034E-13 | -1.829797E-17 | 3.589327E-22 | 8.977418E-26 | -3.648511E-30 |
 | 43 | 0.01776067 | -6.163923E-08 | -6.499724E-12 | -8.076654E-16 | 8.476241E-20 | -3.474625E-23 | 4.982009E-27 |
 
 ## Expected results
@@ -108,6 +108,13 @@ SiO2 is fused silica with the index 1.5602; CaF2 is calcium fluoride with the in
 
 ## Notes
 
+- Stop: the patent does not print where it is in this lens. The text says that the lenses are
+  telecentric on the side of the wafer. A ray that arrives parallel to the axis was traced back from
+  the wafer. It crosses the axis 1.6 mm behind surface 30, so the stop is taken there.
+- Correction: for surface 13 the constant E is printed as -8.977418e-026, with a minus sign.
+  +8.977418E-26 is used. Rays from the middle to the edge of the picture then meet within 0.4
+  micrometers (rms) instead of 29. The rounding of the table alone gives 0.03. So a small misprint
+  may be left.
 - One index is misread in the text (1.55020 for 1.56020).
 - The last thickness is not printed. It is the printed length of 1000 mm from mask to wafer minus
   all other distances.

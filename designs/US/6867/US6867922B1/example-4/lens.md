@@ -30,7 +30,7 @@ and 8 aspheric surfaces correct the rest, so 15 lenses are enough. All lenses ar
 ## System
 
 - Object at a distance of 94.777 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 44.3 behind surface 20, calculated.
 - Numerical aperture at the object 0.1625.
 - Field: image heights up to 13.65.
 - Image plane at the printed distance, the last thickness.
@@ -77,7 +77,7 @@ SiO2 is fused silica with the index 1.5602.
 | 7 | 0.6495603 | 3.625859E-08 | 1.741255E-13 | -1.414452E-17 | 1.744975E-20 | 4.363123E-25 | 9.563679E-28 | -1.965524E-33 |
 | 8 | 0 | 6.098222E-09 | -2.569543E-12 | 2.22599E-16 | 8.493683E-20 | 7.645759E-24 | -5.447221E-28 | -7.558589E-32 |
 | 9 | 0 | -5.436344E-08 | 1.105804E-11 | 5.6673E-15 | -3.480729E-19 | -1.50162E-22 | 3.54545E-28 | 1.529071E-30 |
-| 10 | 0.8962335 | 3.597303E-08 | 1.251516E-11 | 5.836732E-15 | 1.516663E-20 | -2.368293E-22 | 1.602413E-26 | -1.26581E-29 |
+| 10 | 0.8962335 | 3.597303E-08 | 1.251516E-11 | 5.836732E-15 | 1.516663E-20 | -2.368293E-22 | 1.602413E-26 | -1.126581E-29 |
 | 18 | 0.238481 | 1.556881E-08 | 1.578934E-13 | -7.37186E-19 | 1.581607E-22 | -1.625511E-26 | 8.891181E-31 | -1.806298E-35 |
 | 23 | 0.05623844 | -1.32018E-08 | -4.292778E-13 | -8.709804E-18 | -3.927143E-23 | -6.738671E-27 | 2.324125E-31 | -7.43207E-36 |
 | 29 | 0 | -5.31806E-08 | 5.31537E-12 | 4.059718E-16 | -3.209372E-20 | -6.309136E-24 | 1.135376E-27 | -5.838246E-32 |
@@ -97,6 +97,13 @@ SiO2 is fused silica with the index 1.5602.
 
 ## Notes
 
+- Stop: the patent does not print where it is in this lens. The text says that the lenses are
+  telecentric on the side of the wafer. A ray that arrives parallel to the axis was traced back from
+  the wafer. It crosses the axis 44.3 mm behind surface 20, so the stop is taken there.
+- Correction: for surface 10 the constant G is printed as -126581e-029, so a digit and the point are
+  lost. US6621555B1, a second patent with the same lens, prints -1.126581e-029. Rays from the middle
+  to the edge of the picture then meet within 0.18 micrometers (rms) instead of 3.5. The rounding of
+  the table alone gives 0.03.
 - Correction: the thickness behind surface 29 is printed as 1.113, a repetition of the line above.
   US6621555B1 prints the same lens as its Example 3, with 37.891 there. That patent has other
   misprints in this table, so the lens is filed here.

@@ -54,7 +54,7 @@ and 7 aspheric surfaces correct the rest, so 15 lenses are enough. All lenses ar
 | 13 | 519.014 | 36.927 | SiO2 |  |
 | 14 | -450 | 1 | air |  |
 | 15 | 138.532 | 33.304 | SiO2 |  |
-| 16 | 294.593 | 39.798 | air |  |
+| 16 | 294.953 | 39.798 | air |  |
 | 17 | infinity | 10.923 | SiO2 |  |
 | 18 | 105.077 | 38.26 | air | asphere |
 | 19 | -170.288 | 10.923 | SiO2 |  |
@@ -89,7 +89,7 @@ SiO2 is fused silica with the index 1.5602.
 |---|---|---|---|---|---|---|---|
 | magnification | magnification, absolute value |  | 0.25 |  | 0.001 | printed | text |
 | na_image | numerical aperture at the image | axis | 0.65 |  | 0.0065 | printed | text |
-| image | paraxial image behind the last surface of the table |  | 79.042 | mm | 0.029 | printed | last thickness of the table |
+| image | paraxial image behind the last surface of the table |  | 79.042 | mm | 0.02 | printed | last thickness of the table |
 
 ## Printed but not compared
 
@@ -97,6 +97,10 @@ SiO2 is fused silica with the index 1.5602.
 
 ## Notes
 
+- Correction: the radius of surface 16 is printed as 294.593. 294.953 is used, with two digits
+  exchanged. The image then lies within 0.004 mm of the printed place instead of 0.024. Rays from
+  the middle to the edge of the picture then meet within 0.09 micrometers (rms) instead of 0.5. The
+  rounding of the table alone gives 0.04.
 - Stop: the table names the stop.
 - The last thickness is not printed. It is the printed length of 1000 mm from mask to wafer minus
   all other distances.

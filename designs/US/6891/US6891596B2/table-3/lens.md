@@ -103,7 +103,7 @@ index 1.37. HE193 is helium with the index 0.999712. L710 is air with the index 
 | 4 | 0 | 2.26522214E-07 | -3.59236651E-11 | 2.92133725E-15 | -3.77696824E-19 | 7.96388858E-24 | 3.91988385E-27 | -4.54711324E-31 |
 | 6 | 0 | -1.19063117E-07 | 1.94138266E-11 | -1.81962009E-15 | 2.25193097E-19 | -2.25566558E-23 | 1.19237134E-27 | -2.51584924E-32 |
 | 17 | 0 | 1.74375723E-11 | -2.04139734E-14 | 7.67666306E-19 | -1.93715606E-23 | 1.92834024E-27 | -7.02565837E-32 | 1.14576119E-36 |
-| 25 | 0 | -6.99705361E-08 | -3.25537639E-12 | -2.93013408E-16 | -9.17751598E-20 | 4.34261555E-23 | -1.01901896E-26 | 1.42841266E-30 |
+| 25 | 0 | -6.99705361E-08 | -3.25537639E-12 | -2.93013408E-16 | -9.47751598E-20 | 4.34261555E-23 | -1.01901896E-26 | 1.42841266E-30 |
 | 29 | 0 | 3.01668174E-08 | -4.16186211E-12 | -2.10017649E-17 | 1.39690646E-20 | -1.51163159E-24 | 6.56920089E-29 | -3.1541427E-33 |
 | 34 | 0 | -4.23631017E-09 | -3.29710303E-14 | -3.52756803E-18 | -4.1326612E-23 | -2.1865388E-27 | 2.27691141E-31 | -8.70596013E-36 |
 | 41 | 0 | 3.45855942E-09 | 5.47566277E-14 | -3.8561077E-18 | 2.74041138E-23 | 1.86632362E-27 | -3.44742394E-32 | 3.29571792E-38 |
@@ -123,6 +123,9 @@ index 1.37. HE193 is helium with the index 0.999712. L710 is air with the index 
 
 ## Notes
 
+- Correction: for surface 25 the constant C4 is printed as -9.17751598e-20. -9.47751598e-20 is used.
+  Rays from the middle to the edge of the picture then meet within 0.2 micrometers (rms) instead of
+  1.0. Of all changes of one digit in the table this one is the best.
 - Stop: the table does not name it. The text puts the aperture between the fourth and the fifth
   group, where the table has a separate plane.
 - The surface numbers are those of the patent, which counts the mask as 0. Surface 1 is a plane in

@@ -31,7 +31,7 @@ and calcium fluoride, which keeps the colors together.
 ## System
 
 - Object at a distance of 70 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 92.1 behind surface 22, calculated.
 - Numerical aperture at the object 0.1625.
 - Field: image heights up to 13.65.
 - Image plane at the printed distance, the last thickness.
@@ -100,6 +100,9 @@ CaF2 is calcium fluoride with the index 1.5014; SiO2 is fused silica with the in
 
 ## Notes
 
+- Stop: the patent does not print where it is in this lens. The text says that the lenses are
+  telecentric on the side of the wafer. A ray that arrives parallel to the axis was traced back from
+  the wafer. It crosses the axis 92.1 mm behind surface 22, so the stop is taken there.
 - Correction: the radius of surface 16 is printed as -1191.709; with -1991.709 magnification and
   length are exactly as printed. For surface 33 the constant C is printed without its minus sign
   (1.398483E-15).
@@ -110,4 +113,7 @@ CaF2 is calcium fluoride with the index 1.5014; SiO2 is fused silica with the in
 - Field: the text gives an exposure region of 27.3 mm diameter. This is half of it.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
   differences of about 0.01 wavelength. A wrong digit would give much more.
+- Rays from the edge of the picture: at the full aperture they meet within 1 micrometers (rms). The
+  rounding of the table gives less than 0.1, so a small misprint may be left in an aspheric
+  constant. No single digit explains it for sure.
 - The table was read by an AI from the text of the patent and traced before it was taken.
