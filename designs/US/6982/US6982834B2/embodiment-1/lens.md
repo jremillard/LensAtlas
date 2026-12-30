@@ -33,7 +33,7 @@ mm at f/2.8 to 5.2, with a half field of 37.4 to 12.4 degrees. The table gives 3
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.

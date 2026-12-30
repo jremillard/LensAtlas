@@ -52,7 +52,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | -22.25 | 0.7 | 1.883 / 40.8 | element 1, asphere |
 | 2 | 9.755 | 1.8 | 1.94595 / 17.98 | element 2, asphere |
 | 3 | 20.342 | d3 | air | asphere |
-| 4 | infinity | -0.4 | air |  |
+| 4 | infinity | -0.4 | air | stop |
 | 5 | 5.106 | 2.12 | 1.8061 / 40.73 | element 3, asphere |
 | 6 | 13.632 | 1.11 | 1.84666 / 23.78 | element 4 |
 | 7 | 4.258 | 2.49 | 1.58313 / 59.38 | element 5 |
