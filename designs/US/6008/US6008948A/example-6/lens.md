@@ -119,8 +119,8 @@ Materials are index / Abbe number.
   negative.
 - Check: rays were traced for all fields. In the virtual picture they meet within 3.1 to 5.2 mm
   (rms diameter), which is 3.1 to 5.2 thousandths of a radian for the eye.
-- Misprint: the exponent of C_8 of free-form surface 5 is missing in the text ("5.3247 x 10 to the
-  minus"). With E-04 all fields are sharpest, and so this is used.
+- The exponent of C_8 of free-form surface 5 is missing in the text. The sister patent US6278556B1
+  prints 5.3247E-04, and so this is used.
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

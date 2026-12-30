@@ -120,6 +120,9 @@ Materials are index / Abbe number.
   negative.
 - Check: rays were traced for all fields. In the virtual picture they meet within 4.8 to 7.3 mm
   (rms diameter), which is 4.8 to 7.3 thousandths of a radian for the eye.
+- The sister patent US6278556B1 prints the same table with two other numbers: C_12 of free-form
+  surface 4 as -6.7952E-06, which makes hardly any difference, and C_7 of free-form surface 5 as
+  -7.8781E-02, with which the picture is less sharp.
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
