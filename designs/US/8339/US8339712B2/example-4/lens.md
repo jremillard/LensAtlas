@@ -1,8 +1,8 @@
 # Zoom lens, 17 elements, 81.5 to 392 mm, f/4.7 to 5.8
 
-- lens: US8339712B2/table-4
+- lens: US8339712B2/example-4
 - source: US8339712B2
-- example: Table 4, in text.md
+- example: Example 4, in text.md
 - type: zoom lens
 - elements: 17
 - surfaces: sphere

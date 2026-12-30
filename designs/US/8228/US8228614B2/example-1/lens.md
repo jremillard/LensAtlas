@@ -32,7 +32,7 @@ f/2.86 to 5.76, with a half field of 36.99 to 1.82 degrees. The table gives 3 po
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -79,10 +79,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A10 |
-|---|---|---|---|---|
-| 16 | -0.596143 | 3.39451E-05 | 4.33416E-07 | -7.03921E-12 |
-| 23 | 10.6032 | -7.45081E-05 | 4.32244E-07 | 8.44883E-10 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 16 | -0.596143 | 3.39451E-05 | 4.33416E-07 | 2.09148E-09 | -7.03921E-12 |
+| 23 | 10.6032 | -7.45081E-05 | 4.32244E-07 | -5.54578E-08 | 8.44883E-10 |
 
 ## Expected results
 

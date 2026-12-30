@@ -32,7 +32,7 @@ f/2 to 3.5, with a half field of 29.06 to 2.75 degrees. The table gives 3 positi
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.8 to 23.06
 - f_number: 3.4 to 6
-- half_field_deg: 87.6 to 8.99
+- half_field_deg: 43.8 to 8.99
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus using the
 same". It has 9 elements and 8 aspheric surfaces. The focal length is 4.8 to 23.06 mm at f/3.4 to 6,
-with a half field of 87.6 to 8.99 degrees. The table gives 3 positions.
+with a half field of 43.8 to 8.99 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ with a half field of 87.6 to 8.99 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 | d15 |
 |---|---|---|---|---|---|---|
-| 1 | 4.8 | 3.4 | 87.6 | 15.88 | 2.22 | 2.59 |
+| 1 | 4.8 | 3.4 | 43.8 | 15.88 | 2.22 | 2.59 |
 | 2 | 10.5 | 5.31 | 19.82 | 5.07 | 7.39 | 2.83 |
 | 3 | 23.06 | 6 | 8.99 | 0.15 | 19.37 | 3.2 |
 
@@ -77,12 +77,12 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | 0 | 3.45156E-04 | -3.5037E-06 | 4.0269E-09 | 0 |
 | 2 | -1.443 | 4.84147E-04 | 6.49666E-06 | -2.30715E-07 | 0 |
-| 6 | 0 | -1.4908E-04 | 3.64691E-05 | -1.03068E-06 | -2.90326E-07 |
+| 6 | 0 | -1.4908E-04 | 3.64691E-05 | -1.03068E-06 | 0 |
 | 8 | 0 | 4.38403E-04 | 1.44903E-04 | -2.92305E-06 | 0 |
-| 11 | 0 | 1.43924E-03 | -1.76727E-04 | 2.61305E-05 | 0 |
-| 15 | 0 | 1.5E-04 | -3E-06 | 1.04245E-06 | 0 |
-| 16 | 0 | -1.1429E-03 | -2.679E-05 | 1.04245E-06 | 0 |
-| 17 | 0 | 1.85833E-04 | -1.66266E-04 | 1.12858E-05 | 0 |
+| 11 | 0 | 0.00143924 | -1.76727E-04 | 2.61305E-05 | 0 |
+| 15 | 0 | 1.5E-04 | -3E-06 | 0 | 0 |
+| 16 | 0 | -0.0011429 | -2.679E-05 | 1.04245E-06 | 0 |
+| 17 | 0 | 1.85833E-04 | -1.66266E-04 | 1.12858E-05 | -2.90326E-07 |
 
 ## Expected results
 

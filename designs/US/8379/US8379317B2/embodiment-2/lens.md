@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 4.407 to 38.549 mm, f/2.68 to 5.5
+# Zoom lens, 13 elements, 4.4072 to 38.5491 mm, f/2.67906 to 5.50315
 
 - lens: US8379317B2/embodiment-2
 - source: US8379317B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 4.407 to 38.549
-- f_number: 2.68 to 5.5
-- half_field_deg: 43.31 to 21.65
+- focal_length_mm: 4.4072 to 38.5491
+- f_number: 2.67906 to 5.50315
+- half_field_deg: 43.3093 to 5.6653
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
-It has 13 elements and 7 aspheric surfaces. The focal length is 4.407 to 38.549 mm at f/2.68 to 5.5,
-with a half field of 43.31 to 21.65 degrees. The table gives 3 positions.
+It has 13 elements and 7 aspheric surfaces. The focal length is 4.4072 to 38.5491 mm at f/2.67906 to
+5.50315, with a half field of 43.3093 to 5.6653 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ with a half field of 43.31 to 21.65 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d21 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.4072 | 2.67906 | 43.3094 | 0.2508 | 22.7508 | 3.5948 | 4.979291 |
-| 2 | 13.0564 | 3.63814 | 21.6547 | 10.0642 | 6.634 | 5.8407 | 8.414132 |
-| 3 | 38.5491 | 5.50315 | 21.6547 | 18.9272 | 0.5008 | 19.2513 | 5.547712 |
+| 1 | 4.4072 | 2.67906 | 43.3093 | 0.2508 | 22.7508 | 3.5948 | 4.979291 |
+| 2 | 13.0564 | 3.63814 | 16.8058 | 10.0642 | 6.634 | 5.8407 | 8.414132 |
+| 3 | 38.5491 | 5.50315 | 5.6653 | 18.9272 | 0.5008 | 19.2513 | 5.547712 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

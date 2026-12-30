@@ -1,25 +1,25 @@
-# Zoom lens, 8 elements, 4.575 to 21.982 mm, f/3.24 to 5.48
+# Zoom lens, 8 elements, 4.5752 to 21.9817 mm, f/3.24164 to 5.48053
 
-- lens: US8488252B2/example-i
+- lens: US8488252B2/example-i-2
 - source: US8488252B2
-- example: Example I, in text.md
+- example: Example I-2, in text.md
 - type: zoom lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 4.575 to 21.982
-- f_number: 3.24 to 5.48
-- half_field_deg: 42.99 to 10.75
+- focal_length_mm: 4.5752 to 21.9817
+- f_number: 3.24164 to 5.48053
+- half_field_deg: 42.9876 to 9.8964
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
-It has 8 elements and 5 aspheric surfaces. The focal length is 4.575 to 21.982 mm at f/3.24 to 5.48,
-with a half field of 42.99 to 10.75 degrees. The table gives 3 positions.
+It has 8 elements and 5 aspheric surfaces. The focal length is 4.5752 to 21.9817 mm at f/3.24164 to
+5.48053, with a half field of 42.9876 to 9.8964 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ with a half field of 42.99 to 10.75 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,8 +40,8 @@ with a half field of 42.99 to 10.75 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d3 | d7 | d13 | d15 | d17 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.5752 | 3.24164 | 42.9876 | 0.5 | 14.15 | 2.048 | 4.9461 | 0.503931 |
-| 2 | 9.4589 | 3.96792 | 21.4938 | 6.3389 | 6.0612 | 5.3574 | 5.097 | 0.481342 |
-| 3 | 21.9817 | 5.48053 | 10.7469 | 13.3987 | 1.45 | 13.2555 | 2.5471 | 0.485598 |
+| 2 | 9.4589 | 3.96792 | 21.6472 | 6.3389 | 6.0612 | 5.3574 | 5.097 | 0.481342 |
+| 3 | 21.9817 | 5.48053 | 9.8964 | 13.3987 | 1.45 | 13.2555 | 2.5471 | 0.485598 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

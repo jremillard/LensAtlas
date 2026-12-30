@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 6.505 to 24.54 mm, f/3.64 to 6.12
+# Zoom lens, 10 elements, 6.5049 to 24.54 mm, f/3.6426 to 6.11547
 
 - lens: US8320051B2/embodiment-2
 - source: US8320051B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.505 to 24.54
-- f_number: 3.64 to 6.12
-- half_field_deg: 33.76 to 8.44
+- focal_length_mm: 6.5049 to 24.54
+- f_number: 3.6426 to 6.11547
+- half_field_deg: 33.755 to 9.0667
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, imaging device and camera".
-It has 10 elements and 7 aspheric surfaces. The focal length is 6.505 to 24.54 mm at f/3.64 to 6.12,
-with a half field of 33.76 to 8.44 degrees. The table gives 3 positions.
+It has 10 elements and 7 aspheric surfaces. The focal length is 6.5049 to 24.54 mm at f/3.6426 to
+6.11547, with a half field of 33.755 to 9.0667 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ with a half field of 33.76 to 8.44 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,8 +40,8 @@ with a half field of 33.76 to 8.44 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d18 | d24 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 6.5049 | 3.6426 | 33.755 | 0.5 | 8.0252 | 6.1668 | 1.6147 | 2.652943 |
-| 2 | 12.6309 | 4.09772 | 16.8775 | 4.6252 | 3.9 | 3.9649 | 3.8166 | 2.626741 |
-| 3 | 24.54 | 6.11547 | 8.43875 | 7.7435 | 0.7816 | 1.7902 | 5.9914 | 2.669149 |
+| 2 | 12.6309 | 4.09772 | 17.5079 | 4.6252 | 3.9 | 3.9649 | 3.8166 | 2.626741 |
+| 3 | 24.54 | 6.11547 | 9.0667 | 7.7435 | 0.7816 | 1.7902 | 5.9914 | 2.669149 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

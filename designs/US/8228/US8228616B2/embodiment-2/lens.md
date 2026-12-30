@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.23 to 6.1
 - f_number: 1.66 to 1.72
-- half_field_deg: 6
+- half_field_deg: 35.62 to 26.42
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
 the same". It has 17 elements and 5 aspheric surfaces. The focal length is 4.23 to 6.1 mm at f/1.66
-to 1.72, with a half field of 6 degrees. The table gives 6 positions.
+to 1.72, with a half field of 35.62 to 26.42 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -32,20 +32,19 @@ to 1.72, with a half field of 6 degrees. The table gives 6 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 17 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: surface 17.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d16 | d27 | d32 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.23 | 1.66 | 6 | 0.84 | 48.81 | 12.54 | 5.97 |
-| 2 | 23.76 | not given | not given | 35.65 | 14 | 8.8 | 9.71 |
-| 3 | 84.42 | not given | not given | 47.26 | 2.39 | 12.53 | 5.98 |
-| 4 | 7.87 | not given | not given | 17.09 | 32.57 | 11.04 | 7.47 |
-| 5 | not given | not given | not given | 42.62 | 7.04 | 0.09 | 9.42 |
-| 6 | 6.1 | 1.72 | not given | 11.05 | 38.6 | 11.66 | 6.85 |
+| 1 | 4.23 | 1.66 | 35.62 | 0.84 | 48.81 | 12.54 | 5.97 |
+| 2 | 23.76 | 2.34 | 7.26 | 35.65 | 14 | 8.8 | 9.71 |
+| 3 | 84.42 | 2.88 | 2.05 | 47.26 | 2.39 | 12.53 | 5.98 |
+| 4 | 7.87 | 1.81 | 21.05 | 17.09 | 32.57 | 11.04 | 7.47 |
+| 5 | 45.67 | 2.65 | 3.79 | 42.62 | 7.04 | 9.09 | 9.42 |
+| 6 | 6.1 | 1.72 | 26.42 | 11.05 | 38.6 | 11.66 | 6.85 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -94,21 +93,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 12 | -11.0481 | 0 | 5.68929E-05 | 0 | -9.31431E-08 | 0 | 1.95577E-09 | 0 |
-| 23 | 4.57308 | 2.12129E-05 | 0 | -2.14454E-06 | 0 | -3.2541E-09 | 0 | 1.6998E-10 |
-| 24 | -4.8606 | 4.33522E-06 | 0 | -3.73578E-06 | 0 | 2.2222E-08 | 0 | -7.12145E-11 |
-| 28 | 0.00924307 | 0 | 1.95898E-05 | 0 | -2.24315E-07 | 0 | 1.90519E-09 | 0 |
-| 29 | -7.3054 | 0 | 3.01647E-05 | 0 | -2.05498E-07 | 0 | 2.01927E-09 | 0 |
-
-| surface | A10 | A11 | A12 |
-|---|---|---|---|
-| 12 | -4.65699E-12 | 0 | 5.82349E-14 |
-| 23 | 0 | -9.8047E-13 | 0 |
-| 24 | 0 | 0 | 0 |
-| 28 | 2.03321E-11 | 0 | 0 |
-| 29 | 2.15171E-11 | 0 | 0 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12 | -11.0481 | 0 | 5.68929E-05 | 0 | -9.31431E-08 | 0 | 1.95577E-09 | 0 | -4.65699E-12 | 0 | 5.82349E-14 |
+| 23 | 4.57308 | 2.12129E-05 | 0 | -2.14454E-06 | 0 | -3.2541E-09 | 0 | 1.6998E-10 | 0 | -9.8047E-13 | 0 |
+| 24 | -4.8606 | 4.33522E-06 | 0 | -3.73578E-06 | 0 | 2.2222E-08 | 0 | -7.12145E-11 | 0 | 0 | 0 |
+| 28 | 0.00924307 | 0 | 1.95898E-05 | 0 | -2.24315E-07 | 0 | 1.90519E-09 | 0 | 2.03321E-11 | 0 | 0 |
+| 29 | -7.3054 | 0 | 3.01647E-05 | 0 | -2.05498E-07 | 0 | 2.01927E-09 | 0 | 2.15171E-11 | 0 | 0 |
 
 ## Expected results
 
@@ -118,7 +109,8 @@ Materials are index / Abbe number.
 | f_2 | focal length | position 2 | 23.76 | mm | 0.095 | printed | lens table of Embodiment 2 in text.md |
 | f_3 | focal length | position 3 | 84.42 | mm | 0.338 | printed | lens table of Embodiment 2 in text.md |
 | f_4 | focal length | position 4 | 7.87 | mm | 0.0315 | printed | lens table of Embodiment 2 in text.md |
-| f_6 | focal length | position 6 | 6.1 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
+| f_5 | focal length | position 5 | 45.67 | mm | 0.183 | printed | lens table of Embodiment 2 in text.md |
+| f_6 | focal length | position 6 | 6.1 | mm | 0.05 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -130,3 +122,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 5.
+- The space after surface 27 at position 5 is printed as 0.09. It must be 9.09: the four spaces then
+  add up to 68.16 as at all other positions, and the focal length and the image distance agree.
