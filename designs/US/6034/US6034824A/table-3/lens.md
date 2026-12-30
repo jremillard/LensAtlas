@@ -24,7 +24,7 @@ aspheric surfaces. The phosphor lies on the curved inside of the tube glass.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index: the patent does not say for which color.
+- Refractive index is at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -77,7 +77,8 @@ Materials are the index alone.
 - Stop: the patent calls ST1 and ST2 field stops and does not say how wide they are. ST1 is taken as
   the stop.
 - Field: the text says 35 degrees or more for the lenses of this patent.
-- The index is printed with three digits. The patent does not say for which color.
+- The index is printed with three digits. The text gives the 1.492 of the first lens for the d line;
+  for the other materials it does not name the color.
 - Focal length: the printed value counts the curved picture surface (surface 10) as a refracting
   surface with air behind it, which follows from the table. The light never leaves the glass there.
   The lens as it is used has a focal length of 76.09 mm.

@@ -77,15 +77,15 @@ reflected at its back.
 
 Materials are the index at the main wavelength. The remarks name the material.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -1.71138 | 7.81079515E-09 | -2.20302203E-10 | 4.95956491E-12 | -3.41807972E-14 |
-| 4 | -1.71138 | 7.81079515E-09 | -2.20302203E-10 | 4.95956491E-12 | -3.41807972E-14 |
-| 5 | 0 | 3.08940027E-07 | 1.20705446E-08 | -1.86223817E-09 | 1.12096013E-10 |
-| 8 | 0 | 3.16632681E-07 | -6.0811122E-09 | 2.01842021E-10 | 2.03626058E-11 |
-| 11 | 0 | 3.08940027E-07 | 1.20705446E-08 | -1.86223817E-09 | 1.12096013E-10 |
-| 17 | 0 | 2.3387594E-06 | 4.02372309E-06 | -2.75040057E-08 | -9.50558312E-11 |
-| 19 | 0 | 1.58283387E-05 | 1.63495103E-07 | -6.39298349E-08 | 5.08017799E-09 |
+| 2 | -1.71138 | 7.81079515E-09 | -8.67331508E-12 | 7.68734099E-15 | -2.08584022E-18 |
+| 4 | -1.71138 | 7.81079515E-09 | -8.67331508E-12 | 7.68734099E-15 | -2.08584022E-18 |
+| 5 | 0 | 3.08940027E-07 | 4.75218291E-10 | -2.88647494E-12 | 6.84051841E-15 |
+| 8 | 0 | 3.16632681E-07 | -2.39413866E-10 | 3.12855758E-13 | 1.24260245E-15 |
+| 11 | 0 | 3.08940027E-07 | 4.75218291E-10 | -2.88647494E-12 | 6.84051841E-15 |
+| 17 | 0 | 2.3387594E-06 | 1.58414295E-07 | -4.26312941E-11 | -5.80066272E-15 |
+| 19 | 0 | 1.58283387E-05 | 6.43681508E-09 | -9.90914423E-11 | 3.10011482E-13 |
 
 ## Expected results
 
@@ -95,6 +95,8 @@ Materials are the index at the main wavelength. The remarks name the material.
 
 ## Printed but not compared
 
+- The column GIH of the table, 0.0922 inch (2.34 mm). It seems to be the height of the image; the
+  patent does not explain it.
 - Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -106,4 +108,7 @@ Materials are the index at the main wavelength. The remarks name the material.
 - The patent gives inches. All lengths were multiplied by 25.4 and the aspheric terms turned into
   mm.
 - The middle of the beam is blocked: a disc of 1.2 inch (30.5 mm) diameter in front of surface 1.
+- The patent calls the aspheric terms a_4, a_5, a_6 and a_7, and its formula is missing in the text.
+  They belong to the powers 4, 6, 8 and 10: so the light meets on the axis within 0.02 mm at the
+  edge of the opening. With the powers 4, 5, 6 and 7 it would be 0.25 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

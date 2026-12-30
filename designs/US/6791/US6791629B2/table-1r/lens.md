@@ -99,6 +99,7 @@ Index at 643.8 nm: ACRYLIC 1.48960, BACD5 1.58666.
   out. So an extra row with a negative thickness is needed; from surface 7 on the numbers are one
   higher than in the patent.
 - The patent prints only names or six digits for the materials. The index of each follows from the
-  printed powers of the single lenses. The patent does not name the wavelength of this table. The
-  index of the named glass is that at the red line C' (643.8 nm).
+  printed powers of the single lenses. The wavelength is told with the drawings: FIG. 1F shows this
+  table with red light of 644 nm. The index of the named glass is that at the red line C' (643.8
+  nm).
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -66,9 +66,9 @@ Materials are index / Abbe number.
 - Misprint: the radii of the first lens are printed as 42.8 and 12.90, without minus signs. The text
   calls the lens a positive meniscus. That is only so if both are negative, and only then is there
   an image of the lamp.
-- Misprint: the conic constant is printed as k = 1, for a formula with (k + 1). With +1 the light
-  through the lens misses the image by far. With -1, a paraboloid as in US3997246A of the same
-  maker, the lens works, so -1 is used.
+- Misprint: the description prints the conic constant as k = 1, for a formula with (k + 1). Claim 2
+  prints -1. With +1 the light through the lens misses the image by far; with -1, a paraboloid as in
+  US3997246A of the same maker, the lens works, so -1 is used.
 - The lamp can be moved from 13 to 33 mm in front of the first lens, and its distance to the iris
   stays 45 mm + 6 mm. The light is sharp at the objective only with the lamp near 33 mm.
 - An exciter filter 3 mm thick can stand in the last space. It is left out here; it would move the
