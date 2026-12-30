@@ -4,6 +4,7 @@ NAME
 NOTE 0 US7643216B2, LensLibrary design 7643216a
 NOTE 0 Zemax file 7643216a.zmx of the LensLibrary by Nathan Hagen (MIT license, Copyright (c) 2021 Nathan
 NOTE 0 Hagen), github.com/nzhagen/LensLibrary
+NOTE 0 The radius of surface 10 is corrected, see lens.md: -96.5932, printed and in that file -86.5932.
 NOTE 0 Needs the glass catalog US7643216B2.agf, which lies next to this file. Copy it to the
 NOTE 0 glass catalog folder.
 NOTE 0 The patent gives index and Abbe number for the e line. The LensLibrary takes them for the d line.
@@ -169,7 +170,7 @@ SURF 9
 SURF 10
   TYPE STANDARD
   FIMP 
-  CURV -1.154825090191839500E-002 0 0 0 0 ""
+  CURV -1.035269563488941218E-02 0 0 0 0 ""
   HIDE 0 0 0 0 0 0 0 0 0 0
   MIRR 2 0
   SLAB 6
@@ -226,7 +227,7 @@ SURF 15
   HIDE 0 0 0 0 0 0 0 0 0 0
   MIRR 2 0
   SLAB 1
-  DISZ 3.401168179276E+1
+  DISZ 3.326053E+1
   MAZH 0 0
   DIAM 2.870227096965E+1 0 0 0 1 ""
   POPS 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0
