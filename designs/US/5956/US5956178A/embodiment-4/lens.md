@@ -30,16 +30,15 @@ as plane blocks of glass, so the light path is unfolded.
 
 - Object at infinity.
 - Stop: surface 15.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.7 mm for
-  drawings.
+- Aperture: 4 mm diameter at the stop.
 - Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | half field (deg) | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 33.2 | 18.32615 | 1.00086 | 11.07766 |
-| 2 | not given | 11.90344 | 1.03713 | 17.46409 |
-| 3 | 13.35 | 6.44245 | 3.67788 | 20.28434 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.355 | 33.2 | 18.32615 | 1.00086 | 11.07766 |
+| 2 | 0.562 | not given | 11.90344 | 1.03713 | 17.46409 |
+| 3 | 0.888 | 13.35 | 6.44245 | 3.67788 | 20.28434 |
 
 ## Prescription
 
@@ -77,6 +76,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1 | 1/m | 0.06 | printed | printed with the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.355 |  | 0.0055 | printed | table of the zoom positions |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.562 |  | 0.0055 | printed | table of the zoom positions |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 0.888 |  | 0.0055 | printed | table of the zoom positions |
 
 ## Printed but not compared
 
@@ -89,4 +91,6 @@ Materials are index / Abbe number.
 - Real rays through a pupil of 2 mm diameter leave within 0.10 dioptres of that.
 - The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
   together this way. 1 is subtracted here.
+- The head of the table prints the magnification as 0.355 ~ 1.888. The table of the zoom positions
+  has 0.888, which fits.
 - The table was read by a program and not by a person.

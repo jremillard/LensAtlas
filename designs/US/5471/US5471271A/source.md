@@ -17,7 +17,7 @@
 
 ## Lenses in this file
 
-- [lens-table-1](lens-table-1/lens.md)
-- [lens-table-2](lens-table-2/lens.md)
-- [embodiment-2](embodiment-2/lens.md)
-- [lens-table-4](lens-table-4/lens.md)
+- [embodiment-1-ordinary](embodiment-1-ordinary/lens.md)
+- [embodiment-1-panoramic](embodiment-1-panoramic/lens.md)
+- [embodiment-2-ordinary](embodiment-2-ordinary/lens.md)
+- [embodiment-2-panoramic](embodiment-2-panoramic/lens.md)

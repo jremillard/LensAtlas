@@ -29,11 +29,11 @@ blocks of glass, so the light path is unfolded.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 15.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 3.5 mm for
   drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Field: not given in the text.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 | position | d2 | d8 | d10 |
 |---|---|---|---|
@@ -58,7 +58,8 @@ blocks of glass, so the light path is unfolded.
 | 11 | 22.627 | 43.4 | 1.49216 / 57.5 |  |
 | 12 | -22.627 | 0.2 | air |  |
 | 13 | 9.9775 | 2.76 | 1.49216 / 57.5 | asphere |
-| 14 | 12.332 |  | air |  |
+| 14 | 12.332 | 16.3 | air |  |
+| 15 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -73,6 +74,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | fii | focal length of surfaces 11 to 14 |  | 27.28 | mm | 0.11 | printed | printed with the table |
+| fi_1 | focal length of surfaces 1 to 10 | position 1 | 12.549 | mm | 0.05 | printed | printed with the table |
+| fi_3 | focal length of surfaces 1 to 10 | position 3 | 32 | mm | 0.12 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -83,7 +86,5 @@ Materials are index / Abbe number.
 - The light leaves with a convergence of -0.50 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.11 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
 - The meaning of the letters of the aspheric table was chosen so that real rays come together.
 - The table was read by a program and not by a person.

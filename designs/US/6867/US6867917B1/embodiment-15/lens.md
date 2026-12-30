@@ -32,7 +32,7 @@ blocks of glass, so the light path is unfolded.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 3.1 mm for
   drawings.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: none, the light leaves nearly parallel.
 
 | position | angular magnification | d2 | d4 |
@@ -81,12 +81,14 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 3000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
 - The light leaves with a convergence of -0.98 to -0.93 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
 - Real rays through a pupil of 2 mm diameter leave within 0.22 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with the printed dioptres at every position.
+- The printed magnification is fo/fe, the ratio of the focal lengths. Seen from the eye it is 1 to 3
+  percent smaller, because the eyepiece is set to about -1 dioptre.
 - The table was read by a program and not by a person.

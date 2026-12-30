@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - wavelength_um: 0.5461
 - reading: program
 
@@ -28,18 +28,18 @@ plane blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 3000 from surface 1.
 - Stop: surface 11.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.9 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 |
-|---|---|---|---|
-| 1 | 0.282 | 8.1 | 2.5 |
-| 2 | not given | 4.03 | 5.22 |
-| 3 | 0.634 | 1.32 | 9.29 |
+| position | angular magnification | half field (deg) | d2 | d4 |
+|---|---|---|---|---|
+| 1 | 0.282 | 33.29 | 8.1 | 2.5 |
+| 2 | not given | not given | 4.03 | 5.22 |
+| 3 | 0.634 | 14.72 | 1.32 | 9.29 |
 
 ## Prescription
 
@@ -61,11 +61,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 177 | -1.34E-04 | 9.21E-05 | -6.617E-05 | 0 |
-| 3 | -35.3 | -1.88E-03 | 4.22E-04 | -8.05E-05 | 0 |
-| 4 | 2.32 | -2.52E-03 | 4.32E-04 | -4.85E-05 | -3.16E-10 |
-| 5 | -0.869 | -1.08E-03 | 1.42E-04 | -1.21E-05 | 4.35E-07 |
-| 9 | 1 | -1.25E-04 | 0 | -1E-08 | 0 |
+| 1 | 176 | -1.34E-04 | 9.21E-05 | -6.617E-05 | 0 |
+| 3 | -36.3 | -1.88E-03 | 4.22E-04 | -8.05E-05 | 0 |
+| 4 | 1.32 | -2.52E-03 | 4.32E-04 | -4.85E-05 | -3.16E-10 |
+| 5 | -1.869 | -1.08E-03 | 1.42E-04 | -1.21E-05 | 4.35E-07 |
+| 9 | 0 | -1.25E-04 | 0 | -1E-08 | 0 |
 
 ## Expected results
 
@@ -80,9 +80,17 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.97 to -0.85 dioptres (1/m; negative: as from an object
+- The light leaves with a convergence of -1.00 to -0.98 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
-- Real rays through a pupil of 2 mm diameter leave within 0.08 dioptres of that.
-- The meaning of the letters of the aspheric table was chosen so that real rays come together.
+- Real rays through a pupil of 2 mm diameter leave within 0.34 dioptres of that.
+- The patent prints ε = 1 + K for the conic constant. 1 is subtracted here.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with nearly the same convergence at every position.
+- The patent prints ε = 1 + K for the conic constant. 1 is subtracted here.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with nearly the same convergence at every position.
+- With the printed A8 = -66.17E-06 of surface 1 the rays at the edge of the wide position do not
+  come together. With -6.617E-06 they do, so the point is probably misplaced. The printed value is
+  kept.
 - The table was read by a program and not by a person.

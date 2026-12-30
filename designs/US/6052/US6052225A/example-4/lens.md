@@ -28,7 +28,7 @@ blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at a distance of 5000 from surface 1.
+- Object at a distance of 3000 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 3.1 mm for
   drawings.
@@ -38,7 +38,7 @@ blocks of glass, so the light path is unfolded.
 | position | angular magnification | half field (deg) | d4 | d6 | d8 |
 |---|---|---|---|---|---|
 | 1 | 0.323 | 31.8 | 16.13 | 3.15 | 0.5 |
-| 2 | not given | not given | 8.61 | 0.67 | 10.5 |
+| 2 | 0.715 | not given | 8.61 | 0.67 | 10.5 |
 | 3 | 1.049 | 10 | 2.62 | 1.06 | 16.1 |
 
 ## Prescription
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.323 |  | 0.0013 | printed | head of the table |
 | gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 1.049 |  | 0.0042 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.715 |  | 0.0055 | printed | table of the zoom positions |
 
 ## Printed but not compared
 
@@ -85,13 +86,13 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 5000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -0.99 to -0.85 dioptres (1/m; negative: as from an object
+- The light leaves with a convergence of -1.05 to -1.00 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
 - Real rays through a pupil of 2 mm diameter leave within 0.20 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
 - The meaning of the letters of the aspheric table was chosen so that real rays come together.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with nearly the same convergence at every position.
 - The table was read by a program and not by a person.

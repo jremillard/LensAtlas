@@ -29,11 +29,11 @@ blocks of glass, so the light path is unfolded.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 17.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 3.4 mm for
   drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Field: not given in the text.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 | position | d2 | d7 | d9 |
 |---|---|---|---|
@@ -60,7 +60,8 @@ blocks of glass, so the light path is unfolded.
 | 13 | -22.96 | 0.5 | air |  |
 | 14 | 30.03 | 2.8 | 1.51633 / 64.15 |  |
 | 15 | -15.87 | 1.2 | 1.60342 / 38.01 |  |
-| 16 | -77.9 |  | air |  |
+| 16 | -77.9 | 15 | air |  |
+| 17 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -74,6 +75,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | fii | focal length of surfaces 6 to 7 |  | 24.8 | mm | 0.099 | printed | printed with the table |
+| fi_1 | focal length of surfaces 1 to 9 | position 1 | 11.119 | mm | 0.05 | printed | printed with the table |
+| fi_3 | focal length of surfaces 1 to 9 | position 3 | 28.35 | mm | 0.12 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -81,10 +84,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.50 dioptres (1/m; negative: as from an object in front
-  of the eye). One wrong radius would change that by much more, so it checks the whole table.
+- The light leaves with a convergence of -0.50 to -0.49 dioptres (1/m; negative: as from an object
+  in front of the eye). One wrong radius would change that by much more, so it checks the whole
+  table.
 - Real rays through a pupil of 2 mm diameter leave within 0.12 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
 - The meaning of the letters of the aspheric table was chosen so that real rays come together.
 - The table was read by a program and not by a person.

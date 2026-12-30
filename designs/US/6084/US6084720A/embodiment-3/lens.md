@@ -28,7 +28,7 @@ plane blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at a distance of 2500 from surface 1.
+- Object at a distance of 3000 from surface 1.
 - Stop: surface 13.
 - Aperture: 4 mm diameter at the stop.
 - Half field: see the table.
@@ -82,10 +82,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 2500 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -0.75 to -0.61 dioptres (1/m; negative: as from an object
+- The light leaves with a convergence of -0.73 to -0.56 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
 - Real rays through a pupil of 2 mm diameter leave within 0.21 dioptres of that.
+- Object: The distance of the object is not printed. 3000 mm is taken, the distance that fits the
+  other finders of this owner. The convergence changes a little over the zoom at every distance.
 - The table was read by a program and not by a person.

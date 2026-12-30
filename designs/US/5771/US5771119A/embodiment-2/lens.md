@@ -32,21 +32,21 @@ as plane blocks of glass, so the light path is unfolded.
 - Stop: surface 14.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.9 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.32 | 1.8 | 18.417 | 4.75 |
-| 2 | not given | 6.524 | 11.299 | 7.149 |
-| 3 | 0.97 | 5.724 | 4.087 | 15.221 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.32 | 24.65 | 1.8 | 18.417 | 4.75 |
+| 2 | not given | 14.5 | 6.524 | 11.299 | 7.149 |
+| 3 | 0.97 | 8.35 | 5.724 | 4.087 | 15.221 |
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | 2.5 | 1.49176 / 57.4 |  |
-| 2 | -16.129 | d2 | air |  |
+| 2 | -16.129 | d2 | air | asphere |
 | 3 | -12.285 | 1 | 1.49176 / 57.4 |  |
 | 4 | 8.714 | d4 | air | asphere |
 | 5 | 12.439 | 3.03 | 1.49176 / 57.4 | asphere |
@@ -64,6 +64,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
+| 2 | 1.18718634036 | 1.771692856939E-04 | 0 |
 | 4 | -5.376611095 | 0 | 0 |
 | 5 | -8.348755689 | 1.214176906207E-04 | -2.638566830767E-06 |
 | 12 | -11.19761956 | 0 | 0 |
@@ -83,5 +84,7 @@ Materials are index / Abbe number.
 
 - The light leaves with a convergence of -0.05 to 0.06 dioptres (1/m; negative: as from an object in
   front of the eye). One wrong radius would change that by much more, so it checks the whole table.
-- Real rays through a pupil of 2 mm diameter leave within 0.25 dioptres of that.
+- Real rays through a pupil of 2 mm diameter leave within 0.08 dioptres of that.
+- A4 of surface 2 is printed as 0.1771692856939E-1. No ray at the edge of the field comes together
+  with that; with E-3, as in embodiments 1 and 3, they do. E-3 is taken.
 - The table was read by a program and not by a person.

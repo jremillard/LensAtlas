@@ -30,16 +30,15 @@ blocks of glass, so the light path is unfolded.
 
 - Object at infinity.
 - Stop: surface 15.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 4.2 mm for
-  drawings.
-- Field: not given in the lens table.
+- Aperture: 4 mm diameter at the stop.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 | d8 |
-|---|---|---|---|---|---|
-| 1 | 0.4 | 9.112 | 6.151 | 2.534 | 0.8 |
-| 2 | 0.75 | 2.438 | 6.494 | 7.772 | 1.894 |
-| 3 | 1.4 | 0.8 | 0.8 | 14.443 | 2.556 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 | d8 |
+|---|---|---|---|---|---|---|
+| 1 | 0.4 | 25.2 | 9.112 | 6.151 | 2.534 | 0.8 |
+| 2 | 0.75 | 13.1 | 2.438 | 6.494 | 7.772 | 1.894 |
+| 3 | 1.4 | 6.9 | 0.8 | 0.8 | 14.443 | 2.556 |
 
 ## Prescription
 
@@ -80,6 +79,9 @@ Materials are index / Abbe number.
 | gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.4 |  | 0.055 | printed | head of the table |
 | f1 | focal length of surfaces 1 to 2 |  | -8.334 | mm | 0.033 | printed | printed with the table |
 | f3 | focal length of surfaces 5 to 6 |  | 11.887 | mm | 0.048 | printed | printed with the table |
+| fo_1 | focal length of surfaces 1 to 8 | position 1 | 8.401 | mm | 0.033604 | printed | printed with the table |
+| fo_2 | focal length of surfaces 1 to 8 | position 2 | 15.714 | mm | 0.062856 | printed | printed with the table |
+| fo_3 | focal length of surfaces 1 to 8 | position 3 | 29.394 | mm | 0.117576 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -87,7 +89,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.00 dioptres (1/m; negative: as from an object in front
-  of the eye). One wrong radius would change that by much more, so it checks the whole table.
+- The light leaves with a convergence of 0.00 to 0.01 dioptres (1/m; negative: as from an object in
+  front of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.09 dioptres of that.
 - The table was read by a program and not by a person.

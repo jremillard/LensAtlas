@@ -31,7 +31,7 @@ patent's title is "Reversed galilean finder optical system".
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.4 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: 28.5 degrees.
 - Image plane: none, the light leaves nearly parallel.
 
 ## Prescription

@@ -38,7 +38,7 @@ blocks of glass, so the light path is unfolded.
 | position | angular magnification | half field (deg) | d4 | d6 | d8 |
 |---|---|---|---|---|---|
 | 1 | 0.331 | 32.1 | 12.73 | 5.49 | 0.5 |
-| 2 | not given | not given | 5.13 | 1.39 | 12.2 |
+| 2 | 0.886 | not given | 5.13 | 1.39 | 12.2 |
 | 3 | 1.086 | 9.8 | 2.18 | 1.54 | 15.01 |
 
 ## Prescription
@@ -78,6 +78,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.331 |  | 0.0013 | printed | head of the table |
 | gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 1.086 |  | 0.0043 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.886 |  | 0.0055 | printed | table of the zoom positions |
 
 ## Printed but not compared
 
@@ -85,8 +86,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 3000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
 - The light leaves with a convergence of -1.48 to -1.32 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
@@ -94,4 +93,6 @@ Materials are index / Abbe number.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
 - The meaning of the letters of the aspheric table was chosen so that real rays come together.
+- Object: The distance of the object is not printed. 3000 mm is taken as in examples 4 and 6, where
+  the light then leaves with the same convergence, -1.0 dioptres, at every position.
 - The table was read by a program and not by a person.

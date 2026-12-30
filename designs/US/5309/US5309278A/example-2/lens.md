@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,18 +29,18 @@ unfolded.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 3000 from surface 1.
+- Stop: surface 23.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.5 mm for
   drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Half field: see the table.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d8 | d12 |
-|---|---|---|---|---|
-| 1 | 0.35 | 0.55 | 8.45 | 7.62 |
-| 2 | 0.41 | 1.61 | 6.07 | 8.94 |
-| 3 | 0.52 | 2.1 | 3.52 | 11 |
+| position | angular magnification | half field (deg) | d2 | d8 | d12 |
+|---|---|---|---|---|---|
+| 1 | 0.35 | 31 | 0.55 | 8.45 | 7.62 |
+| 2 | 0.41 | not given | 1.61 | 6.07 | 8.94 |
+| 3 | 0.52 | 23 | 2.1 | 3.52 | 11 |
 
 ## Prescription
 
@@ -67,7 +67,8 @@ unfolded.
 | 19 | 13.967 | 2.7 | 1.49176 / 57.4 |  |
 | 20 | -18.087 | 0.5 | air | asphere |
 | 21 | 10.257 | 1.5 | 1.58547 / 29.9 |  |
-| 22 | 8.742 |  | air |  |
+| 22 | 8.742 | 9 | air |  |
+| 23 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -86,10 +87,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.35 |  | 0.0055 | printed | head of the table |
-| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.41 |  | 0.0055 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.52 |  | 0.012 | printed | head of the table |
-| dioptre | convergence of the light behind the last surface | at the pupil of the eye 15 mm behind the last surface, every position | -1.1 | 1/m | 0.14 | printed | printed with the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.35 |  | 0.0055 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.41 |  | 0.0055 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 0.52 |  | 0.012 | printed | head of the table |
+| dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1.1 | 1/m | 0.14 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -97,11 +98,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -1.04 to -0.98 dioptres (1/m; negative: as from an object
-  in front of the eye). One wrong radius would change that by much more, so it checks the whole
-  table.
+- The light leaves with a convergence of -1.08 dioptres (1/m; negative: as from an object in front
+  of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.16 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
 - The meaning of the letters of the aspheric table was chosen so that real rays come together.
+- The place of the eye and the half fields are not in this patent. They are printed in US5410430A,
+  embodiment 3, which has the same lens.
+- Object: The distance of the object is not printed. 3000 mm is taken because the light then leaves
+  with the printed dioptres at every position.
 - The table was read by a program and not by a person.

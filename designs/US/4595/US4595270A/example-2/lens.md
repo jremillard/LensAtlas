@@ -26,11 +26,11 @@ patent's title is "Finder system".
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 11.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.2 mm for
   drawings.
 - Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 ## Prescription
 
@@ -45,7 +45,8 @@ patent's title is "Finder system".
 | 7 | 46.748 | 1.5 | 1.523 / 58.6 |  |
 | 8 | 41 | 14 | air |  |
 | 9 | infinity | 2.5 | 1.523 / 58.6 |  |
-| 10 | -33.282 |  | air |  |
+| 10 | -33.282 | 16 | air |  |
+| 11 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -53,7 +54,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.738 |  | 0.003 | printed | head of the table |
+| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye | 0.738 |  | 0.003 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -64,6 +65,4 @@ Materials are index / Abbe number.
 - The light leaves with a convergence of -0.82 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.02 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
 - The table was read by a program and not by a person.
