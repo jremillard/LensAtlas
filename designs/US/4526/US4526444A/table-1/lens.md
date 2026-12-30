@@ -30,7 +30,7 @@ focal length of 1 of the first four lenses together.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 5. The text says that the stop is preferably close to this surface.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane: none, the light leaves nearly parallel.

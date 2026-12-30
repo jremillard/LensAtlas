@@ -70,8 +70,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The film is curved: the patent is about a curved field lens. It does not print the radius of the
-  film.
+- The film is curved: the patent gives a theoretical radius of about 1237 mm for the film of a 6
+  inch lens; the radius and the place used in the camera were found by tests. The largest departure
+  from a plane is about 1.2 mm. The calculation here uses a plane.
 - Two spaces are printed as edge contacts only: at a height of 26.5 between surfaces 5 and 6, and at
   22.0 between surfaces 12 and 13. The spaces on the axis follow from the radii: 1.815 and 1.957.
   With them the printed focal length and back focus come out.

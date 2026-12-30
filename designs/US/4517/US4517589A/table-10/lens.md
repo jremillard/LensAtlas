@@ -70,6 +70,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The Abbe number of element 7 is printed as 50.3. All the other tables have 53.2 with this index,
+  so it is probably a misprint.
 - The object distance is not printed. It follows from the printed magnification.
 - The last glass is the beam splitter.
 - The table was read by an AI from the text of the patent and traced before it was taken.

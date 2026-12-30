@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 29 to 48.3
 - f_number: 2.8
+- half_field_deg: 36.7 to 24.2
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -18,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Large-aperture wide-angle zoom lens
 system". It has 11 elements with spherical surfaces only. The focal length is 29 to 48.3 mm at
-f/2.8. The table gives 2 positions.
+f/2.8, with a half field of 36.7 to 24.2 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -31,13 +32,13 @@ f/2.8. The table gives 2 positions.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d8 | d21 |
-|---|---|---|---|---|
-| 1 | 29 | 2.8 | 31.04 | 37.60853 |
-| 2 | 48.3 | 2.8 | 0.81 | 51.06008 |
+| position | focal length | F-number | d8 | d21 | half field (deg) |
+|---|---|---|---|---|---|
+| 1 | 29 | 2.8 | 31.04 | 37.60853 | 36.7 |
+| 2 | 48.3 | 2.8 | 0.81 | 51.06008 | 24.2 |
 
 ## Prescription
 
@@ -80,6 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The half fields are half of the 73.4 and 48.4 degrees that the text names for the lenses of the
+  patent.
 - The focal length range is printed as 28 to 48 mm, but the printed spaces give 28.99 and 48.3 mm,
   as in the other embodiments of the patent (28.98 to 48.3 mm). These are used as expected values.
 - The table was read by an AI from the text of the patent and traced before it was taken.

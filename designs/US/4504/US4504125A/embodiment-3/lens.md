@@ -28,7 +28,7 @@ spherical surfaces only. The focal length is 67 to 194 mm at f/4. The table give
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 13. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -86,4 +86,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives no place for the stop, only that it moves together with the third group. Surface
+  13, the front of that group, is used here.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -31,7 +31,7 @@ field of 9 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 8. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -73,6 +73,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives no place for the stop, only that it stands between the first and the second group.
+  Surface 8, the front of the second group, is used here.
 - Space d_10 is printed as 20.97. It is taken as 20.37: then the focal length is 99.98 (printed 100,
   with 20.97 it is 100.39), and the film stays in its place when the lens is focused, as in all the
   other embodiments.

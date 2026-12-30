@@ -58,7 +58,7 @@ to 11.95 degrees. The table gives 3 positions.
 | 9 | 95.63 | 0.14 | air |  |
 | 10 | 32 | 4.51 | 1.80518 / 25.4 | element 6 |
 | 11 | -32.05 | 0.85 | air |  |
-| 12 | -21.85 | 1.2 | 1.7725 | element 7 |
+| 12 | -21.85 | 1.2 | 1.7725 / 49.6 | element 7 |
 | 13 | -83.13 | d13 | air |  |
 | 14 | infinity | 1 | air | stop |
 | 15 | 55.73 | 2.39 | 1.6516 / 58.6 | element 8 |

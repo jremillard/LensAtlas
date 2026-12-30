@@ -34,12 +34,12 @@ fifth embodiment of the converter. All surfaces are spherical.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | object distance | F-number | d21 | d32 |
 |---|---|---|---|---|---|
 | 1 | 480 | infinity | 3.2 | 19.4 | 70.025 |
-| 2 | 344.96 | 5647.126 | not given | 49.4 | 40.02415 |
+| 2 | 344.96 | 5647.126 | not given | 49.4 | 40.025 |
 
 ## Prescription
 
@@ -95,8 +95,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- For the near object the patent prints the image distance 40.025 mm; the last thickness is
-  calculated from the printed object distance.
 - The table prints the converter only. It stands here behind the 300 mm objective of table 1 with
   its filter (surfaces 20 and 21), as in the examples of the patent. The printed space D_1 counts
   from the filter.
