@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 13 | 0 | 1.4917E-05 | 2.7749E-08 | 8.7978E-10 | -3.9144E-12 |
-| 21 | 0 | -6.9985E-05 | -2.2036E-07 | 1.4339E-09 | -2.2565E-11 |
+| 21 | 0 | -6.9985E-05 | -3.2036E-07 | 1.4339E-09 | -2.2565E-11 |
 
 ## Expected results
 
@@ -95,10 +95,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A6 of surface 21 is printed as -0.22036 x 10^-6, the same digits as in example 1; -0.32036 x 10^-6
+  is used: with it the light spots at all three positions and all heights of the picture are as
+  small as in the other examples, with the printed number they are about 20 times wider.
 - The patent prints n5 = 1.75250 with Abbe number 49.60. The same glass is 1.77250 everywhere else,
   and with 1.77250 all focal lengths and image distances agree. Read as 1.77250.
-- Doubtful: with the printed A6 of surface 13 (0.27749 x 10^-7) the spherical aberration at the edge
-  grows to 2 mm at the long end. With 0.27749 x 10^-8 it would be 0.1 mm. This is not proven, so the
-  printed number stays.
 - The diagonal of the picture is 34.6 mm (told in the text).
 - The table was read by an AI from the text of the patent and traced before it was taken.

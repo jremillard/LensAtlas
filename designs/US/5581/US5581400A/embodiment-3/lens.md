@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- half_field_deg: 17.11
+- half_field_deg: 34.22
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,15 +33,15 @@ low-hygroscopic organic material". It has 5 elements and 5 aspheric surfaces and
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 4 mm for drawings.
-- Half field: 17.11 degrees at the weakest magnification.
+- Half field: 34.22 degrees at the weakest magnification.
 - Image plane: none, the light leaves the finder for the eye. The last thickness is the eye relief,
   and the last surface is the pupil of the eye.
 
 | position | half field (deg) | d2 | d4 | d6 |
 |---|---|---|---|---|
-| 1 | 17.11 | 10.4731 | 2.5589 | 0.8 |
-| 2 | 10.615 | 2.6498 | 5.829 | 5.3531 |
-| 3 | 6.5525 | 2.5293 | 0.9866 | 10.3162 |
+| 1 | 34.22 | 10.4731 | 2.5589 | 0.8 |
+| 2 | 21.23 | 2.6498 | 5.829 | 5.3531 |
+| 3 | 13.105 | 2.5293 | 0.9866 | 10.3162 |
 
 ## Prescription
 
@@ -55,7 +55,7 @@ low-hygroscopic organic material". It has 5 elements and 5 aspheric surfaces and
 | 6 | -9.9812 | d6 | air |  |
 | 7 | -43.0721 | 19.47 | 1.5254 / 56.25 | element 4, asphere |
 | 8 | -11.863 | 1 | air |  |
-| 9 | infinity | infinity | air |  |
+| 9 | infinity | 0 | air |  |
 | 10 | infinity | 16.047 | 1.5254 / 56.25 | plate or prism, drawn straight |
 | 11 | infinity | 9.5 | air |  |
 | 12 | 15.9091 | 3.039 | 1.49241 / 57.66 | element 5, asphere |
@@ -85,8 +85,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Calculated for an object at infinity: magnifications nan, nan, nan in the positions 1 to 3; the
-  light reaches the eye with nan to nan diopters.
+- The patent calls the field angles 2 omega, but they are half fields: US5495367A prints the same
+  front lenses and magnifications with 67.00, 44.12 and 28.24 degrees for the whole field, and
+  embodiments 1 and 2 have the same field behind the eyepiece only this way.
+- Calculated for an object at infinity: magnifications 0.338, 0.544, 0.871 in the positions 1 to 3;
+  the light reaches the eye with -0.47 to -0.25 diopters. The picture is upside down in the
+  calculation (minus sign); the prism of the real finder turns it upright.
 - The prisms are drawn straight; the real light path is folded and turns the picture upright.
 - In the patent P = 1 means a sphere at the bottom of the aspheric surface; the conic constant is P
   - 1.

@@ -52,7 +52,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 4 | -12.484457 | -1.56111E-03 | 5.23371E-04 |
+| 4 | -12.484457 | -1.56111E-03 | -5.23371E-04 |
 | 5 | 4.447235 | 1.11805E-03 | -1.50129E-04 |
 
 ## Expected results
@@ -70,6 +70,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The coefficient B (A6) of surface 4 is printed as +0.523371 x 10^-3; the negative sign is used:
+  with it the light spots are as small as in the other examples at all heights of the picture (20
+  micrometers on the axis), with the printed sign they are up to 6 mm wide at the edge.
 - The film is curved: the patent gives the image surface a radius of -105.98 mm (hollow side to the
   front).
 - All calculated focal lengths are about 0.5 % longer than printed, because the patent calculated

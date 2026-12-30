@@ -11,13 +11,14 @@
 - object: infinity
 - focal_length_mm: 59.999
 - f_number: 2.8
+- half_field_deg: 10.25
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A compact camera lens by Minolta with a front converter of two elements that makes it longer. It has
-six elements. The focal length is 60 mm at f/2.8.
+six elements. The focal length is 59.999 mm at f/2.8, with a half field of 10.25 degrees.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ six elements. The focal length is 60 mm at f/2.8.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 10.25 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

@@ -1,9 +1,9 @@
-# Zoom lens, 3 elements, 33.75 to 34 mm, f/3.5
+# Camera lens, 3 elements, 33.75 to 34 mm, f/3.5
 
 - lens: US5392082A/embodiment-2
 - source: US5392082A
 - example: Numerical Value Embodiment 2 in text.md
-- type: zoom lens
+- type: camera lens
 - elements: 3
 - surfaces: sphere
 - materials: model glass
@@ -19,7 +19,7 @@
 
 A photo lens by Canon for a compact camera that also makes cropped "telephoto" pictures. For these
 it widens one air space, and the middle of the picture gets sharper. It has 3 elements. The focal
-length is 34 mm at f/3.5.
+length is 33.75 to 34 mm at f/3.5, with a half field of 32.6 to 17.7 degrees.
 
 ## Conventions
 

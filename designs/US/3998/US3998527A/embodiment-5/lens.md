@@ -30,7 +30,7 @@ whole lens shorter than its focal length. One face of the last lens is aspheric.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.0494 behind surface 3, the middle of the space.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 - The printed telephoto ratio, 0.902, is the length from the first surface to the image; the table
   gives 0.9027.
 - The stop lies between the first and the second component (surfaces 3 and 4); the patent does not
-  tell where. The field is 62 degrees or more.
+  tell where, so the middle of the space is used. The field is 62 degrees or more.
 - The patent prints d4 = 0.494, ten times too thick. All other embodiments have about 0.049, and
   with 0.0494 the focal length, the image distance and the telephoto ratio agree.
 - The table was read by an AI from the text of the patent and traced before it was taken.
