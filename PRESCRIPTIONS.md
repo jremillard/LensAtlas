@@ -44,8 +44,8 @@ of curvature and c = 1/R.
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
 | Spheres and planes, nothing else | 10,353 | 27% | 2,986 | 1894 to 2026 |
-| Conic constant, on any surface | 18,035 | 48% | 4,476 | 1974 to 2026 |
-| Even powers of r | 25,361 | 67% | 5,879 | 1975 to 2026 |
+| Conic constant, on any surface | 18,034 | 48% | 4,476 | 1974 to 2026 |
+| Even powers of r | 25,360 | 67% | 5,879 | 1975 to 2026 |
 | Odd powers of r | 1,702 | 4% | 466 | 1983 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
@@ -63,7 +63,7 @@ of curvature and c = 1/R.
 | Gradient index | 744 | 2% | 80 | 1978 to 2003 |
 | Ideal lens (stands for unknown optics) | 23 | under 1% | 14 | 1936 to 2005 |
 
-A lens counts in every form it has, so the shares add up to more than 100%. 34,849 of 37,902 lenses need nothing but spheres, conics, even powers and odd powers.
+A lens counts in every form it has, so the shares add up to more than 100%. 34,848 of 37,901 lenses need nothing but spheres, conics, even powers and odd powers.
 
 <!-- end of forms -->
 
@@ -84,7 +84,7 @@ polynomials, Zernike terms and off-axis conics.
 | 1980 to 1989 | 2,588 | 36 | 858 | 96 | 364 | 0 | 12 | 3,954 |
 | 1990 to 1994 | 1,357 | 57 | 1,619 | 33 | 410 | 0 | 1 | 3,477 |
 | 1995 to 1999 | 1,703 | 83 | 2,371 | 45 | 594 | 0 | 49 | 4,845 |
-| 2000 to 2004 | 1,112 | 15 | 2,341 | 43 | 611 | 0 | 437 | 4,559 |
+| 2000 to 2004 | 1,112 | 15 | 2,340 | 43 | 611 | 0 | 437 | 4,558 |
 | 2005 to 2009 | 508 | 18 | 2,157 | 116 | 134 | 0 | 132 | 3,065 |
 | 2010 to 2014 | 556 | 8 | 3,247 | 239 | 9 | 0 | 10 | 4,069 |
 | 2015 to 2019 | 742 | 13 | 4,418 | 721 | 21 | 0 | 59 | 5,974 |
@@ -108,7 +108,7 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | 1980 to 1989 | 267 | 566 | 134 | 22 | 4 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
 | 1990 to 1994 | 705 | 746 | 240 | 29 | 4 | 2 | r<sup>10</sup> | r<sup>40</sup> | 2 |
 | 1995 to 1999 | 878 | 1,540 | 276 | 56 | 38 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
-| 2000 to 2004 | 1,184 | 1,440 | 512 | 64 | 42 | 4 | r<sup>10</sup> | r<sup>26</sup> | 3 |
+| 2000 to 2004 | 1,184 | 1,439 | 512 | 64 | 42 | 4 | r<sup>10</sup> | r<sup>26</sup> | 3 |
 | 2005 to 2009 | 523 | 1,407 | 417 | 99 | 64 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 437 | 1,363 | 954 | 652 | 96 | 2 | r<sup>10</sup> | r<sup>40</sup> | 6 |
 | 2015 to 2019 | 623 | 1,117 | 1,249 | 1,849 | 380 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
@@ -140,7 +140,7 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | owner | aspheric lenses | middle lens | above r<sup>20</sup> | odd powers | use a conic constant |
 |---|---:|---:|---:|---:|---:|
 | Olympus | 4,199 | r<sup>10</sup> | 0 | 2 | 43% |
-| Canon | 3,617 | r<sup>10</sup> | 0 | 280 | 59% |
+| Canon | 3,616 | r<sup>10</sup> | 0 | 280 | 59% |
 | Largan | 3,501 | r<sup>16</sup> | 332 | 5 | 99% |
 | Fujifilm and Fujinon | 1,994 | r<sup>11</sup> | 2 | 1,169 | 68% |
 | Konica Minolta | 1,952 | r<sup>12</sup> | 1 | 65 | 45% |
