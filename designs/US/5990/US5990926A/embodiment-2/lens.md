@@ -107,4 +107,5 @@ The number in the material column is the index at 248.4 nm.
 - Field: the image field has a diameter of 26.45 mm.
 - With this correction the path difference on the axis at NA 0.6 is 0.018 of a wavelength, so the
   rest of the table is right.
+- Misprint: the radius of surface 9 is printed as -223/85301. -223.85301 is used.
 - The table was read by an AI from the text of the patent and traced before it was taken.

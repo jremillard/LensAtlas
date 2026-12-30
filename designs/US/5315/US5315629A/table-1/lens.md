@@ -60,6 +60,7 @@ All surfaces are mirrors.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | magnification | magnification | object heights 125 to 127 | 0.25 |  | 0.004 | printed | text |
+| f | focal length |  | 936.2025 | mm | 3.74 | printed | Table III |
 
 ## Printed but not compared
 

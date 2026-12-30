@@ -88,6 +88,8 @@ material in front of it.
 - Field: a narrow ring of the image, 18.0 to 19.0 mm from the axis.
 - Some mirrors have a hole in the middle. The table of the patent also lists these holes as rows;
   they are left out here.
-- With this correction the path difference on the axis at NA 0.6 is 0.98 of a wavelength, so the
-  rest of the table is right.
+- With this correction the path difference on the axis at NA 0.6 is 0.98 of a wavelength. In the
+  ring that is used it is about 300 wavelengths, so at least one more number of the table is
+  misprinted, most likely in ASP1. With all signs of ASP1 reversed it falls to 17. The true numbers
+  are not known.
 - The table was read by an AI from the text of the patent and traced before it was taken.

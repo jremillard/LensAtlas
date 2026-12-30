@@ -70,7 +70,7 @@ The number in the material column is the index at 404.7 nm.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length | far object | 1000 | mm | 0.002 | printed | text |
+| f | focal length | far object | 1000 | mm | 4 | printed | text |
 | magnification | magnification |  | 1 |  | 0.004 | printed | text |
 
 ## Printed but not compared

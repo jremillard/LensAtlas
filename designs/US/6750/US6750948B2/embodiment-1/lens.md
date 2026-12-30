@@ -77,11 +77,11 @@ All surfaces are mirrors.
   calculated with the magnification.
 - Misprint: the radius of surface 1 is printed as -14490.6822. -490.6822 is used. The magnification
   follows only so.
-- Misprint: the sign of the term A of ASP6 is printed as -4.677e-11. 4.677e-11 is used. Only so do
+- Misprint: the sign of the term A of ASP5 is printed as -4.677e-11. 4.677e-11 is used. Only so do
   the rays meet in one point.
 - Field: a narrow ring of the image, 15.0 to 15.6 mm from the axis.
 - Some mirrors have a hole in the middle. The table of the patent also lists these holes as rows;
   they are left out here.
-- With this correction the path difference on the axis at NA 0.4 is 0.19 of a wavelength, so the
-  rest of the table is right.
+- With this correction the path difference on the axis at NA 0.4 is 0.19 of a wavelength. In the
+  ring that is used it is 0.03 of a wavelength, so the rest of the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

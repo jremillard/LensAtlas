@@ -33,7 +33,7 @@ other in the machine.
 - Object at a distance of 2.33 from surface 1.
 - Stop: surface 11.
 - Numerical aperture at the object 0.1.
-- Field: not given in the text.
+- Field: image heights up to 1.
 - Image: surface 22, plane.
 
 ## Prescription
@@ -81,7 +81,7 @@ material in front of it.
 - The table of the patent ends at the mirror. The way back through the same surfaces was added here.
 - Image distance: with the rounded numbers of the table it is 2.335, and the object distance is
   2.33.
-- Scale: the patent prints the table for an image height of 1.
+- Field: the patent prints the table for an image height of 1.
 - Last thickness: not printed. It is the paraxial image distance of the table.
 - With NA 0.1 the path difference on the axis is 0.00015 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -84,6 +84,7 @@ All surfaces are mirrors.
 - Field: a narrow ring of the image, 17.4 to 18.0 mm from the axis.
 - Some mirrors have a hole in the middle. The table of the patent also lists these holes as rows;
   they are left out here.
-- With NA 0.55 the path difference on the axis is 9.4 wavelengths. The printed numbers have too few
-  digits for this short wavelength.
+- With NA 0.55 the path difference on the axis is 9.4 wavelengths. The system is corrected for the
+  ring of its field only. There it is less than 0.1 of a wavelength and the magnification is 1/6, so
+  the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

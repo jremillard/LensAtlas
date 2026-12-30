@@ -11,7 +11,7 @@
 - object: finite
 - magnification: 0.2
 - numerical_aperture: 0.55
-- wavelength_um: 0.248
+- wavelength_um: 0.2484
 - reading: AI
 
 ## Description
@@ -23,12 +23,12 @@ the patent "Exposure apparatus".
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- The material column gives the index at 248 nm, the wavelength of the lens.
+- The material column gives the index at 248.4 nm, the wavelength of the lens.
 
 ## System
 
 - Object at a distance of 103.54346 from surface 1.
-- Stop: surface 36.
+- Stop: surface 37.
 - Numerical aperture at the object 0.11.
 - Field: image heights up to 15.6.
 - Image plane at the printed distance, the last thickness.
@@ -72,31 +72,32 @@ the patent "Exposure apparatus".
 | 33 | 207.41773 | 17 | 1.50839 |  |
 | 34 | 155.42831 | 31.54706 | air |  |
 | 35 | -218.29971 | 15.9 | 1.50839 |  |
-| 36 | 304.21175 | 56.74759 | air | stop |
-| 37 | -175.66635 | 18 | 1.50839 |  |
-| 38 | -1130.86 | 6.28784 | air |  |
-| 39 | -485.73656 | 23 | 1.50839 |  |
-| 40 | -216.43349 | 1.14438 | air |  |
-| 41 | 2806.14999 | 23 | 1.50839 |  |
-| 42 | -316.0062 | 2.92283 | air |  |
-| 43 | 437.4341 | 38 | 1.50839 |  |
-| 44 | -355.32964 | 11.43498 | air |  |
-| 45 | -235.73758 | 27 | 1.50839 |  |
-| 46 | -360.50104 | 1.10071 | air |  |
-| 47 | 410.57953 | 25 | 1.50839 |  |
-| 48 | -3698.22 | 4.83032 | air |  |
-| 49 | 178.15299 | 32 | 1.50839 |  |
-| 50 | 506.53177 | 3.29194 | air |  |
-| 51 | 137.46544 | 39.9 | 1.50839 |  |
-| 52 | 328.51597 | 9.82671 | air |  |
-| 53 | 544.32105 | 23 | 1.50839 |  |
-| 54 | 81.70638 | 7.04896 | air |  |
-| 55 | 92.8152 | 34 | 1.50839 |  |
-| 56 | 511.57718 | 2 | air |  |
-| 57 | 482.15006 | 35 | 1.50839 |  |
-| 58 | 1631.3 | 29.06029 | air |  |
+| 36 | 304.21175 | 41.94 | air |  |
+| 37 | infinity | 14.80759 | air | stop |
+| 38 | -175.66635 | 18 | 1.50839 |  |
+| 39 | -1130.86 | 6.28784 | air |  |
+| 40 | -485.73656 | 23 | 1.50839 |  |
+| 41 | -216.43349 | 1.14438 | air |  |
+| 42 | 2806.14999 | 23 | 1.50839 |  |
+| 43 | -316.0062 | 2.92283 | air |  |
+| 44 | 437.4341 | 38 | 1.50839 |  |
+| 45 | -355.32964 | 11.43498 | air |  |
+| 46 | -235.73758 | 27 | 1.50839 |  |
+| 47 | -360.50104 | 1.10071 | air |  |
+| 48 | 410.57953 | 25 | 1.50839 |  |
+| 49 | -3698.22 | 4.83032 | air |  |
+| 50 | 178.15299 | 32 | 1.50839 |  |
+| 51 | 506.53177 | 3.29194 | air |  |
+| 52 | 137.46544 | 39.9 | 1.50839 |  |
+| 53 | 328.51597 | 9.82671 | air |  |
+| 54 | 544.32105 | 23 | 1.50839 |  |
+| 55 | 81.70638 | 7.04896 | air |  |
+| 56 | 92.8152 | 34 | 1.50839 |  |
+| 57 | 511.57718 | 2 | air |  |
+| 58 | 482.15006 | 35 | 1.50839 |  |
+| 59 | 1631.3 | 29.06029 | air |  |
 
-The number in the material column is the index at 248 nm.
+The number in the material column is the index at 248.4 nm.
 
 ## Expected results
 
@@ -113,7 +114,8 @@ The number in the material column is the index at 248 nm.
 - Aperture: the patent gives the numerical aperture at the image, 0.55. The one at the object is
   calculated with the magnification.
 - Field: the image field has a diameter of 31.2 mm.
-- Stop: the text puts it in the air gap after surface 36. A chief ray that is parallel to the axis
-  at the image meets the axis there.
+- Stop: the text puts it in the air gap after surface 36, without a distance. The table here has it
+  41.94 mm behind that surface. This is calculated: there the chief ray of the edge of the field
+  meets the axis, if it leaves parallel to the axis at the image.
 - With NA 0.55 the path difference on the axis is 0.0077 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

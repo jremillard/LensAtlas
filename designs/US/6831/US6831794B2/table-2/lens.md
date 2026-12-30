@@ -1,4 +1,4 @@
-# Lithography lens for 193 nm, NA 0.8
+# Lithography lens for 193 nm, NA 0.76
 
 - lens: US6831794B2/table-2
 - source: US6831794B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - magnification: 0.25
-- numerical_aperture: 0.8
+- numerical_aperture: 0.76
 - wavelength_um: 0.193304
 - reading: AI
 
@@ -31,7 +31,7 @@ A reduction lens for wafer scanners with ultraviolet light of 193 nm, by Zeiss, 
 
 - Object at a distance of 32 from surface 1, in a medium 0.99998200.
 - Stop: surface 44.
-- Numerical aperture at the object 0.2.
+- Numerical aperture at the object 0.19.
 - Field: image heights up to 13.6.
 - Image plane at the printed distance, the last thickness.
 
@@ -122,12 +122,12 @@ The number in the material column is the index at 193.3 nm.
 
 ## Notes
 
-- Aperture: the patent gives the numerical aperture at the image, 0.8. The one at the object is
+- Aperture: the patent gives the numerical aperture at the image, 0.76. The one at the object is
   calculated with the magnification.
 - Field: a slit of 8 x 26 mm at the image.
 - Gas: the table gives the gases between the lenses (air and helium) with their own indexes, a
   little below 1.
 - Asphere: the patent describes the aspheric surface with Zernike constants. They are rewritten here
   as powers of the distance from the axis, and the part with the square is in the radius.
-- With NA 0.8 the path difference on the axis is 0.069 of a wavelength, so the table is right.
+- With NA 0.76 the path difference on the axis is 0.079 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

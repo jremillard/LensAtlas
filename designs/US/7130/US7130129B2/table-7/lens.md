@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - magnification: 3.5
-- numerical_aperture: 0.18
+- numerical_aperture: 0.19
 - wavelength_um: 0.24833
 - reading: AI
 
@@ -30,8 +30,8 @@ Zeiss, from the patent "Reticle-masking objective with aspherical lenses".
 ## System
 
 - Object at a distance of 44.12 from surface 1.
-- Stop: surface 11.
-- Numerical aperture at the object 0.63.
+- Stop: surface 11, diameter 217.2.
+- Numerical aperture at the object 0.665.
 - Field: image heights up to 56.6.
 - Image plane at the printed distance, the last thickness.
 
@@ -85,11 +85,12 @@ The number in the material column is the index at 248.3 nm.
 
 ## Notes
 
-- Aperture: the patent gives the numerical aperture at the image, 0.18. The one at the object is
+- Aperture: the patent gives the numerical aperture at the image, 0.19. The one at the object is
   calculated with the magnification.
 - Field: the image field has a diameter of 113.3 mm.
 - Aspheres: the patent prints EX, which is minus the conic constant.
-- Index of the quartz glass at 248.3 nm: not printed. The usual value 1.508379 is used.
-- With NA 0.18 the path difference on the axis is 9.5 wavelengths. This lens lights the mask and is
-  not sharp to one wavelength.
+- Index of the quartz glass at 248.3 nm: the patent prints 1.5084. The more exact usual value
+  1.508379 is used.
+- With NA 0.19 the path difference on the axis is 11.3 wavelengths. This lens lights the mask and
+  is not sharp to one wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.

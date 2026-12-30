@@ -30,7 +30,7 @@ the patent "Projection optical system and exposure apparatus having the projecti
 ## System
 
 - Object at a distance of 59.860116 from surface 1.
-- Stop: surface 43.
+- Stop: surface 44.
 - Numerical aperture at the object 0.176.
 - Field: image heights up to 11.6.
 - Image plane at the printed distance, the last thickness.
@@ -81,8 +81,8 @@ the patent "Projection optical system and exposure apparatus having the projecti
 | 40 | -4500 | 10.651612 | air | asphere |
 | 41 | -1095.44138 | 40.107177 | 1.50839 |  |
 | 42 | -258.78592 | 1 | air |  |
-| 43 | 78415.53819 | 43.067991 | 1.50839 | stop |
-| 44 | -378.82882 | 5.055203 | air |  |
+| 43 | 78415.53819 | 43.067991 | 1.50839 |  |
+| 44 | -378.82882 | 5.055203 | air | stop |
 | 45 | 952.62514 | 48.910744 | 1.50839 |  |
 | 46 | -570.25291 | 1.138429 | air |  |
 | 47 | 506.01529 | 50 | 1.50839 |  |
@@ -125,8 +125,9 @@ The number in the material column is the index at 248.4 nm.
 
 - Aperture: the patent gives the numerical aperture at the image, 0.88. The one at the object is
   calculated with the magnification.
-- Stop: not marked in the text. A chief ray that is parallel to the axis at the wafer meets the axis
-  just behind surface 43, and that surface is taken.
+- Stop: not marked in the text. The chief ray of the edge of the field, if it is parallel to the
+  axis at the wafer, meets the axis inside a lens, 5.8 mm in front of surface 44. That surface is
+  taken.
 - Direction: the patent prints the table from the wafer to the mask. It is turned round here, so
   surface 1 is the last surface of the patent.
 - Field: the largest image height is 11.6 mm.
