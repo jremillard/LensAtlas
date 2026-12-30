@@ -8,10 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 100.003
 - f_number: 4.5
 - half_field_deg: 19.3
+- magnification: -1
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -29,7 +30,7 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 184.212 from surface 1.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.3 degrees.
@@ -51,8 +52,9 @@ degrees.
 | 10 | -18.833 | 1.398 | 1.589 / 48.5 | element 6 |
 | 11 | -23.215 | 1.233 | air |  |
 | 12 | -20.376 | 4.57 | 1.6134 / 44.3 | element 7 |
-| 13 | 156.615 | 6.963 | 1.7725 / 49.6 | element 8 |
-| 14 | -32.89 | 82.68185 | air | to the image |
+| 13 | 147.066 | 0.047 | air |  |
+| 14 | 156.615 | 6.963 | 1.7725 / 49.6 | element 8 |
+| 15 | -32.89 | 184.21229 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,6 +63,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100.003 | mm | 0.4 | printed | Example 2 in text.md |
+| m | magnification | paraxial | -1 |  | 0.004 | printed | Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -68,9 +71,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The lens is symmetric to the stop and made for copying at 1:1 (image height 70 mm). The printed
-  focal length 100.003 mm is 1.7 percent longer than the calculated 98.36 mm. The printed focal
-  lengths of the two half groups follow from the table to all digits (elements 1 and 2: -961.056 mm,
-  elements 3 and 4: 112.476 mm), so the radii are right; perhaps a space differs.
-- The image distance is not printed; the last thickness is for an object at infinity.
+- The radius of surface 13 is printed without a readable sign ("r13 -147.066"). The symmetry gives
+  +147.066. With it the focal length is 100.003 mm, as printed.
+- The object and image distances are not printed. They are calculated for the printed magnification
+  1:1, and are equal because the lens is symmetric to the stop. The half field belongs to the
+  printed object height of 70 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

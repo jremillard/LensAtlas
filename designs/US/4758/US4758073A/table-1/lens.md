@@ -30,7 +30,7 @@ surfaces only. The focal length is 74 to 196.26 mm at f/2.86 to 4.14. The table 
 - Object at infinity.
 - Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the last thickness is the paraxial focus.
 
 | position | focal length | F-number | d5 | d10 | d27 |
@@ -87,6 +87,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives the lenses for a picture of 24 x 36 mm; its half diagonal is 21.6 mm.
 - The indexes are printed with three decimals only. The calculated focal lengths differ from the
   printed ones by up to 1.0 percent and the image distances by up to 3.5 mm at the long end. The
   focal lengths of the three groups agree with table IX of the patent.

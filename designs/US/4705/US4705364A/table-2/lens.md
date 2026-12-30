@@ -11,13 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 2.8
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens by Nippon Kogaku K. K. from the patent "Wide angle lens". It has 7 elements with
-spherical surfaces only. The focal length is 100 mm at f/2.8.
+spherical surfaces only. The focal length is 100 mm at f/2.8, with a half field of 40 degrees.
 
 ## Conventions
 
@@ -27,17 +28,17 @@ spherical surfaces only. The focal length is 100 mm at f/2.8.
 
 ## System
 
-- Object at infinity.
+- Object: at infinity, in a medium of index 1.33306. The lens is for use under water.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 740.17 | 25 | 1.5168 / 64.1 | element 1 |
+| 1 | 263.78 | 25 | 1.5168 / 64.1 | element 1 |
 | 2 | 112.495 | 50 | air |  |
 | 3 | 113.225 | 8.5 | 1.84042 / 43.3 | element 2 |
 | 4 | 75.65 | 70 | air |  |
@@ -69,11 +70,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The radius of surface 1 is printed as 263.78 in the description and in the claim. It cannot be
-  right: the focal length is then 107.0 instead of 100, and the power of the first two lenses
-  together does not fit. The value 740.17 is calculated. With this one number the focal length
-  (100.009), the image distance (100.831, printed 100.847) and the power of the first two lenses
-  (-0.00794, printed -0.00795) all fit. In both embodiments the printed radius is about 2.8 times
-  too small.
+- The half field is half of the angle of view of about 80 degrees under water that the text names
+  for the lenses of the patent.
+- The first surface touches the water: the table prints the index 1.33306 (Abbe number 54.0) in
+  front of it. With water there all printed values follow from the printed radii; with air the focal
+  length and the image distance do not.
 - The stop is a row of its own here, so the later surfaces count one higher than in the patent.
 - The table was read by an AI from the text of the patent and traced before it was taken.

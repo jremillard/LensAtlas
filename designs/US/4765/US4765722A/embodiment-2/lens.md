@@ -28,7 +28,7 @@ surfaces only. The focal length is 24 to 275 mm at f/1.8 to 2.7. The table gives
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 19. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -102,6 +102,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says only that the stop usually lies between the third and the fourth group. Surface 19,
+  the front of the fourth group, is used here.
 - The 69 mm of glass at the end (surfaces 39 and 40) stand for the color-separating prism and
   filters of the television camera, as the text says.
 - The printed focal lengths are rounded to whole numbers. f_1 is printed as 24 and calculated as

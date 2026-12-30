@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 35
 - f_number: 2.8
+- half_field_deg: 31.7
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Rear conversion lens system". It
-has 4 elements with spherical surfaces only. The focal length is 35 mm at f/2.8.
+has 4 elements with spherical surfaces only. The focal length is 35 mm at f/2.8, with a half field
+of 31.7 degrees.
 
 ## Conventions
 
@@ -30,7 +32,7 @@ has 4 elements with spherical surfaces only. The focal length is 35 mm at f/2.8.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 31.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

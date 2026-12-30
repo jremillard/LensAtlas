@@ -59,7 +59,7 @@ f/1.23 to 1.61, with a half field of 25.5 to 3.5 degrees. The table gives 3 posi
 | 12 | -125.775 | d12 | air |  |
 | 13 | -107.517 | 3.1 | 1.713 / 53.93 | element 8 |
 | 14 | -26.741 | 0.1 | air |  |
-| 15 | 42.021 | 3.3 | 1.713 | element 9 |
+| 15 | 42.021 | 3.3 | 1.713 / 53.93 | element 9 |
 | 16 | -300.84 | 2.5 | air |  |
 | 17 | infinity | 6.5 | air | stop |
 | 18 | 32.312 | 4.2 | 1.58913 / 61.41 | element 10 |

@@ -29,7 +29,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 18. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -85,6 +85,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The text puts the stop between the front and rear parts of the third group; its place is not
-  printed.
+- The text puts the stop between the front and rear parts of the third group, in the space behind
+  surface 17; its exact place is not printed. Surface 18, the front of the rear part, is used here.
 - The table was read by an AI from the text of the patent and traced before it was taken.
