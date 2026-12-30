@@ -57,12 +57,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | -2.038576 | -2.5813393E-03 | -7.4665209E-04 | 1.7674786E-06 | 0 | 0 | 0 |
-| 2 | 0.72967817 | 6.2734922E-04 | -2.1421181E-04 | 3.1819697E-05 | 0 | 0 | 0 |
+| 1 | -2.038576 | -2.5813393E-03 | -7.4665209E-04 | 1.7674786E-06 | -8.0524103E-05 | 0 | 0 |
+| 2 | 0.72967817 | 6.2734922E-04 | -2.1421181E-04 | 3.1819697E-05 | -5.004282E-05 | 0 | 0 |
 | 6 | -7.0984056 | -3.0631358E-03 | -2.536169E-03 | 1.9529769E-03 | 5.0037594E-04 | -1.3588134E-04 | 0 |
 | 7 | -4.5495943 | -6.51016E-02 | 2.501146E-02 | -5.6553461E-03 | 7.4189665E-04 | 2.6380166E-05 | 0 |
 | 8 | -278.18367 | -3.8866075E-02 | 1.9110807E-03 | 4.5837171E-03 | -1.8574757E-03 | 2.9333257E-04 | -1.618965E-05 |
-| 9 | -0.78674957 | -2.7643684E-02 | 5.3197145E-03 | -7.2554463E-04 | 4.7713893E-05 | -1.3241152E-06 | 0 |
+| 9 | -7.8674957 | -2.7643684E-02 | 5.3197145E-03 | -7.2554463E-04 | 4.7713893E-05 | -1.3241152E-06 | 0 |
 
 ## Expected results
 
@@ -78,3 +78,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- K of surface 9 is printed as "-0.78674957E+0", the exponent is cut off. It must be E+01, as in the
+  other examples: real rays then meet within a few micrometers over the whole field.

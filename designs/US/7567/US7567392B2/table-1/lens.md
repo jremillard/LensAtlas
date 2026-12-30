@@ -62,6 +62,15 @@ Materials are index / Abbe number.
 | 6 | -51.7785 | -9.479E-03 | 4.576E-03 | -5.753E-04 | 2.747E-05 | 0 | 0 |
 | 7 | -21.2052 | -1.964E-02 | 9.486E-04 | 6.228E-05 | -1.252E-06 | 0 | 0 |
 
+| surface | A16 | A18 |
+|---|---|---|
+| 1 | 0 | 0 |
+| 2 | 0 | 0 |
+| 4 | -2.727E-02 | 3.67E-02 |
+| 5 | 0 | 0 |
+| 6 | 0 | 0 |
+| 7 | 0 | 0 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |

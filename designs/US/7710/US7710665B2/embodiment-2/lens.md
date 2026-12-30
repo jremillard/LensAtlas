@@ -57,11 +57,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | -0.62906695 | -1.586546E-03 | -2.1667106E-03 | 2.3593282E-03 | 0 | 0 | 0 |
-| 2 | 7.429369 | 3.509336E-03 | -6.9489026E-03 | 5.2241357E-03 | 0 | 0 | 0 |
+| 1 | -0.62906695 | -1.586546E-03 | -2.1667106E-03 | 2.3593282E-03 | -2.9911897E-03 | 0 | 0 |
+| 2 | 7.429369 | 3.509336E-03 | -6.9489026E-03 | 5.2241357E-03 | -3.8865372E-03 | 0 | 0 |
 | 6 | -30.906645 | -3.4341795E-03 | -1.8976439E-02 | -1.5164448E-03 | 2.7381624E-03 | -6.3827435E-04 | 0 |
 | 7 | -7.6192476 | -7.3365905E-02 | 2.3122915E-02 | -9.7970961E-03 | 1.6668017E-03 | 1.0266339E-04 | 0 |
-| 8 | -150.23362 | -7.9259423E-02 | 9.7681842E-03 | 5.4529934E-03 | -1.9969607E-03 | 2.5354538E-04 | 1.1464844E-05 |
+| 8 | -150.23362 | -7.9259423E-02 | 9.7681842E-03 | 5.4529934E-03 | -1.9969607E-03 | 2.5354538E-04 | -1.1464844E-05 |
 | 9 | -6.9782751 | -5.6644332E-02 | 1.4102023E-02 | -2.2223547E-03 | 1.8282794E-04 | -6.8001721E-06 | 0 |
 
 ## Expected results
@@ -78,3 +78,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- A14 of surface 8 is printed without a minus sign. All other examples have it negative, and only
+  then real rays at the edge of the field meet.
