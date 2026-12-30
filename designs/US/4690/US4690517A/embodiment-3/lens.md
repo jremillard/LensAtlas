@@ -30,7 +30,7 @@ A wide-angle lens by Nippon Kogaku K. K. from the patent "Retrofocus type wide a
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 8.824 behind surface 14, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 48.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -79,3 +79,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the stop lies directly in front of the seventh component, the cemented
+  one, without a distance. Here it is put in the middle of that space.

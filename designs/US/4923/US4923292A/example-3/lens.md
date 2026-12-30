@@ -7,11 +7,12 @@
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: infinity and finite
 - focal_length_mm: 49.98
 - f_number: 2.8
 - half_field_deg: 23.4
+- magnification: -1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Macro lens system". It has 8
 elements with spherical surfaces only. The focal length is 49.98 mm at f/2.8, with a half field of
-23.4 degrees.
+23.4 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,11 +30,19 @@ elements with spherical surfaces only. The focal length is 49.98 mm at f/2.8, wi
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: 5.945 behind surface 6, the middle of the space.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 23.4 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
+- Image plane: the last thickness is the paraxial image of the object.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d11 | d15 |
+|---|---|---|---|---|---|---|---|
+| 1 | 49.98 | 2.8 | 23.4 | infinity | 0 | 0.75 | 40.042976 |
+| 2 | not given | not given | not given | 53.754178 | -1 | 14.25 | 68.745327 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,11 +58,11 @@ elements with spherical surfaces only. The focal length is 49.98 mm at f/2.8, wi
 | 8 | 114.481 | 4.7 | 1.6968 / 55.5 | element 5 |
 | 9 | -17.651 | 0.05 | air |  |
 | 10 | 77.782 | 2.97 | 1.8061 / 40.9 | element 6 |
-| 11 | -51.908 | 0.75 | air |  |
+| 11 | -51.908 | d11 | air |  |
 | 12 | 406.012 | 1.3 | 1.6935 / 53.2 | element 7 |
 | 13 | 38.351 | 2.72 | air |  |
 | 14 | 152.956 | 2.84 | 1.60323 / 42.3 | element 8 |
-| 15 | -73.724 | 40.042976 | air | to the image |
+| 15 | -73.724 | d15 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,8 +70,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 49.98 | mm | 0.2 | printed | lens table of Example 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 40.04 | mm | 0.16 | printed | lens table of Example 3 in text.md |
+| f_1 | focal length | position 1 | 49.98 | mm | 0.2 | printed | lens table of Example 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.04 | mm | 0.16 | printed | lens table of Example 3 in text.md |
+| m_2 | magnification, object at the given distance | position 2 | -1 |  | 0.05 | printed | lens table of Example 3 in text.md |
+| bf_2 | image distance from the last surface of the table | position 2 | 68.74 | mm | 0.275 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -73,3 +84,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Position 2 is the setting at life size, with the printed space and image distance. The near object
+  distance is not printed. It is calculated from the printed magnification.

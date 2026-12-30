@@ -36,4 +36,4 @@
 - [embodiment-18](embodiment-18/lens.md)
 - [embodiment-19](embodiment-19/lens.md)
 - [embodiment-20](embodiment-20/lens.md)
-- [table-19](table-19/lens.md)
+- [embodiment-16](embodiment-16/lens.md)

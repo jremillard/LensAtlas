@@ -7,8 +7,8 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: finite
+- configurations: 2
+- object: infinity and finite
 - focal_length_mm: 100
 - f_number: 2
 - half_field_deg: 42.1
@@ -20,7 +20,7 @@
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Wide-angle lens system of a
 retrofocus type". It has 12 elements and one aspheric surface. The focal length is 100 mm at f/2,
-with a half field of 42.1 degrees.
+with a half field of 42.1 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,11 +32,19 @@ with a half field of 42.1 degrees.
 
 ## System
 
-- Object at a distance of 938.816 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 42.1 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- The object distance from surface 1 changes: see the table.
+- Stop: 5.095 behind surface 10, the middle of the space.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
+- Image plane: the last thickness is the paraxial image of the object.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d6 | d21 |
+|---|---|---|---|---|---|---|---|
+| 1 | 100 | 2 | 42.1 | infinity | 0 | 16.22 | 149.650046 |
+| 2 | not given | not given | not given | 972.732525 | -0.1 | 5.01 | 160.856185 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -47,7 +55,7 @@ with a half field of 42.1 degrees.
 | 3 | 284.413 | 7.13 | 1.8061 / 40.9 | element 2 |
 | 4 | 88.912 | 29.75 | air |  |
 | 5 | 679.762 | 13.51 | 1.7495 / 35.3 | element 3 |
-| 6 | -679.762 | 16.22 | air |  |
+| 6 | -679.762 | d6 | air |  |
 | 7 | 272.15 | 5.3 | 1.6968 / 55.5 | element 4 |
 | 8 | 85.614 | 28.32 | air |  |
 | 9 | 146.287 | 40.75 | 1.80518 / 25.4 | element 5 |
@@ -62,7 +70,7 @@ with a half field of 42.1 degrees.
 | 18 | 433.485 | 24.32 | 1.7725 / 49.6 | element 11 |
 | 19 | -111.879 | 0.41 | air |  |
 | 20 | -268.509 | 19 | 1.6968 / 55.5 | element 12 |
-| 21 | -100.159 | 159.648 | air | to the image |
+| 21 | -100.159 | d21 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -74,8 +82,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 149.55 | mm | 0.598 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 100 | mm | 0.4 | printed | lens table of Example 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 149.55 | mm | 0.598 | printed | lens table of Example 2 in text.md |
+| m_2 | magnification, object at the given distance | position 2 | -0.1 |  | 0.05 | printed | lens table of Example 2 in text.md |
+| bf_2 | image distance from the last surface of the table | position 2 | 160.76 | mm | 0.643 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -86,4 +96,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -0.1, like the distance of the image.
+- Position 2 is the near setting at 1/10, with the printed space and image distance. The near object
+  distance is not printed. It is calculated from the printed magnification.
+- Stop: the text says that the stop lies between the positive lens and the cemented lens of the rear
+  group, without a distance.

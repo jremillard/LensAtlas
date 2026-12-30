@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 68
-- f_number: not given
+- f_number: 3.3 to 4.6
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nippon Kogaku K. K. from the patent "Zoom lens comprising two groups of lenses". It
-has 8 elements with spherical surfaces only. The focal length is 36 to 68 mm. The table gives 3
-positions.
+has 8 elements with spherical surfaces only. The focal length is 36 to 68 mm at f/3.3 to f/4.6. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -31,15 +31,16 @@ positions.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d15 |
 |---|---|---|---|---|---|
-| 1 | 36 | not given | not given | 27.29 | 45.603707 |
+| 1 | 36 | 3.3 | not given | 27.29 | 45.603707 |
 | 2 | 50 | not given | not given | 11.462 | 55.016118 |
-| 3 | 68 | not given | not given | 0.689 | 67.115978 |
+| 3 | 68 | 4.6 | not given | 0.689 | 67.115978 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
