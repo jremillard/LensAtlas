@@ -8,7 +8,7 @@
 - surfaces: sphere, conic
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 2.01
 - half_field_deg: 70
@@ -31,11 +31,12 @@ with a half field of 70 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 23.3877 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 70.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 
@@ -47,7 +48,7 @@ with a half field of 70 degrees.
 | 4 | 6.9121 | 1.5708 | 1.56384 / 60.69 | element 2 |
 | 5 | -1.1668 | 0.2643 | air | conic |
 | 6 | 2.15 | 3.1219 | 1.56873 / 63.16 | element 3 |
-| 7 | infinity | -0.033237 | air | to the image |
+| 7 | infinity | 0.008282 | air | to the image |
 
 Materials are index / Abbe number.
 

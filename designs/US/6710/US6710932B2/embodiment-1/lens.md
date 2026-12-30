@@ -5,22 +5,21 @@
 - example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 10
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 3.76 to 74.1
 - f_number: 1.7 to 3.26
-- half_field_deg: 5.57
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Matsushita Electric Industrial Co., Ltd. from the patent "Zoom lens system with
-temperature compensation function and video camera using the same". It has 10 elements and one
-aspheric surface. The focal length is 3.76 to 74.1 mm at f/1.7 to 3.26, with a half field of 5.57
-degrees. The table gives 3 positions.
+temperature compensation function and video camera using the same". It has 10 elements and 3
+aspheric surfaces. The focal length is 3.76 to 74.1 mm at f/1.7 to 3.26. The table gives 3
+positions.
 
 ## Conventions
 
@@ -34,14 +33,13 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d18 | d20 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 3.76 | 1.7 | 5.57 | 0.698 | 20.883 | 10.803 | 4 | 4.53411 |
+| 1 | 3.76 | 1.7 | not given | 0.698 | 20.883 | 10.803 | 4 | 4.53411 |
 | 2 | 27.3 | not given | not given | 16.462 | 5.118 | 5.497 | 9.306 | 4.506593 |
 | 3 | 74.1 | 3.26 | not given | 20.567 | 1.014 | 12.043 | 2.76 | 4.541722 |
 
@@ -64,8 +62,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | infinity | 0.85 | air | stop |
 | 12 | 9.332 | 2.9 | 1.49176 / 57.6 | element 7, asphere |
 | 13 | 89.083 | d13 | air |  |
-| 14 | 30.888 | 1.5 | 1.49176 / 57.6 | element 8 |
-| 15 | 26.841 | 0.5 | air |  |
+| 14 | 30.888 | 1.5 | 1.49176 / 57.6 | element 8, asphere |
+| 15 | 26.841 | 0.5 | air | asphere |
 | 16 | 11 | 0.7 | 1.84666 / 23.8 | element 9 |
 | 17 | 5.585 | 3.1 | 1.6968 / 55.6 | element 10 |
 | 18 | -37.41 | d18 | air |  |
@@ -74,9 +72,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 12 | -1.41242 | -1.16009E-04 | -3.17744E-09 | -4.61887E-09 | 7.78337E-11 |
+| 12 | -0.41242 | -1.16009E-04 | -3.17744E-09 | -4.61887E-09 | 7.78337E-11 |
+| 14 | -16.27 | 0 | 0 | 0 | 0 |
+| 15 | 1.3788 | 8.962E-05 | -1.9339E-08 | 2.1639E-08 | 1.3534E-10 |
 
 ## Expected results
 

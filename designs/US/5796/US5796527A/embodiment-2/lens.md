@@ -63,9 +63,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 3 | 1 | -8.2867E-05 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | 0 | -8.2867E-05 | -4.6629E-07 | -5.8074E-09 | 2.3495E-11 |
 
 ## Expected results
 
@@ -84,6 +84,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints 1 as the conical coefficient. In its formula that is a sphere, K = 0 here.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

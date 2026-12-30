@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 4.5 to 12.899 mm, f/2.6 to 4.54
+# Zoom lens, 7 elements, 4.5 to 12.9 mm, f/2.596 to 4.535
 
 - lens: US6417973B2/example-14
 - source: US6417973B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 4.5 to 12.899
-- f_number: 2.6 to 4.54
-- half_field_deg: not given
+- focal_length_mm: 4.5 to 12.9
+- f_number: 2.596 to 4.535
+- half_field_deg: 29.1 to 11
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Electronic image pickup equipment". It has
-7 elements and 2 aspheric surfaces. The focal length is 4.5 to 12.899 mm at f/2.6 to 4.54. The table
-gives 3 positions.
+7 elements and 2 aspheric surfaces. The focal length is 4.5 to 12.9 mm at f/2.596 to 4.535, with a
+half field of 29.1 to 11 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d15 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.50022 | 2.5959 | not given | 11.49994 | 2.53628 | 0.92173 | 1.20936 |
-| 2 | 8.68802 | 3.4326 | not given | 3.44847 | 7.27553 | 1.87176 | 1.210296 |
-| 3 | 12.89916 | 4.5355 | not given | 1.5 | 14.45109 | 0.98646 | 1.207012 |
+| 1 | 4.50022 | 2.5959 | 29.1 | 11.49994 | 2.53628 | 0.92173 | 1.20936 |
+| 2 | 8.68802 | 3.4326 | 16.1 | 3.44847 | 7.27553 | 1.87176 | 1.210296 |
+| 3 | 12.89916 | 4.5355 | 11 | 1.5 | 14.45109 | 0.98646 | 1.207012 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

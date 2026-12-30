@@ -1,16 +1,16 @@
-# Zoom lens, 11 elements, 1 to 1.171 mm
+# Zoom lens, 11 elements, 1 to 1.501 mm, f/3.5
 
 - lens: US4159865A/embodiment-iii
 - source: US4159865A
 - example: Embodiment III, in text.md
 - type: zoom lens
 - elements: 11
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1 to 1.171
-- f_number: not given
+- focal_length_mm: 1 to 1.501
+- f_number: 3.5
 - half_field_deg: 43 to 31.7
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system". It has 11 elements and one
-aspheric surface. The focal length is 1 to 1.171 mm, with a half field of 43 to 31.7 degrees. The
-table gives 2 positions.
+aspheric surface. The focal length is 1 to 1.501 mm at f/3.5, with a half field of 43 to 31.7
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,15 @@ table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d23 |
 |---|---|---|---|---|---|
-| 1 | 1 | not given | 43 | 0.8838 | 1.52858 |
-| 2 | 1.1714 | not given | 31.7 | 0.498 | 1.65762 |
+| 1 | 1 | 3.5 | 43 | 0.8838 | 1.52858 |
+| 2 | 1.1714 | 3.5 | not given | 0.498 | 1.65762 |
+| 3 | 1.5009 | 3.5 | 31.7 | 0.02 | 1.892844 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,7 +75,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | 0 | 2.5151E-02 | 2.668E-03 | 6.3508E-05 | 4.2858E-04 |
 
@@ -84,6 +85,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment III in text.md |
 | f_2 | focal length | position 2 | 1.1714 | mm | 0.006 | printed | lens table of Embodiment III in text.md |
+| f_3 | focal length | position 3 | 1.5009 | mm | 0.029 | printed | lens table of Embodiment III in text.md |
 
 ## Printed but not compared
 
@@ -91,6 +93,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- At position 3 the focal length calculated from the table is 1.6 % shorter than the printed 1.5009.
+  The same is true for the other embodiment, so the printed spaces are kept.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

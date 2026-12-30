@@ -32,12 +32,12 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d3 | d9 | d16 | d20 |
+| position | focal length | F-number | half field (deg) | d3 | d9 | d17 | d21 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9 | 2.8 | 33.9 | 0.4 | 25.67 | 3.5 | 0.731348 |
 | 2 | 15.2 | 3.06 | 20.8 | 8.95 | 15.34 | 5.29 | 0.73238 |
@@ -58,23 +58,25 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 24.24 | 1 | air |  |
 | 8 | 13.228 | 1.8 | 1.84666 / 23.8 | element 5 |
 | 9 | 21.394 | d9 | air |  |
-| 10 | 13.327 | 2.8 | 1.834 / 37.2 | element 6 |
-| 11 | -222.105 | 0.2 | air |  |
-| 12 | 12.965 | 3.2 | 1.6935 / 53.2 | element 7, asphere |
-| 13 | -19.129 | 0.6 | 1.80518 / 25.4 | element 8 |
-| 14 | 8.34 | 2 | air |  |
-| 15 | -53.932 | 2.2 | 1.6935 / 53.2 | element 9 |
-| 16 | -13.294 | d16 | air |  |
-| 17 | infinity | 11.5 | 1.51633 / 64.1 |  |
-| 18 | infinity | 0 | air |  |
-| 19 | infinity | 2.4 | 1.5488 / 67 |  |
-| 20 | infinity | d20 | air | to the image |
+| 10 | infinity | 0 | air | stop |
+| 11 | 13.327 | 2.8 | 1.834 / 37.2 | element 6 |
+| 12 | -222.105 | 0.2 | air |  |
+| 13 | 12.965 | 3.2 | 1.6935 / 53.2 | element 7, asphere |
+| 14 | -19.129 | 0.6 | 1.80518 / 25.4 | element 8 |
+| 15 | 8.34 | 2 | air |  |
+| 16 | -53.932 | 2.2 | 1.6935 / 53.2 | element 9, asphere |
+| 17 | -13.294 | d17 | air |  |
+| 18 | infinity | 11.5 | 1.51633 / 64.1 |  |
+| 19 | infinity | 0 | air |  |
+| 20 | infinity | 2.4 | 1.5488 / 67 |  |
+| 21 | infinity | d21 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 12 | -0.097649 | -9.5438E-05 | -1.3462E-06 | 9.2496E-10 | -3.7586E-10 |
+| 13 | -0.097649 | -9.5438E-05 | -1.3462E-06 | 9.2496E-10 | -3.7586E-10 |
+| 16 | 54.4 | -6.0892E-06 | 3.9212E-06 | -1.1281E-07 | 5.963E-09 |
 
 ## Expected results
 
@@ -90,6 +92,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that an aperture is between the second and the third lens group and may be fixed or
+  move with the third group. Its place is not printed. It is put directly in front of the third
+  group.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -77,8 +77,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -2.23 | 9.955E-05 | -4.822E-06 | -5.351E-07 | 1.27E-07 |
-| 14 | 7.397 | -2.005E-02 | -5.591E-04 | -1.411E-04 | -2.101E-05 |
+| 3 | -0.123 | 9.955E-05 | -4.822E-06 | -5.351E-07 | 1.27E-07 |
+| 14 | 0 | -2.005E-02 | -5.591E-04 | -1.411E-04 | -2.101E-05 |
 
 ## Expected results
 
@@ -94,6 +94,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The exponents of K, D-01 and D-09, stand on lines of their own in the text of the patent.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

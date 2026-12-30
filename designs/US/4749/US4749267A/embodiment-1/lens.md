@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 14 to 42
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 22.5 to 7.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Large aperture ratio zoom lens system". It
-has 12 elements and one aspheric surface. The focal length is 14 to 42 mm at f/2. The table gives 3
-positions.
+has 12 elements and one aspheric surface. The focal length is 14 to 42 mm at f/2, with a half field
+of 22.5 to 7.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 14 | 2 | not given | 0.6005 | 12.2489 | 7.5084 | 23.301427 |
+| 1 | 14 | 2 | 22.5 | 0.6005 | 12.2489 | 7.5084 | 23.301427 |
 | 2 | not given | 2 | not given | 9.324 | 3.639 | 7.393 | 23.301636 |
-| 3 | 42 | 2 | not given | 15.617 | 3.876 | 0.856 | 23.301045 |
+| 3 | 42 | 2 | 7.5 | 15.617 | 3.876 | 0.856 | 23.301045 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,4 +95,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The field is told once for the whole invention: a field angle of 15 to 45 degrees at a zoom ratio
+  of 3.
 - The patent prints no focal length for position 2.

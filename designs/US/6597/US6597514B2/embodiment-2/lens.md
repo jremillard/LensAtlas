@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 28.97 to 77.22
 - f_number: 5.79 to 9.65
-- half_field_deg: not given
+- half_field_deg: 36.97 to 15.76
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Wide-angle zoom lens". It has 7 elements
-and one aspheric surface. The focal length is 28.97 to 77.22 mm at f/5.79 to 9.65. The table gives 3
-positions.
+and one aspheric surface. The focal length is 28.97 to 77.22 mm at f/5.79 to 9.65, with a half field
+of 36.97 to 15.76 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 |
 |---|---|---|---|---|---|
-| 1 | 28.97 | 5.79 | not given | 14.17 | 5.682517 |
-| 2 | 49.72 | 7.98 | not given | 6.38 | 26.870457 |
-| 3 | 77.22 | 9.65 | not given | 2.505 | 54.954871 |
+| 1 | 28.97 | 5.79 | 36.97 | 14.17 | 5.682517 |
+| 2 | 49.72 | 7.98 | 23.72 | 6.38 | 26.870457 |
+| 3 | 77.22 | 9.65 | 15.76 | 2.505 | 54.954871 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,17 +69,17 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 5 | -1 | -7.7129E-05 | -5.4436E-07 | 8.47E-11 |
+| 5 | 0 | -7.7129E-05 | -5.4436E-07 | 8.47E-11 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.97 | mm | 0.116 | printed | lens table of Embodiment 2 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 5.68 | mm | 0.0227 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 49.72 | mm | 0.199 | printed | lens table of Embodiment 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 26.87 | mm | 0.107 | printed | lens table of Embodiment 2 in text.md |
 | f_3 | focal length | position 3 | 77.22 | mm | 0.309 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 5.68 | mm | 0.0227 | printed | lens table of Embodiment 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 26.87 | mm | 0.107 | printed | lens table of Embodiment 2 in text.md |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 54.95 | mm | 0.22 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared

@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 80 to 126.5 mm, f/4.5
+# Zoom lens, 13 elements, 80 to 200 mm, f/4.5
 
 - lens: US4223981A/embodiment-6
 - source: US4223981A
@@ -7,18 +7,17 @@
 - elements: 13
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 80 to 126.5
+- focal_length_mm: 80 to 200
 - f_number: 4.5
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nippon Kogaku K.K. from the patent "Telephoto zoom lens". It has 13 elements with
-spherical surfaces only. The focal length is 80 to 126.5 mm at f/4.5. The table gives 2 positions.
+spherical surfaces only. The focal length is 80 to 200 mm at f/4.5. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,13 +30,14 @@ spherical surfaces only. The focal length is 80 to 126.5 mm at f/4.5. The table 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d15 | d23 |
 |---|---|---|---|---|---|---|---|
 | 1 | 80 | 4.5 | not given | 1.367 | 27.304 | 20.568 | 54.155794 |
 | 2 | 126.5 | 4.5 | not given | 28.089 | 17.304 | 3.846 | 54.116753 |
+| 3 | 200 | 4.5 | not given | 44.989 | 1.492 | 2.758 | 54.022367 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,8 +76,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 80 | mm | 0.32 | printed | lens table of Embodiment 6 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 54.181 | mm | 0.217 | printed | lens table of Embodiment 6 in text.md |
 | f_2 | focal length | position 2 | 126.5 | mm | 0.506 | printed | lens table of Embodiment 6 in text.md |
+| f_3 | focal length | position 3 | 200 | mm | 1 | printed | lens table of Embodiment 6 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 54.181 | mm | 0.217 | printed | lens table of Embodiment 6 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 54.181 | mm | 0.217 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared

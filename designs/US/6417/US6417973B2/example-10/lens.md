@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 5.14 to 14.923 mm, f/2.54 to 4.54
+# Zoom lens, 8 elements, 5.14 to 14.92 mm, f/2.535 to 4.545
 
 - lens: US6417973B2/example-10
 - source: US6417973B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 5.14 to 14.923
-- f_number: 2.54 to 4.54
-- half_field_deg: not given
+- focal_length_mm: 5.14 to 14.92
+- f_number: 2.535 to 4.545
+- half_field_deg: 28.8 to 10.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Electronic image pickup equipment". It has
-8 elements and 3 aspheric surfaces. The focal length is 5.14 to 14.923 mm at f/2.54 to 4.54. The
-table gives 3 positions.
+8 elements and 3 aspheric surfaces. The focal length is 5.14 to 14.92 mm at f/2.535 to 4.545, with a
+half field of 28.8 to 10.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d15 | d20 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.13995 | 2.535 | not given | 13.42993 | 3.14297 | 1 | 1.18618 |
-| 2 | 8.70063 | 2.9786 | not given | 3.89672 | 4 | 3.21932 | 1.184512 |
-| 3 | 14.92346 | 4.545 | not given | 1.5 | 15.13969 | 1 | 1.172072 |
+| 1 | 5.13995 | 2.535 | 28.8 | 13.42993 | 3.14297 | 1 | 1.18618 |
+| 2 | 8.70063 | 2.9786 | 18 | 3.89672 | 4 | 3.21932 | 1.184512 |
+| 3 | 14.92346 | 4.545 | 10.7 | 1.5 | 15.13969 | 1 | 1.172072 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -98,5 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 1.17207). The
-  patent means something else, or the number was misread.
+- The calculated back distance of position 3 (`bf_3`) is 0.014 mm shorter than printed. That is less
+  than the depth of focus.

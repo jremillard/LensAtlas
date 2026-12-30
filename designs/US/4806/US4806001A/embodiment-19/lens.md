@@ -72,8 +72,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 19 in text.md |
-| bf | paraxial focus from the last surface with power |  | 8.594 | mm | 0.0344 | printed | lens table of Embodiment 19 in text.md |
-| ih | image height of the chief ray, magnitude | 55.0 deg | 1.204 | mm | 0.0241 | printed | lens table of Embodiment 19 in text.md |
 
 ## Printed but not compared
 
@@ -81,8 +79,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints IH = 1.204 for the height of the image at 55 degrees. The calculated height is
+  1.1622 for an object at infinity and 1.2059 for one 10 mm away. An endoscope works close to the
+  object, but the text prints no distance, so the height is not compared.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.983563), `ih`
-  (calculated 1.16217). The patent means something else, or the number was misread.

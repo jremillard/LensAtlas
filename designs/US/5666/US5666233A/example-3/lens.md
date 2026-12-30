@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | 0 | -1.1667E-04 | -5.2323E-07 | -1.0053E-08 | 8.5837E-11 |
 | 7 | 0 | -2.1508E-05 | 1.0243E-07 | -7.1735E-09 | 4.6595E-11 |
-| 9 | 0 | 7.5364E-05 | 1.3007E-06 | -1.2154E-08 | 0 |
+| 9 | 0 | 7.5364E-05 | 1.3007E-06 | -1.2154E-08 | 1.0334E-10 |
 | 10 | 0 | 2.1055E-05 | 1.3327E-06 | -1.7772E-08 | 1.5466E-10 |
 
 ## Expected results
@@ -88,6 +88,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text of the patent prints the exponent of A10 at surface 9 without its minus sign, a fault of
+  the text. It is read as negative.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

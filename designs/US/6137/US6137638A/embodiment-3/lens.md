@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 34.08 to 42.6
 - f_number: 2.02 to 2.16
 - half_field_deg: 25.8
@@ -29,7 +29,7 @@ projector apparatus". It has 12 elements with spherical surfaces only. The focal
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 3000 from surface 1.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
@@ -87,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the spaces are for an image 3 m in front of the lens. With that distance the
+  calculated image of position 1 is at the printed place within 0.002 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

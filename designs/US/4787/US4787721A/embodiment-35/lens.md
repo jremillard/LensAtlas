@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 1.9
-- half_field_deg: not given
+- half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Photographic lens system". It has
-5 elements and one aspheric surface. The focal length is 100 mm at f/1.9.
+5 elements and one aspheric surface. The focal length is 100 mm at f/1.9, with a half field of 32
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Photographic l
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 32 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,6 +70,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The field is told once for the whole invention: about 64 degrees.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

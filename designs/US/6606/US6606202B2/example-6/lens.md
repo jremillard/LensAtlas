@@ -5,7 +5,7 @@
 - example: Example 6, in text.md
 - type: zoom lens
 - elements: 11
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -74,7 +74,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 8 | -0.75426 | -2.4665E-04 | -5.5503E-06 | -2.8815E-06 | -1.2889E-07 |
 | 11 | -1.4204 | 2.1544E-05 | 4.4267E-06 | -6.0715E-07 | 2.4579E-08 |

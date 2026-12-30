@@ -1,9 +1,9 @@
-# Zoom lens, 7 elements, 86.7 mm, f/3.6
+# Projection lens, 7 elements, 86.7 mm, f/3.6
 
 - lens: US5331462A/example-3
 - source: US5331462A
 - example: Example 3, in text.md
-- type: zoom lens
+- type: projection lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens having a long back focal length".
+A projection lens by Canon Kabushiki Kaisha from the patent "Zoom lens having a long back focal length".
 It has 7 elements and 2 aspheric surfaces. The focal length is 86.7 mm at f/3.6, with a half field
 of 27.4 degrees.
 

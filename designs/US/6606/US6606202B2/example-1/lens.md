@@ -33,16 +33,15 @@ f/1.65 to 2.88, with a half field of 24.3 to 3.1 degrees. The table gives 4 posi
 
 - Object at infinity.
 - Stop: surface 13.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d19 | d22 | d24 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.32 | 1.65 | 24.3 | 0.84 | 20.6 | 3.44 | 3.49 | 1.782887 |
-| 2 | not given | not given | not given | 3.67 | 17.76 | 2.91 | 4.02 | 1.784041 |
-| 3 | not given | not given | not given | 15.02 | 6.42 | 1.12 | 5.81 | 1.777477 |
+| 2 | 5.33 | not given | not given | 3.67 | 17.76 | 2.91 | 4.02 | 1.784041 |
+| 3 | 17.78 | not given | not given | 15.02 | 6.42 | 1.12 | 5.81 | 1.777477 |
 | 4 | 42.02 | 2.88 | 3.1 | 19.75 | 1.69 | 4.12 | 2.81 | 1.776377 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -87,6 +86,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.32 | mm | 0.0173 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 5.33 | mm | 0.027 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 17.78 | mm | 0.089 | printed | lens table of Example 1 in text.md |
 | f_4 | focal length | position 4 | 42.02 | mm | 0.168 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
@@ -98,4 +99,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2 and 3.

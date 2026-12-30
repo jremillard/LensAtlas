@@ -1,25 +1,24 @@
-# Zoom lens, 10 elements, 6.161 to 60.2 mm, f/1.62
+# Zoom lens, 10 elements, 6.161 to 60.2 mm, f/1.67 to 2.54
 
-- lens: US5235466A/table-6
+- lens: US5235466A/embodiment-2
 - source: US5235466A
-- example: Table 6, in text.md
+- example: Embodiment 2 (Table 6), in text.md
 - type: zoom lens
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 6.161 to 60.2
-- f_number: 1.62
-- half_field_deg: not given
+- f_number: 1.67 to 2.54
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Matsushita Electric Industrial Co., Ltd. from the patent "Zoom lens". It has 10
-elements and 4 aspheric surfaces. The focal length is 6.161 to 60.2 mm at f/1.62. The table gives 3
-positions.
+elements and 4 aspheric surfaces. The focal length is 6.161 to 60.2 mm at f/1.67 to 2.54. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -31,17 +30,17 @@ positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 2000 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the text.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d18 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.161 | 1.61737 | not given | 1 | 20.353 | 8.497 | 2.019 | 1.919296 |
-| 2 | 31.693 | 1.61737 | not given | 15.02 | 6.333 | 3.353 | 7.163 | 1.455509 |
-| 3 | 60.2 | 1.61737 | not given | 18.762 | 2.591 | 6.782 | 3.734 | 0.237469 |
+| 1 | 6.161 | 1.67 | not given | 1 | 20.353 | 8.497 | 2.019 | 1.9381 |
+| 2 | 31.693 | not given | not given | 15.02 | 6.333 | 3.353 | 7.163 | 1.9384 |
+| 3 | 60.2 | 2.54 | not given | 18.762 | 2.591 | 6.782 | 3.734 | 1.9401 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,9 +83,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6.161 | mm | 0.0246 | printed | lens table of Table 6 in text.md |
-| f_2 | focal length | position 2 | 31.693 | mm | 0.127 | printed | lens table of Table 6 in text.md |
-| f_3 | focal length | position 3 | 60.2 | mm | 0.241 | printed | lens table of Table 6 in text.md |
+| f_1 | focal length | position 1 | 6.161 | mm | 0.0246 | printed | lens table of Embodiment 2 (Table 6) in text.md |
+| f_2 | focal length | position 2 | 31.693 | mm | 0.127 | printed | lens table of Embodiment 2 (Table 6) in text.md |
+| f_3 | focal length | position 3 | 60.2 | mm | 0.241 | printed | lens table of Embodiment 2 (Table 6) in text.md |
 
 ## Printed but not compared
 
@@ -94,6 +93,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The spaces of Table 8 are for an object 2 m in front of surface 1. The calculated image then stays
+  in one place within 0.002 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
