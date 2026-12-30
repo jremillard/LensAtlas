@@ -82,7 +82,7 @@ There are **34,432 lenses** from 8,151 sources.
 | mirrors | 1,463 |
 | tilted or decentered parts | 882 |
 | several zoom or focus positions | 13,039 |
-| object at a finite distance | 5,536 |
+| object at a finite distance | 5,570 |
 | infrared, beyond 2 um | 149 |
 | extreme ultraviolet | 114 |
 
