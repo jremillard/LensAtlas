@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **25,324 lenses** from 6,378 sources.
+There are **25,451 lenses** from 6,411 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -57,36 +57,36 @@ There are **25,324 lenses** from 6,378 sources.
 | &emsp;whole microscopes, objective with tube lens | 13 | 13 | 0 | 9 to 28 | 1.6 to 7.3 |
 | &emsp;relay, scan and condenser lenses | 72 | 71 | 1 | 1 to 22 | 8 to 90 |
 | &emsp;zoom lenses and zoom objectives | 60 | 55 | 5 | 5 to 24 | 1 to 1,320 |
-| **Endoscopes** | 359 | 253 | 106 | 1 to 40 | 0.15 to 59 |
+| **Endoscopes** | 360 | 254 | 106 | 1 to 40 | 0.15 to 59 |
 | **Telescopes** | 42 | 28 | 14 | 1 to 17 | 1 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
-| **Projection, with anamorphic** | 1,137 | 300 | 837 | 1 to 31 | 0.6 to 525 |
-| **Lithography** | 648 | 246 | 402 | 1 to 64 | 30 to 5,198 |
+| **Projection, with anamorphic** | 1,142 | 305 | 837 | 1 to 31 | 0.6 to 530 |
+| **Lithography** | 649 | 246 | 403 | 1 to 64 | 30 to 5,198 |
 | **Inspection and measuring** | 20 | 19 | 1 | 3 to 34 | 25 |
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
-| **Eyepieces and headset displays** | 422 | 125 | 297 | 1 to 11 | 1 to 614 |
-| **Laser scanning** | 515 | 385 | 130 | 1 to 9 | 1 to 1,176 |
-| **Other** | 1,828 | 794 | 1,034 | 1 to 40 | 0.57 to 15,602 |
+| **Eyepieces and headset displays** | 429 | 127 | 302 | 1 to 11 | 1 to 614 |
+| **Laser scanning** | 591 | 433 | 158 | 1 to 9 | 1 to 1,176 |
+| **Other** | 1,865 | 815 | 1,050 | 1 to 40 | 0.57 to 15,602 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 16,142 |
+| even aspheres | 16,190 |
 | odd aspheres | 1,265 |
-| conics | 433 |
+| conics | 435 |
 | Forbes polynomials | 27 |
 | freeform polynomials | 627 |
-| cylinders and toroids | 411 |
-| diffractive surfaces or gratings | 148 |
+| cylinders and toroids | 449 |
+| diffractive surfaces or gratings | 149 |
 | splines and superconics | 4 |
 | gradient index | 205 |
-| mirrors | 1,239 |
+| mirrors | 1,253 |
 | tilted or decentered parts | 718 |
-| several zoom or focus positions | 8,850 |
-| object at a finite distance | 3,556 |
-| infrared, beyond 2 um | 108 |
+| several zoom or focus positions | 8,852 |
+| object at a finite distance | 3,569 |
+| infrared, beyond 2 um | 115 |
 | extreme ultraviolet | 114 |
 
-How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 4680 by an AI from the source.
+How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 4807 by an AI from the source.
 
 <!-- end of lenses -->
 
