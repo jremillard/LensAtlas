@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The text does not print the radius of surface 11. -28.873 is calculated: with it the printed focal
+  lengths and image distances of all three positions follow, and the printed focal length of the group.
