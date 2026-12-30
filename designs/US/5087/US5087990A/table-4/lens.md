@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 7.01
 - f_number: 1.7
-- half_field_deg: not given
+- half_field_deg: 1.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,7 +32,7 @@ spherical surfaces only. The focal length is 7.01 mm at f/1.7.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 1.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -44,7 +44,7 @@ spherical surfaces only. The focal length is 7.01 mm at f/1.7.
 | 3 | 4.08 | 1.4 | 1.56907 / 71.3 | element 2 |
 | 4 | -38.421 | 1.3 | 1.84666 / 23.8 | element 3 |
 | 5 | 6.667 | 3.836 | air |  |
-| 6 | infinity | 0.25 | 1.51633 / 64.1 |  |
+| 6 | infinity | 0.25 | 1.51633 / 64.1 | cover glass of the disc |
 | 7 | infinity | 0.001113 | air | to the image |
 
 Materials are index / Abbe number.
@@ -63,3 +63,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The indices at the wavelength of use, 532 nm, are also printed: 1.62124, 1.57172, 1.85842 and
+  1.51900 for the cover glass. The focal length and the table are for 588 nm (text (29)).
+- The cover glass is surfaces 6 and 7 (text (29)). The focus lies on its rear face.

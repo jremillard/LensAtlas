@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 5.6
-- half_field_deg: not given
+- half_field_deg: 8.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,9 +30,9 @@ for correction for temperature". It has 4 elements with spherical surfaces only.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3.516 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 8.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -64,3 +64,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The stop S lies between the second and the third lens (text and FIG. 1). The place within this
+  space is not printed. The lens is symmetric, so the middle is used.
+- At the magnification of 1:1 our calculation gives a distance of 401.61 mm from object to image;
+  TABLE 1 prints 401.60.

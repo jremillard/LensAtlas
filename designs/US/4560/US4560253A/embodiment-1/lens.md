@@ -5,7 +5,7 @@
 - example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 6
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,14 +18,15 @@
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 6 elements
-with spherical surfaces only. The focal length is 68.2 to 36 mm at f/4.1. The table gives 3
-positions.
+and 1 aspheric surface. The focal length is 68.2 to 36 mm at f/4.1. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -47,7 +48,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 121.647 | 2 | 1.744 / 44.93 | element 1 |
+| 1 | 121.647 | 2 | 1.744 / 44.93 | element 1, asphere |
 | 2 | 24.152 | 7 | air |  |
 | 3 | 28.562 | 4.3 | 1.7552 / 27.51 | element 2 |
 | 4 | 44.012 | d4 | air |  |
@@ -61,6 +62,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -33.806 | d12 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 1 | 0 | 3.5960602E-07 | 4.1911782E-10 | 8.261163E-13 |
 
 ## Expected results
 
@@ -79,3 +84,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 1 is an asphere (marked * in the table). Its coefficients B, C and D are those of y^4, y^6
+  and y^8 (text (15) to (19)).
+- The printed total length l = 93.28 at the first position is the length of the lens and the image
+  distance: 34.03 + 59.26 = 93.29.

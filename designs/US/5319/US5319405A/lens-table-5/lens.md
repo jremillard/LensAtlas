@@ -67,3 +67,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The table prints a back focal distance of 32.14 mm for a far object. It is a misprint for 30.14
+  mm: the table gives 30.13 mm, and the back focal distances 36.65 and 49.6 mm printed for the
+  magnifications -0.129 and -0.383 are longer than 30.13 mm by f times the magnification.
