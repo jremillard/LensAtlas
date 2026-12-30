@@ -25087,7 +25087,7 @@ US/6809/US6809879B2/example-7,corrected,"field, expected values","half fields, i
 US/6829/US6829106B2/embodiment-2,ok,,
 US/6829/US6829106B2/embodiment-3,corrected,"zoom positions, expected values, surface rows",four instead of two zoom positions; two misprints
 US/6829/US6829106B2/embodiment-4,ok,,
-US/6829/US6829106B2/embodiment-5,corrected,"expected values, surface rows","is embodiment 1 of the patent, now filed as embodiment-1"
+US/6829/US6829106B2/embodiment-5,corrected,name,was filed as embodiment-5-lens-table-5; all F-numbers; doubtful values noted
 US/6853/US6853496B2/embodiment-2,corrected,stop,stop in front of surface 10
 US/6853/US6853496B2/embodiment-4,corrected,stop,stop in front of surface 10
 US/6853/US6853496B2/embodiment-5,corrected,stop,stop in front of surface 10
@@ -25165,10 +25165,10 @@ US/6809/US6809861B2/table-3,ok,,new: left-out example added
 US/6809/US6809861B2/table-4,ok,,new: left-out example added
 US/6809/US6809861B2/table-6,ok,,new: left-out example added
 US/6809/US6809879B2/example-2,ok,,new: left-out example added
-US/6829/US6829106B2/embodiment-1,ok,,was filed as embodiment-5
+US/6829/US6829106B2/embodiment-1,corrected,"expected values, surface rows",was filed as embodiment-5
 US/6853/US6853496B2/embodiment-3,ok,,new: left-out example added
-US/4253/US4253736A/embodiment-i-with-attachment,new,D11 printed 90.58 is the back focus; 141.51 gives f 799.8 and all ten printed aberration sums of the attachment,"added by list 8, needs another reader"
-US/4253/US4253736A/embodiment-ii-with-attachment,new,D6 138.2 -> 148.2 gives f 801.3 and the printed aberrations of surfaces 7 to 19,"added by list 8, needs another reader"
+US/4253/US4253736A/embodiment-i-with-attachment,ok,,compared with the text by a third reader; one misprinted space corrected
+US/4253/US4253736A/embodiment-ii-with-attachment,ok,,compared with the text by a third reader; one misprinted space corrected
 US/5418/US5418639A/embodiment-1,corrected,radius,changing cross radius along the line added
 US/5418/US5418639A/embodiment-2,corrected,radius,changing cross radius along the line added
 US/5418/US5418639A/embodiment-6,corrected,radius,changing cross radius along the line added
