@@ -104,7 +104,7 @@ Materials are index / Abbe number.
 | f_2 | focal length | position 2 | 247.372 | mm | 0.989 | printed | TABLE-US-00025 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 8.626 | mm | 0.124 | printed | TABLE-US-00025 or the text next to it |
 | f_3 | focal length | position 3 | 230.055 | mm | 0.92 | printed | TABLE-US-00025 or the text next to it |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 8.626 | mm | 0.115 | printed | TABLE-US-00025 or the text next to it |
+| m_3 | magnification | position 3 | -0.1 |  | 0.0012 | printed | TABLE-US-00025 or the text next to it |
 
 ## Printed but not compared
 

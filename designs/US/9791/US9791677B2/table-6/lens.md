@@ -83,9 +83,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 30.43 | mm | 0.122 | printed | TABLE-US-00006 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.75 | mm | 0.0272 | printed | TABLE-US-00006 or the text next to it |
 | f_2 | focal length | position 2 | 27.8 | mm | 0.111 | printed | TABLE-US-00006 or the text next to it |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.75 | mm | 0.0139 | printed | TABLE-US-00006 or the text next to it |
+| m_2 | magnification | position 2 | -0.5005 |  | 0.006 | printed | TABLE-US-00006 or the text next to it |
 | f_3 | focal length | position 3 | 22.49 | mm | 0.09 | printed | TABLE-US-00006 or the text next to it |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.75 | mm | 0.0112 | printed | TABLE-US-00006 or the text next to it |
+| m_3 | magnification | position 3 | -1.0007 |  | 0.012 | printed | TABLE-US-00006 or the text next to it |
 
 ## Printed but not compared
 
