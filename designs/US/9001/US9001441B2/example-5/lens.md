@@ -33,7 +33,7 @@ The focal length is 10.3 mm at f/2.92, with a half field of 39.3 degrees.
 ## System
 
 - Object at infinity.
-- Stop: surface 7.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.3 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -48,26 +48,27 @@ The focal length is 10.3 mm at f/2.92, with a half field of 39.3 degrees.
 | 4 | 4.4652 | 3.35 | air | asphere |
 | 5 | 9.2118 | 3.5 | 1.7495 / 35.28 | element 3 |
 | 6 | 129.9098 | 0.3 | air |  |
-| 7 | infinity | 1.7 | air | stop |
-| 8 | infinity | 1.6 | air |  |
-| 9 | -10.787 | 1.1 | 1.8081 / 22.76 | 10 in the patent, element 4 |
-| 10 | 46.2743 | 2.75 | 1.755 / 52.32 | 11 in the patent, element 5 |
-| 11 | -11.6441 | 0.4 | air | 12 in the patent |
-| 12 | 25.7948 | 2.95 | 1.59201 / 67.02 | 13 in the patent, element 6 |
-| 13 | -13.3762 | 10.6489 | air | 14 in the patent, asphere |
-| 14 | infinity | 0.5 | 1.51633 / 64.14 | 15 in the patent |
-| 15 | infinity | 1.11 | air | 16 in the patent |
-| 16 | infinity | 1.59 | 1.51633 / 64.14 | 17 in the patent |
-| 17 | infinity | 0.3 | air | 18 in the patent |
-| 18 | infinity | 0.7 | 1.51633 / 64.14 | 19 in the patent |
-| 19 | infinity | 0.6663 | air | 20 in the patent, to the image |
+| 7 | infinity | 1.7 | air |  |
+| 8 | infinity | 1.6 | air | stop |
+| 9 | infinity | 0.7 | air |  |
+| 10 | -10.787 | 1.1 | 1.8081 / 22.76 | element 4 |
+| 11 | 46.2743 | 2.75 | 1.755 / 52.32 | element 5 |
+| 12 | -11.6441 | 0.4 | air |  |
+| 13 | 25.7948 | 2.95 | 1.59201 / 67.02 | element 6 |
+| 14 | -13.3762 | 10.6489 | air | asphere |
+| 15 | infinity | 0.5 | 1.51633 / 64.14 |  |
+| 16 | infinity | 1.11 | air |  |
+| 17 | infinity | 1.59 | 1.51633 / 64.14 |  |
+| 18 | infinity | 0.3 | air |  |
+| 19 | infinity | 0.7 | 1.51633 / 64.14 |  |
+| 20 | infinity | 0.6663 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 4 | -0.6344 | 2.6809E-04 | 1.6171E-06 | 2.8446E-07 | 2.2563E-10 |
-| 13 | -12.1665 | -3.9072E-04 | 1.3411E-05 | -2.246E-07 | 1.809E-09 |
+| 14 | -12.1665 | -3.9072E-04 | 1.3411E-05 | -2.246E-07 | 1.809E-09 |
 
 ## Expected results
 
@@ -86,7 +87,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 7.96573). The
-  patent means something else, or the number was misread.
-- The space after surface 2, 14, 20 of the patent is variable. The lens is given at one setting
+- The space after surface 2, 9, 14, 20 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.

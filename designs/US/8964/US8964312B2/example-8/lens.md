@@ -64,10 +64,10 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 9 | 2.76267672 | -5.70636004E-05 | 6.31322991E-05 | -4.99384464E-05 | 4.53276044E-06 | 7.0270993E-07 | 2.16335454E-07 | -1.01973299E-07 |
-| 10 | -1155.48297732 | 5.16014392E-04 | -2.5737928E-04 | 9.63037754E-06 | 1.36365163E-05 | -1.35152204E-06 | -8.36407696E-08 | -2.80335662E-08 |
-| 13 | -12 | 1.44374813E-03 | -4.70276848E-03 | 1.26192021E-03 | -8.95877705E-05 | -3.58500972E-06 | -8.79993883E-07 | 3.16112436E-07 |
-| 14 | -11.31945544 | 3.39093757E-04 | -6.13227765E-04 | 1.76064166E-04 | -6.45501592E-06 | -1.42219886E-06 | 1.90066843E-07 | 3.9161008E-08 |
+| 9 | 3.76267672 | -5.70636004E-05 | 6.31322991E-05 | -4.99384464E-05 | 4.53276044E-06 | 7.0270993E-07 | 2.16335454E-07 | -1.01973299E-07 |
+| 10 | -1154.48297732 | 5.16014392E-04 | -2.5737928E-04 | 9.63037754E-06 | 1.36365163E-05 | -1.35152204E-06 | -8.36407696E-08 | -2.80335662E-08 |
+| 13 | -11.0 | 1.44374813E-03 | -4.70276848E-03 | 1.26192021E-03 | -8.95877705E-05 | -3.58500972E-06 | -8.79993883E-07 | 3.16112436E-07 |
+| 14 | -10.31945544 | 3.39093757E-04 | -6.13227765E-04 | 1.76064166E-04 | -6.45501592E-06 | -1.42219886E-06 | 1.90066843E-07 | 3.9161008E-08 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
@@ -88,6 +88,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- **Doubtful:** on the axis the lens is sharp, but the light spot grows to 0.06 mm at a field of 15
+  degrees and 0.19 mm at 20 degrees. In the other examples of the patent the space behind surface 12
+  is printed about 0.8 mm too small (focal length 1 percent off, and sharp on the axis only with the
+  larger space), so the tables of this patent have faults. No repair is certain for this example.
+- K is the printed KA minus 1, because the formula of the patent has 1 - KA C²h².
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

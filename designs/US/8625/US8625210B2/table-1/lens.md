@@ -1,4 +1,4 @@
-# Camera lens, 4 elements, 1 mm
+# Camera lens, 4 elements, 1 mm, f/2.8
 
 - lens: US8625210B2/table-1
 - source: US8625210B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Himax Technologies Limited from the patent "Micro-lens module". It has 4 elements
-and 4 aspheric surfaces. The focal length is 1 mm.
+and 4 aspheric surfaces. The focal length is 1 mm at f/2.8, with a half field of 30 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ and 4 aspheric surfaces. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 30 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +41,7 @@ and 4 aspheric surfaces. The focal length is 1 mm.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | -5.128 | 0.0563 | 1.52 / 50 | element 1, asphere |
-| 2 | infinity | 0.2567 | 1.51 / 70 |  |
+| 2 | infinity | 0.2567 | 1.51 / 70 | stop |
 | 3 | infinity | 0.1815 | 1.52 / 50 | element 2 |
 | 4 | -0.513 | 0.0428 | air | asphere |
 | 5 | 1.471 | 0.1155 | 1.52 / 50 | element 3, asphere |
@@ -56,7 +56,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 0 | -2.6132567E+00 | 7.309426E+01 | -3.0414389E+03 | 3.7217507E+04 | 1.1442817E+03 | -3.5870147E+03 | 2.2890705E+05 |
-| 4 | -13.60203 | -9.6468524E+00 | 1.2687827E+02 | -1.7312702E+03 | 0 | 0 | 0 | 0 |
+| 4 | -13.60203 | -9.6468524E+00 | 1.2687827E+02 | -1.7312702E+03 | 1.296931E+04 | 2.3965052E+03 | -7.3776844E+05 | 3.4177326E+06 |
 | 5 | -49.9946 | 4.1097678E+00 | -6.4356174E+01 | 5.9694837E+02 | -1.9810921E+03 | -1.1973786E+04 | 1.1519588E+05 | -2.5236383E+05 |
 | 8 | 1.095574 | 1.859126E+00 | -1.9888752E+01 | 1.3355797E+02 | -3.9874397E+02 | -4.8014211E+02 | 5.8633082E+03 | -9.9728141E+03 |
 

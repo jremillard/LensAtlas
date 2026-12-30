@@ -33,7 +33,7 @@ aspheric surfaces. The focal length is 4.03 to 46.18 mm at f/1.83 to 2.82, with 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 4 elements, 0.779 mm, f/2.8
+# Fisheye lens, 4 elements, 0.779 mm, f/2.8
 
 - lens: US8611024B2/example-2
 - source: US8611024B2
 - example: Example 2, in text.md
-- type: optical disc lens or collimator
+- type: fisheye lens
 - elements: 4
 - surfaces: sphere, odd asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.779
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 108.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Fujifilm Corporation from the patent "Image pickup lens and
-image pickup apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 0.779 mm at
-f/2.8.
+A fisheye lens by Fujifilm Corporation from the patent "Image pickup lens and image pickup
+apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 0.779 mm at f/2.8, with a
+half field of 108.8 degrees.
 
 ## Conventions
 
@@ -35,7 +35,7 @@ f/2.8.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 108.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

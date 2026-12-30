@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 3.12 mm
+# Miniature camera lens, 3 elements, 3.12 mm, f/3.21
 
 - lens: US8908082B2/embodiment-9
 - source: US8908082B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.12
-- f_number: not given
+- f_number: 3.21
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by Fujifilm Corporation from the patent "Imaging device and mobile
-information terminal". It has 3 elements and 6 aspheric surfaces. The focal length is 3.12 mm.
+information terminal". It has 3 elements and 6 aspheric surfaces. The focal length is 3.12 mm at
+f/3.21.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ information terminal". It has 3 elements and 6 aspheric surfaces. The focal leng
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -41,7 +42,7 @@ information terminal". It has 3 elements and 6 aspheric surfaces. The focal leng
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0 | air | stop |
+| 1 | infinity | -0.02 | air | stop |
 | 2 | 1.473 | 0.777 | 1.53156 / 55.12 | 3 in the patent, element 1, asphere |
 | 3 | -4.205 | 0.287 | air | 4 in the patent, asphere |
 | 4 | -1.475 | 0.485 | 1.605957 / 26.92 | 5 in the patent, element 2, asphere |
@@ -81,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent gives a plane at the vertex of element 1, then the aperture stop 0.02 mm behind it,
+  then element 1 0.02 mm back. So the stop is a ring around element 1, 0.02 mm behind its vertex.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

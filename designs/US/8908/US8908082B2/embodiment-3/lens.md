@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 3 mm
+# Miniature camera lens, 4 elements, 3 mm, f/2.64
 
 - lens: US8908082B2/embodiment-3
 - source: US8908082B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3
-- f_number: not given
+- f_number: 2.64
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by Fujifilm Corporation from the patent "Imaging device and mobile
-information terminal". It has 4 elements and 8 aspheric surfaces. The focal length is 3 mm.
+information terminal". It has 4 elements and 8 aspheric surfaces. The focal length is 3 mm at
+f/2.64.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ information terminal". It has 4 elements and 8 aspheric surfaces. The focal leng
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -41,7 +42,7 @@ information terminal". It has 4 elements and 8 aspheric surfaces. The focal leng
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.1 | air | stop |
+| 1 | infinity | -0.1 | air | stop |
 | 2 | 1.122 | 0.358 | 1.536228 / 53.84 | 3 in the patent, element 1, asphere |
 | 3 | 29.037 | 0.08 | air | 4 in the patent, asphere |
 | 4 | -1.282 | 0.3 | 1.639891 / 23.63 | 5 in the patent, element 2, asphere |
@@ -88,6 +89,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- **Doubtful:** on the axis the light spot is about 0.07 mm at the printed F-number; the other
+  embodiments have 0.003 to 0.01 mm. The aspheric terms agree with the text. A misprint in the
+  patent is possible, but no repair is certain.
+- The patent gives a plane at the vertex of element 1, then the aperture stop 0.1 mm behind it, then
+  element 1 0.1 mm back. So the stop is a ring around element 1, 0.1 mm behind its vertex.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
