@@ -83,6 +83,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives field angles of 63 to 23 degrees for the lens, half fields of about 31.5 to 11.5
+  degrees. No number is printed for this example.
 - The small table of the variable spaces is printed with rows and columns exchanged: each printed
   row belongs to one space and not to one position. Read as printed, the focal lengths are 55.6 and
   84.7 mm. Embodiment 1 has the same fault.

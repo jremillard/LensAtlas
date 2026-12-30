@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.7 to 11.1
 - f_number: 2.8 to 4.62
+- half_field_deg: 33.98
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Imaging lens device". It has 8 elements and 3
-aspheric surfaces. The focal length is 3.7 to 11.1 mm at f/2.8 to 4.62. The table gives 3 positions.
+aspheric surfaces. The focal length is 3.7 to 11.1 mm at f/2.8 to 4.62, with a half field of 33.98
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +34,14 @@ aspheric surfaces. The focal length is 3.7 to 11.1 mm at f/2.8 to 4.62. The tabl
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d4 | d11 | d15 |
-|---|---|---|---|---|---|
-| 1 | 3.7 | 2.8 | 14.689 | 3.271 | 0.7202458 |
-| 2 | 6.4 | 3.33 | 4.95 | 4.536 | 1.743775 |
-| 3 | 11.1 | 4.62 | 0.714 | 9.744 | 1.684561 |
+| position | focal length | F-number | half field (deg) | d4 | d11 | d15 |
+|---|---|---|---|---|---|---|
+| 1 | 3.7 | 2.8 | 33.98 | 14.689 | 3.271 | 0.7202458 |
+| 2 | 6.4 | 3.33 | not given | 4.95 | 4.536 | 1.743775 |
+| 3 | 11.1 | 4.62 | not given | 0.714 | 9.744 | 1.684561 |
 
 ## Prescription
 
@@ -83,6 +85,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The half field is printed for the short end only, in the table of the condition values.
 - Radius 4 is printed as 3.342. It is taken as 13.342: only so do the three focal lengths follow,
   within 0.14 %.
 - The space 13 is printed as one number, 0.600, though the last lens group moves in the similar

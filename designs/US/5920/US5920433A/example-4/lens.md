@@ -32,7 +32,7 @@ of 38.3 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 10. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not name its place. Surface 10 is taken for drawings: rays traced over the
+  whole field are sharpest with it.
 - The focal length is printed as 22.0. The table gives 22.98, and the values in Table 1 of the
   patent (such as 0.163 for the focal length divided by that of the second lens unit) follow only
   with 22.98. So the printed focal length is a misprint.

@@ -30,7 +30,7 @@ surfaces only. The focal length is 24.5 to 47 mm at f/3.8. The table gives 2 pos
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | d8 | d19 |
@@ -77,6 +77,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the text names an image frame of 24 x 36 mm, half its diagonal is 21.6 mm.
 - The printed focal lengths are round numbers; the table gives 24.65 and 47.31.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
   within 0.033 mm of the axis, after refocusing.

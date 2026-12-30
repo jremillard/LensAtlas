@@ -80,6 +80,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives a field angle of 84 degrees at the short end, a half field of 42 degrees.
 - The patent names the two faces of the air space inside the front group r_4 and r'_4. Here they are
   surfaces 4 and 5, so all later numbers are one higher than in the patent.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: finite
+- half_field_deg: 33.29 to 3.6
 - wavelength_um: 0.5461
 - reading: AI
 

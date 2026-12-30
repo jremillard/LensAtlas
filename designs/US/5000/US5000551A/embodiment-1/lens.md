@@ -32,7 +32,7 @@ surface. The focal length is 35.9981 to 103.0187 mm at f/3.6 to 4.6, with a half
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -94,6 +94,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the iris is between the second and the third lens group. The space there
+  changes with zooming and the place is not printed; surface 13, the front of the third group, is
+  taken.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
   within 0.017 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

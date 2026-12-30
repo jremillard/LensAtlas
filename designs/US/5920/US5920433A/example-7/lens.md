@@ -32,7 +32,7 @@ of 39.9 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -84,6 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not name its place. Surface 11 is taken for drawings: rays traced over the
+  whole field are sharpest with it.
 - Thickness 8 is printed as 55.5, the same number as the Abbe number beside it. It is taken as 5.55:
   only so does the focal length follow, within 0.03 %, and only so is the picture sharp.
 - Projection lens for liquid crystal displays: surface 1 faces the screen.

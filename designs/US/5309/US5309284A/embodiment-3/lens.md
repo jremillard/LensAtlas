@@ -30,7 +30,7 @@ half field of 15.14 to 6.15 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -91,6 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it is between the third and the fourth lens group. The space there
+  changes with zooming and the place is not printed; surface 20, the front of the fourth group, is
+  taken.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
   within 0.0067 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

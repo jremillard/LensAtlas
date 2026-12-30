@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 5.72 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.45 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -65,6 +65,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it is between the second and the third lens component. The place in this
+  space is not printed.
 - The patent prints 69.40 for the distance behind the last surface; the table gives 60.00. The focal
   length, the focal length of the third part (82.0), the mean power of the four parts (0.891) and
   the ratio of the air spaces (0.325) all follow from the table as printed. So 69.40 is taken as a

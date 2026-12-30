@@ -30,7 +30,7 @@ half field of 15.13 to 6.14 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -91,6 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it is between the third and the fourth lens group. The space there
+  changes with zooming and the place is not printed; surface 20, the front of the fourth group, is
+  taken.
 - Misprint corrected: the space d2 at 82 mm is printed as 1.0637 and taken as 11.0637, the same as
   at 196 mm. As printed the focal length is 77.5 and not 82.0.
 - Misprint corrected: the index of surface 3 is printed as 2.80458 and taken as 1.80458, the same
