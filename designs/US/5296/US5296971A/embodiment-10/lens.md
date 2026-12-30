@@ -76,8 +76,8 @@ Materials are index / Abbe number.
 ## Notes
 
 - The patent prints IH = 0.8103 for the height of the image at 57 degrees. The calculated height is
-  0.7965 for an object at infinity and 0.8283 for one 10 mm away. The printed number does not follow
-  from the table at this angle, so it is not compared.
+  0.7965 for an object at infinity and 0.8283 for one 10 mm away. An endoscope works close to the
+  object, but the text prints no distance, so the height is not compared.
 - The patent uses a formula in which a sphere has P = 1. The conic constant K of this table is that
   number minus 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.

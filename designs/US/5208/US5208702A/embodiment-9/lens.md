@@ -68,4 +68,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints NA = 0.0118, the numerical aperture at the object, but no object distance, so no
+  F-number follows from it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

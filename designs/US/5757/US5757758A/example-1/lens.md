@@ -11,7 +11,7 @@
 - object: finite
 - focal_length_mm: 3.333
 - magnification: -0.12259
-- wavelength_um: 635
+- wavelength_um: 0.635
 - reading: AI
 
 ## Description

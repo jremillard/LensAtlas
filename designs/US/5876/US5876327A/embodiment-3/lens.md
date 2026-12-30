@@ -73,6 +73,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The asphere on the glass cover is there to cancel the spherical aberration of the endoscope in
+  front. So this lens alone is not sharp at a large opening; at small ones it is.
 - The lens stands behind the eyepiece of an endoscope and forms its picture on the image sensor of a
   video camera.
 - Surfaces 1 to 4 are the sealed glass cover, surface 5 is the variable stop, surfaces 6 to 11 are

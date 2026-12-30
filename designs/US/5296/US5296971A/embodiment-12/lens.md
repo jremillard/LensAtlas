@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 11 | 0 | 7.5385E-02 | 1.0527E-01 | 6.2616E-02 |
+| 11 | 0 | 7.5385E-02 | -1.0527E-01 | 6.2616E-02 |
 
 ## Expected results
 
@@ -75,9 +75,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The patent prints IH = 0.9111 for the height of the image at 57 degrees. The calculated height is
-  0.9472 for an object at infinity and 0.978 for one 10 mm away. The printed number does not follow
-  from the table at this angle, so it is not compared.
+- The text of the patent prints A6 of surface 11 as +0.10527. The minus sign is lost: with it a fan
+  of rays at the printed F-number meets within 0.014 at the edge of the field (0.26 as printed), and
+  the image height at 57 degrees is 0.887 for an object at infinity (0.947 as printed). The patent
+  prints IH = 0.9111, 2.7 percent more, because an endoscope works close to the object; in
+  embodiments 4, 7, 8 and 11 it is 2.3 to 3.5 percent more in the same way.
 - The patent uses a formula in which a sphere has P = 1. The conic constant K of this table is that
   number minus 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.

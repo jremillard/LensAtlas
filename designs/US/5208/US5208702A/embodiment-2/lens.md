@@ -72,9 +72,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The patent prints IH = 1.4706 for the height of the image at 60 degrees. The calculated height is
-  1.1826 for an object at infinity and 1.151 for one 10 mm away. The printed number does not follow
-  from the table at this angle, so it is not compared.
+- The patent prints IH = 1.4706 for the height of the image and a full field of 120 degrees. At 60
+  degrees the calculated height is 1.1826 for an object at infinity; at 70 degrees it is 1.470, as
+  printed. Embodiments 1, 3, 4 and 10 fit at 57 degrees in the same way. So the lens was probably
+  calculated for a full field of 140 degrees, and the table is right. The height is not compared.
 - The patent uses a formula in which a sphere has P = 1. The conic constant K of this table is that
   number minus 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.

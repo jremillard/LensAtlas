@@ -31,7 +31,7 @@ and 4 aspheric surfaces. The focal length is 22.93 mm at f/3.62, with a half fie
 ## System
 
 - Object at a distance of 230.5 from surface 1.
-- Stop: 29 behind surface 4, the middle of the space.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36.15 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -79,6 +79,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The text places the diaphragm A between surfaces 4 and 5. Its exact place is not printed.
+- The text places the diaphragm between surfaces 4 and 5 and prints no distance. It is put at
+  surface 5 here: the text wants the lens nearly telecentric toward the picture, and rays over the
+  whole field meet best (within 0.07 mm at the edge) with the stop there.
 - The patent prints 1 + K as its conic number. The K of this table is that number minus 1.
 - The table was read by an AI from the text of the patent and traced before it was taken.

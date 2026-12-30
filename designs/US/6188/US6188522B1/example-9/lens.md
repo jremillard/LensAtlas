@@ -30,7 +30,7 @@ mm at f/3.3, with a half field of 25 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 25 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -70,6 +70,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the lens has its aperture stop at the back, with few lenses behind it, and
+  prints no place. Rays over the whole field are sharpest with the stop near surface 11.
 - The patent prints 34.8 for the distance to the image, for a screen at a finite distance. The table
   gives 33.64 for an object at infinity.
 - The table was read by an AI from the text of the patent and traced before it was taken.
