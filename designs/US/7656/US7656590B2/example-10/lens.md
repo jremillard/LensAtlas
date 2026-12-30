@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.14 to 13.37
 - f_number: 2.88 to 3.83
-- half_field_deg: 32.23 to 16.11
+- half_field_deg: 32.23 to 18.98
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus". It has 6
 elements and 7 aspheric surfaces. The focal length is 8.14 to 13.37 mm at f/2.88 to 3.83, with a
-half field of 32.23 to 16.11 degrees. The table gives 3 positions.
+half field of 32.23 to 18.98 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ half field of 32.23 to 16.11 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d3 | d8 | d10 | d12 |
 |---|---|---|---|---|---|---|---|
 | 1 | 8.14 | 2.88 | 32.225 | 13.36 | 1.58 | 2.33 | 4.38 |
-| 2 | 10.42 | 3.3 | 32.225 | 9.92 | 4.13 | 2.29 | 3.81 |
-| 3 | 13.37 | 3.83 | 16.1125 | 7.08 | 6.12 | 3.1 | 3.41 |
+| 2 | 10.42 | 3.3 | 24.575 | 9.92 | 4.13 | 2.29 | 3.81 |
+| 3 | 13.37 | 3.83 | 18.985 | 7.08 | 6.12 | 3.1 | 3.41 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

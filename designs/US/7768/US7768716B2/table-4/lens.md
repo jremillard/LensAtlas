@@ -1,4 +1,4 @@
-# Zoom lens, 4 elements, 3.2 to 8.5 mm, f/2.8 to 3.6
+# Zoom lens, 4 elements, 3.2 to 8.5 mm, f/2.8 to 5.2
 
 - lens: US7768716B2/table-4
 - source: US7768716B2
@@ -7,11 +7,11 @@
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 3.2 to 8.5
-- f_number: 2.8 to 3.6
-- half_field_deg: 38 to 25
+- f_number: 2.8 to 5.2
+- half_field_deg: 38 to 15
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Corporation from the patent "Zoom optical system and electronic equipment
 using the same". It has 4 elements and 6 aspheric surfaces. The focal length is 3.2 to 8.5 mm at
-f/2.8 to 3.6, with a half field of 38 to 25 degrees. The table gives 2 positions.
+f/2.8 to 5.2, with a half field of 38 to 15 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,8 @@ f/2.8 to 3.6, with a half field of 38 to 25 degrees. The table gives 2 positions
 | position | focal length | F-number | half field (deg) | d2 | d7 |
 |---|---|---|---|---|---|
 | 1 | 3.2 | 2.8 | 38 | 3.95 | 2.01 |
-| 2 | 8.5 | 3.6 | 25 | 0.78 | 5.88 |
+| 2 | 5 | 3.6 | 25 | 2.1 | 3.35 |
+| 3 | 8.5 | 5.2 | 15 | 0.78 | 5.88 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +78,8 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.2 | mm | 0.051 | printed | lens table of Table 4 in text.md |
 | ih_1 | image height of the chief ray, magnitude | 38.0 deg, position 1 | 1.8 | mm | 0.051 | printed | lens table of Table 4 in text.md |
-| f_2 | focal length | position 2 | 8.5 | mm | 0.051 | printed | lens table of Table 4 in text.md |
+| f_2 | focal length | position 2 | 5 | mm | 0.051 | printed | Table 6 in text.md |
+| f_3 | focal length | position 3 | 8.5 | mm | 0.051 | printed | Table 6 in text.md |
 
 ## Printed but not compared
 
