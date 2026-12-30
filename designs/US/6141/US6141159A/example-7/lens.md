@@ -32,9 +32,8 @@ elements and 4 aspheric surfaces.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
-  of 4 mm for drawings.
+- Stop: surface 3.
+- Entrance pupil diameter 2.87.
 - Half field: 27.8 degrees.
 - Image plane: none, the light leaves the finder for the eye. The last thickness is the eye relief,
   and the pupil of the eye lies there.
@@ -80,6 +79,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Entrance pupil: the patent prints the exit pupil, 8.0 mm in diameter. Multiplied by the calculated
+  magnification 0.359 this gives 2.87 mm.
+- Stop: surface 3 is a plane without glass. In the examples with the same layout the patent calls
+  this surface the fixed stop.
 - Calculated for an object at infinity: magnification 0.359; the light reaches the eye with -0.05
   diopters. The picture is upside down in the calculation; the mirrors or prisms of the real finder
   turn it upright.

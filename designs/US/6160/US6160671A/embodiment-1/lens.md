@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 41.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the diaphragm between the second and the third lens group. Surface 10, a plane
+  without glass, stands there.
 - The lens is for a projector with a liquid crystal panel or for a camera: the long side (the
   screen) is in front. All lengths are scaled to a focal length of 1 mm.
 - The patent uses a formula in which a sphere has K = 1. The conic constant K of this table is that

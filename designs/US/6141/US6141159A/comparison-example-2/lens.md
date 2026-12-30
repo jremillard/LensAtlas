@@ -30,17 +30,16 @@ elements and 4 aspheric surfaces.
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
-  of 4 mm for drawings.
+- Aperture: see the table.
 - Half field: see the table.
 - Image plane: none, the light leaves the finder for the eye. The last thickness is the eye relief,
   and the pupil of the eye lies there.
 
-| position | half field (deg) | d4 | d6 | d10 |
-|---|---|---|---|---|
-| 1 | 31 | 2.39 | 7.52 | 1.35 |
-| 2 |  | 3.54 | 2.69 | 5.03 |
-| 3 | 15 | 2.34 | 0.89 | 8.04 |
+| position | half field (deg) | entrance pupil diameter | d4 | d6 | d10 |
+|---|---|---|---|---|---|
+| 1 | 31 | 2.91 | 2.39 | 7.52 | 1.35 |
+| 2 |  | not given | 3.54 | 2.69 | 5.03 |
+| 3 | 15 | 3.34 | 2.34 | 0.89 | 8.04 |
 
 ## Prescription
 
@@ -86,6 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Entrance pupil: the patent prints the exit pupil, 8.8 to 4.8 mm in diameter. Multiplied by the
+  calculated magnifications 0.331 and 0.696 this gives 2.91 and 3.34 mm.
 - Calculated for an object at infinity: magnifications 0.331, 0.520, 0.696 in the positions 1 to 3;
   the light reaches the eye with -0.00 to 0.10 diopters. The picture is upside down in the
   calculation; the mirrors or prisms of the real finder turn it upright.
