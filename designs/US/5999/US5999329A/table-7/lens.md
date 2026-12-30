@@ -1,8 +1,8 @@
 # Zoom lens, 6 elements, 6.67 to 18.95 mm, f/4.12 to 7.05
 
-- lens: US5999329A/embodiment-3
+- lens: US5999329A/table-7
 - source: US5999329A
-- example: Embodiment 3, in text.md
+- example: Eighth Embodiment (Table 7) in text.md
 - type: zoom lens
 - elements: 6
 - surfaces: sphere
@@ -70,9 +70,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6.67 | mm | 0.0267 | printed | lens table of Embodiment 3 in text.md |
-| f_2 | focal length | position 2 | 13 | mm | 0.052 | printed | lens table of Embodiment 3 in text.md |
-| f_3 | focal length | position 3 | 18.95 | mm | 0.0758 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 6.67 | mm | 0.0267 | printed | Eighth Embodiment (Table 7) in text.md |
+| f_2 | focal length | position 2 | 13 | mm | 0.052 | printed | Eighth Embodiment (Table 7) in text.md |
+| f_3 | focal length | position 3 | 18.95 | mm | 0.0758 | printed | Eighth Embodiment (Table 7) in text.md |
 
 ## Printed but not compared
 

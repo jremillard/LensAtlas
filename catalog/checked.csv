@@ -18934,13 +18934,13 @@ US/5973/US5973836A/embodiment-1,ok,,
 US/5973/US5973836A/embodiment-2,ok,,
 US/5973/US5973836A/embodiment-3,ok,,
 US/5999/US5999329A/embodiment-1,corrected,half field,
-US/5999/US5999329A/embodiment-3,corrected,"half field, stop, name of the example",
+US/5999/US5999329A/table-7,corrected,"half field, stop, name of the example",
 US/6002/US6002528A/embodiment-1,corrected,half field,
 US/6002/US6002528A/embodiment-2,corrected,half field,
 US/6002/US6002528A/embodiment-4,corrected,half field,
 US/6038/US6038084A/embodiment-1,corrected,"all positions of the table, F-number, asphere, stop",doubtful: `f_3` (calculated 36.9185)
 US/6038/US6038084A/embodiment-4,corrected,"all positions of the table, F-number, stop","doubtful: `f_2` (calculated 11.1139), `f_3` (calculated 28.3067)"
-US/6043/US6043941A/embodiment-1,ok,,
+US/6043/US6043941A/table-2,ok,,
 US/6061/US6061186A/example-1,corrected,"all positions of the table, F-number, half field",doubtful: `f_2` (calculated 97.6541)
 US/6061/US6061186A/example-2,ok,,
 US/6061/US6061186A/example-3,ok,,
@@ -22119,7 +22119,6 @@ US/6490/US6490101B2/embodiment-3,corrected,"positions 2 and 3 are settings for a
 US/6522/US6522479B2/table-5,corrected,R24 -36.632 as printed (false correction); diffractive terms added,
 US/6545/US6545820B2/embodiment-4,ok,,the correction is right
 US/6690/US6690519B2/embodiment-3,corrected,stop 0.50 in front of surface 16,
-US/6690/US6690519B2/embodiment-4,corrected,stop in front of surface 16,
 US/6728/US6728482B2/example-4,corrected,aspheric terms (A9 on surface 8 was carried over),
 US/6809/US6809880B2/embodiment-2,corrected,stop 1.500 in front of surface 12,
 US/6809/US6809880B2/table-1,corrected,R17 sign; D6 12.14 and 1.20; three positions; stop 1.495 in front of surface 12,

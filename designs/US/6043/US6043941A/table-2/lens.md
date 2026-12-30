@@ -1,8 +1,8 @@
 # Camera lens, 4 elements, 6.05 mm, f/2.8
 
-- lens: US6043941A/embodiment-1
+- lens: US6043941A/table-2
 - source: US6043941A
-- example: Embodiment 1, in text.md
+- example: Embodiment 2 (Table 2) in text.md
 - type: camera lens
 - elements: 4
 - surfaces: sphere
@@ -57,8 +57,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.05 | mm | 0.0242 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 9.41 | mm | 0.0376 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 6.05 | mm | 0.0242 | printed | Embodiment 2 (Table 2) in text.md |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 9.41 | mm | 0.0376 | printed | Embodiment 2 (Table 2) in text.md |
 
 ## Printed but not compared
 
