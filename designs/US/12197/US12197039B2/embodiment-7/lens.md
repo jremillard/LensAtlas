@@ -118,3 +118,4 @@ Materials are index / Abbe number.
 - Minus signs: the text has lost the minus signs of A14 of surface 9. The terms next to them change
   their sign from one to the next, and only with the minus signs do real rays reach one focus over
   the full aperture (within 0.07 mm instead of millimeters)
+- K is used as printed. The formula of the patent has (1 + K), so it is the usual conic constant.

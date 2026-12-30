@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|---|
 | 1 | 0 | 0.0057683 | -0.036755 | 0.2136 | -0.75613 | 1.7743 | -2.8487 | 3.173 |
 | 2 | 0 | -0.027663 | 0.020779 | -0.070017 | 0.21817 | -0.41664 | 0.46512 | -0.25122 |
-| 3 | 0 | 0.044408 | -0.026205 | 0.38534 | -1.5779 | 4.1503 | -7.3563 | 8.9345 |
+| 3 | 0 | -0.044408 | -0.026205 | 0.38534 | -1.5779 | 4.1503 | -7.3563 | 8.9345 |
 | 4 | 0 | -0.033917 | 0.087111 | -0.32831 | 1.1062 | -2.2786 | 2.7384 | 1.4673 |
 | 5 | 0 | -0.04234 | -0.053996 | 0.22875 | -0.83317 | 2.1236 | -3.8546 | 4.9461 |
 | 6 | 0 | -0.03101 | -0.051976 | 0.11522 | -0.20009 | 0.20173 | -0.039252 | -0.18634 |
@@ -103,5 +103,8 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 5.4972). The
   patent means something else, or the number was misread.
-- The aspheric table was missing here and was added from the text of the patent.
 - Field: calculated from the printed f × tan(Semi-FOV) = 5.20 mm.
+- The aspheric table was missing here and was added from the text of the patent.
+- Minus sign: the text prints A4 of surface 3 as +4.4408E-02. With -4.4408E-02 real rays reach one
+  focus up to f/4 (within 0.004 mm, 0.24 mm as printed), so the text has lost the minus sign.
+- Beyond about f/3 real rays miss the focus. The table probably lacks terms above A20.

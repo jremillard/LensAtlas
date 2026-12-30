@@ -5,7 +5,7 @@
 - example: Example 2, in text.md
 - type: camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -46,7 +46,7 @@ field of 41.11 degrees.
 | 3 | 5.062 | 0.8 | 1.5665 / 37.6 | element 2, asphere |
 | 4 | 8.515 | 3.14 | air | asphere |
 | 5 | infinity | 1.67 | air | stop |
-| 6 | infinity | 1.44 | air | |
+| 6 | infinity | 1.44 | air |  |
 | 7 | 11.016 | 2.59 | 1.53504 / 55.7 | element 3, asphere |
 | 8 | -21.069 | 2.64 | air | asphere |
 | 9 | -3.021 | 0.9 | 1.6707 / 19.3 | element 4, asphere |
@@ -55,7 +55,7 @@ field of 41.11 degrees.
 | 12 | -7.238 | 0.3 | air | asphere |
 | 13 | 3.574 | 1.5 | 1.53504 / 55.7 | element 6, asphere |
 | 14 | 3.13 | 5.9 | air | asphere |
-| 15 | infinity | 1 | 1.51633 / 64.1 | |
+| 15 | infinity | 1 | 1.51633 / 64.1 |  |
 | 16 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.

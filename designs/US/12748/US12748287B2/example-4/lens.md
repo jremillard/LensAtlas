@@ -5,7 +5,7 @@
 - example: Example 4, in text.md
 - type: wide-angle lens
 - elements: 7
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -48,7 +48,7 @@ with a half field of 50.47 degrees.
 | 5 | 4.85 | 1.74 | 1.5665 / 37.6 | element 3, asphere |
 | 6 | 11.149 | 2.82 | air | asphere |
 | 7 | infinity | 1.09 | air | stop |
-| 8 | infinity | 1.34 | air | |
+| 8 | infinity | 1.34 | air |  |
 | 9 | 11.402 | 2.87 | 1.53504 / 55.7 | element 4, asphere |
 | 10 | -14.044 | 1.28 | air | asphere |
 | 11 | -3.237 | 0.9 | 1.6707 / 19.3 | element 5, asphere |
@@ -57,7 +57,7 @@ with a half field of 50.47 degrees.
 | 14 | -6.796 | 0.3 | air | asphere |
 | 15 | 3.419 | 1.5 | 1.53504 / 55.7 | element 7, asphere |
 | 16 | 3.263 | 5.5 | air | asphere |
-| 17 | infinity | 1 | 1.51633 / 64.1 | |
+| 17 | infinity | 1 | 1.51633 / 64.1 |  |
 | 18 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
