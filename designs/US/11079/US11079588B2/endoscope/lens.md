@@ -30,8 +30,7 @@ carry it along the tube, and the doctor looks at it through the eyepiece or puts
 
 - Object at a distance of 50 from surface 1.
 - Stop: surface 22.
-- F-number: not given in the text. No expected value depends on it. Use an entrance pupil of 0.4 mm
-  for drawings.
+- Entrance pupil diameter 0.736.
 - Half field: 43.595 degrees.
 - No image: the light leaves nearly parallel. The last thickness is the distance to the pupil of the
   eye.
@@ -128,4 +127,7 @@ Materials are index / Abbe number.
   43, 57.
 - The patent also prints 23.3 for the focal length of the eyepiece and 3.13 for the whole. The
   eyepiece in the table has 24.26. The light leaves it as expected, so the table is right.
+- The patent prints NA 0.12 for the whole endoscope. This is the aperture at the image of the
+  objective and in the relays. It gives an entrance pupil of 0.736 mm and a beam of 3.2 mm radius at
+  the stop.
 - The table was read by an AI from the text of the patent and traced before it was taken.

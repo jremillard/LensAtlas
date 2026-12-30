@@ -31,7 +31,7 @@ part. A prism between the two halves lets light in to illuminate the part.
 - Object at a distance of 42.231 from surface 1.
 - Stop: surface 13.
 - Numerical aperture at the object 0.100.
-- Field: not given in the text.
+- Field: image heights up to 18.5.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,4 +86,6 @@ Materials are index / Abbe number.
   points up to 5 mm from the axis meet within 0.0034 mm (rms) in the image.
 - The surface pairs R6/R7 and R10/R11 have no space between them; each is written as one cemented
   surface.
+- The field is the printed "full field of view image height" of 18.5 mm. The text does not say
+  whether it is measured from the axis; it is taken so here, which is about 6.2 mm at the object.
 - The table was read by an AI from the text of the patent and traced before it was taken.

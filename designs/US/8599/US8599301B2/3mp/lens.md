@@ -35,7 +35,7 @@ imaging systems having improved alignment and associated methods".
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: image heights up to 0.88.
+- Field: image heights up to 2.81.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,8 +87,10 @@ Materials are index / Abbe number.
   67.82, is left out.
 - The printed focal length, 4.91 mm, is a round value: the table gives 5.017 mm. The picture is
   sharp at the printed distance, so the table is right.
-- Beams from the middle of the picture to 0.7 of the field meet within 0.0045 mm (rms), with 70
-  percent of the aperture. Rays at the rim of the aperture run off toward the corners of the
+- Beams up to 0.6 mm from the middle of the picture meet within 0.0045 mm (rms), with 70 percent of
+  the aperture. Rays at the rim of the aperture run off toward the corners of the
   picture, where the steep surfaces cut the beam.
 - Total length from surface 1 to the detector: 6.3 printed, 6.305 in the table.
+- The field ends at the image point (2.25 mm, 1.69 mm), as printed; the printed field of view of 60
+  degrees agrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.
