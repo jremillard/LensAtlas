@@ -85,6 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The heading (39.33 to 111.52, F-number, field) is that of example 19. The F-numbers and the field
+  are taken from it, as nothing else is printed; the focal lengths are nearly the same.
 - Example 13 of the patent is the same lens (with two misprints: d13 = 0.45 and an Abbe number
   22.8).
 - The table was read by an AI from the text of the patent and traced before it was taken.

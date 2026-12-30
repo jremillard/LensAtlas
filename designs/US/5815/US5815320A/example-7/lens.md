@@ -11,15 +11,13 @@
 - object: infinity
 - focal_length_mm: 39.32 to 106.37
 - f_number: 3.87 to 8.29
-- half_field_deg: 12
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 9 elements and 1 aspheric
-surface. The focal length is 39.32 to 106.37 mm at f/3.87 to 8.29, with a half field of 12 degrees.
-The table gives 3 positions.
+surface. The focal length is 39.32 to 106.37 mm at f/3.87 to 8.29. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +32,14 @@ The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d2 | d5 | d12 | d18 |
-|---|---|---|---|---|---|---|---|
-| 1 | 39.32 | 3.87 | not given | 0.8 | 3.45 | 12.91 | 6.875947 |
-| 2 | 62.96 | not given | not given | 3.7 | 6.88 | 5.9 | 24.33649 |
-| 3 | 106.37 | 8.29 | 12 | 4.87 | 13 | 0.77 | 54.68286 |
+| position | focal length | F-number | d2 | d5 | d12 | d18 |
+|---|---|---|---|---|---|---|
+| 1 | 39.32 | 3.87 | 0.8 | 3.45 | 12.91 | 6.875947 |
+| 2 | 62.96 | not given | 3.7 | 6.88 | 5.9 | 24.33649 |
+| 3 | 106.37 | 8.29 | 4.87 | 13 | 0.77 | 54.68286 |
 
 ## Prescription
 
@@ -91,6 +89,8 @@ Materials are index / Abbe number.
   examples 0.1 mm). The place of the stop at this position, 13.00 in front of surface 6, may be
   misprinted; the focal lengths do not depend on it.
 - The heading (36.11 to 101.58, 2ω = 61.9° to 24°) is that of example 6. The focal lengths are those
-  over the variable spaces, which follow from the table.
+  over the variable spaces, which follow from the table. The F-numbers are printed in this heading
+  only and may belong to example 6 too; its field is left out, because it belongs to 36.11 to
+  101.58 mm.
 - D7 is printed "0.3Q" and R14 "-16.53b"; read as 0.30 and -16.53.
 - The table was read by an AI from the text of the patent and traced before it was taken.
