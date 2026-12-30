@@ -144,6 +144,9 @@ Matching values by kind of lens:
 
 <!-- end of results -->
 
+The lenses were also traced with TrueRay, an exact ray tracer, to find mistakes in the lens files: 137,227 printed values
+agree and 7,097 differ. [catalog/ray_check.md](catalog/ray_check.md) describes this check.
+
 A miss does not mean that the package is wrong. Many patents print the size of the image sensor or
 an image height without distortion, or focal lengths of single elements at another wavelength than the
 indices. Others have too few digits or mistakes in their tables. The page of each package names every miss and its cause.

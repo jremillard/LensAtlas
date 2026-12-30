@@ -4,7 +4,8 @@ The search for more patents was stopped on 2026-12-30. This page says how to go 
 [FORMAT.md](FORMAT.md) and [ADDING.md](ADDING.md) first: every rule for a `lens.md` is there.
 
 `main` has 42,851 lenses. Each was compared with its patent by a second AI
-([catalog/checked.csv](catalog/checked.csv)) and traced with TrueRay ([catalog/ray_check.md](catalog/ray_check.md)).
+([catalog/checked.csv](catalog/checked.csv)) and traced with TrueRay ([catalog/ray_check.md](catalog/ray_check.md)), except
+US7133217B2 embodiments 1 and 2 and the example of US6317246B1, which have no TrueRay file.
 
 ## 1. Second check of 842 lenses that are already written
 
@@ -73,7 +74,8 @@ About 2,500 tables of phone lenses could not be solved by the program. Known cau
 ## 5. Known open points in lenses that are here
 
 - [catalog/ray_open.csv](catalog/ray_open.csv): every printed value that TrueRay does not reach, and every lens that is
-  not sharp.
+  not sharp. 137,227 printed values agree, 7,097 differ and 286 did not settle. The notes of the lenses explain 6,681 of
+  the differences; the other 416 are the ones to look at first.
 - US12736731B2, tables 3 and 7: the aspheric terms are probably normalized and were taken as plain ones.
 - US12111448B2, embodiment 4: one exponent and the focal length are doubtful.
 - US8369029B2: embodiments 3, 4 and 9 are missing.
