@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.07 to 24.35
 - f_number: 3.57 to 5.1
-- half_field_deg: not given
+- half_field_deg: 41.03 to 9.14
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus using the
 same". It has 12 elements and 8 aspheric surfaces. The focal length is 5.07 to 24.35 mm at f/3.57 to
-5.1. The table gives 3 positions.
+5.1, with a half field of 41.03 to 9.14 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ same". It has 12 elements and 8 aspheric surfaces. The focal length is 5.07 to 2
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d19 | d22 | d24 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 5.07 | 3.57 | not given | 0.62 | 8.51 | 5.15 | 1.2 | 1.5 | 5.43 |
-| 2 | 11.07 | 3.95 | not given | 5.37 | 3.73 | 2.62 | 3.76 | 2.53 | 4.41 |
-| 3 | 24.35 | 5.1 | not given | 8.61 | 0.5 | 2 | 4.35 | 6.41 | 0.56 |
+| 1 | 5.07 | 3.57 | 41.03 | 0.62 | 8.51 | 5.15 | 1.2 | 1.5 | 5.43 |
+| 2 | 11.07 | 3.95 | 18.79 | 5.37 | 3.73 | 2.62 | 3.76 | 2.53 | 4.41 |
+| 3 | 24.35 | 5.1 | 9.14 | 8.61 | 0.5 | 2 | 4.35 | 6.41 | 0.56 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,10 +82,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0 | 4.61666E-05 | 3.32247E-07 | 4.87992E-08 | 5.30177E-11 |
+| 2 | 0 | 4.61666E-05 | 3.32247E-07 | 1.87992E-08 | 0 |
 | 5 | 0 | -8.99513E-05 | 3.06688E-07 | -7.89909E-09 | 5.30177E-11 |
 | 6 | 0 | -5.91189E-05 | -1.93342E-07 | -5.07913E-09 | -3.86942E-11 |
-| 13 | 0 | -6.32605E-04 | 7.92596E-06 | -9.82033E-07 | 9.05572E-09 |
+| 13 | 0 | -6.32605E-04 | 7.92596E-06 | -9.82033E-07 | 0 |
 | 14 | 0 | 5.81654E-04 | 1.58228E-05 | 2.52873E-06 | 9.05572E-09 |
 | 15 | 0 | 9.18061E-04 | 1.82871E-05 | 3.83047E-06 | 3.18159E-08 |
 | 23 | 0 | 3.89094E-04 | 5.9422E-06 | -4.03564E-07 | -3.04291E-08 |
@@ -108,3 +108,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A8 of surface 2 is printed as 4.87992E-08. Taken as 1.87992E-08: real rays then reach an image
+  height of 3.84 mm at all three positions, as in the other examples, and the edge of the picture
+  becomes sharp. With the printed number the height at the wide end is 3.73 mm and rays at the edge
+  spread by 0.07 mm.

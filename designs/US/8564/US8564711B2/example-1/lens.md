@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.56 to 104.69
 - f_number: 3.05 to 7
-- half_field_deg: not given
+- half_field_deg: 44.035 to 2.03
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and image pickup apparatus having
-the same". It has 11 elements and 8 aspheric surfaces. The focal length is 4.56 to 104.69 mm at
-f/3.05 to 7. The table gives 5 positions.
+the same". It has 11 elements and 7 aspheric surfaces. The focal length is 4.56 to 104.69 mm at
+f/3.05 to 7, with a half field of 44.03 to 2.03 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -32,18 +32,18 @@ f/3.05 to 7. The table gives 5 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d18 | d20 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 4.56 | 3.05 | not given | 0.3 | 19 | 4.85 | 2.03 | 5.63 |
-| 2 | 10.55 | 4.36 | not given | 6.2 | 11.68 | 8.79 | 6.78 | 3.5 |
-| 3 | 20.53 | 5.23 | not given | 14.2 | 8.8 | 11.46 | 8.43 | 2.11 |
-| 4 | 50.01 | 6.88 | not given | 20.2 | 4.21 | 19.7 | 7.87 | 0.6 |
-| 5 | 104.69 | 7 | not given | 26 | 1.2 | 18.95 | 9.09 | 1.95 |
+| 1 | 4.56 | 3.05 | 44.035 | 0.3 | 19 | 4.85 | 2.03 | 5.63 |
+| 2 | 10.55 | 4.36 | 19.525 | 6.2 | 11.68 | 8.79 | 6.78 | 3.5 |
+| 3 | 20.53 | 5.23 | 10.26 | 14.2 | 8.8 | 11.46 | 8.43 | 2.11 |
+| 4 | 50.01 | 6.88 | 4.295 | 20.2 | 4.21 | 19.7 | 7.87 | 0.6 |
+| 5 | 104.69 | 7 | 2.03 | 26 | 1.2 | 18.95 | 9.09 | 1.95 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,31 +76,19 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 23 | infinity | 0.3 | 1.51633 / 64.14 |  |
 | 24 | infinity | 0.5 | air |  |
 | 25 | infinity | 0.5 | 1.51633 / 64.14 |  |
-| 26 | infinity | 0.37 | air | asphere, to the image |
+| 26 | infinity | 0.37 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A18 | A20 |
-|---|---|---|---|---|---|---|---|---|
-| 9 | 0 | 6.06E-04 | -2.51E-05 | 5.71E-07 | 0 | 0 | 0 | 0 |
-| 10 | 0 | 6.33E-04 | -3.6E-05 | 1.39E-06 | -1.91E-08 | 0 | 0 | 0 |
-| 14 | 0 | -2.69E-04 | 4.44E-06 | -9.03E-07 | -1.64E-08 | 0 | 0 | 0 |
-| 15 | 0 | 1.18E-04 | 6.27E-06 | -1.41E-06 | 0 | 0 | 0 | 0 |
-| 19 | 0 | -7.75E-05 | 1.52E-08 | 7.45E-07 | 0 | 0 | 0 | 0 |
-| 21 | 0 | -9.48E-05 | 3.26E-05 | 5.71E-11 | 0 | 0 | 0 | 0 |
-| 22 | 0 | 1.03E-06 | 4.46E-05 | -1.72E-10 | 0 | 0 | 0 | 0 |
-| 26 | 0 | 0 | 0 | 0 | 0 | 1.9E+01 | 4.85E+00 | 2.03E+00 |
-
-| surface | A22 |
-|---|---|
-| 9 | 0 |
-| 10 | 0 |
-| 14 | 0 |
-| 15 | 0 |
-| 19 | 0 |
-| 21 | 0 |
-| 22 | 0 |
-| 26 | 5.63E+00 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 9 | 0 | 6.06E-04 | -2.51E-05 | 5.71E-07 | 0 |
+| 10 | 0 | 6.33E-04 | -3.6E-05 | 1.39E-06 | -1.91E-08 |
+| 14 | 0 | -2.69E-04 | 4.44E-06 | -9.03E-07 | -1.64E-08 |
+| 15 | 0 | 1.18E-04 | 6.27E-06 | -1.41E-06 | 0 |
+| 19 | 0 | -7.75E-05 | 1.52E-08 | 7.45E-07 | 0 |
+| 21 | 0 | -9.48E-05 | 3.26E-05 | 5.71E-11 | 0 |
+| 22 | 0 | 1.03E-06 | 4.46E-05 | -1.72E-10 | 0 |
 
 ## Expected results
 

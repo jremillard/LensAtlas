@@ -1,15 +1,15 @@
-# Zoom lens, 7 elements, 170.11 to 144.54 mm, f/8.9 to 8
+# Copying lens with a variable focal length, 7 elements, 170.11 to 144.54 mm, f/8.9 to 8
 
 - lens: US5353161A/embodiment-1
 - source: US5353161A
 - example: Embodiment 1, in text.md
-- type: zoom lens
+- type: copying lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 170.11 to 144.54
+- focal_length_mm: 170.02 to 144.62
 - f_number: 8.9 to 8
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -17,9 +17,9 @@
 
 ## Description
 
-A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Variable focal length lens". It has 7
-elements with spherical surfaces only. The focal length is 170.11 to 144.54 mm at f/8.9 to 8. The
-table gives 3 positions.
+A copying lens with a variable focal length by Fuji Photo Optical Co., Ltd. from the patent
+"Variable focal length lens". It has 7 elements with spherical surfaces only. The focal length is
+170.02 to 144.62 mm at f/8.9 to 8. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,17 +29,17 @@ table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 48.8.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d13 |
-|---|---|---|---|---|---|
-| 1 | 170.11 | 8.9 | not given | 7.69 | 94.144735 |
-| 2 | 155.12 | 8.3 | not given | 21.783 | 88.34067 |
-| 3 | 144.54 | 8 | not given | 33.471 | 84.244984 |
+| position | object distance | focal length | F-number | image height | d4 | d13 |
+|---|---|---|---|---|---|---|
+| 1 | 399.536 | 170.02 | 8.8 | 39.6 | 7.69 | 217.35942 |
+| 2 | 437.138 | 155.12 | 8.3 | 48.8 | 21.783 | 165.92468 |
+| 3 | 447.15 | 144.62 | 8.0 | 48.8 | 33.471 | 144.52689 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -67,9 +67,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 170.11 | mm | 0.68 | printed | lens table of Embodiment 1 in text.md |
-| f_2 | focal length | position 2 | 155.12 | mm | 0.62 | printed | lens table of Embodiment 1 in text.md |
-| f_3 | focal length | position 3 | 144.54 | mm | 0.578 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 170.02 | mm | 0.68 | printed | Table 1 in text.md |
+| magnification_1 | magnification | position 1 | -0.72464 |  | 0.002 | printed | Table 1 in text.md |
+| image_distance_1 | image distance | position 1 | 217.85 | mm | 0.871 | printed | Table 1 in text.md |
+| f_2 | focal length | position 2 | 155.12 | mm | 0.62 | printed | Table 1 in text.md |
+| magnification_2 | magnification | position 2 | -0.50000 |  | 0.002 | printed | Table 1 in text.md |
+| image_distance_2 | image distance | position 2 | 166.41 | mm | 0.666 | printed | Table 1 in text.md |
+| f_3 | focal length | position 3 | 144.62 | mm | 0.578 | printed | Table 1 in text.md |
+| magnification_3 | magnification | position 3 | -0.41667 |  | 0.002 | printed | Table 1 in text.md |
+| image_distance_3 | image distance | position 3 | 145.03 | mm | 0.58 | printed | Table 1 in text.md |
 
 ## Printed but not compared
 
@@ -77,6 +83,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The printed "finite back focal length" is the distance from the last surface to the negative at
+  this magnification.
+- Object distance: calculated from the printed magnifications -1/1.38, -1/2, -1/2.4. The object is
+  the photographic print, the image is the negative; in use the light goes the other way.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

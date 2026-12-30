@@ -5,27 +5,29 @@
 - example: Example 4, in text.md
 - type: zoom lens
 - elements: 25
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 5
 - object: infinity
 - focal_length_mm: 14 to 616
 - f_number: 2.45 to 4.2
 - half_field_deg: 21.45 to 0.5
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of the inner focus type". It has 25
-elements with spherical surfaces only. The focal length is 14 to 616 mm at f/2.45 to 4.2, with a
-half field of 21.45 to 0.5 degrees. The table gives 5 positions.
+elements and one aspheric surface. The focal length is 14 to 616 mm at f/2.45 to 4.2, with a half
+field of 21.45 to 0.5 degrees. The table gives 5 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -75,7 +77,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 23 | 107.54 | 13.87 | 1.62032 / 63.4 | element 13 |
 | 24 | -71.24 | 2.5 | 1.85501 / 23.9 | element 14 |
 | 25 | -196.04 | 0.2 | air |  |
-| 26 | 124.29 | 3.5 | 1.48915 / 70.2 | element 15 |
+| 26 | 124.29 | 3.5 | 1.48915 / 70.2 | element 15, asphere |
 | 27 | 221.46 | d27 | air |  |
 | 28 | infinity | 2.89 | air | stop |
 | 29 | -54.75 | 1.8 | 1.79013 / 44.2 | element 16 |
@@ -99,6 +101,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
+| surface | K | A8 |
+|---|---|---|
+| 26 | 0 | 5.99704E-14 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -115,6 +121,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent does not say that the indices are at the e line. But its glasses, for example 1.51825 /
+  64.2, have the catalog values of the e line with the Abbe number of the d line.
+- The patent prints the asphere below the table, with the radius 124.297. That is surface 26, as the
+  text says.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

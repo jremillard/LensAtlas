@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 6.452 to 25.497 mm, f/2.97 to 5.6
+# Zoom lens, 7 elements, 6.45208 to 25.49743 mm, f/2.9708 to 5.6
 
 - lens: US8520135B2/example-4
 - source: US8520135B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.452 to 25.497
-- f_number: 2.97 to 5.6
-- half_field_deg: 34.1 to 8.53
+- focal_length_mm: 6.45208 to 25.49743
+- f_number: 2.9708 to 5.6
+- half_field_deg: 34.1 to 8.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Image forming optical system and electronic
 image pickup apparatus equipped with same". It has 7 elements and 10 aspheric surfaces. The focal
-length is 6.452 to 25.497 mm at f/2.97 to 5.6, with a half field of 34.1 to 8.53 degrees. The table
-gives 3 positions.
+length is 6.45208 to 25.49743 mm at f/2.9708 to 5.6, with a half field of 34.1 to 8.8 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -41,8 +41,8 @@ gives 3 positions.
 | position | focal length | F-number | half field (deg) | d2 | d7 | d12 | d14 |
 |---|---|---|---|---|---|---|---|
 | 1 | 6.45208 | 2.9708 | 34.1 | 0.31924 | 9.45827 | 2.77791 | 4.0344 |
-| 2 | 12.51638 | 4.1804 | 17.05 | 2.25737 | 5.3613 | 9.11561 | 2.78209 |
-| 3 | 25.49743 | 5.6 | 8.525 | 5.02792 | 1.34833 | 15.30831 | 3.39431 |
+| 2 | 12.51638 | 4.1804 | 17.5 | 2.25737 | 5.3613 | 9.11561 | 2.78209 |
+| 3 | 25.49743 | 5.6 | 8.8 | 5.02792 | 1.34833 | 15.30831 | 3.39431 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,11 +75,11 @@ Materials are index / Abbe number.
 | 2 | 4.6801 | 8.0872E-05 | -3.3793E-06 | -1.8316E-07 | 2.9694E-09 |
 | 3 | 1.9022 | -6.0586E-04 | 6.1661E-05 | -2.1406E-06 | 2.6928E-08 |
 | 4 | -0.0906 | -6.5916E-04 | 5.0762E-05 | 2.5205E-06 | -1.1728E-07 |
-| 5 | 0 | 3.2402E-04 | 8.4797E-06 | 0 | -3.0304E-07 |
-| 6 | 0 | -6E-04 | 0 | 0 | -3.0304E-07 |
-| 7 | 7.1865 | -1.6E-04 | 0 | 0 | -3.0304E-07 |
-| 9 | -3.0231 | 3.6716E-03 | -1.3025E-04 | 1.2545E-05 | -3.0304E-07 |
-| 10 | -1.4301 | 8.5325E-04 | 2.7829E-05 | 4.3372E-06 | 1.2082E-08 |
+| 5 | 0 | 3.2402E-04 | 8.4797E-06 | 0 | 0 |
+| 6 | 0 | -6E-04 | 0 | 0 | 0 |
+| 7 | 7.1865 | -1.6E-04 | 0 | 0 | 0 |
+| 9 | -3.0231 | 0.0036716 | -1.3025E-04 | 1.2545E-05 | -3.0304E-07 |
+| 10 | -1.4301 | 8.5325E-04 | 2.7829E-05 | 4.3372E-06 | 0 |
 | 13 | 9.6449 | -3.3648E-04 | 2.1031E-05 | -8.7568E-07 | 1.2082E-08 |
 
 ## Expected results

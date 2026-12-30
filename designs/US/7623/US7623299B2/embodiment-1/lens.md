@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 1 mm, f/1.69
+# Zoom lens, 13 elements, 1 to 39 mm, f/1.69 to 4.33
 
 - lens: US7623299B2/embodiment-1
 - source: US7623299B2
@@ -7,18 +7,19 @@
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1
-- f_number: 1.69
-- half_field_deg: not given
+- focal_length_mm: 1 to 39
+- f_number: 1.69 to 4.33
+- half_field_deg: 33.75 to 0.775
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 13
-elements and 4 aspheric surfaces. The focal length is 1 mm at f/1.69.
+elements and 4 aspheric surfaces. The focal length is 1 to 39 mm at f/1.69 to 4.33, with a half
+field of 33.75 to 0.775 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,8 +34,16 @@ elements and 4 aspheric surfaces. The focal length is 1 mm at f/1.69.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d10 | d15 | d18 | d22 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.69 | 33.75 | 0.38095 | 14.35319 | 3.32261 | 1.79302 |
+| 2 | 19.5 | not given | 1.57 | 13.06149 | 1.67256 | 1.73878 | 3.37693 |
+| 3 | 39 | 4.33 | 0.775 | 14.35356 | 0.38095 | 4.18323 | 0.93203 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,19 +58,19 @@ elements and 4 aspheric surfaces. The focal length is 1 mm at f/1.69.
 | 7 | -31.6475 | 0.3809 | 1.5168 / 64.1983 | element 5 |
 | 8 | 164.8605 | 0.0476 | air |  |
 | 9 | 11.8892 | 1.2455 | 1.6935 / 53.2008 | element 6, asphere |
-| 10 | 19.4598 | 0.3809 | air |  |
+| 10 | 19.4598 | d10 | air |  |
 | 11 | 34.0912 | 0.314 | 1.883 / 40.8054 | element 7 |
 | 12 | 3.254 | 1.4285 | air |  |
 | 13 | -5.0131 | 0.1905 | 1.7725 / 49.6243 | element 8 |
 | 14 | 3.6344 | 0.8444 | 1.84666 / 23.7848 | element 9 |
-| 15 | -64.4255 | 14.3532 | air |  |
+| 15 | -64.4255 | d15 | air |  |
 | 16 | infinity | 0.6905 | air | stop |
 | 17 | 4.7618 | 0.807 | 1.58313 / 59.4596 | element 10, asphere |
-| 18 | 13.452 | 3.3226 | air | asphere |
+| 18 | 13.452 | d18 | air | asphere |
 | 19 | 5.8528 | 0.5562 | 1.58313 / 59.4596 | element 11, asphere |
 | 20 | -9.7289 | 0.2143 | 1.84666 / 23.7848 | element 12 |
 | 21 | 5.8251 | 0.7084 | 1.72342 / 37.9941 | element 13 |
-| 22 | -5.7626 | 1.793 | air |  |
+| 22 | -5.7626 | d22 | air |  |
 | 23 | infinity | 1.5178 | 1.5168 / 64.1983 |  |
 | 24 | infinity | 0.5714 | air |  |
 | 25 | infinity | 0.2048 | 1.55232 / 63.4241 |  |
@@ -82,7 +91,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.5 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 19.5 | mm | 0.078 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 39 | mm | 0.5 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

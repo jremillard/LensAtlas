@@ -31,7 +31,7 @@ has 7 elements and 14 aspheric surfaces. The focal length is 3.894 mm at f/2.15.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -40,7 +40,7 @@ has 7 elements and 14 aspheric surfaces. The focal length is 3.894 mm at f/2.15.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 2.672 | 0.24 | 1.6355 / 23.97 | element 1, asphere |
+| 1 | 2.672 | 0.24 | 1.6355 / 23.97 | element 1, asphere, stop |
 | 2 | 1.336 | 0.04 | air | asphere |
 | 3 | 1.794 | 0.617 | 1.5352 / 56.09 | element 2, asphere |
 | 4 | 11.232 | 0.1 | air | asphere |

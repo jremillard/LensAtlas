@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 14.4 to 23.3
 - f_number: 2.91
-- half_field_deg: not given
+- half_field_deg: 57.371 to 42.2585
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Magnification-variable optical system, optical
 apparatus, and method for manufacturing magnification-variable optical system". It has 16 elements
-and 4 aspheric surfaces. The focal length is 14.4 to 23.3 mm at f/2.91. The table gives 4 positions.
+and 4 aspheric surfaces. The focal length is 14.4 to 23.3 mm at f/2.91, with a half field of 57.371
+to 42.2585 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -35,15 +36,15 @@ and 4 aspheric surfaces. The focal length is 14.4 to 23.3 mm at f/2.91. The tabl
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d12 | d15 | d22 | d30 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 14.4 | 2.91 | not given | 20.6874 | 6.6363 | 1.5 | 5.7449 | 0.5 |
-| 2 | 18 | 2.91 | not given | 10.5726 | 9.9733 | 3.6282 | 2.4116 | 5.5629 |
-| 3 | 20 | 2.91 | not given | 6.5831 | 10.6667 | 4.945 | 1.2488 | 8.4375 |
-| 4 | 23.3 | 2.91 | not given | 1.5 | 10.4559 | 6.2785 | 0 | 13.695 |
+| 1 | 14.4 | 2.91 | 57.371 | 20.6874 | 6.6363 | 1.5 | 5.7449 | 0.5 |
+| 2 | 18 | 2.91 | 50.2965 | 10.5726 | 9.9733 | 3.6282 | 2.4116 | 5.5629 |
+| 3 | 20 | 2.91 | 46.919 | 6.5831 | 10.6667 | 4.945 | 1.2488 | 8.4375 |
+| 4 | 23.3 | 2.91 | 42.2585 | 1.5 | 10.4559 | 6.2785 | 0 | 13.695 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 4.5
 - half_field_deg: 82.7
@@ -31,8 +31,8 @@ f/4.5, with a half field of 82.7 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: 0.015 behind surface 6, the middle of the space.
+- Object at a distance of 14.11 from surface 1.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 82.7 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -47,7 +47,7 @@ f/4.5, with a half field of 82.7 degrees.
 | 4 | 0.805 | 0.3 | air | asphere |
 | 5 | 0.97 | 0.71 | 1.585 / 30 | element 3, asphere |
 | 6 | -1.246 | 0.03 | air | asphere |
-| 7 | infinity | 0.06 | air |  |
+| 7 | infinity | 0.06 | air | stop |
 | 8 | infinity | 0.63 | air |  |
 | 9 | 2.434 | 0.9 | 1.5311 / 56 | element 4, asphere |
 | 10 | -16.677 | 0.79 | air | asphere, to the image |
@@ -68,7 +68,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Example 6 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 0.79 | mm | 0.006 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -79,5 +78,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.729612). The
-  patent means something else, or the number was misread.

@@ -1,9 +1,9 @@
-# Telephoto lens, 3 elements, 4.51 mm, f/4
+# Miniature camera lens, 3 elements, 4.51 mm, f/4
 
 - lens: US7646553B2/example-4
 - source: US7646553B2
 - example: Example 4, in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 3
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 4.51
 - f_number: 4
-- half_field_deg: 3
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Konica Minolta Opto, Inc. from the patent "Imaging optical system". It has 3
-elements and 6 aspheric surfaces. The focal length is 4.51 mm at f/4, with a half field of 3
-degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Imaging optical system". It
+has 3 elements and 6 aspheric surfaces. The focal length is 4.51 mm at f/4.
 
 ## Conventions
 
@@ -33,9 +32,9 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.112 behind surface 2, the middle of the space.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 3.0 degrees.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

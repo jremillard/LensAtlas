@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 12.284
 - f_number: 2.04
-- half_field_deg: not given
+- half_field_deg: 42.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Olympus Imaging Corp. from the patent "Imaging optical system, and imaging
 apparatus incorporating the same". It has 11 elements and 6 aspheric surfaces. The focal length is
-12.284 mm at f/2.04.
+12.284 mm at f/2.04, with a half field of 42.8 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ apparatus incorporating the same". It has 11 elements and 6 aspheric surfaces. T
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 42.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

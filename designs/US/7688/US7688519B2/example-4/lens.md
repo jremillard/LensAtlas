@@ -33,15 +33,14 @@ mm at f/2.88 to 4.33, with a half field of 31.8 to 3.1 degrees. The table gives 
 
 - Object at infinity.
 - Stop: surface 14.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d16 | d22 | d26 | d28 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 5.77 | 2.88 | 31.8 | 1.02 | 11.76 | 3.15 | 6.48 | 6.59 | 0.489446 |
-| 2 | not given | not given | not given | 5.54 | 4.39 | 2.21 | 10.68 | 10.7 | 0.607237 |
+| 2 | 12.16 | not given | not given | 6.54 | 4.39 | 2.21 | 10.68 | 10.7 | 0.48019 |
 | 3 | 65.23 | 4.33 | 3.1 | 19.19 | 1.3 | 1.29 | 21.79 | 3.59 | 0.475392 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -92,6 +91,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.77 | mm | 0.0231 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 12.16 | mm | 0.0486 | printed | lens table of Example 4 in text.md |
 | f_3 | focal length | position 3 | 65.23 | mm | 0.261 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
@@ -103,4 +103,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
+- d5 of position 2 is printed as 5.54. Taken as 6.54: only then the focal length is 12.16 mm as
+  printed (11.51 mm with 5.54) and the image stays in place.

@@ -30,7 +30,7 @@ focal length is 10 to 20.1 mm. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 25 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 25.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

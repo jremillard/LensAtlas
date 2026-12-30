@@ -74,6 +74,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it stands inside the third group, behind surface 12. The table does not
+  print its place.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

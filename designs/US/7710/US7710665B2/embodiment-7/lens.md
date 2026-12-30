@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.698 mm
+# Miniature camera lens, 5 elements, 5.698 mm, f/2.6
 
 - lens: US7710665B2/embodiment-7
 - source: US7710665B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.698
-- f_number: not given
+- f_number: 2.6
 - half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging optical
-system". It has 5 elements and 6 aspheric surfaces. The focal length is 5.698 mm, with a half field
-of 32 degrees.
+system". It has 5 elements and 6 aspheric surfaces. The focal length is 5.698 mm at f/2.6, with a
+half field of 32 degrees.
 
 ## Conventions
 
@@ -33,9 +33,9 @@ of 32 degrees.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,15 +51,14 @@ of 32 degrees.
 | 8 | -6.7 | 1.02 | 1.53 / 55.8 | element 5, asphere |
 | 9 | 1.825 | 1 | air | asphere |
 | 10 | infinity | 0.145 | 1.5168 / 64.2 |  |
-| 11 | infinity | 0.74 | air |  |
-| 12 | infinity | -0.000829 | air | to the image |
+| 11 | infinity | 0.74 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | -1.4045497 | 8.4451792E-04 | -4.2054495E-04 | 5.749399E-05 | 0 | 0 | 0 |
-| 2 | -2.1786858 | 2.6788989E-03 | -3.305756E-04 | -2.249652E-05 | 0 | 0 | 0 |
+| 1 | -1.4045497 | 8.4451792E-04 | -4.2054495E-04 | 5.749399E-05 | -1.5115517E-04 | 0 | 0 |
+| 2 | -2.1786858 | 2.6788989E-03 | -3.305756E-04 | -2.249652E-05 | -1.2208045E-04 | 0 | 0 |
 | 6 | -5.7449311 | -5.5557284E-03 | -3.9961728E-03 | 2.3856754E-03 | 3.787786E-04 | -1.1866362E-04 | 0 |
 | 7 | -4.3589901 | -6.6061728E-02 | 2.4625322E-02 | -5.5145594E-03 | 6.8396704E-04 | 3.6316273E-05 | 0 |
 | 8 | -276.30058 | -3.8168355E-02 | 2.0033801E-03 | 4.5665379E-03 | -1.8587805E-03 | 2.9309567E-04 | -1.6259895E-05 |

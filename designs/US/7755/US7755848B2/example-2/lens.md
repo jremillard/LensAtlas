@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.62 to 44.43
 - f_number: 3.3 to 5.2
-- half_field_deg: not given
+- half_field_deg: 33.995 to 4.995
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens system and electronic image pickup
 apparatus using the same". It has 9 elements and 6 aspheric surfaces. The focal length is 6.62 to
-44.43 mm at f/3.3 to 5.2. The table gives 3 positions.
+44.43 mm at f/3.3 to 5.2, with a half field of 33.995 to 4.995 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ apparatus using the same". It has 9 elements and 6 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d17 | d19 |
 |---|---|---|---|---|---|---|---|
-| 1 | 6.62 | 3.3 | not given | 0.65 | 14.54 | 2.92 | 5.3 |
-| 2 | 16.93 | 4.42 | not given | 7.25 | 7.88 | 8.74 | 5.33 |
-| 3 | 44.43 | 5.2 | not given | 13.64 | 1.67 | 13.42 | 3.14 |
+| 1 | 6.62 | 3.3 | 33.995 | 0.65 | 14.54 | 2.92 | 5.3 |
+| 2 | 16.93 | 4.42 | 12.92 | 7.25 | 7.88 | 8.74 | 5.33 |
+| 3 | 44.43 | 5.2 | 4.995 | 13.64 | 1.67 | 13.42 | 3.14 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -106,3 +106,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 6.76029),
   `bf_2` (calculated 6.88303). The patent means something else, or the number was misread.
+- **Doubtful: d19 at position 2.** The patent prints 5.33. With 5.42 the image falls at the printed
+  distance, as at the other positions. With 5.33 it lies 0.09 mm behind.

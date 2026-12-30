@@ -37,9 +37,9 @@ of 37.28 to 17.4 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d20 |
 |---|---|---|---|---|---|
-| 1 | 28.81 | 3.87 | 37.28 | 20.1561 | 18.429616 |
-| 2 | 47.37 | 5.35 | 23.89 | 7.6496 | 29.620539 |
-| 3 | 67.2 | 7.01 | 17.4 | 1.92 | 41.578459 |
+| 1 | 28.81 | 3.87 | 37.28 | 20.1561 | 18.429622 |
+| 2 | 47.37 | 5.35 | 23.89 | 7.6496 | 29.620556 |
+| 3 | 67.2 | 7.01 | 17.4 | 1.92 | 41.578493 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 18.0261 | 3.456 | air |  |
 | 3 | 44.7314 | 1.28 | 1.79668 / 45.37 | element 2 |
 | 4 | 22.9482 | 2.304 | air |  |
-| 5 | 21.1664 | 3.84027 | 1.7552 / 61 | element 3 |
+| 5 | 21.1664 | 3.84 | 1.7552 / 27.61 | element 3 |
 | 6 | 50.1451 | d6 | air |  |
 | 7 | 20.3433 | 2.56 | 1.62041 / 60.14 | element 4 |
 | 8 | -331.3322 | 1.92 | air |  |

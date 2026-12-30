@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 45 to 140
 - f_number: 2.8
-- half_field_deg: 19.06
+- half_field_deg: 19.06 to 6.34
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
 including the same". It has 22 elements with spherical surfaces only. The focal length is 45 to 140
-mm at f/2.8, with a half field of 19.06 degrees. The table gives 3 positions.
+mm at f/2.8, with a half field of 19.06 to 6.34 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ mm at f/2.8, with a half field of 19.06 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 31 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 31.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -38,8 +38,8 @@ mm at f/2.8, with a half field of 19.06 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d17 | d25 | d30 |
 |---|---|---|---|---|---|---|
 | 1 | 45 | 2.8 | 19.06 | 1.5 | 31.63 | 11.5 |
-| 2 | 80 | 2.8 | 9.53 | 23.19 | 20.74 | 0.69 |
-| 3 | 140 | 2.8 | 19.06 | 32.54 | 2.38 | 9.7 |
+| 2 | 80 | 2.8 | 11 | 23.19 | 20.74 | 0.69 |
+| 3 | 140 | 2.8 | 6.34 | 32.54 | 2.38 | 9.7 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

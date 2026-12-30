@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.61 to 99.52
 - f_number: 3.47 to 5.99
-- half_field_deg: 42.23 to 2.19
+- half_field_deg: 42.235 to 2.195
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by OLYMPUS CORPORATION from the patent "Zoom lens and image pickup apparatus using the
 same". It has 16 elements and 6 aspheric surfaces. The focal length is 4.61 to 99.52 mm at f/3.47 to
-5.99, with a half field of 42.23 to 2.19 degrees. The table gives 5 positions.
+5.99, with a half field of 42.235 to 2.195 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -32,18 +32,17 @@ same". It has 16 elements and 6 aspheric surfaces. The focal length is 4.61 to 9
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Stop: surface 15.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d23 | d25 | d27 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.61 | 3.47 | 42.235 | 0.8 | 41.09 | 5.49 | 2.81 | 6.11 |
-| 2 | 35.74 | not given | not given | 44.49 | 11.96 | 19.65 | 4.3 | 4.55 |
-| 3 | 276.93 | not given | not given | 70.96 | 2 | 18.38 | 16.5 | 2.64 |
-| 4 | 12.84 | not given | not given | 19.5 | 20.03 | 12.13 | 4.03 | 5.62 |
+| 2 | 35.74 | 5 | 5.96 | 44.49 | 11.96 | 19.65 | 4.3 | 4.55 |
+| 3 | 276.93 | 6.9 | 0.795 | 70.96 | 2 | 18.38 | 16.5 | 2.64 |
+| 4 | 12.84 | 3.94 | 16.21 | 19.5 | 20.03 | 12.13 | 4.03 | 5.62 |
 | 5 | 99.52 | 5.99 | 2.195 | 61.22 | 7.79 | 22.96 | 8.07 | 2.37 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -88,11 +87,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 9 | 0 | -3.12515E-07 | 6.88464E-09 | -1.77164E-08 |
-| 10 | 0 | 4.8109E-06 | 3.0724E-07 | -1.77164E-08 |
+| 9 | 0 | -3.12515E-07 | 6.88464E-09 | 0 |
+| 10 | 0 | 4.8109E-06 | 3.0724E-07 | 0 |
 | 16 | 0 | -1.07188E-04 | -5.71821E-07 | -1.77164E-08 |
 | 17 | 0 | 6.75659E-05 | -6.82365E-07 | -6.1027E-09 |
-| 26 | 0 | -1.10886E-04 | 1.72193E-07 | 0 |
+| 26 | 0 | -1.10886E-04 | 0 | 0 |
 | 27 | 0 | 1.80535E-04 | 1.72193E-07 | 0 |
 
 ## Expected results

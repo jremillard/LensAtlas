@@ -32,7 +32,7 @@ a half field of 30.47 to 2.46 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: 0.1 behind surface 3, the middle of the space.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|
 | 14 | -0.755754 | 2.19064E-05 | 1.16938E-06 | -1.86853E-08 |
 | 15 | -1705.32 | 3.18065E-05 | 9.73064E-07 | -2.70362E-08 |
-| 21 | 4.30952 | -2.39083E-04 | -9.53736E-07 | 0 |
+| 21 | 4.30952 | -2.39083E-04 | -9.53736E-07 | -1.177566E-07 |
 
 ## Expected results
 
@@ -103,3 +103,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A8 of surface 21 is printed as "-1.177566-007", without the E.

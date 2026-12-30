@@ -32,7 +32,7 @@ f/2.85 to 5.68, with a half field of 38.04 to 2.27 degrees. The table gives 3 po
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

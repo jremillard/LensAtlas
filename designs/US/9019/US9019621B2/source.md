@@ -21,7 +21,7 @@
 - [data-3](data-3/lens.md)
 - [data-4](data-4/lens.md)
 - [data-5](data-5/lens.md)
-- [lens-table-1](lens-table-1/lens.md)
+- [data-1](data-1/lens.md)
 - [lens-table-2](lens-table-2/lens.md)
 - [lens-table-3](lens-table-3/lens.md)
 - [lens-table-4](lens-table-4/lens.md)

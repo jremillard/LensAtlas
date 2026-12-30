@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.168
 - f_number: 1.95
-- half_field_deg: 39.9
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd from the patent "Camera optical
 lens". It has 4 elements and 8 aspheric surfaces. The focal length is 2.168 mm at f/1.95, with a
-half field of 39.9 degrees.
+half field of 40 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ half field of 39.9 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.009 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 39.9 degrees.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

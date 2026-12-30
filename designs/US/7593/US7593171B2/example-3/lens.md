@@ -40,7 +40,7 @@ mm at f/2.9, with a half field of 52.6 to 32.45 degrees. The table gives 3 posit
 | position | focal length | F-number | half field (deg) | d9 | d16 | d23 | d31 |
 |---|---|---|---|---|---|---|---|
 | 1 | 16.48 | 2.9 | 52.6 | 26.31 | 0.11 | 9.55 | 38.686388 |
-| 2 | 24.19 | 2.9 | 45.55 | 10.54 | 5.32 | 5.53 | 45.640599 |
+| 2 | 24.19 | 2.9 | not given | 10.54 | 5.32 | 5.53 | 45.640599 |
 | 3 | 34.01 | 2.9 | 32.45 | 1.51 | 10.67 | 0.18 | 55.552282 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -107,3 +107,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Position 2: the heading prints 21.2 mm with a full field of 91.1 degrees, which belong together.
+  The spaces are printed for 24.19 mm, and the lens gives that focal length. So the field was left
+  out for this position.

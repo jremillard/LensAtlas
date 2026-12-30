@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.3835 behind surface 7, the middle of the space.
+- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 61.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

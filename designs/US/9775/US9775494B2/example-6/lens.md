@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 3.92
-- half_field_deg: 24.84
+- half_field_deg: 49.682
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 An endoscope objective by OLYMPUS CORPORATION from the patent "Oblique-viewing objective optical
 system and endoscope for oblique viewing using the same". It has 4 elements with spherical surfaces
-only. The focal length is 1 mm at f/3.92, with a half field of 24.84 degrees.
+only. The focal length is 1 mm at f/3.92, with a half field of 49.682 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ only. The focal length is 1 mm at f/3.92, with a half field of 24.84 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 24.841 degrees.
+- Half field: 49.682 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -74,3 +74,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent puts the image on surface 18. That is for a near object, whose distance is not printed.
+  For an object at infinity the paraxial focus lies a little in front of it.

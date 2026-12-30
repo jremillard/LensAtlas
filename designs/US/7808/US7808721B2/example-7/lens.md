@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 8.1 to 23.32
 - f_number: 1.86 to 3.86
-- half_field_deg: not given
+- half_field_deg: 30.86 to 10.84
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens system". It has 7 elements and 9
-aspheric surfaces. The focal length is 8.1 to 23.32 mm at f/1.86 to 3.86. The table gives 3
-positions.
+aspheric surfaces. The focal length is 8.1 to 23.32 mm at f/1.86 to 3.86, with a half field of 30.86
+to 10.84 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d2 | d8 | d12 | d14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8.1 | 1.86 | not given | 20.69 | 3.59 | 1.26 | 5.098039 |
-| 2 | 13.65 | 2.46 | not given | 9.75 | 6.22 | 5.55 | 3.098189 |
-| 3 | 23.32 | 3.86 | not given | 6.43 | 17.41 | 4.68 | 1.760942 |
+| 1 | 8.1 | 1.86 | 30.86 | 20.69 | 3.59 | 1.26 | 3.39 |
+| 2 | 13.65 | 2.46 | 18.225 | 9.75 | 6.22 | 5.55 | 1.39 |
+| 3 | 23.32 | 3.86 | 10.84 | 6.43 | 17.41 | 4.68 | 0.04 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -62,17 +62,21 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | 60.339 | 2.55 | 1.883 / 40.76 | element 6, asphere |
 | 12 | -11.469 | d12 | air | asphere |
 | 13 | -11.106 | 1 | 1.52542 / 55.78 | element 7, asphere |
-| 14 | -7.881 | d14 | air | asphere, to the image |
+| 14 | -7.881 | d14 | air | asphere |
+| 15 | infinity | 0.74 | 1.54771 / 62.84 |  |
+| 16 | infinity | 0.5 | air |  |
+| 17 | infinity | 0.5 | 1.51633 / 64.14 |  |
+| 18 | infinity | 0.4 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -0.518 | 4.88141E-05 | -3.21382E-08 | 0 | 0 |
-| 2 | -2.161 | 6.44536E-05 | -2.46896E-07 | 0 | 0 |
-| 3 | -0.175 | -1.92171E-05 | -3.8973E-07 | 0 | 0 |
-| 4 | -17.775 | -1.94577E-05 | -2.58431E-07 | 0 | 0 |
-| 5 | 0.036 | -2.54431E-05 | -5.5873E-07 | 0 | 0 |
+| 1 | -0.518 | 4.88141E-05 | -3.21382E-08 | 0 | 4.02767E-12 |
+| 2 | -2.161 | 6.44536E-05 | -2.46896E-07 | 7.75334E-09 | 0 |
+| 3 | -0.175 | -1.92171E-05 | -3.8973E-07 | -1.82966E-08 | 1.26317E-10 |
+| 4 | -17.775 | -1.94577E-05 | -2.58431E-07 | -1.15784E-08 | 1.32488E-10 |
+| 5 | 0.036 | -2.54431E-05 | -5.5873E-07 | -5.36386E-10 | -6.90965E-12 |
 | 11 | -11.838 | -1.37364E-04 | -4.56316E-06 | -3.54608E-08 | 0 |
 | 12 | -0.837 | -5.64622E-05 | -6.19494E-06 | 3.58402E-08 | -1.10103E-09 |
 | 13 | -2.908 | -9.86766E-04 | 3.81895E-05 | 0 | 0 |

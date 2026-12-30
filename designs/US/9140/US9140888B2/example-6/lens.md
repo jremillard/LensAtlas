@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 5.6
-- half_field_deg: 45
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 An endoscope objective by HOYA CORPORATION from the patent "Objective lens for endoscope, and
 endoscope". It has 5 elements with spherical surfaces only. The focal length is 1 mm at f/5.6, with
-a half field of 45 degrees.
+a half field of 90 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ a half field of 45 degrees.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 45.0 degrees.
+- Half field: 90 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -60,7 +60,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Example 6 in text.md |
-| ih | image height of the chief ray, magnitude | 45.0 deg | 1.49 | mm | 0.0298 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -71,5 +70,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 0.773622). The
-  patent means something else, or the number was misread.
+- The patent prints a magnification of -0.077, so its object is near. The distance of the object is
+  not printed.

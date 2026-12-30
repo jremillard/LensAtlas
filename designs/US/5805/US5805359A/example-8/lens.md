@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | 0 | -2.374E-05 | -1.313E-07 | -1.4094E-10 | -1.0233E-12 |
-| 11 | 1.075 | -5.4842E-05 | 3.2652E-07 | 2.9558E-09 | 0 |
+| 11 | 1.075 | -5.4842E-05 | 3.2652E-07 | -2.9558E-09 | 0 |
 
 ## Expected results
 
@@ -74,6 +74,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint: the patent prints A8 of surface 11 as +0.29558 x 10^-8. With the minus sign the blur at
+  14 mm image height falls from 0.41 to 0.03 mm, and the picture is sharp to the edge, so -0.29558 x
+  10^-8 is used.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

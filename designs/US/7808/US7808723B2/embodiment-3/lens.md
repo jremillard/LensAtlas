@@ -56,7 +56,8 @@ at f/1.4, with a half field of 14.3 degrees.
 | 15 | -177.69 | 1 | air |  |
 | 16 | infinity | 3 | 1.48749 / 70.2 | element 9 |
 | 17 | -181.168 | 37.62 | air |  |
-| 18 | infinity | 2 | air | to the image |
+| 18 | infinity | 2 | 1.51633 / 64.1 |  |
+| 19 | infinity | 0.02 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,7 +73,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
 - The space after surface 15 of the patent is variable. The lens is given at one setting only, the
   first that the patent prints.
+- Surfaces 18 and 19 are a plane plate of 2.00. The patent prints no glass for it. This file takes
+  1.51633 / 64.1 (BK7 type): with it the image falls at the printed fB = 0.02. In air it would be
+  missed by 0.68 mm.
+- For a near object at the magnification -0.173 the space after surface 15 is 13.18. The object
+  distance is not printed.

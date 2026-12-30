@@ -7,18 +7,20 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
 - focal_length_mm: 34.15
 - f_number: 2.88
 - half_field_deg: 23.6
 - wavelength_um: 0.5876
 - reading: program
+- magnification: 0 to -1
 
 ## Description
 
 A camera lens by Hoya Corporation from the patent "Macro lens system". It has 9 elements with
 spherical surfaces only. The focal length is 34.15 mm at f/2.88, with a half field of 23.6 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -28,11 +30,19 @@ spherical surfaces only. The focal length is 34.15 mm at f/2.88, with a half fie
 
 ## System
 
-- Object at infinity.
+- Object: see the table.
 - Stop: 6.211 behind surface 7, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 23.6 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d13 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 34.15 | 2.88 | 23.6 | infinity | 0 | 1 | 38.507501 |
+| 2 | not given | not given | not given | 63.5 | -0.5 | 12.56 | 38.506657 |
+| 3 | not given | not given | not given | 29.43 | -1 | 24.1 | 38.504012 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -50,11 +60,11 @@ spherical surfaces only. The focal length is 34.15 mm at f/2.88, with a half fie
 | 10 | -78.86 | 3.11 | 1.61999 / 60.3 | element 6 |
 | 11 | -18.95 | 0.2 | air |  |
 | 12 | 45.226 | 3.27 | 1.741 / 52.7 | element 7 |
-| 13 | -45.226 | 1 | air |  |
+| 13 | -45.226 | d13 | air |  |
 | 14 | -270.253 | 1.2 | 1.7725 / 49.6 | element 8 |
 | 15 | 38.311 | 0.5 | air |  |
 | 16 | 60.87 | 2.85 | 1.54814 / 45.8 | element 9 |
-| 17 | -60.87 | 38.507501 | air | to the image |
+| 17 | -60.87 | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -62,8 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 34.15 | mm | 0.137 | printed | lens table of Embodiment 6 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 38.52 | mm | 0.154 | printed | lens table of Embodiment 6 in text.md |
+| f_1 | focal length | position 1 | 34.15 | mm | 0.137 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -74,5 +83,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 13 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- Object distances of positions 2 and 3: calculated here so that the image stays on the film. The
+  printed magnifications then follow, which confirms the spaces.

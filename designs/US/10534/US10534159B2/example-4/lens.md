@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 3.94
 - f_number: 2.3
-- half_field_deg: 35
+- half_field_deg: 39
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 5 elements and
-12 aspheric surfaces. The focal length is 3.94 mm at f/2.3, with a half field of 35 degrees.
+12 aspheric surfaces. The focal length is 3.94 mm at f/2.3, with a half field of 39 degrees.
 
 ## Conventions
 
@@ -31,16 +31,16 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35.0 degrees.
+- Half field: 39 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.2677 | air |  |
+| 1 | infinity | -0.2677 | air | stop |
 | 2 | 1.5238 | 0.587 | 1.544 / 55.86 | element 1, asphere |
 | 3 | 18.1544 | 0.0461 | air | asphere |
 | 4 | 3.8581 | 0.205 | 1.65 / 21.54 | element 2, asphere |
@@ -88,4 +88,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The field is the one the patent names for the invention as a whole, not next to the table.
+- With the printed numbers the picture is sharp up to a half field of about 20 degrees and not at
+  the edge. The numbers agree with the text and the focal lengths of the elements fit, so an
+  aspheric number is probably misprinted. No single change repairs it.

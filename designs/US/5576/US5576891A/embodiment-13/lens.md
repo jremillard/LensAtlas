@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 39.133 to 101.742 mm, f/4.6
+# Zoom lens, 7 elements, 39.133 to 101.742 mm, f/4.6 to 9.2
 
 - lens: US5576891A/embodiment-13
 - source: US5576891A
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 39.133 to 101.742
-- f_number: 4.6
-- half_field_deg: 14.2 to 6
+- f_number: 4.6 to 9.2
+- half_field_deg: 28.4 to 12
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens using a first lens group having a
 positive focal length and a second lens group having a negative focal length". It has 7 elements and
-one aspheric surface. The focal length is 39.133 to 101.742 mm at f/4.6, with a half field of 14.2
-to 6 degrees. The table gives 3 positions.
+one aspheric surface. The focal length is 39.133 to 101.742 mm at f/4.6 to 9.2, with a half field of
+28.4 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,16 +34,15 @@ to 6 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 |
 |---|---|---|---|---|---|
-| 1 | 39.133 | 4.6 | 14.2 | 16.51 | 7.277301 |
-| 2 | 63.112 | not given | not given | 7.81 | 32.229144 |
-| 3 | 101.742 | not given | 6 | 2.5 | 71.823822 |
+| 1 | 39.133 | 4.6 | 28.4 | 16.51 | 7.277301 |
+| 2 | 63.112 | not given | not given | 7.86 | 31.997874 |
+| 3 | 101.742 | 9.2 | 12 | 2.5 | 71.823822 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,6 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The space d8 at the middle position is printed as 7.81. With 7.86 the printed focal length 63.112
+  comes out to all digits, with 7.81 it would be 63.336.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

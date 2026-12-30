@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 24.56
 - f_number: 1.45
-- half_field_deg: not given
+- half_field_deg: 41.38
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Soft focus optical system, soft focus
 adapter, soft focus lens, and image pickup apparatus". It has 15 elements and 2 aspheric surfaces.
-The focal length is 24.56 mm at f/1.45.
+The focal length is 24.56 mm at f/1.45, with a half field of 41.38 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ The focal length is 24.56 mm at f/1.45.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 17 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.38 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

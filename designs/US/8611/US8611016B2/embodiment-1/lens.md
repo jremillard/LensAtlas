@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 17.51 mm, f/3.61
+# Zoom lens, 14 elements, 17.51 to 82.4491 mm, f/3.60539 to 5.76896
 
 - lens: US8611016B2/embodiment-1
 - source: US8611016B2
@@ -7,11 +7,11 @@
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 17.51
-- f_number: 3.61
-- half_field_deg: 35.04
+- focal_length_mm: 17.51 to 82.4491
+- f_number: 3.60539 to 5.76896
+- half_field_deg: 35.0441 to 7.1321
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Panasonic Corporation from the patent "Zoom lens system, interchangeable lens
 apparatus and camera system". It has 14 elements and 5 aspheric surfaces. The focal length is 17.51
-mm at f/3.61, with a half field of 35.04 degrees.
+to 82.4491 mm at f/3.60539 to 5.76896, with a half field of 35.04 to 7.132 degrees. The table gives
+3 positions.
 
 ## Conventions
 
@@ -34,8 +35,16 @@ mm at f/3.61, with a half field of 35.04 degrees.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35.0442 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d4 | d10 | d19 | d23 | d25 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 17.51 | 3.60539 | 35.0441 | 1.1575 | 24.2188 | 3.1 | 16.1054 | 14.950265 |
+| 2 | 37.9858 | 5.1511 | 15.6249 | 14.4071 | 10.9692 | 7.6464 | 11.559 | 14.949989 |
+| 3 | 82.4491 | 5.76896 | 7.1321 | 24.3763 | 1 | 13.712 | 5.4934 | 14.949506 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,13 +53,13 @@ mm at f/3.61, with a half field of 35.04 degrees.
 | 1 | 39.4591 | 1.2 | 1.84666 / 23.8 | element 1 |
 | 2 | 25.1058 | 8.2243 | 1.72916 / 54.7 | element 2 |
 | 3 | 7500.5295 | 0.1352 | 1.5134 / 52.9 | element 3 |
-| 4 | -1133.5148 | 1.1575 | air | asphere |
+| 4 | -1133.5148 | d4 | air | asphere |
 | 5 | -209.7024 | 0.9 | 1.91082 / 35.2 | element 4 |
 | 6 | 12.8687 | 3.6644 | air |  |
 | 7 | -26.1078 | 1.2 | 1.694 / 56.3 | element 5, asphere |
 | 8 | 29.7109 | 0.15 | air |  |
 | 9 | 23.6979 | 2.1955 | 1.94595 / 18 | element 6 |
-| 10 | 542.5245 | 24.2188 | air |  |
+| 10 | 542.5245 | d10 | air |  |
 | 11 | 14.6021 | 2.8252 | 1.6727 / 32.2 | element 7 |
 | 12 | 69.3802 | 0.3586 | air |  |
 | 13 | 19.3773 | 0.6 | 1.90366 / 31.3 | element 8 |
@@ -59,13 +68,13 @@ mm at f/3.61, with a half field of 35.04 degrees.
 | 16 | infinity | 3.5 | air | stop |
 | 17 | 24.579 | 3.0225 | 1.5067 / 70.5 | element 10, asphere |
 | 18 | -13.4362 | 0.5 | 1.80518 / 25.5 | element 11 |
-| 19 | -20.6145 | 3.1781 | air |  |
+| 19 | -20.6145 | d19 | air |  |
 | 20 | 29.2848 | 0.6 | 1.83481 / 42.7 | element 12 |
 | 21 | 11.7465 | 1.6042 | air |  |
 | 22 | -28.7033 | 0.6 | 1.618 / 63.4 | element 13 |
-| 23 | 170.9513 | 16.0273 | air |  |
+| 23 | 170.9513 | d23 | air |  |
 | 24 | 21.3244 | 6.5515 | 1.525 / 70.3 | element 14 |
-| 25 | -48.4649 | 14.615339 | air | asphere, to the image |
+| 25 | -48.4649 | d25 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -81,9 +90,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 17.51 | mm | 0.07 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 14.95 | mm | 0.0598 | printed | lens table of Embodiment 1 in text.md |
-| ih | image height of the chief ray, magnitude | 35.0442 deg | 10.815 | mm | 0.216 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 17.51 | mm | 0.07 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 37.9858 | mm | 0.152 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 82.4491 | mm | 0.33 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 14.95 | mm | 0.0598 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 14.95 | mm | 0.0598 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 14.95 | mm | 0.0598 | printed | lens table of Embodiment 1 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 35.0441 deg, position 1 | 10.815 | mm | 0.216 | printed | lens table of Embodiment 1 in text.md |
+| ih_2 | image height of the chief ray, magnitude | 15.6249 deg, position 2 | 10.815 | mm | 0.216 | printed | lens table of Embodiment 1 in text.md |
+| ih_3 | image height of the chief ray, magnitude | 7.1321 deg, position 3 | 10.815 | mm | 0.216 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -94,7 +109,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 14.6153). The
-  patent means something else, or the number was misread.
-- The space after surface 4, 10, 19, 23 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

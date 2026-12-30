@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 56.53 to 133 mm, f/4.16 to 5.15
+# Zoom lens, 15 elements, 56.53 to 241.99 mm, f/4.16 to 5.88
 
 - lens: US9509912B2/embodiment-2
 - source: US9509912B2
@@ -7,11 +7,11 @@
 - elements: 15
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 56.53 to 133
-- f_number: 4.16 to 5.15
-- half_field_deg: 13.58 to 6.79
+- focal_length_mm: 56.53 to 241.99
+- f_number: 4.16 to 5.88
+- half_field_deg: 13.58 to 3.24
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 15 elements with spherical surfaces only. The focal length is 56.53 to
-133 mm at f/4.16 to 5.15, with a half field of 13.58 to 6.79 degrees. The table gives 2 positions.
+241.99 mm at f/4.16 to 5.88, with a half field of 13.58 to 3.24 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ including the same". It has 15 elements with spherical surfaces only. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -38,7 +39,8 @@ including the same". It has 15 elements with spherical surfaces only. The focal 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d16 | d22 | d26 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 56.53 | 4.16 | 13.58 | 7 | 28.48 | 18.2 | 2 | 4.77 |
-| 2 | 133 | 5.15 | 6.79 | 39 | 12.29 | 10.96 | 4.77 | 25.43 |
+| 2 | 133 | 5.15 | 6.86 | 39 | 12.29 | 10.96 | 4.77 | 25.43 |
+| 3 | 241.99 | 5.88 | 3.24 | 57 | 1 | 12.42 | 3.67 | 36.36 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,8 +84,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 56.53 | mm | 0.226 | printed | lens table of Embodiment 2 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 37 | mm | 0.148 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 133 | mm | 0.532 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 241.99 | mm | 0.968 | printed | lens table of Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 37 | mm | 0.148 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -94,5 +97,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 37.2652). The
-  patent means something else, or the number was misread.
+- **Doubtful values:** `f_3` (calculated 246.985), `bf_1` (calculated 37.2652).
+- The first lens group (surfaces 1 to 5) calculates to a focal length of 126.54, the patent prints
+  125.15. One of its numbers is probably misprinted, and which one is not known. So the focal
+  lengths and image distances at positions 2 and 3 are off.
+- Half field at position 2: the patent prints 6.86. The image height of 13.66 gives 5.86, so it is
+  probably a misprint.

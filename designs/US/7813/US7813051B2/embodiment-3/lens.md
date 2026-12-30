@@ -30,16 +30,16 @@ a half field of 30 to 2.4 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 14, at the distance s14 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d14 | d22 | d29 | d35 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 25.75 | 3.6 | 30 | 1.5 | 34.51 | 8.6 | 2.75 | 39.915911 |
-| 2 | 100 | 5.1 | 8 | 51.94 | 14.84 | 5.16 | 6.79 | 61.80633 |
-| 3 | 340.01 | 5.6 | 2.4 | 83.84 | 3 | 1.86 | 5.18 | 71.780992 |
+| position | focal length | F-number | half field (deg) | d6 | d14 | d22 | d29 | s14 | d35 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 25.75 | 3.6 | 30 | 1.5 | 34.51 | 8.6 | 2.75 | 33.51 | 39.915911 |
+| 2 | 100 | 5.1 | 8 | 51.94 | 14.84 | 5.16 | 6.79 | 13.84 | 61.80633 |
+| 3 | 340.01 | 5.6 | 2.4 | 83.84 | 3 | 1.86 | 5.18 | 2 | 71.780992 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -105,3 +105,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it 1.00 in front of surface 15. The column s14 is d14 less 1.00.

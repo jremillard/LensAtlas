@@ -1,9 +1,9 @@
-# Zoom lens, 8 elements, 65.52 to 25.7 mm, f/4.7 to 1.8
+# Zoom eyepiece, 8 elements, 65.52 to 25.7 mm, f/4.7 to 1.8
 
 - lens: US6124985A/embodiment-6
 - source: US6124985A
 - example: Embodiment 6, in text.md
-- type: zoom lens
+- type: eyepiece
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom magnifier". It has 8
+A zoom eyepiece by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom magnifier". It has 8
 elements and 2 aspheric surfaces. The focal length is 65.52 to 25.7 mm at f/4.7 to 1.8, with a half
 field of 12.5 to 12.6 degrees. The table gives 2 positions.
 
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- This is a zoom magnifier. The table runs from the eye to the object, so the eye stands in front of
+  surface 1 and the object lies at the image plane of the table.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

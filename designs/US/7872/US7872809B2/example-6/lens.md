@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.905 to 11.496
 - f_number: 3.46 to 4.92
-- half_field_deg: not given
+- half_field_deg: 31.2 to 16.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Optical system and imaging system
 incorporating it". It has 6 elements and 3 aspheric surfaces. The focal length is 5.905 to 11.496 mm
-at f/3.46 to 4.92. The table gives 3 positions.
+at f/3.46 to 4.92, with a half field of 31.2 to 16.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/3.46 to 4.92. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d13 |
 |---|---|---|---|---|---|---|
-| 1 | 5.905 | 3.46 | not given | 6.3 | 6.45 | 1.32 |
-| 2 | 7.995 | 4.01 | not given | 3.66 | 8.89 | 1.03 |
-| 3 | 11.496 | 4.92 | not given | 1.3 | 12.18 | 1.36 |
+| 1 | 5.905 | 3.46 | 31.2 | 6.3 | 6.45 | 1.32 |
+| 2 | 7.995 | 4.01 | 23.6 | 3.66 | 8.89 | 1.03 |
+| 3 | 11.496 | 4.92 | 16.6 | 1.3 | 12.18 | 1.36 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

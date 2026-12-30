@@ -32,7 +32,7 @@ of 40.77 to 4.17 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -40,7 +40,7 @@ of 40.77 to 4.17 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 5.11 | 3.87 | 40.77 | 1 | 15.04 | 6.65 | 4 |
-| 2 | not given | 5.94 | 13.115 | 9.49 | 6.55 | 3.17 | 7.48 |
+| 2 | 15.4 | 5.94 | 13.115 | 9.49 | 6.55 | 3.17 | 7.48 |
 | 3 | 48.86 | 6.77 | 4.17 | 15.58 | 0.46 | 2.62 | 8.13 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

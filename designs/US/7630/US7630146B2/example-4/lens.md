@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 7.51 to 21.62
 - f_number: 3.7 to 6
-- half_field_deg: not given
+- half_field_deg: 31.285 to 10.065
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Two-unit zoom lens and image pickup apparatus
 equipped with same". It has 5 elements and 5 aspheric surfaces. The focal length is 7.51 to 21.62 mm
-at f/3.7 to 6. The table gives 3 positions.
+at f/3.7 to 6, with a half field of 31.285 to 10.065 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ at f/3.7 to 6. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 |
 |---|---|---|---|---|---|
-| 1 | 7.51 | 3.7 | not given | 16.35 | 8.37 |
-| 2 | 13.5 | 4.68 | not given | 5.91 | 11.76 |
-| 3 | 21.62 | 6 | not given | 1 | 16.35 |
+| 1 | 7.51 | 3.7 | 31.285 | 16.35 | 8.37 |
+| 2 | 13.5 | 4.68 | 16.33 | 5.91 | 11.76 |
+| 3 | 21.62 | 6 | 10.065 | 1 | 16.35 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | 0 | -6.20263E-04 | 8.15585E-05 | -2.45369E-06 | 2.5075E-08 |
-| 2 | 0 | 3.00523E-04 | 2.75079E-05 | -9.01268E-07 | 5.17908E-08 |
+| 2 | 0 | 3.00523E-04 | 2.75079E-05 | -9.01268E-07 | 0 |
 | 3 | 0 | -9.50787E-04 | 1.34775E-04 | -4.43015E-06 | 5.17908E-08 |
 | 5 | -7.363 | 3.76149E-03 | -6.88591E-05 | -2.20188E-05 | 2.9473E-06 |
 | 8 | -100 | 3.18713E-03 | 3.99294E-04 | -1.02805E-04 | 1.15388E-05 |

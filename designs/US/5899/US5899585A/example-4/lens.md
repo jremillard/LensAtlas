@@ -38,9 +38,9 @@ a half field of 36.74 to 15.63 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d8 | d17 | d21 |
 |---|---|---|---|---|---|---|
-| 1 | 28.98 | 3.45 | 36.745 | 33.68 | 3.26 | 37.911914 |
-| 2 | 50 | not given | not given | 11.92 | 18.14 | 38.263407 |
-| 3 | 77.3 | 5.88 | 15.635 | 1.33 | 37.46 | 38.994007 |
+| 1 | 28.98 | 3.45 | 36.745 | 33.68 | 3.26 | 37.729205 |
+| 2 | 50 | not given | not given | 11.92 | 18.14 | 37.716728 |
+| 3 | 77.3 | 5.88 | 15.635 | 1.33 | 37.46 | 37.679139 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -51,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | 91.149 | 2.84 | 1.58913 / 61.2 | element 1 |
 | 2 | 231.012 | 0.15 | air |  |
 | 3 | 48.7 | 1.5 | 1.70154 / 41.2 | element 2 |
-| 4 | 17.387 | 10.45 | air |  |
+| 4 | 17.487 | 10.45 | air |  |
 | 5 | -71.531 | 1.3 | 1.6296 / 57.4 | element 3 |
 | 6 | 44.903 | 0 | air |  |
 | 7 | 29.443 | 4.29 | 1.74753 / 27.7 | element 4 |
@@ -86,8 +86,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint: the patent prints the radius of surface 4 as 17.387. With it the image moves by 1.1 mm
+  during the zoom and the longest focal length is 78.09 mm. With 17.487 the image stays in place and
+  the focal lengths are right, as in the examples 2 and 3, so 17.487 is used.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 78.0933). The
-  patent means something else, or the number was misread.

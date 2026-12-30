@@ -30,7 +30,7 @@ mm at f/5.88, with a half field of 4.02 to 2.12 degrees. The table gives 2 posit
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 30 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 30.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

@@ -67,8 +67,8 @@ f/2.9, with a half field of 4.2 degrees.
 | 26 | -182.752 | 0.15 | air |  |
 | 27 | 53.888 | 5.4 | 1.51633 / 64.2 | element 15 |
 | 28 | -1394.217 | 10 | air |  |
-| 29 | -1394.217 | 2 | 1.51633 / 64.2 | element 16 |
-| 30 | -1394.217 | 53.973193 | air | to the image |
+| 29 | infinity | 2 | 1.51633 / 64.2 | element 16 |
+| 30 | infinity | 53.973193 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -84,6 +84,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint: the patent prints the radius -1394.217 of surface 28 again for the two faces of the
+  filter behind it (surfaces 29 and 30). All other examples have a plane filter there, so both faces
+  are taken as plane.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

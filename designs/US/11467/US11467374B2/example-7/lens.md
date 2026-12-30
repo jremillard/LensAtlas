@@ -1,9 +1,9 @@
-# Telephoto lens, 7 elements, 1.218 mm, f/2
+# Wide-angle lens, 7 elements, 1.218 mm, f/2
 
 - lens: US11467374B2/example-7
 - source: US11467374B2
 - example: Example 7, in text.md
-- type: telephoto lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.218
 - f_number: 2
-- half_field_deg: 5
+- half_field_deg: 53.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Fixed
+A wide-angle lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Fixed
 focal length lens system and camera". It has 7 elements and 8 aspheric surfaces. The focal length is
-1.218 mm at f/2, with a half field of 5 degrees.
+1.218 mm at f/2, with a half field of 53.5 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ focal length lens system and camera". It has 7 elements and 8 aspheric surfaces.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 5.0 degrees.
+- Half field: 53.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 3 | -3.4222 | -8.7026E-03 | 6.50032E-04 | -1.82231E-05 | 2.13793E-07 | 0 | 1.25574E-05 |
+| 3 | -3.4222 | -8.7026E-03 | 6.50032E-04 | -1.82231E-05 | 2.13793E-07 | 0 | 0 |
 | 4 | -1.48197 | 1.04214E-02 | 9.28244E-03 | -6.82764E-03 | 1.86458E-03 | -2.37484E-04 | 1.25574E-05 |
 | 5 | -0.894273 | -2.20233E-02 | -3.70028E-03 | 1.36952E-03 | 2.79431E-05 | -1.34352E-05 | 3.55677E-23 |
 | 6 | -1.97883 | -1.48007E-02 | 1.02666E-03 | -4.69596E-06 | 8.27187E-07 | 2.89897E-06 | 3.55677E-23 |
@@ -85,3 +85,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A14 of surface 3: the file had the value of surface 4. The patent prints 0.

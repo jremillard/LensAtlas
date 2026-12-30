@@ -85,7 +85,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 34 | -280.74 | 0.2 | air |  |
 | 35 | 128.221 | 8.81 | 1.62041 / 60.3 | element 20 |
 | 36 | -137.702 | d36 | air |  |
-| 37 | 37 | 3.32 | air |  |
+| 37 | infinity | 3.32 | air | stop |
 | 38 | -58.03 | 1.5 | 1.603 / 65.4 | element 21 |
 | 39 | 27.203 | 3.07 | 1.72047 / 34.7 | element 22 |
 | 40 | 47.944 | 6.04 | air |  |

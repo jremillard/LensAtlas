@@ -32,7 +32,7 @@ to 11.15 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | -1.41027E-05 | 3.65278E-06 | -3.59831E-08 | -5.33872E-10 |
+| 1 | 0 | -1.41027E-05 | 3.65278E-06 | -3.59831E-08 | 0 |
 | 2 | -1.09 | -1.42128E-04 | 3.91563E-06 | -4.13785E-09 | -5.33872E-10 |
 | 6 | -0.977 | -4.13838E-05 | -7.7601E-06 | 4.17479E-07 | -1.40246E-08 |
 | 7 | 0 | 1.17035E-04 | -9.7382E-06 | 4.5751E-07 | -1.48664E-08 |
