@@ -28,7 +28,7 @@ spherical surfaces only. The focal length is 76 to 146 mm at f/3.6. The table gi
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.

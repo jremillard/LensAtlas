@@ -30,7 +30,7 @@ a method of manufacturing". It has 5 elements with spherical surfaces only. The 
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 4.
 - Aperture: see the table.
 - Half field: see the table.

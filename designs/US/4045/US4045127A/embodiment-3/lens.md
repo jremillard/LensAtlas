@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | Embodiment 3 in text.md |
-| fa | focal length of the cemented element, surfaces 5 to 7 |  | 133.1 | mm | 0.3 | printed | Embodiment 3 in text.md |
+| fa | focal length of element 4 in air |  | 133.1 | mm | 0.3 | printed | Embodiment 3 in text.md |
 | f2_over_f1 | focal length of the lenses behind the stop divided by that of the lenses in front of it |  | 1.36 |  | 0.006 | printed | Embodiment 3 in text.md |
 
 ## Printed but not compared

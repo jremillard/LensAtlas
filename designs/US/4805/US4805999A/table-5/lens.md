@@ -28,7 +28,7 @@ focal length is 203.32 to 215.29 mm at f/6.3. The table gives 4 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.

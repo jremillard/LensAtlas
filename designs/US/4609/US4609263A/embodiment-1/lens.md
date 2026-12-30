@@ -29,7 +29,7 @@ improved focusing arrangement". It has 9 elements with spherical surfaces only. 
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: 4.55 behind surface 10, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.

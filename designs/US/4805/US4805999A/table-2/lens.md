@@ -28,7 +28,7 @@ focal length is 188.08 to 215 mm at f/8. The table gives 5 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.

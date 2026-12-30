@@ -27,7 +27,7 @@ positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 13.
 - Aperture: 40 mm diameter at the stop.
 - Field: object heights up to 8.89.
