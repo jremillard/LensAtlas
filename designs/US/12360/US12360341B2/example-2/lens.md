@@ -73,6 +73,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 14.2 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

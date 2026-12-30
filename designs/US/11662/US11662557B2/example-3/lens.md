@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.46 mm
+# Miniature camera lens, 5 elements, 3.45 mm, f/1.11
 
 - lens: US11662557B2/example-3
 - source: US11662557B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: 3.46
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 3.45
+- f_number: 1.11
+- half_field_deg: 20.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system".
-It has 5 elements and 10 aspheric surfaces. The focal length is 3.46 mm.
+It has 5 elements and 10 aspheric surfaces. The focal length is 3.45 mm at f/1.11, with a half field
+of 20.3 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 3.46 mm.
 
 - Object at a distance of 462 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 20.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,7 +87,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.46 | mm | 0.0138 | printed | lens table of Example 3 in text.md |
+| f | focal length |  | 3.45 | mm | 0.016 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 

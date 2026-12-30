@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 1.84 mm
+# Miniature camera lens, 5 elements, 1.89 mm, f/2.21
 
 - lens: US11662558B2/example-5
 - source: US11662558B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1.84
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 1.89
+- f_number: 2.21
+- half_field_deg: 55.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Camera lens group". It
-has 5 elements and 10 aspheric surfaces. The focal length is 1.84 mm.
+has 5 elements and 10 aspheric surfaces. The focal length is 1.89 mm at f/2.21, with a half field of
+55.6 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 5 elements and 10 aspheric surfaces. The focal length is 1.84 mm.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 55.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,14 +87,18 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.84 | mm | 0.00736 | printed | lens table of Example 5 in text.md |
+| f | focal length |  | 1.89 | mm | 0.05 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 2.42 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
+- The indices are printed with two decimals only. The calculated focal length is therefore 1.842 mm,
+  not the printed 1.89 mm; with the usual third decimals of these plastics the difference gets
+  smaller.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - K is used as printed. The formula of the patent has (1 + K), so it is the usual conic constant.

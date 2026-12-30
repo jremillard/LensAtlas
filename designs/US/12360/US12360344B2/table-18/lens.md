@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 4 mm
+# Camera lens, 7 elements, 4.0183 mm
 
 - lens: US12360344B2/table-18
 - source: US12360344B2
-- example: Table 18, in text.md
+- example: Example 9 (Table 18), in text.md
 - type: camera lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4
+- focal_length_mm: 4.0183
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 60
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens and
-electronic device". It has 7 elements and 6 aspheric surfaces. The focal length is 4 mm.
+electronic device". It has 7 elements and 6 aspheric surfaces. The focal length is 4.0183 mm, with a
+half field of 60 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ electronic device". It has 7 elements and 6 aspheric surfaces. The focal length 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 5.
+- F-number: not given in the text. No expected value depends on it. Use F/2 for drawings.
+- Half field: 60 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,10 +73,11 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4 | mm | 0.051 | printed | lens table of Table 18 in text.md |
+| f | focal length |  | 4.0183 | mm | 0.02 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 4.092 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

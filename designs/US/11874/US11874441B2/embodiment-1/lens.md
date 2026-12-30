@@ -1,4 +1,4 @@
-# Camera lens, 9 elements, 6.848 mm
+# Camera lens, 9 elements, 6.848 mm, f/1.6
 
 - lens: US11874441B2/embodiment-1
 - source: US11874441B2
@@ -10,29 +10,32 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.848
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.6
+- half_field_deg: 40.76
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Changzhou Raytech Optronics Co., Ltd. from the patent "Camera optical lens
-including nine lenses of +−−−++−+−, +−−+++−+− or +−+++−++− refractive powers". It has 9 elements and
-18 aspheric surfaces. The focal length is 6.848 mm.
+including nine lenses of +−−−++−+−, +−−+++−+− or +−+++−++− refractive powers". It has 9 elements
+with spherical surfaces only. The focal length is 6.848 mm at f/1.6, with a half field of 40.76
+degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.62 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.76 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,26 +65,47 @@ including nine lenses of +−−−++−+−, +−−+++−+− or +−+++−++�
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 |
-|---|---|---|---|---|---|---|
-| 1 | 0.13979 | -9.4853E-04 | 0.002296 | -0.0021698 | 0.0011544 | -3.1826E-04 |
-| 2 | 346.21 | 0.0058153 | -0.011939 | 0.013255 | -0.0065645 | 0.0015206 |
-| 3 | -581.7 | 0.013092 | -0.017143 | 0.012551 | -0.0023783 | -0.0018749 |
-| 4 | -36.629 | 0.028175 | -0.030833 | 0.0079413 | 0.013166 | -0.014978 |
-| 5 | 2.384 | 0.0028631 | -0.011804 | -0.011202 | 0.029561 | -0.025204 |
-| 6 | 1.5264 | -0.023292 | 0.015997 | -0.026949 | 0.030856 | -0.021786 |
-| 7 | 119.52 | 0.0019051 | -0.0075654 | 0.0084465 | -0.0079912 | 0.0061186 |
-| 8 | 143.9 | 0.0041638 | -0.008401 | 0.0057923 | -0.002571 | 0.0013154 |
-| 9 | 250.73 | -0.0086379 | -0.017826 | 0.027429 | -0.02836 | 0.01858 |
-| 10 | 617.41 | -0.027383 | 0.0081773 | -0.0068529 | 0.0036249 | -0.0014356 |
-| 11 | 14.917 | -0.042562 | 0.01881 | -0.014445 | 0.0081185 | -0.0030106 |
-| 12 | -284.32 | -0.035918 | 0.015391 | -0.014579 | 0.0077362 | -0.0022486 |
-| 13 | -0.1114 | 0.012931 | -0.0104 | -0.0016451 | 0.0028273 | -9.6738E-04 |
-| 14 | 3.2323 | -0.0041165 | -0.010703 | 0.0063887 | -0.0021661 | 4.734E-04 |
-| 15 | -0.7276 | -0.019719 | 0.0022476 | -3.8168E-04 | 2.9251E-06 | 5.1038E-06 |
-| 16 | 31.656 | 0.011878 | -0.0037115 | 5.5536E-04 | -8.6192E-05 | 1.0393E-05 |
-| 17 | 0.67347 | -0.032576 | 0.0053263 | -4.7199E-04 | 3.7379E-05 | -2.6528E-06 |
-| 18 | -0.78617 | -0.032095 | 0.0055127 | -7.9039E-04 | 8.1048E-05 | -5.5093E-06 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 0.13979 | -9.4853E-04 | 2.296E-03 | -2.1698E-03 | 1.1544E-03 | -3.1826E-04 | 3.0627E-05 | 5.4542E-06 |
+| 2 | 346.21 | 5.8153E-03 | -1.1939E-02 | 1.3255E-02 | -6.5645E-03 | 1.5206E-03 | -6.585E-05 | -4.3662E-05 |
+| 3 | -581.7 | 1.3092E-02 | -1.7143E-02 | 1.2551E-02 | -2.3783E-03 | -1.8749E-03 | 1.3405E-03 | -3.7124E-04 |
+| 4 | -36.629 | 2.8175E-02 | -3.0833E-02 | 7.9413E-03 | 1.3166E-02 | -1.4978E-02 | 7.3577E-03 | -1.9727E-03 |
+| 5 | 2.384 | 2.8631E-03 | -1.1804E-02 | -1.1202E-02 | 2.9561E-02 | -2.5204E-02 | 1.1697E-02 | -3.14E-03 |
+| 6 | 1.5264 | -2.3292E-02 | 1.5997E-02 | -2.6949E-02 | 3.0856E-02 | -2.1786E-02 | 9.5907E-03 | -2.5667E-03 |
+| 7 | 119.52 | 1.9051E-03 | -7.5654E-03 | 8.4465E-03 | -7.9912E-03 | 6.1186E-03 | -3.1577E-03 | 1.0135E-03 |
+| 8 | 143.9 | 4.1638E-03 | -8.401E-03 | 5.7923E-03 | -2.571E-03 | 1.3154E-03 | -6.8114E-04 | 2.5202E-04 |
+| 9 | 250.73 | -8.6379E-03 | -1.7826E-02 | 2.7429E-02 | -2.836E-02 | 1.858E-02 | -7.6862E-03 | 1.9478E-03 |
+| 10 | 617.41 | -2.7383E-02 | 8.1773E-03 | -6.8529E-03 | 3.6249E-03 | -1.4356E-03 | 4.0103E-04 | -7.2947E-05 |
+| 11 | 14.917 | -4.2562E-02 | 1.881E-02 | -1.4445E-02 | 8.1185E-03 | -3.0106E-03 | 6.6355E-04 | -8.1994E-05 |
+| 12 | -284.32 | -3.5918E-02 | 1.5391E-02 | -1.4579E-02 | 7.7362E-03 | -2.2486E-03 | 3.5864E-04 | -2.8937E-05 |
+| 13 | -0.1114 | 1.2931E-02 | -1.04E-02 | -1.6451E-03 | 2.8273E-03 | -9.6738E-04 | 1.7158E-04 | -1.739E-05 |
+| 14 | 3.2323 | -4.1165E-03 | -1.0703E-02 | 6.3887E-03 | -2.1661E-03 | 4.734E-04 | -6.315E-05 | 4.9361E-06 |
+| 15 | -0.7276 | -1.9719E-02 | 2.2476E-03 | -3.8168E-04 | 2.9251E-06 | 5.1038E-06 | -5.3495E-07 | 2.4288E-08 |
+| 16 | 31.656 | 1.1878E-02 | -3.7115E-03 | 5.5536E-04 | -8.6192E-05 | 1.0393E-05 | -7.5164E-07 | 3.0396E-08 |
+| 17 | 0.67347 | -3.2576E-02 | 5.3263E-03 | -4.7199E-04 | 3.7379E-05 | -2.6528E-06 | 1.3354E-07 | -4.1251E-09 |
+| 18 | -0.78617 | -3.2095E-02 | 5.5127E-03 | -7.9039E-04 | 8.1048E-05 | -5.5093E-06 | 2.3766E-07 | -6.2236E-09 |
+
+| surface | A18 | A20 |
+|---|---|---|
+| 1 | -1.5978E-06 | 1.0831E-07 |
+| 2 | 8.8279E-06 | -5.2313E-07 |
+| 3 | 4.9678E-05 | -2.6356E-06 |
+| 4 | 2.8073E-04 | -1.6597E-05 |
+| 5 | 4.5761E-04 | -2.8042E-05 |
+| 6 | 3.813E-04 | -2.4108E-05 |
+| 7 | -1.792E-04 | 1.3267E-05 |
+| 8 | -5.0053E-05 | 3.9364E-06 |
+| 9 | -2.7483E-04 | 1.6461E-05 |
+| 10 | 8.2016E-06 | -4.8354E-07 |
+| 11 | 5.2084E-06 | -1.3702E-07 |
+| 12 | 8.4326E-07 | 8.8398E-09 |
+| 13 | 9.5162E-07 | -2.1773E-08 |
+| 14 | -2.0841E-07 | 3.6856E-09 |
+| 15 | -5.3442E-10 | 4.6513E-12 |
+| 16 | -6.33E-10 | 5.2387E-12 |
+| 17 | 6.9697E-11 | -4.9445E-13 |
+| 18 | 9.0266E-11 | -5.5733E-13 |
 
 ## Expected results
 
@@ -98,4 +122,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The aspheric table was missing here and was added from the text of the patent.

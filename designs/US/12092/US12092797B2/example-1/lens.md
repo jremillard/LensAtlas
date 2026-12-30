@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 26.83 mm
+# Camera lens, 7 elements, 27.0 mm, f/3.72
 
 - lens: US12092797B2/example-1
 - source: US12092797B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 26.83
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 27.0
+- f_number: 3.72
+- half_field_deg: 5.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging system". It has 7
-elements and 14 aspheric surfaces. The focal length is 26.83 mm.
+elements and 14 aspheric surfaces. The focal length is 27.0 mm at f/3.72, with a half field of 5.8
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 14 aspheric surfaces. The focal length is 26.83 mm.
 ## System
 
 - Object at infinity.
-- Stop: -0 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 5.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -97,10 +98,11 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 26.83 | mm | 0.107 | printed | lens table of Example 1 in text.md |
+| f | focal length |  | 27.0 | mm | 0.16 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 2.75 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

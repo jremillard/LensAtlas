@@ -32,13 +32,13 @@ lens systems".
 
 ## System
 
-- Object: the screen. Its distance d0 from surface 1 is in the table.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 16, diameter 46.
 - Aperture: 46 mm diameter at the stop.
 - Half field: see the table.
 - Image: surface 17, plane.
 
-| position | d0 | d7 | d13 | half field (deg) |
+| position | object distance | d7 | d13 | half field (deg) |
 |---|---|---|---|---|
 | 1 | 2820 | 105.3189 | 10.185 | 26 |
 | 2 | 2830 | 7 | 108.5023 | 14.2 |
@@ -91,8 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The patent does not print the distance d0 of the screen. The printed thicknesses put the picture
-  of positions 1 and 2 before the printed place if the screen is far away. The distances d0 were
+- The object is the screen.
+- The patent does not print the distance of the screen. The printed thicknesses put the picture
+  of positions 1 and 2 before the printed place if the screen is far away. The distances were
   calculated so that the light meets at the printed place. Both come out near 2.8 m, and the rays
   then meet within about 0.01 mm. Position 3 is sharp for a very far screen.
 - The stop is the pupil of the lamp optics. The patent calls it a pseudo-aperture stop. It lies 100

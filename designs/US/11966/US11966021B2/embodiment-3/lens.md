@@ -1,8 +1,8 @@
-# Miniature camera lens, 9 elements, 7.878 mm
+# Miniature camera lens, 9 elements, 7.878 mm, f/2
 
-- lens: US11966021B2/embodiment-1
+- lens: US11966021B2/embodiment-3
 - source: US11966021B2
-- example: Embodiment 1, in text.md
+- example: Embodiment 3, in text.md
 - type: miniature camera lens
 - elements: 9
 - surfaces: even asphere
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.878
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 38.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd from the patent "Camera optical
-lens". It has 9 elements and 18 aspheric surfaces. The focal length is 7.878 mm.
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 7.878 mm at f/2, with a half
+field of 38.5 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 9 elements and 18 aspheric surfaces. The focal length is 7.878 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -109,7 +110,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.878 | mm | 0.0315 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 7.878 | mm | 0.0315 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -117,6 +118,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table prints d0 = ∞ from the aperture to surface 1, which cannot be. Embodiments 1 and 2 have
+  d0 = 0.100 mm in front of surface 1, so the stop is taken at surface 1.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -1,4 +1,4 @@
-# Wide-angle lens, 10 elements, 0.791 mm, f/3.67
+# Wide-angle lens, 10 elements, 0.791 mm, f/3.5909 to 3.6685
 
 - lens: US12085707B2/example-10
 - source: US12085707B2
@@ -7,11 +7,11 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 0.791
-- f_number: 3.67
-- half_field_deg: 50
+- f_number: 3.5909 to 3.6685
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by OLYMPUS CORPORATION from the patent "Wide-angle optical system and image pickup
 apparatus using the same". It has 10 elements and 5 aspheric surfaces. The focal length is 0.791 mm
-at f/3.67, with a half field of 50 degrees.
+at f/3.5909 to 3.6685.
 
 ## Conventions
 
@@ -31,25 +31,31 @@ at f/3.67, with a half field of 50 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 50.0 degrees.
+- Aperture: see the table.
+- Field: image heights up to 0.948.
 - Image plane at the printed distance, the last thickness.
+
+| position | object distance | F-number | d7 | d9 |
+|---|---|---|---|---|
+| 1 | 12.5 | 3.6685 | 0.23 | 1.30502 |
+| 2 | 2.1 | 3.5909 | 1.06652 | 0.4685 |
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 1 | 1.883 / 40.76 | element 1 |
+| 1 | infinity | 0.25 | 1.883 / 40.76 | element 1 |
 | 2 | 0.8692 | 0.588 | air | asphere |
 | 3 | infinity | 0.4 | 1.494 / 75.01 |  |
 | 4 | infinity | 0.0878 | air |  |
 | 5 | -9.0618 | 0.25 | 1.816 / 46.62 | element 2 |
 | 6 | 1.0427 | 0.7558 | 1.80518 / 25.42 | element 3 |
-| 7 | 17.0221 | 0.23 | air |  |
+| 7 | 17.0221 | d7 | air |  |
 | 8 | 3.0758 | 0.4338 | 1.8061 / 40.92 | element 4, asphere |
-| 9 | 3.658 | 1.30502 | air |  |
+| 9 | 3.658 | d9 | air |  |
 | 10 | 2.1247 | 0.6051 | 1.72916 / 54.68 | element 5, asphere |
 | 11 | 9.877 | 0.1 | air | asphere |
 | 12 | infinity | 0.1 | air | stop |
@@ -67,7 +73,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 2 | 0 | -8.8118E-03 | 6.8995E-02 | 0 |
+| 2 | -0.9776 | -8.8118E-03 | 6.8995E-02 | 0 |
 | 8 | 0 | -9.1674E-04 | 3.1219E-02 | -8.505E-03 |
 | 10 | 0 | -1.0574E-02 | -6.0806E-02 | 0 |
 | 11 | 0 | 2.6851E-03 | -6.5815E-02 | 0 |
@@ -77,7 +83,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 0.79078 | mm | 0.006 | printed | lens table of Example 10 in text.md |
+| f_1 | focal length | position 1 | 0.79078 | mm | 0.004 | printed | table of the example, FL, in text.md |
+| m_1 | paraxial magnification | position 1 | -0.059423 |  | 0.0015 | printed | table of the example, MG, in text.md |
+| f_2 | focal length | position 2 | 0.7817 | mm | 0.004 | printed | table of the example, FL, in text.md |
+| m_2 | paraxial magnification | position 2 | -0.269569 |  | 0.0015 | printed | table of the example, MG, in text.md |
 
 ## Printed but not compared
 
@@ -88,6 +97,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The field is the one the patent names for the invention as a whole, not next to the table.
-- The space after surface 7, 9 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 33.53
 - f_number: 1.3
-- half_field_deg: not given
+- half_field_deg: 32.83
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image capturing
 apparatus including the same". It has 7 elements and 4 aspheric surfaces. The focal length is 33.53
-mm at f/1.3.
+mm at f/1.3, with a half field of 32.83 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ mm at f/1.3.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 32.83 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,7 +64,7 @@ Materials are index / Abbe number.
 | 3 | 0 | -6.83768E-06 | -5.74184E-09 | 1.37624E-11 | 0 | 0 |
 | 4 | 0 | 3.56356E-06 | -8.14309E-09 | 1.8014E-11 | 0 | 0 |
 | 12 | 0 | -1.77536E-04 | 7.5291E-07 | -2.20433E-09 | 3.38511E-12 | -1.40735E-15 |
-| 13 | 0 | -1.29198E-04 | 4.72083E-07 | 9.75986E-10 | 1.04486E-12 | -4.30655E-16 |
+| 13 | 0 | -1.29198E-04 | 4.72083E-07 | -9.75986E-10 | 1.04486E-12 | -4.30655E-16 |
 
 ## Expected results
 
@@ -75,10 +75,14 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 21.64 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
+- The patent prints the term A8 of surface 13 as 9.75986E-10, without a minus sign. With it, rays at
+  more than 20 degrees miss surfaces; with the minus sign the picture is sharp up to the edge, and
+  the signs change from term to term as on surface 12. The minus sign is added here.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

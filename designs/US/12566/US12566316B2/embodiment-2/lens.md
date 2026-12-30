@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 2.536 mm
+# Miniature camera lens, 6 elements, 2.536 mm, f/2.75
 
 - lens: US12566316B2/embodiment-2
 - source: US12566316B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.536
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.75
+- half_field_deg: 80
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd from the patent "Camera optical
-lens". It has 6 elements and 12 aspheric surfaces. The focal length is 2.536 mm.
+lens". It has 6 elements and 12 aspheric surfaces. The focal length is 2.536 mm at f/2.75, with a
+half field of 80 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 6 elements and 12 aspheric surfaces. The focal length is 2.536 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 1.286 behind surface 2, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 80 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -99,6 +100,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints d0 = -2.088 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

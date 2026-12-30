@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.475 mm, f/1.898
+# Miniature camera lens, 6 elements, 5.475 mm, f/1.851
 
 - lens: US11619805B2/embodiment-1
 - source: US11619805B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.475
-- f_number: 1.898
-- half_field_deg: not given
+- f_number: 1.851
+- half_field_deg: 39.465
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 5.475 mm at f/1.898.
+has 6 elements and 12 aspheric surfaces. The focal length is 5.475 mm at f/1.851, with a half field
+of 39.465 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 6 elements and 12 aspheric surfaces. The focal length is 5.475 mm at f/1.898
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: -0.638 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.465 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,10 +68,10 @@ Materials are index / Abbe number.
 | 6 | 0 | -1.5261E-01 | 1.7384E-01 | -2.6224E-01 | 3.0645E-01 | -2.4315E-01 | 1.3337E-01 | -4.8044E-02 |
 | 7 | 0 | -1.4955E-01 | 1.7918E-01 | -2.0493E-01 | 1.9588E-01 | -1.1726E-01 | 4.2336E-02 | -9.0537E-03 |
 | 8 | 0 | -4.5365E-01 | 7.6817E-01 | -7.8162E-01 | 5.0917E-01 | -2.1504E-01 | 5.838E-02 | -9.8163E-03 |
-| 9 | 0 | -4.5072E-01 | 7.9956E-01 | -8.1099E-01 | 5.1701E-01 | -2.1775E-01 | 6.0681E-02 | 0 |
-| 10 | 0 | -1.2677E-01 | 2.0359E-01 | -1.7162E-01 | 8.4892E-02 | -2.6764E-02 | 0 | 0 |
-| 11 | -1 | -1.2485E-01 | 5.0004E-02 | -1.3159E-02 | 8.337E-04 | 5.0896E-04 | 0 | 0 |
-| 12 | -4.9136 | -5.657E-02 | 2.2037E-02 | -6.431E-03 | 1.2628E-03 | -1.6853E-04 | 0 | 0 |
+| 9 | 0 | -4.5072E-01 | 7.9956E-01 | -8.1099E-01 | 5.1701E-01 | -2.1775E-01 | 6.0681E-02 | -1.078E-02 |
+| 10 | 0 | -1.2677E-01 | 2.0359E-01 | -1.7162E-01 | 8.4892E-02 | -2.6764E-02 | 5.4609E-03 | -6.9871E-04 |
+| 11 | -1 | -1.2485E-01 | 5.0004E-02 | -1.3159E-02 | 8.337E-04 | 5.0896E-04 | -1.4735E-04 | 1.7348E-05 |
+| 12 | -4.9136 | -5.657E-02 | 2.2037E-02 | -6.431E-03 | 1.2628E-03 | -1.6853E-04 | 1.5014E-05 | -8.4274E-07 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -82,10 +83,10 @@ Materials are index / Abbe number.
 | 6 | 9.9696E-03 | -8.8499E-04 |
 | 7 | 1.0595E-03 | -5.2359E-05 |
 | 8 | 9.3072E-04 | -3.8131E-05 |
-| 9 | 0 | 0 |
-| 10 | 0 | 0 |
-| 11 | 0 | 0 |
-| 12 | 0 | 0 |
+| 9 | 1.1035E-03 | -4.9327E-05 |
+| 10 | 5.0877E-05 | -1.6029E-06 |
+| 11 | -9.8076E-07 | 2.1932E-08 |
+| 12 | 2.6605E-08 | -3.5675E-10 |
 
 ## Expected results
 
@@ -102,4 +103,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.

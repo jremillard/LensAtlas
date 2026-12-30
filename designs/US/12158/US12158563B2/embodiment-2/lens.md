@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 1.515 mm
+# Miniature camera lens, 5 elements, 1.515 mm, f/2.23
 
 - lens: US12158563B2/embodiment-2
 - source: US12158563B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.515
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.23
+- half_field_deg: 56.1
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
-has 5 elements and 10 aspheric surfaces. The focal length is 1.515 mm.
+has 5 elements and 10 aspheric surfaces. The focal length is 1.515 mm at f/2.23, with a half field
+of 56.1 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 5 elements and 10 aspheric surfaces. The focal length is 1.515 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.344 behind surface 2, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 56.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,6 +92,9 @@ has 5 elements and 10 aspheric surfaces. The focal length is 1.515 mm.
 
 ## Notes
 
+- The patent prints d0 = -0.625 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

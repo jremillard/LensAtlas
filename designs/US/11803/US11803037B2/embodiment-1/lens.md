@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.088 mm
+# Miniature camera lens, 5 elements, 3.088 mm, f/2.08
 
 - lens: US11803037B2/embodiment-1
 - source: US11803037B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.088
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.08
+- half_field_deg: 47.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens".
-It has 5 elements and 10 aspheric surfaces. The focal length is 3.088 mm.
+It has 5 elements and 10 aspheric surfaces. The focal length is 3.088 mm at f/2.08, with a half
+field of 47.6 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 3.088 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.186 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 47.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

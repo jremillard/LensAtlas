@@ -1,15 +1,15 @@
-# Camera lens, 7 elements, 3.325 mm
+# Camera lens, 7 elements, 3.32 mm
 
 - lens: US12674963B2/table-3
 - source: US12674963B2
-- example: Table 3, in text.md
+- example: Example 2 (Table 3), in text.md
 - type: camera lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.325
+- focal_length_mm: 3.32
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens system". It has 7
-elements and 8 aspheric surfaces. The focal length is 3.325 mm.
+elements and 8 aspheric surfaces. The focal length is 3.32 mm.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ elements and 8 aspheric surfaces. The focal length is 3.325 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the text. No expected value depends on it. Use F/2 for drawings.
+- Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.325 | mm | 0.0133 | printed | lens table of Table 3 in text.md |
+| f | focal length |  | 3.32 | mm | 0.0133 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 

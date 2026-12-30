@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6.139 mm
+# Miniature camera lens, 7 elements, 6.139 mm, f/1.48
 
 - lens: US11947080B2/embodiment-3
 - source: US11947080B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.139
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.48
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Changzhou Raytech Optronics Co., Ltd. from the patent "Camera optical
-lens". It has 7 elements and 14 aspheric surfaces. The focal length is 6.139 mm.
+lens". It has 7 elements and 14 aspheric surfaces. The focal length is 6.139 mm at f/1.48, with a
+half field of 40 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 7 elements and 14 aspheric surfaces. The focal length is 6.139 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.415 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -105,5 +106,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- As printed the lens is not sharp: the spot is over 0.2 mm even at 90 percent of the opening. The
+  focal lengths of all seven lenses follow from the table, so a misprint in the aspheric terms of
+  the first lens is likely (A_4 of surface 1 would have to be near 0). It could not be found. All
+  numbers are as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 2.44 mm
+# Miniature camera lens, 5 elements, 2.44 mm, f/2.289
 
 - lens: US12158564B2/embodiment-2
 - source: US12158564B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.44
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.289
+- half_field_deg: 52.4
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
-has 5 elements and 10 aspheric surfaces. The focal length is 2.44 mm.
+has 5 elements and 10 aspheric surfaces. The focal length is 2.44 mm at f/2.289, with a half field
+of 52.4 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 5 elements and 10 aspheric surfaces. The focal length is 2.44 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.021 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 52.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,7 +56,7 @@ has 5 elements and 10 aspheric surfaces. The focal length is 2.44 mm.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -169.59 | 1.3905E-01 | -1.4753E+00 | 2.0495E+00 | 4.4141E+01 | -5.0625E+02 | 0 | 0 |
+| 1 | -169.59 | 1.3905E-01 | -1.4753E+00 | 2.0495E+00 | 4.4141E+01 | -5.0625E+02 | 2.6377E+03 | -7.5181E+03 |
 | 2 | -473350 | -3.4618E-01 | 5.2685E-01 | -9.2451E+00 | 6.893E+01 | -3.0024E+02 | 7.6868E+02 | -1.0829E+03 |
 | 3 | 32.47 | -2.5094E-01 | 2.8633E-01 | -2.8678E+00 | 1.2906E+01 | -4.1096E+01 | 8.8408E+01 | -1.1346E+02 |
 | 4 | -119.83 | -4.8794E-01 | 6.5201E-01 | 1.5607E+00 | -1.5148E+01 | 4.7405E+01 | -8.529E+01 | 9.2133E+01 |
@@ -68,7 +69,7 @@ has 5 elements and 10 aspheric surfaces. The focal length is 2.44 mm.
 
 | surface | A18 | A20 |
 |---|---|---|
-| 1 | 0 | 0 |
+| 1 | 1.1185E+04 | -6.7207E+03 |
 | 2 | 6.8235E+02 | -6.5973E+01 |
 | 3 | 7.5808E+01 | -1.9715E+01 |
 | 4 | -5.4795E+01 | 1.3678E+01 |

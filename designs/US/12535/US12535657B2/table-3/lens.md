@@ -1,24 +1,25 @@
-# Miniature camera lens, 3 elements, 0.94 mm
+# Miniature camera lens, 3 elements, 0.96 mm, f/2.239
 
 - lens: US12535657B2/table-3
 - source: US12535657B2
-- example: Table 3, in text.md
+- example: Embodiment 2 (Table 3), in text.md
 - type: miniature camera lens
 - elements: 3
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: 0.94
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 0.96
+- f_number: 2.239
+- half_field_deg: 59.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 0.94 mm.
+assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 0.96 mm at f/2.239, with a
+half field of 59.9 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 0.94 m
 
 - Object at a distance of 450 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 59.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,14 +75,20 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 0.94 | mm | 0.006 | printed | lens table of Table 3 in text.md |
+| f | focal length |  | 0.96 | mm | 0.025 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 1.55 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
+- The indices are printed with two decimals only. The calculated focal length is therefore 0.939 mm,
+  not the printed 0.96 mm; with the usual third decimals of these plastics the difference gets
+  smaller.
+- F-number: calculated from the printed product of image height and F-number, 3.47 mm, and the image
+  height 1.55 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

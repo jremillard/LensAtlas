@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 3.03 mm
+# Camera lens, 7 elements, 3.03 mm, f/2.2
 
 - lens: US12607830B2/embodiment-2
 - source: US12607830B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.03
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 46.71
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 7
-elements and 10 aspheric surfaces. The focal length is 3.03 mm.
+elements and 10 aspheric surfaces. The focal length is 3.03 mm at f/2.2, with a half field of 46.71
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 10 aspheric surfaces. The focal length is 3.03 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.349 behind surface 4, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 46.71 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,29 +62,29 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 0.11576 | 0.096925 | -0.10929 | 0.26691 | -0.13791 | 0.068892 | 0.33302 | 0.064784 |
-| 4 | -195.17 | 0.11681 | -0.010995 | 0.028618 | 0.10171 | -0.19268 | 0.32194 | 0.032751 |
-| 5 | 6.9569 | 0.038012 | -0.043851 | 0.019059 | -0.010465 | -3.9336E-05 | 0.012667 | -9.9444E-04 |
-| 6 | 5.4878E+04 | 0.0059753 | -0.038509 | -0.0085156 | 0.034369 | -0.02525 | -0.0044001 | 0.03229 |
-| 7 | 15.545 | -0.096562 | -0.042799 | 0.059164 | -0.031872 | -0.012197 | 0.026373 | 0.0047272 |
-| 8 | -7.6365 | -0.052513 | -0.017349 | 0.063207 | 0.063964 | -0.1889 | 0.13438 | 0.067545 |
-| 11 | -14.06 | -0.88989 | 1.9702 | -4.5522 | 4.3933 | 1.7566 | -7.3623 | -1.6762 |
-| 12 | -30.898 | -1.018 | 1.8341 | -3.7882 | 1.6879 | 6.2301 | -12.931 | 8.8437 |
-| 13 | -16.611 | -3.3947 | -2.2963 | 30.304 | -80.507 | 40.146 | 62.615 | -32.542 |
-| 14 | -6.9144 | -4.1886 | 8.2055 | -6.272 | -8.6872 | 10.979 | 6.7475 | -12.286 |
+| 3 | 0.11576 | 9.6925E-02 | -1.0929E-01 | 2.6691E-01 | -1.3791E-01 | 6.8892E-02 | 3.3302E-01 | 6.4784E-02 |
+| 4 | -195.17 | 1.1681E-01 | -1.0995E-02 | 2.8618E-02 | 1.0171E-01 | -1.9268E-01 | 3.2194E-01 | 3.2751E-02 |
+| 5 | 6.9569 | 3.8012E-02 | -4.3851E-02 | 1.9059E-02 | -1.0465E-02 | -3.9336E-05 | 1.2667E-02 | -9.9444E-04 |
+| 6 | 54878 | 5.9753E-03 | -3.8509E-02 | -8.5156E-03 | 3.4369E-02 | -2.525E-02 | -4.4001E-03 | 3.229E-02 |
+| 7 | 15.545 | -9.6562E-02 | -4.2799E-02 | 5.9164E-02 | -3.1872E-02 | -1.2197E-02 | 2.6373E-02 | 4.7272E-03 |
+| 8 | -7.6365 | -5.2513E-02 | -1.7349E-02 | 6.3207E-02 | 6.3964E-02 | -1.889E-01 | 1.3438E-01 | 6.7545E-02 |
+| 11 | -14.06 | -8.8989E-01 | 1.9702E+00 | -4.5522E+00 | 4.3933E+00 | 1.7566E+00 | -7.3623E+00 | -1.6762E+00 |
+| 12 | -30.898 | -1.018E+00 | 1.8341E+00 | -3.7882E+00 | 1.6879E+00 | 6.2301E+00 | -1.2931E+01 | 8.8437E+00 |
+| 13 | -16.611 | -3.3947E+00 | -2.2963E+00 | 3.0304E+01 | -8.0507E+01 | 4.0146E+01 | 6.2615E+01 | -3.2542E+01 |
+| 14 | -6.9144 | -4.1886E+00 | 8.2055E+00 | -6.272E+00 | -8.6872E+00 | 1.0979E+01 | 6.7475E+00 | -1.2286E+01 |
 
 | surface | A18 | A20 | A22 |
 |---|---|---|---|
-| 3 | -0.26452 | -0.11676 | 0 |
-| 4 | -0.3319 | 0.25161 | 0.058574 |
-| 5 | -0.0075031 | 0.0076261 | 0.0015693 |
-| 6 | 0.0013568 | -0.0037113 | 0.0035423 |
-| 7 | -0.015539 | 0.0074408 | -0.0013103 |
-| 8 | -0.18561 | 0.11894 | -0.024595 |
-| 11 | 16.732 | -15.854 | 4.4769 |
-| 12 | 2.3701 | -6.4717 | 2.6215 |
-| 13 | 0.094186 | 134.78 | -393.8 |
-| 14 | 6.8693 | -8.5292 | 4.6949 |
+| 3 | -2.6452E-01 | -1.1676E-01 | 0 |
+| 4 | -3.319E-01 | 2.5161E-01 | 5.8574E-02 |
+| 5 | -7.5031E-03 | 7.6261E-03 | 1.5693E-03 |
+| 6 | 1.3568E-03 | -3.7113E-03 | 3.5423E-03 |
+| 7 | -1.5539E-02 | 7.4408E-03 | -1.3103E-03 |
+| 8 | -1.8561E-01 | 1.1894E-01 | -2.4595E-02 |
+| 11 | 1.6732E+01 | -1.5854E+01 | 4.4769E+00 |
+| 12 | 2.3701E+00 | -6.4717E+00 | 2.6215E+00 |
+| 13 | 9.4186E-02 | 1.3478E+02 | -3.938E+02 |
+| 14 | 6.8693E+00 | -8.5292E+00 | 4.6949E+00 |
 
 ## Expected results
 
@@ -97,6 +98,13 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The aspheric terms of surfaces 11 to 14 are far too large as printed (A_4 up to -6.5): no light
+  gets through beyond the middle of the field, in embodiments 2 and 3. They may hold for a
+  height divided by a radius that the patent does not print. The formula in the patent has the plain
+  height, so the numbers are left as printed.
+- The patent prints d0 = -2.546 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

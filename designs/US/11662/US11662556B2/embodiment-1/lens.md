@@ -32,9 +32,9 @@ including eight lenses of ++−+−−+−, ++−+++−− or ++−++−+− ref
 ## System
 
 - Object at infinity.
-- Stop: 0.5432 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.5432 in front of surface 1, as printed in the patent.
+- F-number: not given in the text. No expected value depends on it. Use F/2 for drawings.
+- Field: image heights up to 4.48.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -108,6 +108,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 4.48 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

@@ -37,11 +37,11 @@ an asphere that needs only a cone constant and small corrections.
 - Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d18 | d19 |
-|---|---|---|---|---|---|---|
-| 1 | 36 | 3.3 | 31.3 | 48.091 | 40.213 | 43.186216 |
-| 2 | 51.6 | not given | not given | 25.417 | 51.913 | 54.884775 |
-| 3 | 68 | 4.5 | 17.6 | 12.798 | 64.213 | 67.181911 |
+| position | focal length | F-number | half field (deg) | d4 | d19 |
+|---|---|---|---|---|---|
+| 1 | 36 | 3.3 | 31.3 | 48.091 | 43.186216 |
+| 2 | 51.6 | not given | not given | 25.417 | 54.884775 |
+| 3 | 68 | 4.5 | 17.6 | 12.798 | 67.181911 |
 
 ## Prescription
 

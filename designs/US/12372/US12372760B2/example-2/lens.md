@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 13.111 to 19.12
 - f_number: 2.35 to 2.49
 - half_field_deg: 41.74 to 31.32
@@ -30,7 +30,7 @@ table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 3800 from surface 1.
 - Stop: surface 33.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
@@ -115,6 +115,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 11.65 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

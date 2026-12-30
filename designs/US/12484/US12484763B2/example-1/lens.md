@@ -1,4 +1,4 @@
-# Endoscope objective, 10 elements, 1.441 mm
+# Endoscope objective, 10 elements, 1.441 mm, f/3.486
 
 - lens: US12484763B2/example-1
 - source: US12484763B2
@@ -8,9 +8,9 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.441
-- f_number: not given
+- f_number: 3.486
 - half_field_deg: not given
 - wavelength_um: 0.5461
 - reading: program
@@ -19,7 +19,7 @@
 
 An endoscope objective by OLYMPUS CORPORATION from the patent "Objective optical system, image
 pickup apparatus, and endoscope". It has 10 elements and 3 aspheric surfaces. The focal length is
-1.441 mm.
+1.441 mm at f/3.486.
 
 ## Conventions
 
@@ -31,11 +31,11 @@ pickup apparatus, and endoscope". It has 10 elements and 3 aspheric surfaces. Th
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of 46.5 from surface 1.
+- Stop: not given in the text. The free radius is smallest, 0.6, at surfaces 6 and 7. Use surface 6.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -61,15 +61,15 @@ pickup apparatus, and endoscope". It has 10 elements and 3 aspheric surfaces. Th
 | 18 | 8.042 | 0.856 | air |  |
 | 19 | infinity | 0.5 | 1.51825 / 64.14 |  |
 | 20 | infinity | 0.36 | 1.507 / 63.26 |  |
-| 21 | infinity | -0.031146 | air | to the image |
+| 21 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 1 | 0.8038 | 7.5461E-04 | 5.6034E-04 |
-| 2 | -0.1138 | 2.5141E-03 | -7.2518E-04 |
-| 6 | 0 | 0 | 6E-02 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 1 | 0.8038 | 7.5461E-04 | 5.6034E-04 | -1.8566E-04 |
+| 2 | -0.1138 | 2.5141E-03 | -7.2518E-04 | 4.5926E-03 |
+| 6 | 0 | 0 | 0 | 6E-02 |
 
 ## Expected results
 

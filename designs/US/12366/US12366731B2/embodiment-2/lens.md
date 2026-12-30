@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 4.069 mm
+# Camera lens, 7 elements, 4.069 mm, f/1.599
 
 - lens: US12366731B2/embodiment-2
 - source: US12366731B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.069
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.599
+- half_field_deg: 70.9
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
 A camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 7
-elements and 4 aspheric surfaces. The focal length is 4.069 mm.
+elements and one aspheric surface. The focal length is 4.069 mm at f/1.599, with a half field of
+70.9 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 4 aspheric surfaces. The focal length is 4.069 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 1.05 behind surface 6, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 70.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,7 +65,7 @@ elements and 4 aspheric surfaces. The focal length is 4.069 mm.
 | 3 | -0.91305 | -1.8232E-04 | -2.8001E-05 | 6.1391E-06 | 4.9933E-07 | -3.1914E-07 | 4.8583E-08 | -3.6304E-09 |
 | 4 | 6.6681 | 6.2602E-04 | 4.4327E-05 | -6.2094E-06 | 7.8802E-07 | 1.9008E-08 | -1.3652E-08 | 1.4315E-09 |
 | 13 | -24.107 | -1.3326E-04 | -7.049E-04 | 2.6658E-04 | -7.6403E-05 | 1.341E-05 | -1.4522E-06 | 9.24E-08 |
-| 14 | 0 | 0.0016206 | -0.0010695 | 2.37E-04 | -3.5316E-05 | 3.3865E-06 | -2.085E-07 | 7.9751E-09 |
+| 14 | 0 | 1.6206E-03 | -1.0695E-03 | 2.37E-04 | -3.5316E-05 | 3.3865E-06 | -2.085E-07 | 7.9751E-09 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -85,7 +86,9 @@ elements and 4 aspheric surfaces. The focal length is 4.069 mm.
 
 ## Notes
 
+- The patent prints d0 = -14.443 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The aspheric table was missing or wrong here and was added from the text of the patent.

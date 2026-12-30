@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1.298 mm
+# Miniature camera lens, 6 elements, 1.298 mm, f/2
 
 - lens: US12585084B2/embodiment-2
 - source: US12585084B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.298
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 98
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Optical camera lens". It
-has 6 elements and 8 aspheric surfaces. The focal length is 1.298 mm.
+has 6 elements and 8 aspheric surfaces. The focal length is 1.298 mm at f/2, with a half field of 98
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 6 elements and 8 aspheric surfaces. The focal length is 1.298 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.35 behind surface 6, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 98 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,6 +92,9 @@ has 6 elements and 8 aspheric surfaces. The focal length is 1.298 mm.
 
 ## Notes
 
+- The patent prints d0 = -12.665 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

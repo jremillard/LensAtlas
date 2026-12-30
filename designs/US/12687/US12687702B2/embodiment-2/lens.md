@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 2.924 mm
+# Miniature camera lens, 7 elements, 2.924 mm, f/1.894
 
 - lens: US12687702B2/embodiment-2
 - source: US12687702B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.924
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.894
+- half_field_deg: 90
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC OPTICS ( CHANGZHOU ) CO., LTD. from the patent "Camera optical lens".
-It has 7 elements and 10 aspheric surfaces. The focal length is 2.924 mm.
+It has 7 elements and 10 aspheric surfaces. The focal length is 2.924 mm at f/1.894, with a half
+field of 90 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 7 elements and 10 aspheric surfaces. The focal length is 2.924 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.039 behind surface 8, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +77,7 @@ It has 7 elements and 10 aspheric surfaces. The focal length is 2.924 mm.
 | 4 | 6.9259E-08 | -1.5587E-09 |
 | 5 | -5.4714E-09 | 6.547E-11 |
 | 6 | -1.929E-08 | 5.1403E-10 |
-| 9 | 9.2522E-08 | 2.4201E-09 |
+| 9 | 9.2522E-08 | -2.4201E-09 |
 | 10 | -1.0224E-07 | 2.5072E-09 |
 | 11 | -1.0224E-07 | 2.5072E-09 |
 | 12 | 1.6213E-09 | -2.5765E-11 |
@@ -95,6 +96,11 @@ It has 7 elements and 10 aspheric surfaces. The focal length is 2.924 mm.
 
 ## Notes
 
+- A_20 of surface 9 is printed +2.4201E-09. With the minus sign the spot shrinks from 0.5 mm to 3
+  µm; a free fit of this one number gives -2.43E-09.
+- The patent prints d0 = -14.305 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

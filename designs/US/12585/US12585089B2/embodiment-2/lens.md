@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.278 mm
+# Miniature camera lens, 5 elements, 3.278 mm, f/2.2
 
 - lens: US12585089B2/embodiment-2
 - source: US12585089B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.278
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 37.83
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Changzhou AAC Raytech Optronics Co., Ltd. from the patent "Camera optical
-lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.278 mm.
+lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.278 mm at f/2.2, with a
+half field of 37.83 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.278 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.188 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 37.83 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -93,6 +94,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- As printed the lens is sharp on the axis (1 µm) but not beyond half the field. A_20 of surface 8,
+  printed -1.0886E-01, would have to be about -0.097; a misprint there is likely but not proven. All
+  numbers are as printed. The Abbe number of the first lens is printed 0.00, a misprint.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

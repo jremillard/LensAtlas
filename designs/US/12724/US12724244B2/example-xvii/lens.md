@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 7.977 mm
+# Camera lens, 7 elements, 7.9832 mm, f/1.616
 
 - lens: US12724244B2/example-xvii
 - source: US12724244B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.977
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 7.9832
+- f_number: 1.616
+- half_field_deg: 35.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD. from the patent "Optical lens assembly and
-electronic device". It has 7 elements and 2 aspheric surfaces. The focal length is 7.977 mm.
+electronic device". It has 7 elements and 2 aspheric surfaces. The focal length is 7.9832 mm at
+f/1.616, with a half field of 35.05 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ electronic device". It has 7 elements and 2 aspheric surfaces. The focal length 
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35.05 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,19 +62,25 @@ electronic device". It has 7 elements and 2 aspheric surfaces. The focal length 
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
-|---|---|---|---|---|---|---|---|
-| 13 | 199.9985 | -6.28831E-13 | 1.4711E-05 | -4.2413E-06 | -4.4005E-08 | 7.2442E-08 | -5.9477E-09 |
-| 14 | 200.007 | -1.21591E-13 | 0 | 6.1645E-05 | 1.4615E-05 | -1.7407E-06 | -1.5833E-09 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 13 | 199.9985 | -2.1288E-03 | 1.4711E-05 | -4.2413E-06 | -4.4005E-08 | 7.2442E-08 | -5.9477E-09 | -8.8104E-11 |
+| 14 | 200.007 | -1.8317E-03 | -6.1645E-05 | 1.4615E-05 | -1.7407E-06 | 1.0371E-07 | -1.5833E-09 | -1.521E-10 |
+
+| surface | A18 | A20 |
+|---|---|---|
+| 13 | 2.36792E-11 | -6.28831E-13 |
+| 14 | 8.20394E-12 | -1.21591E-13 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.9772 | mm | 0.0319 | printed | lens table of Example XVII in text.md |
+| f | focal length |  | 7.9832 | mm | 0.032 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 4.62 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

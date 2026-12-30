@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 16.99 mm
+# Camera lens, 7 elements, 17.21 mm
 
 - lens: US11598936B2/embodiment-6
 - source: US11598936B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 16.99
+- focal_length_mm: 17.21
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 33.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens assembly". It
-has 7 elements and 14 aspheric surfaces. The focal length is 16.99 mm.
+has 7 elements and 14 aspheric surfaces. The focal length is 17.21 mm, with a half field of 33.8
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 7 elements and 14 aspheric surfaces. The focal length is 16.99 mm.
 ## System
 
 - Object at infinity.
-- Stop: 0.7331 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.7331 in front of surface 1, as printed in the patent.
+- F-number: not given in the text. No expected value depends on it. Use F/2 for drawings.
+- Half field: 33.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,13 +96,17 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 16.99 | mm | 0.068 | printed | lens table of Embodiment 6 in text.md |
+| f | focal length |  | 17.21 | mm | 0.26 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 11.88 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
+- The indices are printed with two decimals only. The calculated focal length is therefore 16.98 mm,
+  not the printed 17.21 mm; with the usual third decimals of these plastics the difference gets
+  smaller.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

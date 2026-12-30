@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 3.851 mm
+# Camera lens, 8 elements, 3.847 mm
 
 - lens: US12693499B2/example-2
 - source: US12693499B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.851
+- focal_length_mm: 3.847
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by MAXELL, LTD. from the patent "Imaging lens system, camera module, in-vehicle
-system, vehicle". It has 8 elements and 3 aspheric surfaces. The focal length is 3.851 mm.
+system, vehicle". It has 8 elements and 4 aspheric surfaces. The focal length is 3.847 mm.
 
 ## Conventions
 
@@ -31,10 +31,10 @@ system, vehicle". It has 8 elements and 3 aspheric surfaces. The focal length is
 ## System
 
 - Object at infinity.
-- Stop: 0.575 behind surface 6, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Stop: surface 7.
+- F-number: not given in the text. No expected value depends on it. Use F/2 for drawings.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -46,7 +46,7 @@ system, vehicle". It has 8 elements and 3 aspheric surfaces. The focal length is
 | 4 | -17.131 | 0.25 | air |  |
 | 5 | 17.734 | 1.895 | 1.911 / 35.3 | element 3 |
 | 6 | -41.865 | 1.15 | air |  |
-| 7 | infinity | 1.503 | air |  |
+| 7 | infinity | 1.503 | air | stop |
 | 8 | 11.912 | 1.712 | 1.569 / 56 | element 4 |
 | 9 | -22.557 | 0.069 | air |  |
 | 10 | 9.925 | 2.505 | 1.593 / 68.6 | element 5 |
@@ -54,24 +54,24 @@ system, vehicle". It has 8 elements and 3 aspheric surfaces. The focal length is
 | 12 | -10.028 | 0.54 | 1.87 / 20 | element 7 |
 | 13 | 23.038 | 2.318 | air |  |
 | 14 | 10.183 | 2.87 | 1.619 / 63.9 | element 8, asphere |
-| 15 | 57.541 | 0.798 | air |  |
+| 15 | 57.541 | 0.798 | air | asphere |
 | 16 | infinity | 0.3 | 1.517 / 64.2 |  |
-| 17 | infinity | 2.45 | air |  |
-| 18 | infinity | 0.002073 | air | to the image |
+| 17 | infinity | 2.45 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | -0.843 | 1.7151E-03 | 4.473E-05 | 3.86236E-07 | -7.34345E-09 | 5.87715E-09 |
-| 2 | -0.821 | -1.49667E-03 | 2.39402E-05 | -4.58026E-06 | 0 | 0 |
-| 14 | 0 | -5.35677E-04 | -7.88816E-06 | 1.7152E-07 | 0 | 0 |
+| 1 | -1.026 | 1.93868E-04 | -1.20096E-05 | 2.82312E-07 | -3.50854E-09 | 1.78853E-11 |
+| 2 | -0.843 | 1.7151E-03 | 4.473E-05 | 3.86236E-07 | -7.34345E-09 | 5.87715E-09 |
+| 14 | -0.821 | -1.49667E-03 | 2.39402E-05 | -4.58026E-06 | 2.19582E-07 | -2.57041E-09 |
+| 15 | 0 | -5.35677E-04 | -7.88816E-06 | 1.7152E-07 | 1.98839E-08 | 8.46998E-10 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.851 | mm | 0.0154 | printed | lens table of Example 2 in text.md |
+| f | focal length |  | 3.847 | mm | 0.0154 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 

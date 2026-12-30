@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.65 mm
+# Miniature camera lens, 6 elements, 3.69 mm, f/1.7
 
 - lens: US12210213B2/embodiment-4
 - source: US12210213B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.65
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 3.69
+- f_number: 1.7
+- half_field_deg: 51.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens group". It
-has 6 elements and 12 aspheric surfaces. The focal length is 3.65 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 3.69 mm at f/1.7, with a half field of
+51.8 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.65 mm.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 51.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -92,10 +93,11 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.65 | mm | 0.0146 | printed | lens table of Embodiment 4 in text.md |
+| f | focal length |  | 3.69 | mm | 0.04 | printed | text of the example, in text.md |
 
 ## Printed but not compared
 
+- Half of the picture diagonal: 4.77 mm.
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

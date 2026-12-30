@@ -31,13 +31,13 @@ projection lens systems".
 
 ## System
 
-- Object: the screen. Its distance d0 from surface 1 is in the table.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 18, diameter 112.
 - Aperture: 112 mm diameter at the stop.
 - Half field: see the table.
 - Image: surface 19, plane.
 
-| position | d0 | d7 | d15 | half field (deg) |
+| position | object distance | d7 | d15 | half field (deg) |
 |---|---|---|---|---|
 | 1 | 4840 | 187.5544 | 2.3927 | 32.2 |
 | 2 | 4980 | 9 | 175.5812 | 18.2 |
@@ -91,8 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The patent does not print the distance d0 of the screen. The printed thicknesses put the picture
-  before the printed place if the screen is far away. The distances d0 were calculated so that the
+- The object is the screen.
+- The patent does not print the distance of the screen. The printed thicknesses put the picture
+  before the printed place if the screen is far away. The distances were calculated so that the
   light meets at the printed place. All three come out near 5 m.
 - The row of surface 8 in the table of aspheres has lost its surface number. It is the only surface
   that fits: the other examples have an asphere there, and the light is sharp with it. SF5 is not in

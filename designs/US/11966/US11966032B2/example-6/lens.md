@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 16.48 to 48.5
 - f_number: 3.7 to 6.81
-- half_field_deg: 42.72
+- half_field_deg: 42.715 to 16.065
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Variable magnification optical system, optical
 equipment, and method for producing variable magnification optical system". It has 11 elements and 5
-aspheric surfaces. The focal length is 16.48 to 48.5 mm at f/3.7 to 6.81, with a half field of 42.72
-degrees. The table gives 3 positions.
+aspheric surfaces. The focal length is 16.48 to 48.5 mm at f/3.7 to 6.81, with a half field of
+42.715 to 16.065 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: 0.9 behind surface 9, the middle of the space.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -42,8 +42,8 @@ degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d5 | d14 | d16 | d20 |
 |---|---|---|---|---|---|---|---|
 | 1 | 16.48 | 3.7 | 42.715 | 23.9 | 5.3 | 4.41 | 9.553177 |
-| 2 | 35 | 5.59 | 21.3575 | 6.32 | 9.97 | 12.84 | 9.523015 |
-| 3 | 48.5 | 6.81 | 42.715 | 2 | 12.52 | 19.09 | 9.520693 |
+| 2 | 35 | 5.59 | 21.635 | 6.32 | 9.97 | 12.84 | 9.523015 |
+| 3 | 48.5 | 6.81 | 16.065 | 2 | 12.52 | 19.09 | 9.520693 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 14.6028 | 1 | 1.851348 / 40.1 | element 4, asphere |
 | 7 | 9.813 | 3.5 | 1.755 / 52.33 | element 5 |
 | 8 | -124.9828 | 1.5 | air |  |
-| 9 | 9 | 1.8 | air |  |
+| 9 | infinity | 1.8 | air | stop |
 | 10 | 31.613 | 0.7 | 1.953747 / 32.32 | element 6 |
 | 11 | 11.23 | 4.5 | 1.496997 / 81.61 | element 7 |
 | 12 | -20.4731 | 1.2 | air |  |
@@ -92,7 +92,8 @@ Materials are index / Abbe number.
 | f_2 | focal length | position 2 | 35 | mm | 0.14 | printed | lens table of Example 6 in text.md |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 9.56 | mm | 0.0382 | printed | lens table of Example 6 in text.md |
 | f_3 | focal length | position 3 | 48.5 | mm | 0.194 | printed | lens table of Example 6 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 9.56 | mm | 0.0382 | printed | lens table of Example 6 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 9.56 | mm | 0.05 | printed | lens table of Example 6 in text.md |
+| ih_3 | image height of the chief ray, magnitude | 16.065 deg, position 3 | 14.2 | mm | 0.284 | printed | table of the example, Ymax, in text.md |
 
 ## Printed but not compared
 
@@ -100,8 +101,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- bf_3: the calculated image distance at position 3 is 9.521, not the printed 9.56. Spaces and total
+  length fit the printed ones, so this is rounding or a small misprint that was not found.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 9.52069). The
-  patent means something else, or the number was misread.

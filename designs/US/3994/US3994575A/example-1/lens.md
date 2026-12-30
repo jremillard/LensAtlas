@@ -28,13 +28,13 @@ only its distances to the document and to the film. By 3M.
 
 ## System
 
-- Object: the document. Its distance d0 from surface 1 is in the table.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 10.
 - F-number 6 (all positions).
 - Half field: 24.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
-| position | d0 | d20 |
+| position | object distance | d20 |
 |---|---|---|
 | 1 | 775.7 | 43.786 |
 | 2 | 1101.59 | 42.619 |
@@ -88,6 +88,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The object is the document.
 - The patent names the glass of the filter, GG-395 of Schott, but not its index. Used here: 1.523 /
   57, a usual value for such clear filter glasses. It hardly matters: with 1.50 or 1.55 the image
   moves by less than 0.002 mm.
