@@ -77,13 +77,12 @@ Diffractive terms:
 
 ## Notes
 
-- The patent does not say which face has the diffractive structure. On the aspheric front the light
-  is sharp and the printed aperture follows; on the flat back it is not.
+- The diffractive structure is on the side of the light source (text: "arranged on the side of the
+  objective lens 10 facing the radiation source"). A trace agrees: there the light is sharp and the
+  printed aperture follows, on the flat back it is not.
 - The disc is 1.2 mm thick, the usual value for CD; the patent prints only its index.
 - Ray trace: focal length 2.822 mm, numerical aperture 0.450, rays within 4.1 um of the axis at the
   printed distance. Moving the disc by a few um makes the light still sharper.
 - The patent prints the thickness as "2.53 nm"; mm is meant. It is taken as the thickness with the
   acrylic layer.
-- Examples 2, 3 and 4 are left out: their light is not sharp (rays 70 to 120 um off), so a term is
-  misprinted, probably B2.
 - The table was read by an AI from the text of the patent and traced before it was taken.

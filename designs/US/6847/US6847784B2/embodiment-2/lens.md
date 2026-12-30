@@ -81,6 +81,9 @@ Materials are index / Abbe number.
 - Corrected: the shift of the opening is printed as 0.589; half the printed distance of the two
   openings, 1.198, is 0.599.
 - Ray trace: the point on the axis meets the sensor at y = 0.936 mm, so the two pictures lie 1.87 mm
-  apart. The magnification is -0.614, 2 percent off the printed one; no reason was found.
+  apart. The magnification is -0.614, 2 percent off the printed one. The light is not sharp on the
+  sensor, and LTL/fl is 0.78 where the patent prints 1.64. A radius of about 3.38 instead of 2.91
+  for the re-imaging lens makes it sharp and gives LTL/fl 1.04, so 1.64 may be a misprint of 1.04.
+  This is not certain, and the table is left as printed.
 - The size of the openings is not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

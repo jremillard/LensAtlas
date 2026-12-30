@@ -28,8 +28,8 @@ mirror and the housing. They keep reflected light away and straighten the scan l
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - Toroid: along the scan line the same formula with r = y and the radius y. At each y the curve
-  across it is a circle in the plane of the normal. Its radius on surface 3 is Rs(y) = radius x +
-  sum of B_n y^n.
+  across it is a circle in a plane parallel to the xz plane (text: "in a plane perpendicular to the
+  deflection directions"). Its radius on surface 3 is Rs(y) = radius x + sum of B_n y^n.
 
 ## System
 
@@ -83,9 +83,6 @@ Change of the radius of surface 3 across the scan line:
   and the one of 1.9 to 4 mm behind the second lens (8 mm from it). Their index is not printed, and
   the slant differs in the embodiments 5 to 8.
 - Ray trace: |β| is 1.13 on the axis. Along the scan line the picture lies within 0.9 mm of the drum
-  up to 40 degrees, across it within 1.9 mm. The light meets the drum at 0.00, 38.74, 77.47, 116.23,
+  up to 40 degrees, across it within 0.8 mm. The light meets the drum at 0.00, 38.74, 77.47, 116.23,
   174.25 mm for 0, 10, 20, 30 and 45 degrees, 221.9 mm times the angle within 0.1 %.
-- Optical system A of the patent, a single lens, is left out. Its |β| is right (2.92, printed 2.9),
-  but across the scan line its focus wanders by more than 40 mm between the middle and the edge, so
-  numbers of the changing radius must be misprinted.
 - The table was read by an AI from the text of the patent and traced before it was taken.

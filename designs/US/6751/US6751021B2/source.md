@@ -19,5 +19,11 @@
 
 - [example-1-cd](example-1-cd/lens.md)
 - [example-1-dvd](example-1-dvd/lens.md)
+- [example-2-cd](example-2-cd/lens.md)
+- [example-2-dvd](example-2-dvd/lens.md)
+- [example-3-cd](example-3-cd/lens.md)
+- [example-3-dvd](example-3-dvd/lens.md)
+- [example-4-cd](example-4-cd/lens.md)
+- [example-4-dvd](example-4-dvd/lens.md)
 - [example-5-cd](example-5-cd/lens.md)
 - [example-5-dvd](example-5-dvd/lens.md)
