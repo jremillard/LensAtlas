@@ -8700,7 +8700,6 @@ US/8339/US8339501B2/embodiment-6,corrected,half field; image height,Various data
 US/8339/US8339501B2/embodiment-7,corrected,half field; image height,Various data prints 'View angle 42.2938 9.9964 2.0897' (already half angles); the lens file has wrong values at the middle and tele positions.
 US/8339/US8339501B2/embodiment-8,corrected,half field; image height,Various data prints 'View angle 42.0388 10.0328 2.0942' (already half angles); the lens file has wrong values at the middle and tele positions.
 US/8339/US8339501B2/embodiment-9,corrected,half field; image height,Various data prints 'View angle 42.2179 9.2416 1.7832' (already half angles); the lens file has wrong values at the middle and tele positions.
-US/8339/US8339712B2/table-1,corrected,positions; thicknesses; distance to the image,"Table 1 prints 'f 81.6 ~ 200 ~ 392', 'FNO 4.6 ~ 5.4 ~ 5.8', '2.omega. 30.0 ~ 12.0 ~ 6.1' with D5, D13, D18, D21, D26 and 'BF 55.56 70.22 82.69' for all three positions. The stored f 81.5 and BF 55 are Table 4's values, and only the wide-angle position is stored."
 US/8339/US8339713B2/example-1,ok,,
 US/8339/US8339713B2/example-2,ok,,
 US/8339/US8339713B2/example-3,ok,,
@@ -20072,7 +20071,6 @@ US/4753/US4753519A/embodiment-9,ok,,
 US/4776/US4776682A/example-1,ok,,
 US/4776/US4776682A/example-2,ok,,
 US/4778/US4778264A/figure-1,ok,,
-US/4778/US4778264A/figure-4,ok,,
 US/4801/US4801196A/table-i,ok,,
 US/4801/US4801196A/table-ii,ok,,
 US/4801/US4801196A/table-iii,ok,,
@@ -26550,8 +26548,6 @@ US/10591/US10591702B2/example-5,corrected,"stop, K, field","KA = 1 is 1+K, so K 
 US/10642/US10642005B2/example-11,corrected,"stop, object",the printed object distance had been left out; with it the image distance fits
 US/10642/US10642005B2/example-6,corrected,"stop, object",the printed object distance had been left out; with it the image distance fits
 US/3998/US3998527A/embodiment-2,corrected,aspheric terms,"aspheric surface 6 was lost; printed back focus is a misprint, proven by the printed total length"
-US/4299/US4299452A/embodiment-1,corrected,"positions, stop, field",stop and field told in the text
-US/4299/US4299452A/embodiment-2,corrected,"positions, stop, field",stop and field told in the text
 US/4319/US4319810A/embodiment-2,corrected,"type, object, positions, focal length, magnification, stop","copying lens with three settings and a stop, was filed as a camera lens for far objects"
 US/4380/US4380375A/embodiment-2,ok,,
 US/4786/US4786153A/embodiment-1,corrected,"stop, object, positions, aperture, field, focal length, magnification, type",the settings for magnification -0.5 and -1 were left out; stop moves with the rear group
