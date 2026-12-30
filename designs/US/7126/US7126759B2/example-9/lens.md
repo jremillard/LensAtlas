@@ -39,9 +39,9 @@ aspheric surfaces. The focal length is 17.55 to 53.4 mm at f/2.89, with a half f
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d25 |
 |---|---|---|---|---|---|---|---|
-| 1 | 17.55 | 2.89 | 41.64 | 42.5036 | 3.377 | 16.5271 | 38.74496 |
-| 2 | 33.28 | 2.89 | 23.73 | 13.0717 | 17.2945 | 10.3755 | 43.12337 |
-| 3 | 53.4 | 2.89 | 15.38 | 1.7576 | 29.7755 | 3.1704 | 51.7502 |
+| 1 | 17.55 | 2.89 | 41.64 | 42.5036 | 3.377 | 16.5271 | 38.74848 |
+| 2 | 33.28 | 2.89 | 23.73 | 13.0717 | 17.2945 | 10.3755 | 43.13667 |
+| 3 | 53.4 | 2.89 | 15.38 | 1.7576 | 29.7755 | 3.1704 | 51.8565 |
 
 ## Prescription
 
@@ -56,7 +56,7 @@ aspheric surfaces. The focal length is 17.55 to 53.4 mm at f/2.89, with a half f
 | 7 | -109.1898 | 0.1 | air |  |
 | 8 | 140.9023 | 1 | 1.84666 / 23.78 | element 5 |
 | 9 | 35.0192 | 6 | 1.618 / 63.38 | element 6 |
-| 10 | infinity | 1.393 | air |  |
+| 10 | infinity | 1 | air |  |
 | 11 | 46.8922 | 4.7772 | 1.804 / 46.58 | element 7 |
 | 12 | 1488.0121 | d12 | air |  |
 | 13 | infinity | 1.4911 | air | stop |
@@ -96,9 +96,4 @@ Materials are index / Abbe number.
 
 - The conic numbers are printed for a formula in which a sphere has K = 1. The conic constant is one
   less.
-- The space behind surface 10 is printed as 1.0000, which seems to be its value at the shortest
-  distance: the lens group in front of it moves for focusing. For an object at infinity it must be
-  1.393: this value is calculated from the printed focal lengths. With it all three focal lengths
-  fit, and so do the magnifications of the lens groups that the patent prints. Examples 5, 6, 8 and
-  11 print a value of this size.
 - The table was read by an AI from the text of the patent and traced before it was taken.

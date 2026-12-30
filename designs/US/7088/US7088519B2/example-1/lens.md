@@ -33,7 +33,7 @@ positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: image heights up to 3.00, 3.52, 3.75 for positions 1 and 2, 3 and 4, 5 and 6.
+- Field: image heights up to 3.75.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | d4 | d12 | d14 | d18 |
@@ -98,6 +98,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent uses parts of the image of different size. The image height is 3.00 mm for positions 1
+  and 2, 3.52 mm for 3 and 4, 3.75 mm for 5 and 6.
 - The conic numbers are printed for a formula in which a sphere has K = 1. The conic constant is one
   less.
 - The same lens is used with image sensors of different size. For each size the patent gives a zoom
