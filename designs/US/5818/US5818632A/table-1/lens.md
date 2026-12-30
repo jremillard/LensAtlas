@@ -3,7 +3,7 @@
 - lens: US5818632A/table-1
 - source: US5818632A
 - example: TABLE I (FIG. 1)
-- type: interferometer
+- type: interferometer lens
 - elements: 4
 - surfaces: sphere, diffractive
 - materials: model glass
@@ -33,6 +33,7 @@ flat face carries fine rings (diffractive) that take the place of further lenses
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
+- F-number 1.5 (design of FIG. 1).
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 

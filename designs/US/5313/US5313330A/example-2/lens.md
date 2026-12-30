@@ -3,7 +3,7 @@
 - lens: US5313330A/example-2
 - source: US5313330A
 - example: Example 2, TABLE 2
-- type: projection zoom
+- type: zoom projection lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass

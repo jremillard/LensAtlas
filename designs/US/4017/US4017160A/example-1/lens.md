@@ -3,7 +3,7 @@
 - lens: US4017160A/example-1
 - source: US4017160A
 - example: the only table
-- type: anamorphic
+- type: copying lens
 - elements: 12
 - surfaces: sphere
 - materials: model glass

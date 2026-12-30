@@ -3,7 +3,7 @@
 - lens: US6817719B2/table-2
 - source: US6817719B2
 - example: TABLE 2 (FIG. 10), projection optics 16
-- type: projection fixed
+- type: projection lens
 - elements: 9
 - surfaces: sphere
 - materials: model glass

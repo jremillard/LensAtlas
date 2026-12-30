@@ -3,7 +3,7 @@
 - lens: US4733951A/example-1
 - source: US4733951A
 - example: the only table (description and claim 1)
-- type: projection zoom
+- type: zoom projection lens
 - elements: 8
 - surfaces: sphere
 - materials: model glass

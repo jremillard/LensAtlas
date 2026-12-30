@@ -3,14 +3,13 @@
 - lens: US4695136A/f-115mm
 - source: US4695136A
 - example: TABLE 1 with column 3 of TABLE 2
-- type: projection fixed
+- type: projection lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - f_number: 2.0
-- half_field_deg: 1
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,6 +29,7 @@ Kreuznach.
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 6. No expected value depends on it.
+- F-number 2.0 (relative opening 1:2.0 in the text).
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
