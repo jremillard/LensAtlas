@@ -32,7 +32,7 @@ parallel light comes in and is focused on the laser.
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Numerical aperture on the image side: 0.47.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 9.4.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
