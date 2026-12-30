@@ -787,6 +787,9 @@ def evaluate(l, D, spots=True):
         x = repr(l.n[r["els"][q - 1]]).split(".")[1] if q - 1 < len(r["els"]) else "0000"
         return 0.55 * 10 ** -len(x) / (l.n[r["els"][q - 1]] - 1) if len(x) < 4 else 0
 
+    # indices printed with two decimals leave the focal length open by up to 1 %
+    q = [ntol(k + 1) for k in range(len(r["els"]))]
+    rough = 0.8 * float(np.median(q)) if q and min(q) > 0.002 else 0
     good = [
         c
         for c in C
@@ -796,6 +799,8 @@ def evaluate(l, D, spots=True):
         + (
             abs(c[1]) * ntol(int(c[0][2:]))
             if c[0].startswith("fe") and c[0] != "fe"
+            else abs(c[1]) * rough
+            if c[0] == "f"
             else 0
         )
     ]
