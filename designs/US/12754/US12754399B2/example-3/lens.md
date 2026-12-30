@@ -34,7 +34,7 @@ pickup apparatus having the same". It has 6 elements and 12 aspheric surfaces. T
 ## System
 
 - Object at infinity.
-- Stop: 0.28 behind surface 2, the middle of the space.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 52.14 degrees.
 - Image plane at the printed distance, the last thickness.

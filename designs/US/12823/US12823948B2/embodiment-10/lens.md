@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | 3 | 4.77 | 1.46E-03 | -6.71E-04 | 2.1E-04 | -4.07E-05 | 5.17E-06 | -4.32E-07 | 2.31E-08 |
 | 7 | 0.801 | -8.52E-04 | 4.53E-04 | -6.78E-04 | 3.86E-04 | -1.3E-04 | 2.67E-05 | -3.31E-06 |
 | 8 | -0.0446 | 6.19E-03 | -1.42E-03 | 3E-04 | -8E-05 | 2.25E-05 | -4.82E-06 | 6.57E-07 |
-| 9 | 3.49 | -3.54E-04 | 1.95E-04 | 2.31E-05 | -2.31E-03 | 0 | 0 | 0 |
+| 9 | 3.49 | -3.54E-04 | 1.95E-04 | 2.31E-05 | -2.31E-06 | 0 | 0 | 0 |
 | 10 | -0.943 | -4.7E-03 | 1.78E-03 | -6.48E-04 | 8.27E-04 | -5.45E-04 | 2E-04 | -4.18E-05 |
 | 11 | -99 | -3.13E-03 | 1.26E-05 | 1.97E-04 | -5.08E-05 | -3.82E-06 | 5.34E-07 | 6.98E-09 |
 | 12 | 81.7 | 4.21E-03 | -7.47E-05 | -1.56E-04 | -1.44E-05 | 1.14E-06 | 2E-07 | -1.81E-08 |
@@ -106,3 +106,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints A10 of surface 9 as -2.31E-03. The sister embodiments have about -2.3E-06, and
+  with -2.31E-06 the lens is sharp on the axis, so this is used.

@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 | 6 | 4.272E-03 | -2.0217E-04 |
 | 7 | 8.5902E-03 | -6.3182E-04 |
 | 8 | 1.6946E-03 | -9.6626E-05 |
-| 9 | 4.8139E-05 | 2.2141E-06 |
+| 9 | -4.8139E-05 | 2.2141E-06 |
 | 10 | 1.1513E-05 | -3.5685E-07 |
 | 11 | -5.2517E-07 | 1.193E-08 |
 | 12 | -2.1443E-07 | 3.7092E-09 |
@@ -108,3 +108,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints A18 of surface 9 as 4.8139E-05. With -4.8139e-05 the image of a point is about
+  1.4 um wide per mm of focal length in place of more than 200, so the printed number is a misprint.
+  The comparative embodiment prints it with the minus sign. The table has the corrected number.

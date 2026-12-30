@@ -1,8 +1,8 @@
 # Miniature camera lens, 9 elements
 
-- lens: US12111448B2/embodiment-1-lens-table-2
+- lens: US12111448B2/embodiment-2
 - source: US12111448B2
-- example: Embodiment 1 lens table 2, in text.md
+- example: Embodiment 2 (Tables 3 and 4), in text.md
 - type: miniature camera lens
 - elements: 9
 - surfaces: even asphere

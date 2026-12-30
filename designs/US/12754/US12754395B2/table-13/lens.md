@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 11.8 mm, f/7.06
+# Camera lens, 6 elements, 11.8 mm
 
 - lens: US12754395B2/table-13
 - source: US12754395B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 11.8
-- f_number: 7.06
+- f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 6 elements and 12 aspheric surfaces. The focal length is 11.8 mm at f/7.06.
+has 6 elements and 12 aspheric surfaces. The focal length is 11.8 mm.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 11.8 mm at f/7.06.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 

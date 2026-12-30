@@ -114,3 +114,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the aspheric terms with three digits. The high ones cancel each other at full
+  aperture, so the lost digits blur the image by up to 100 um there. At half aperture and on the
+  axis real rays meet well.

@@ -31,7 +31,7 @@ has 7 elements and 5 aspheric surfaces. The focal length is 8.44 mm at f/4.32.
 ## System
 
 - Object at infinity.
-- Stop: 0.05 behind surface 5, the middle of the space.
+- Stop: 0.1 behind surface 5, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -54,7 +54,7 @@ has 7 elements and 5 aspheric surfaces. The focal length is 8.44 mm at f/4.32.
 | 12 | 46 | 2.7 | air | asphere |
 | 13 | infinity | 0.55 | 1.52 / 64.21 |  |
 | 14 | infinity | 2.1 | air |  |
-| 15 | infinity | 0.4 | 1.52 / 64.21 | asphere |
+| 15 | infinity | 0.4 | 1.52 / 64.21 |  |
 | 16 | infinity | 2 | air | to the image |
 
 Materials are index / Abbe number.
@@ -65,7 +65,6 @@ Materials are index / Abbe number.
 | 2 | -1.7777 | 1.5885E-03 | -9.3414E-05 | 1.3828E-06 | -7.0601E-08 | 5.3157E-11 |
 | 9 | 0.1786 | 1.9528E-05 | 9.712E-08 | -1.1842E-08 | 2.243E-10 | -3.468E-12 |
 | 12 | 73.4567 | 4.086E-04 | 2.9432E-06 | -3.1098E-07 | 1.8866E-08 | -1.0747E-09 |
-| 15 | 0 | 0 | 0 | 0 | 0 | 8.15E+00 |
 
 ## Expected results
 

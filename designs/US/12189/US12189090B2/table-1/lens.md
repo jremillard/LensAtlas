@@ -113,3 +113,6 @@ Materials are index / Abbe number.
 - Focal length: the table gives 4.679 mm and the patent prints 4.84. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.
+- **Doubtful values:** with the printed aspheric terms real rays do not meet. The terms fall off so
+  slowly with the power that they seem to be meant for a height divided by a normalization radius,
+  but the patent tells none. The first-order values are not affected.

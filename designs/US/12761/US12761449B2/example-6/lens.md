@@ -114,3 +114,6 @@ Materials are index / Abbe number.
 - Focal length: the table gives 6.853 mm and the patent prints 6.81. The reason is not known; the
   patent may print it for another wavelength. The tolerance of the expected value is wide enough for
   this.
+- The patent prints A16 and higher with three decimals only (0.000 or 0.001), and the others with
+  two digits. That is too coarse for real rays: they do not meet in a point. The first-order values
+  are not affected.

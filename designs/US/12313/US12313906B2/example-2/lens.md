@@ -53,7 +53,8 @@ pickup apparatus,and endoscope". It has 5 elements with spherical surfaces only.
 | 12 | -1.5388 | 0.5282 | 1.92286 / 18.9 | element 5 |
 | 13 | -2.9349 | 0.8965 | air |  |
 | 14 | infinity | 0.581 | 1.51633 / 64.14 |  |
-| 15 | infinity | 0.8803 | 1.507 / 17 | to the image |
+| 15 | infinity | 0.8803 | 1.507 / 63.26 |  |
+| 16 | infinity | 0.0088 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,3 +73,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The Abbe number of surface 15 and surface 16 are lost in this table ("1.507 17"). Examples 1, 3
+  and 4 print 63.26 for the same material, and a last space of 0.0089, 0.0089 and 0.0085.
