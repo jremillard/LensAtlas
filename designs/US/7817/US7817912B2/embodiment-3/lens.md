@@ -1,0 +1,75 @@
+# Focus detection optics for a camera
+
+- lens: US7817912B2/embodiment-3
+- source: US7817912B2
+- example: Embodiment 3, table 3 in text.md
+- type: relay
+- elements: 4
+- surfaces: sphere, conic
+- materials: model glass
+- configurations: 1
+- object: finite
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+Focus detection optics of a reflex camera: condenser lens behind the picture plane of the camera
+lens, two auxiliary lenses and one of the pair of separator lenses. By Hoya Corporation, from the
+patent "Optical system of a focus detection apparatus".
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of 5 from surface 1.
+- Stop: surface 7.
+- F-number: not given in the text. No expected value depends on it. Use F/11 for drawings.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 7.2 | 2 | 1.52538 / 56.3 | element 1, asphere |
+| 2 | infinity | 12 | air |  |
+| 3 | -6 | 1 | 1.49176 / 57.4 | element 2 |
+| 4 | 25 | 0.1 | air |  |
+| 5 | 25.107 | 1 | 1.64769 / 33.8 | element 3 |
+| 6 | infinity | 0.04 | air |  |
+| 7 | infinity | 1 | 1.52538 / 56.3 | element 4 |
+| 8 | -1.4 | 3.6 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K |
+|---|---|
+| 1 | -0.5 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| image | distance of the image from the last surface | object at the printed distance | 3.6 | mm | 0.02 | printed | Embodiment 3, table 3 in text.md |
+| magnification | magnification | object at the printed distance | -0.212 |  | 0.002 | printed | Embodiment 3, table 3 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The object is the picture that the camera lens forms, in front of surface 1.
+- The two separator lenses stand side by side, off the axis. The text does not give their distance
+  from the axis, so the table is the system on the axis of one of them.
+- The mask in front of the separator lenses is the stop. Surface 7 is used, the front face of the
+  separator lens.
+- The printed focal lengths of the single lenses (table 5) follow within 1.5 %.
+- The table was read by an AI from the text of the patent and traced before it was taken.
