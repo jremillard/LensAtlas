@@ -31,7 +31,7 @@ The table runs from the turning mirror to the drum.
 ## System
 
 - Object at infinity.
-- Stop: 155.584 in front of surface 1.
+- Stop: 115.584 in front of surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.1 degrees.
 - Image: surface 5, plane.
@@ -64,6 +64,10 @@ Materials are given by their refractive index.
 - The stop is the turning mirror (polygon), at the printed distance in front of the first lens. The
   light goes straight on here, without the fold, and the scan angle is the field angle.
 - The spot moves with constant speed when the mirror turns with constant speed.
-- Check of the scan: at 6.37 and 12.73 degrees the beam lands at 33.4 and 67.1 mm; the focal length
-  times the angle gives 33.4 and 66.6 mm.
+- Check of the scan: at 6.37, 12.73 and 19.1 degrees the beam lands at 33.4, 66.7 and 100.0 mm; the
+  focal length times the angle gives 33.4, 66.7 and 100.0 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- d0: the patent prints 155.584. With 115.584 the third-order aberration sums come out as printed
+  for this example (II = -0.931, III = -0.3176, V = 0.6243); with 155.584 they are -0.530, -0.512
+  and 0.534, and light at 19.1 degrees does not get through the lens. In the other 41 examples the
+  printed distance gives the printed sums.

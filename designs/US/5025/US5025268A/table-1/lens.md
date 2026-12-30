@@ -24,8 +24,7 @@ tilted facet does no harm. The table runs from the turning mirror to the drum.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Toroid: the first radius is in the YZ plane (along the scan line), the second in the XZ plane.
-- Refractive index is at the wavelength of the laser, which the patent does not print; 0.78 um is
-  assumed.
+- Refractive index is at the wavelength of the laser, 780 nm in the patent.
 - Surface 4 is a toroid with two corrections: z = toroid + 3e-7 (x y)² + a spline through the values
   of the table. The table makes the two halves of the scan line different, because the beam reaches
   the turning mirror from the side.

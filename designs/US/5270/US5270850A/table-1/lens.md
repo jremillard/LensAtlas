@@ -25,8 +25,8 @@ harm. The table runs from the turning mirror to the drum.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Toroid: the first radius is in the YZ plane (along the scan line), the second in the XZ plane.
-- Refractive index is at the wavelength of the laser, which the patent does not print; 0.78 um is
-  assumed.
+- Refractive index is at the wavelength of the laser. The patent prints "80 nm", probably a misprint
+  for 780 nm, which is taken here.
 - Surface 5 is a toroid with corrections. The text has the formula only as a picture; its constants
   are a = 1.27E-6 and b = 3.02E-7. From the text and from US5025268A of the same company b belongs
   to a term b (x y)². The table gives a further term C that differs between the two halves of the
