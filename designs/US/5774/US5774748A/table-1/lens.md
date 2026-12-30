@@ -32,7 +32,7 @@ f/3.9 to 10, with a half field of 28.4 to 12 degrees. The table gives 5 position
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.8 behind surface 9, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -90,6 +90,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The place of the stop is from US5751498A embodiment 3, the same lens with three of these five
+  positions.
 - Table 2 prints the total length for five focal lengths. The image distance is that length minus
   the thicknesses.
 - The table was read by an AI from the text of the patent and traced before it was taken.
