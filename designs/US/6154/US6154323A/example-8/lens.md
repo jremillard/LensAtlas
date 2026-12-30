@@ -96,4 +96,8 @@ Materials are index / Abbe number.
 - The power of the diffractive layer is 1000 times the small difference of the curvatures of its two
   sides. The last printed digit of these radii changes the focal length by some tenths of a percent,
   so small differences from the printed values are due to rounding.
+- Corner at the short end: the middle ray lands 19.2 mm from the axis, not 21.6 mm as in the other two
+  positions, and the light there is blurred. The two sides of the diffractive layer have to differ by a
+  tiny amount, and A10 of surface 9 has fewer digits (1.08400) than that of surface 8. With about
+  -1.0823E-10 the corner is right and all positions are sharper. The printed value is kept.
 - The table was read by an AI from the text of the patent and traced before it was taken.

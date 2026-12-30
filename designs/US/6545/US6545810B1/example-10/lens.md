@@ -1,4 +1,4 @@
-# Folded camera lens, one prism with three reflections, 7.9 mm, 43 x 33 degrees
+# Folded camera lens, one prism with three reflections, 5.2 mm, 43 x 33 degrees
 
 - lens: US6545810B1/example-10
 - source: US6545810B1
@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.9
+- focal_length_mm: 5.21
 - f_number: 4.4
 - half_field_deg: 26.0
 - wavelength_um: 0.58756
@@ -45,34 +45,35 @@ pickup apparatus using the same".
 ## System
 
 - Object at infinity.
-- Stop: surface 5.
+- Stop: surface 6.
 - Entrance pupil diameter 1.785.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 16.31), (0, -16.31), (21.32, 0), (21.32,
   16.31), (21.32, -16.31).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
-- Image: surface 13, plane.
+- Image: surface 14, plane.
 
 ## Prescription
 
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
-| 1 | XY polynomial | infinity | 3.4219942 | 1.8061 / 40.9 | surface 1 in the patent |
-| 2 | coordinate break |  | 0 |  |  |
-| 3 | XY polynomial | infinity | -2.0991528 | mirror | mirror inside the prism, surface 2 in the patent |
-| 4 | coordinate break |  | 0 |  |  |
-| 5 | sphere | infinity | 0 | 1.8061 / 40.9 | stop, surface 3 in the patent |
-| 6 | XY polynomial | infinity | -2.6743046 | mirror | mirror inside the prism, surface 4 in the patent |
-| 7 | coordinate break |  | 0 |  |  |
-| 8 | XY polynomial | infinity | 2.9094758 | air | surface 5 in the patent |
-| 9 | coordinate break |  | 0 |  |  |
-| 10 | sphere | infinity | 0 | air | surface 6 in the patent |
-| 11 | sphere | infinity | 1 | 1.5163 / 64.1 | surface 7 in the patent |
-| 12 | sphere | infinity | 0.4 | 1.5163 / 64.1 | surface 8 in the patent |
-| 13 | sphere | infinity |  |  | image |
+| 1 | coordinate break |  | 0 |  |  |
+| 2 | XY polynomial | infinity | 3.4219942 | 1.8061 / 40.9 | surface 1 in the patent |
+| 3 | coordinate break |  | 0 |  |  |
+| 4 | XY polynomial | infinity | -2.0991528 | mirror | mirror inside the prism, surface 2 in the patent |
+| 5 | coordinate break |  | 0 |  |  |
+| 6 | sphere | infinity | 0 | 1.8061 / 40.9 | stop, surface 3 in the patent |
+| 7 | XY polynomial | infinity | -2.6743046 | mirror | mirror inside the prism, surface 4 in the patent |
+| 8 | coordinate break |  | 0 |  |  |
+| 9 | XY polynomial | infinity | 2.9094758 | air | surface 5 in the patent |
+| 10 | coordinate break |  | 0 |  |  |
+| 11 | sphere | infinity | 0 | air | surface 6 in the patent |
+| 12 | sphere | infinity | 1 | 1.5163 / 64.1 | surface 7 in the patent |
+| 13 | sphere | infinity | 0.4 | 1.5163 / 64.1 | surface 8 in the patent |
+| 14 | sphere | infinity |  |  | image |
 
 Materials are index / Abbe number.
 
-| term | surface 1 | surface 3 | surface 6 | surface 8 |
+| term | surface 2 | surface 4 | surface 7 | surface 9 |
 |---|---|---|---|---|
 | K | 0 | 0 | 0 | 0 |
 | x^2 y^0 | 0.01713 | 0.012173 | -0.034769 | 0.012173 |
@@ -90,10 +91,11 @@ Materials are index / Abbe number.
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
 |---|---|---|---|---|---|---|
-| 2 | 0 | -0.4095748 | 47.53 | 0 | 0 | decenter first |
-| 4 | 0 | 1.8051189 | -154.3 | 0 | 0 | decenter first |
-| 7 | 0 | 0.7162345 | 154.3 | 0 | 0 | decenter first |
-| 9 | 0 | 0.4136417 | 11.45 | 0 | 0 | decenter first |
+| 1 | 0 | 0 | -12.42 | 0 | 0 | decenter first |
+| 3 | 0 | -0.4095748 | 47.53 | 0 | 0 | decenter first |
+| 5 | 0 | 1.8051189 | -154.3 | 0 | 0 | decenter first |
+| 8 | 0 | 0.7162345 | 154.3 | 0 | 0 | decenter first |
+| 10 | 0 | 0.4136417 | 11.45 | 0 | 0 | decenter first |
 
 ## Expected results
 
@@ -109,8 +111,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The first surface is tilted by 12.42 degrees against the light from the middle of the object. Surface 1
+  is only this tilt.
 - Check: rays with the printed aperture were traced to the image for all fields. They meet within
   0.004 to 0.016 mm (rms diameter).
-- Focal length: 7.98 mm in x and 7.82 mm in y, traced with rays close to the middle ray.
+- Focal length: 5.26 mm in x and 5.15 mm in y, traced with rays close to the middle ray.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | 1 | 0 | -2.89831E-04 | -2.22516E-06 | 2.48012E-08 | -1.00512E-10 | -5.26201E-13 | 0 |
 | 2 | 0 | -2.80786E-04 | -2.06248E-06 | 4.0618E-08 | 9.62828E-11 | -3.81457E-12 | 0 |
 | 5 | 0 | 4.95144E-09 | -2.35989E-10 | 8.84465E-12 | -1.11437E-13 | 0 | 0 |
-| 9 | 6.0886 | 6.91205E-05 | 4.14044E-08 | -5.08179E-08 | 1.35899E-09 | -1.38032E-11 | 5.27927E-14 |
+| 9 | 6.0886 | 6.91205E-05 | 4.14044E-07 | -5.08179E-08 | 1.35899E-09 | -1.38032E-11 | 5.27927E-14 |
 | 10 | 0 | -2.31922E-05 | 1.66104E-06 | -9.16356E-08 | 1.80389E-09 | -1.60924E-11 | 5.56586E-14 |
 | 11 | 0 | -2.31925E-05 | 1.66111E-06 | -9.16395E-08 | 1.80393E-09 | -1.60924E-11 | 5.56572E-14 |
 
@@ -97,4 +97,8 @@ Materials are index / Abbe number.
 - The power of the diffractive layer is 1000 times the small difference of the curvatures of its two
   sides. The last printed digit of these radii changes the focal length by some tenths of a percent,
   so small differences from the printed values are due to rounding.
+- Misprint: the patent prints the exponent of the term A6 of surface 9 as 10^-8. 10^-7 is used, close to
+  the 2.93 x 10^-7 of the similar example 3. With it the middle of the picture at the long end is sharp to
+  0.004 mm (root mean square) instead of 0.10 mm, and the edge at the short end lies 21.5 mm from the axis
+  instead of 22.6 mm; the printed focal length and field want 21.6 mm in every position.
 - The table was read by an AI from the text of the patent and traced before it was taken.
