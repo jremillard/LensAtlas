@@ -43,8 +43,8 @@ table runs from the eye to the screen.
 | 3 | infinity | 3.434 | air |  |
 | 4 | 38.835 | 4.05 | 1.788 / 47.4 | element 2 |
 | 5 | infinity | 1.351 | air |  |
-| 6 | -41.7068 | 1.785 | 1.923 / 18.9 | element 3 |
-| 7 | 78.466 | 7.175 | air |  |
+| 6 | -78.466 | 1.785 | 1.923 / 18.9 | element 3 |
+| 7 | 41.7068 | 7.175 | air |  |
 | 8 | 38.835 | 4.05 | 1.788 / 47.4 | element 4 |
 | 9 | infinity | 0.524 | air |  |
 | 10 | 38.835 | 4.05 | 1.788 / 47.4 | element 5 |
@@ -57,7 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 26.8 | mm | 0.107 | printed | TABLE II in text.md |
-| bf | paraxial focus from the last surface |  | 12.88 | mm | 0.3 | printed | TABLE II in text.md |
+| bf | paraxial focus from the last surface |  | 12.88 | mm | 0.45 | printed | TABLE II in text.md |
 
 ## Printed but not compared
 
@@ -67,10 +67,16 @@ Materials are index / Abbe number.
 
 - The patent lists the lenses from the screen to the eye. The order is turned round here, so that
   light enters from the eye.
-- Which side of the lenses is flat is not said in words. Flat sides towards the screen, as the table
-  lists front and rear, give both printed focal lengths. Other ways round do not.
-- The printed distance to the screen, 12.88 mm, is 0.18 mm longer than the one calculated on the
-  axis. The screen of the intensifier is curved, but its radius is not printed.
+- Which side of the negative lens faces the screen: table I lists the radius 78.466 mm in front and
+  41.7068 mm at the back, but three claims (12, 13 and 14) say "a front concave surface with a radius
+  of 41.7068 mm, a rear concave surface with a radius of 78.466 mm". The claims are right: with them
+  the light of the edge of the field comes together much better, and in example 1 the calculated
+  distance to the screen is 10.588 mm for the printed 10.58 mm. With the table it is 10.85 mm.
+- The four positive lenses have their flat side in front, towards the screen (claim 11). The minus
+  signs of table I are not used: the text calls the negative lens biconcave.
+- The printed distance to the screen, 12.88 mm, is 0.44 mm longer than the one calculated on the
+  axis. That is about half a dioptre for the eye. The screen of the intensifier is curved, but its
+  radius is not printed.
 - The screen is 18 mm wide.
 - The glasses are Ohara S-LAH64 and S-NPH2.
 - The table was read by an AI from the text of the patent and traced before it was taken.

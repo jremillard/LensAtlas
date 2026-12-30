@@ -62,6 +62,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.17 | mm | 0.017 | printed | TABLE 2 in text.md |
+| bf_air | paraxial image from surface 4, without the filter | air behind surface 4 | 7.03 | mm | 0.02 | printed | TABLE 2 in text.md |
+| f1_over_f | focal length of element 1 divided by that of the lens |  | -1.10 |  | 0.015 | printed | TABLE 2 in text.md |
 
 ## Printed but not compared
 
