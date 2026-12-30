@@ -83,7 +83,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The spaces after surface 6, 11 of the patent change with the object distance. The table gives all
   printed settings.
-- The object distance of the near setting is not printed. It was calculated so that the image falls
-  on the image plane, and the printed magnification then follows.
 - The table prints D0 = 2230.9761, the value of embodiment 2. With it the image is not in focus. The
   object distance was calculated from the image plane, and the printed magnification then follows.

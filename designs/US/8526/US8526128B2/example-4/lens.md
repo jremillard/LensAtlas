@@ -7,8 +7,8 @@
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 18.3
 - f_number: 2.56
 - half_field_deg: 38
@@ -31,11 +31,18 @@ surfaces. The focal length is 18.3 mm at f/2.56, with a half field of 38 degrees
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d7 | d15 |
+|---|---|---|---|
+| 1 | infinity | 3.93 | 15.9 |
+| 2 | 200 | 3.41 | 17.6 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -47,7 +54,7 @@ surfaces. The focal length is 18.3 mm at f/2.56, with a half field of 38 degrees
 | 4 | -240.38 | 0.1 | air |  |
 | 5 | 25.75 | 3.9 | 1.8348 / 42.7 | element 3 |
 | 6 | -36.68 | 2.1 | air |  |
-| 7 | infinity | 3.93 | air | stop |
+| 7 | infinity | d7 | air | stop |
 | 8 | 21.88 | 4 | 1.8348 / 42.7 | element 4 |
 | 9 | -12.24 | 1 | 1.5927 / 35.3 | element 5 |
 | 10 | 25.79 | 3.2 | air |  |
@@ -55,9 +62,9 @@ surfaces. The focal length is 18.3 mm at f/2.56, with a half field of 38 degrees
 | 12 | -226.3 | 2.3 | 1.8348 / 42.7 | element 7 |
 | 13 | -16.65 | 0.1 | air |  |
 | 14 | -61.77 | 2.2 | 1.8014 / 45.4 | element 8, asphere |
-| 15 | -22.31 | 13.9 | air |  |
+| 15 | -22.31 | d15 | air |  |
 | 16 | infinity | 2.5 | 1.5168 / 64.2 |  |
-| 17 | infinity | 2.51975 | air | to the image |
+| 17 | infinity | 0.519750 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -71,7 +78,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 18.3 | mm | 0.0732 | printed | lens table of Example 4 in text.md |
+| f_1 | focal length | position 1 | 18.3 | mm | 0.0732 | printed | lens table of Example 4 in text.md |
+| image_2 | paraxial image behind the last surface | position 2 | 0.51975 | mm | 0.05 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -83,8 +91,10 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The field is the one the patent names for the invention as a whole, not next to the table.
-- The spaces after surface 7, 15 of the patent change with the object distance. For an object at 200
-  mm the patent prints 3.41 and 17.6. These do not fit that distance: they bring an object at 90 mm
-  to a focus. So the lens is given at infinity only.
+- The spaces after surface 7, 15 of the patent change with the object distance. The table gives all
+  printed settings.
+- The table prints D2 = 13.9 for infinity. This is a misprint of 15.9: with 13.9 the image lies 2.52
+  mm behind the cover glass, in all other examples about 0.5 mm. With 15.9 it is 0.52 mm, and the
+  printed setting for 200 mm gives 0.48 mm.
 - The half field is the least one the text names for these examples (38 degrees or more), not one
   printed next to the table.

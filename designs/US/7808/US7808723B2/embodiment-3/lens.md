@@ -7,8 +7,8 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 56.36
 - f_number: 1.4
 - half_field_deg: 14.3
@@ -29,11 +29,18 @@ at f/1.4, with a half field of 14.3 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: 6.8 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 14.3 degrees.
 - Image plane at the printed distance, the last thickness.
+
+| position | object distance | d15 |
+|---|---|---|
+| 1 | infinity | 1 |
+| 2 | 343.84 | 13.18 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -53,7 +60,7 @@ at f/1.4, with a half field of 14.3 degrees.
 | 12 | -244.668 | 3.38 | 1.8061 / 40.9 | element 7 |
 | 13 | -60 | 0.1 | air |  |
 | 14 | 110 | 3.78 | 1.5924 / 68.3 | element 8 |
-| 15 | -177.69 | 1 | air |  |
+| 15 | -177.69 | d15 | air |  |
 | 16 | infinity | 3 | 1.48749 / 70.2 | element 9 |
 | 17 | -181.168 | 37.62 | air |  |
 | 18 | infinity | 2 | 1.51633 / 64.1 |  |
@@ -65,7 +72,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 56.36 | mm | 0.225 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 56.36 | mm | 0.225 | printed | lens table of Embodiment 3 in text.md |
+| magnification_2 | magnification | position 2 | -0.173 |  | 0.0017 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -73,11 +81,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The space after surface 15 of the patent changes with the object distance. The patent prints this
-  space as a range for the nearest object, but not how far away the object is. The lens is given at
-  infinity only.
+- The space after surface 15 of the patent changes with the object distance. The table gives all
+  printed settings.
+- The object distance of the near setting is not printed. It was calculated so that the image falls
+  on the image plane, and the printed magnification then follows.
 - Surfaces 18 and 19 are a plane plate of 2.00. The patent prints no glass for it. This file takes
   1.51633 / 64.1 (BK7 type): with it the image falls at the printed fB = 0.02. In air it would be
   missed by 0.68 mm.
-- For a near object at the magnification -0.173 the space after surface 15 is 13.18. The object
-  distance is not printed.
