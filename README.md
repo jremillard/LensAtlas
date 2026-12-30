@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **27,713 lenses** from 6,840 sources.
+There are **27,712 lenses** from 6,840 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -57,7 +57,7 @@ There are **27,713 lenses** from 6,840 sources.
 | &emsp;whole microscopes, objective with tube lens | 13 | 13 | 0 | 9 to 28 | 1.6 to 7.3 |
 | &emsp;relay, scan and condenser lenses | 78 | 74 | 4 | 1 to 22 | 8 to 90 |
 | &emsp;zoom lenses and zoom objectives | 60 | 55 | 5 | 5 to 24 | 1 to 1,320 |
-| **Endoscopes** | 495 | 357 | 138 | 1 to 40 | 0.15 to 59 |
+| **Endoscopes** | 494 | 357 | 137 | 1 to 40 | 0.15 to 59 |
 | **Telescopes** | 42 | 28 | 14 | 1 to 17 | 1 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
 | **Projection, with anamorphic** | 1,237 | 383 | 854 | 1 to 31 | 0.6 to 530 |
@@ -70,7 +70,7 @@ There are **27,713 lenses** from 6,840 sources.
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 16,939 |
+| even aspheres | 16,938 |
 | odd aspheres | 1,265 |
 | conics | 480 |
 | Forbes polynomials | 27 |
@@ -81,12 +81,12 @@ There are **27,713 lenses** from 6,840 sources.
 | gradient index | 682 |
 | mirrors | 1,296 |
 | tilted or decentered parts | 744 |
-| several zoom or focus positions | 9,607 |
-| object at a finite distance | 4,314 |
+| several zoom or focus positions | 9,606 |
+| object at a finite distance | 4,313 |
 | infrared, beyond 2 um | 137 |
 | extreme ultraviolet | 114 |
 
-How they were read: 20,568 by a program from patent tables, 77 from the LensLibrary, 7068 by an AI from the source.
+How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 7068 by an AI from the source.
 
 <!-- end of lenses -->
 

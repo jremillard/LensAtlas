@@ -44,8 +44,8 @@ of curvature and c = 1/R.
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
 | Spheres and planes, nothing else | 7,772 | 28% | 2,543 | 1894 to 2026 |
-| Conic constant, on any surface | 13,103 | 47% | 3,311 | 1974 to 2026 |
-| Even powers of r | 18,210 | 66% | 4,353 | 1975 to 2026 |
+| Conic constant, on any surface | 13,102 | 47% | 3,311 | 1974 to 2026 |
+| Even powers of r | 18,209 | 66% | 4,353 | 1975 to 2026 |
 | Odd powers of r | 1,311 | 5% | 347 | 1984 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
@@ -63,7 +63,7 @@ of curvature and c = 1/R.
 | Gradient index | 695 | 3% | 72 | 1978 to 2003 |
 | Ideal lens (stands for unknown optics) | 15 | under 1% | 11 | 1936 to 2001 |
 
-A lens counts in every form it has, so the shares add up to more than 100%. 25,460 of 27,713 lenses need nothing but spheres, conics, even powers and odd powers.
+A lens counts in every form it has, so the shares add up to more than 100%. 25,459 of 27,712 lenses need nothing but spheres, conics, even powers and odd powers.
 
 <!-- end of forms -->
 
@@ -88,7 +88,7 @@ polynomials, Zernike terms and off-axis conics.
 | 2005 to 2009 | 362 | 16 | 992 | 51 | 102 | 0 | 127 | 1,650 |
 | 2010 to 2014 | 444 | 5 | 2,573 | 154 | 9 | 0 | 10 | 3,195 |
 | 2015 to 2019 | 633 | 1 | 3,958 | 644 | 19 | 0 | 59 | 5,314 |
-| 2020 to 2024 | 477 | 1 | 3,107 | 242 | 11 | 3 | 114 | 3,955 |
+| 2020 to 2024 | 477 | 1 | 3,106 | 242 | 11 | 3 | 114 | 3,954 |
 | since 2025 | 229 | 0 | 1,203 | 134 | 0 | 24 | 35 | 1,625 |
 
 <!-- end of kinds -->
@@ -112,7 +112,7 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | 2005 to 2009 | 272 | 602 | 264 | 82 | 34 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 334 | 1,049 | 770 | 550 | 40 | 2 | r<sup>10</sup> | r<sup>40</sup> | 6 |
 | 2015 to 2019 | 543 | 932 | 1,098 | 1,751 | 355 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
-| 2020 to 2024 | 191 | 391 | 342 | 1,103 | 1,344 | 105 | r<sup>16</sup> | r<sup>30</sup> | 12 |
+| 2020 to 2024 | 190 | 391 | 342 | 1,103 | 1,344 | 105 | r<sup>16</sup> | r<sup>30</sup> | 12 |
 | since 2025 | 64 | 220 | 273 | 186 | 337 | 316 | r<sup>16</sup> | r<sup>30</sup> | 8 |
 
 <!-- end of orders -->
@@ -140,7 +140,7 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | owner | aspheric lenses | middle lens | above r<sup>20</sup> | odd powers | use a conic constant |
 |---|---:|---:|---:|---:|---:|
 | Largan | 3,367 | r<sup>16</sup> | 332 | 5 | 99% |
-| Olympus | 2,757 | r<sup>10</sup> | 0 | 2 | 42% |
+| Olympus | 2,756 | r<sup>10</sup> | 0 | 2 | 42% |
 | Canon | 2,487 | r<sup>10</sup> | 0 | 192 | 57% |
 | Fujifilm and Fujinon | 1,485 | r<sup>14</sup> | 2 | 993 | 62% |
 | AAC and Raytech | 1,303 | r<sup>18</sup> | 28 | 0 | 100% |
