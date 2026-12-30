@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 5.9 mm, f/1.88
+# Miniature camera lens, 8 elements, 5.86 mm, f/1.82
 
 - lens: US11226473B2/table-7
 - source: US11226473B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.9
-- f_number: 1.88
+- focal_length_mm: 5.86
+- f_number: 1.82
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +18,7 @@
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
 system including eight lenses of +++−+−+−, −++−+++− or +−+−++−− refractive powers". It has 8
-elements and 16 aspheric surfaces. The focal length is 5.9 mm at f/1.88.
+elements and 16 aspheric surfaces. The focal length is 5.86 mm at f/1.82.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ elements and 16 aspheric surfaces. The focal length is 5.9 mm at f/1.88.
 
 - Object at infinity.
 - Stop: surface 2.
-- F-number 1.88 (focal length divided by entrance pupil diameter).
+- F-number 1.82 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 4.7.
 - Image plane at the printed distance, the last thickness.
 
@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.9 | mm | 0.0368 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 5.86 | mm | 0.078 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -97,3 +97,8 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 6 micrometers (rms). Rays at the edge of
   the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
   smaller in use.
+- The aspheric terms are printed with five decimals only. For the high powers that is too coarse
+  near the edge, so rays through the outer part of the aperture and field do not meet.
+- The focal length printed next to the table is 5.86 mm; the table gives 5.930 mm (1.2 % off). The
+  printed focal lengths of elements 2, 3, 6 and 7 follow with 1.5465 in place of the printed index
+  1.5441, and with it the whole lens has 5.86 mm.

@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 7.48
 - f_number: 2.4
+- half_field_deg: 15.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by TOKYO VISIONARY OPTICS CO., LTD. from the patent "Imaging lens". It has 5
-elements and 10 aspheric surfaces. The focal length is 7.48 mm at f/2.4.
+elements and 10 aspheric surfaces. The focal length is 7.48 mm at f/2.4, with a half field of 15.1
+degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ elements and 10 aspheric surfaces. The focal length is 7.48 mm at f/2.4.
 - Object at infinity.
 - Stop: surface 1.
 - F-number 2.4 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 15.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

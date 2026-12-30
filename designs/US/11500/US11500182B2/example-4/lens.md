@@ -32,7 +32,7 @@ of 60 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - F-number 2.07 (focal length divided by entrance pupil diameter).
 - Half field: 60 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -86,3 +86,8 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 2.1 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- Rays more than 20 degrees off the axis do not meet well. A term of surface 6 seems to be
+  misprinted: with A8 near -0.77 in place of -0.393627 they meet (example 3 has -0.829). The printed
+  value is kept.
+- Stop: the patent says that the stop is between the first and the second lens and prints no
+  distance. It is taken at the first surface of the second lens.

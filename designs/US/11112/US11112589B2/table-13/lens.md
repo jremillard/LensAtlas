@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 2.77 mm, f/1.99
+# Miniature camera lens, 4 elements, 2.79 mm, f/1.99
 
 - lens: US11112589B2/table-13
 - source: US11112589B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: 2.77
+- focal_length_mm: 2.79
 - f_number: 1.99
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 2.77 mm at f/1.99.
+assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 2.79 mm at f/1.99.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 2.77 m
 - Object at a distance of 700 from surface 1.
 - Stop: surface 3.
 - F-number 1.99 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 2.27.
+- Field: image heights up to 2.40.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.77 | mm | 0.0111 | printed | TABLE-US-00013 or the text next to it |
+| f | focal length |  | 2.79 | mm | 0.024 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6, 7, 8, 9, 10.
+- The focal length printed next to the table is 2.79 mm; the table gives 2.772 mm (0.7 % off). The
+  patent rounds the indices to two decimals.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.75
 - f_number: 2.28
-- half_field_deg: 50
+- half_field_deg: 12.66
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system".
 It has 6 elements and 12 aspheric surfaces. The focal length is 5.75 mm at f/2.28, with a half field
-of 50 degrees.
+of 12.66 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ of 50 degrees.
 - Object at infinity.
 - Stop: surface 5.
 - F-number 2.28 (focal length divided by entrance pupil diameter).
-- Half field: 50 degrees.
+- Half field: 12.66 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

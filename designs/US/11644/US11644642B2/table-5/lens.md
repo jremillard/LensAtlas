@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6 mm, f/2.18
+# Miniature camera lens, 7 elements, 6 mm, f/2.14
 
 - lens: US11644642B2/table-5
 - source: US11644642B2
@@ -10,14 +10,14 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6
-- f_number: 2.18
+- f_number: 2.14
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 14 aspheric surfaces. The focal length is 6 mm at f/2.18.
+system". It has 7 elements and 14 aspheric surfaces. The focal length is 6 mm at f/2.14.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 6 mm at
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 2.18 (focal length divided by entrance pupil diameter).
+- F-number 2.14 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 4.56.
 - Image plane at the printed distance, the last thickness.
 
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 2 micrometers (rms). Rays at the edge of
   the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
   smaller in use.
+- The aspheric terms are printed with three decimals only. For the high powers that is too coarse
+  near the edge, so rays through the outer part of the aperture and field do not meet.

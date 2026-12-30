@@ -91,3 +91,5 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (4.038 mm) can differ a little from the printed one.
+- Rays do not meet well: about 0.03 mm on the axis at half the aperture and 0.1 to 0.2 mm off the
+  axis. Every number agrees with the text of the patent. No single misprint explains it.

@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 4.57 mm, f/1.79
+# Wide-angle lens, 6 elements, 4.54 mm, f/1.84
 
 - lens: US11573402B2/table-5
 - source: US11573402B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.57
-- f_number: 1.79
-- half_field_deg: 71
+- focal_length_mm: 4.54
+- f_number: 1.84
+- half_field_deg: 41.0
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 4.57 mm at f/1.79, with a
-half field of 71 degrees.
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 4.54 mm at f/1.84, with a
+half field of 41.0 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ half field of 71 degrees.
 
 - Object at infinity.
 - Stop: 0.5241 behind surface 1, as printed in the patent.
-- F-number 1.79 (focal length divided by entrance pupil diameter).
-- Half field: 71 degrees.
+- F-number 1.84 (focal length divided by entrance pupil diameter).
+- Half field: 41.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.57 | mm | 0.0709 | printed | TABLE-US-00005 or the text next to it |
+| f | focal length |  | 4.54 | mm | 0.0709 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,6 +91,3 @@ Materials are index / Abbe number.
   1.546 for 1.55 / 56.1, 1.667 for 1.67 / 20.4 the focal length is 4.563 mm and the rays meet; with
   the printed ones it is 4.507 mm. These finer indices are those of common plastics and glasses with
   the same Abbe number, our choice.
-- Rays in the inner 85 percent of the aperture meet within 1.6 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.

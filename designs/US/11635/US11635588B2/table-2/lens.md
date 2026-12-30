@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.61
 - f_number: 1.83
-- half_field_deg: 53
+- half_field_deg: 40.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging lens
 assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 4.61 mm at f/1.83, with a
-half field of 53 degrees.
+half field of 40.1 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ half field of 53 degrees.
 - Object at infinity.
 - Stop: 0.5756 behind surface 1, as printed in the patent.
 - F-number 1.83 (focal length divided by entrance pupil diameter).
-- Half field: 53 degrees.
+- Half field: 40.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | 6 | -19.4268 | -4.786E-02 | -1.7929E-02 | 1.976E-01 | -9.0594E-01 | 1.9839E+00 | -2.6132E+00 | 2.0719E+00 | -9.1612E-01 | 1.75E-01 |
 | 7 | 99 | -1.0141E-01 | -4.6538E-02 | 2.7557E-01 | -6.5332E-01 | 9.8528E-01 | -9.439E-01 | 5.4532E-01 | -1.7521E-01 | 2.362E-02 |
 | 8 | 99 | -5.9675E-02 | -1.4969E-01 | 4.3466E-01 | -6.8029E-01 | 6.8619E-01 | -4.2021E-01 | 1.482E-01 | -2.745E-02 | 2.0391E-03 |
-| 9 | -36.2477 | 6.3373E-02 | -1.117E-01 | 1.4644E-02 | 7.3567E-02 | -8.5461E-02 | 4.6657E-02 | -1.3943E-02 | 2.1856E-03 | 1.4044E-04 |
+| 9 | -36.2477 | 6.3373E-02 | -1.117E-01 | 1.4644E-02 | 7.3567E-02 | -8.5461E-02 | 4.6657E-02 | -1.3943E-02 | 2.1856E-03 | -1.4044E-04 |
 | 10 | 99 | 1.2512E-01 | -1.6595E-01 | 1.0651E-01 | -4.597E-02 | 1.3428E-02 | -2.5893E-03 | 3.154E-04 | -2.2086E-05 | 6.8195E-07 |
 | 11 | -0.7135 | -9.8712E-02 | -9.1777E-03 | 1.4565E-02 | -4.1604E-03 | 6.2442E-04 | -5.5446E-05 | 2.8632E-06 | -7.5314E-08 | 6.5322E-10 |
 | 12 | -1.0271 | -1.805E-01 | 9.0197E-02 | -4.1517E-02 | 1.3172E-02 | -2.6922E-03 | 3.4767E-04 | -2.7367E-05 | 1.198E-06 | -2.2363E-08 |
@@ -91,3 +91,5 @@ Materials are index / Abbe number.
   1.667 for 1.67 / 20.4 the focal length is 4.605 mm and the rays meet; with the printed ones it is
   4.609 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- The patent prints A20 of surface 9 without the minus sign. With it the rays meet over nearly the
+  whole field, without it they do not.

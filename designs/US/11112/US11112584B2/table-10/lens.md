@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 7.48 mm, f/2.63
+# Miniature camera lens, 6 elements, 7.50 mm, f/2.63
 
 - lens: US11112584B2/table-10
 - source: US11112584B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 7.48
+- focal_length_mm: 7.50
 - f_number: 2.63
 - half_field_deg: 24.7
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Imaging lens assembly".
-It has 6 elements and 12 aspheric surfaces. The focal length is 7.48 mm at f/2.63, with a half field
+It has 6 elements and 12 aspheric surfaces. The focal length is 7.50 mm at f/2.63, with a half field
 of 24.7 degrees.
 
 ## Conventions
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.48 | mm | 0.239 | printed | TABLE-US-00010 or the text next to it |
+| f | focal length |  | 7.50 | mm | 0.255 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+- The focal length printed next to the table is 7.50 mm; the table gives 7.257 mm (3.2 % off). The
+  patent rounds the indices to two decimals.

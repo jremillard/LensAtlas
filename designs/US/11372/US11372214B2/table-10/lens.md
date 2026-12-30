@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | -1.301 | 2.14E-01 | -1.286E-01 | 6.466E-02 | -2.243E-02 | 4.97E-03 | -6.247E-04 | 3.347E-05 |
-| 2 | -16.86 | 2.415E-01 | 1.509E-01 | -8.609E-01 | 1.726E+00 | -1.805E+00 | -1.001E+00 | -2.287E-01 |
+| 2 | -16.86 | 2.415E-01 | 1.509E-01 | -8.609E-01 | 1.726E+00 | -1.805E+00 | 1.001E+00 | -2.287E-01 |
 | 3 | 2.74 | -3.077E-02 | -2.751E-01 | 1.259E+00 | -3.478E+00 | 5.736E+00 | -5.086E+00 | 1.868E+00 |
 | 4 | -13.89 | 8.448E-03 | -3.457E-01 | 1.477E+00 | -3.996E+00 | 7.541E+00 | -8.726E+00 | 4.64E+00 |
 | 6 | 13.78 | 1.05E-01 | -4.094E-01 | 2.333E-01 | 4.543E+00 | -2.505E+01 | 5.3E+01 | -4.34E+01 |
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+- A14 of surface 2 is printed as -1.001E+00. With the plus sign the rays meet within 0.01 mm up to
+  60 degrees, with the minus sign they miss the lens beyond 40 degrees.

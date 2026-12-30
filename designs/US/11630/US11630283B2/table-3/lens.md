@@ -86,3 +86,5 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (6.099 mm) can differ a little from the printed one.
+- Rays more than about 12 degrees off the axis do not meet. The aspheric table ends with A20, where
+  the terms of the last lenses are still large, so higher terms seem to be missing in the patent.

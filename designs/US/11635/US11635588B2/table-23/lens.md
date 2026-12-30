@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 4 | -2.9025 | -2.924E-02 | 1.1883E-01 | -2.7628E-01 | 8.3712E-01 | -1.5677E+00 | 1.7855E+00 | -1.1168E+00 | 2.9715E-01 | 9.0688E-03 |
 | 5 | 4.2878 | -4.8712E-02 | -3.0931E-02 | 1.5783E-01 | -6.775E-01 | 1.6167E+00 | -2.4737E+00 | 2.3945E+00 | -1.3555E+00 | 3.4652E-01 |
 | 6 | 1.0947 | -4.2411E-02 | -8.3271E-03 | 5.4335E-02 | -3.5478E-01 | 9.0995E-01 | -1.3935E+00 | 1.2723E+00 | -6.4375E-01 | 1.4007E-01 |
-| 7 | 99 | -3.4651E-02 | -5.5043E-01 | 2.0625E+00 | 4.9801E+00 | 7.746E+00 | -7.7174E+00 | 4.7711E+00 | -1.6721E+00 | 2.5344E-01 |
+| 7 | 99 | -3.4651E-02 | -5.5043E-01 | 2.0625E+00 | -4.9801E+00 | 7.746E+00 | -7.7174E+00 | 4.7711E+00 | -1.6721E+00 | 2.5344E-01 |
 | 8 | 99 | -6.7913E-03 | -3.7852E-01 | 8.5278E-01 | -1.2047E+00 | 1.086E+00 | -5.965E-01 | 1.9216E-01 | -3.3276E-02 | 2.3751E-03 |
 | 9 | -98.9996 | 1.3945E-01 | -2.9658E-01 | 3.4347E-01 | -3.0239E-01 | 1.7611E-01 | -6.3712E-02 | 1.3727E-02 | -1.6093E-03 | 7.8838E-05 |
 | 10 | -99 | 6.1062E-02 | -8.5415E-02 | 6.3914E-02 | -4.4658E-02 | 2.1502E-02 | -6.3226E-03 | 1.0945E-03 | -1.033E-04 | 4.1243E-06 |
@@ -90,3 +90,5 @@ Materials are index / Abbe number.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.646 for 1.65 / 23.5
   the focal length is 4.891 mm and the rays meet; with the printed ones it is 4.891 mm. These finer
   indices are those of common plastics and glasses with the same Abbe number, our choice.
+- The patent prints A10 of surface 7 without the minus sign. With it the rays meet over nearly the
+  whole field, without it they do not.

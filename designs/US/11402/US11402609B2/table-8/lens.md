@@ -1,4 +1,4 @@
-# Wide-angle lens, 4 elements, 2 mm, f/1.45
+# Wide-angle lens, 4 elements, 2.41 mm, f/1.45
 
 - lens: US11402609B2/table-8
 - source: US11402609B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2
+- focal_length_mm: 2.41
 - f_number: 1.45
 - half_field_deg: 71.35
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by TAMRON CO., LTD. from the patent "Optical system and imaging apparatus". It has
-4 elements and 6 aspheric surfaces. The focal length is 2 mm at f/1.45, with a half field of 71.35
-degrees.
+4 elements and 6 aspheric surfaces. The focal length is 2.41 mm at f/1.45, with a half field of
+71.35 degrees.
 
 ## Conventions
 
@@ -57,20 +57,20 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A6 | A8 | A10 | A12 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -0.769079 | 2.70705E-03 | -1.60653E-04 | 5.37853E-06 | -8.15435E-08 |
-| 4 | -1.71633 | 6.40322E-03 | -1.66872E-04 | 8.18927E-06 | -8.16843E-09 |
-| 6 | -0.839844 | -1.85333E-04 | 8.59034E-06 | -5.56907E-08 | 0 |
-| 7 | 7.31789 | -4.46747E-04 | 3.81024E-05 | -3.80322E-07 | 0 |
-| 8 | -3.70256 | -7.59605E-04 | 4.68472E-06 | 3.51524E-07 | -4.72965E-09 |
-| 9 | 1.20079 | 6.28101E-04 | -1.38486E-05 | 7.14766E-07 | 5.23355E-09 |
+| 3 | -7.69079E-01 | 2.70705E-03 | -1.60653E-04 | 5.37853E-06 | -8.15435E-08 |
+| 4 | -1.71633E+00 | 6.40322E-03 | -1.66872E-04 | 8.18927E-06 | -8.16843E-09 |
+| 6 | -8.39844E-01 | -1.85333E-04 | 8.59034E-06 | -5.56907E-08 | 0 |
+| 7 | 7.31789E+00 | -4.46747E-04 | 3.81024E-05 | -3.80322E-07 | 0 |
+| 8 | -3.70256E+00 | -7.59605E-04 | 4.68472E-06 | 3.51524E-07 | -4.72965E-09 |
+| 9 | 1.20079E+00 | 6.28101E-04 | -1.38486E-05 | 7.14766E-07 | 5.23355E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2 | mm | 0.951 | printed | TABLE-US-00008 or the text next to it |
+| f | focal length |  | 2.41 | mm | 0.951 | printed | TABLE-US-00008 or the text next to it |
 
 ## Printed but not compared
 
@@ -80,3 +80,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The columns B, C, D and E of the aspheric table are the terms r^4, r^6, r^8 and r^10, as in the
+  other examples of the patent. The lens is made for 850 nm; at the d line the best focus lies about
+  0.1 mm away from the printed image plane.

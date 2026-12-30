@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.597
 - f_number: 1.76
-- half_field_deg: 19.375
+- half_field_deg: 38.75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
 including seven lenses of ++++−+− refractive powers". It has 7 elements and 14 aspheric surfaces.
-The focal length is 3.597 mm at f/1.76, with a half field of 19.375 degrees.
+The focal length is 3.597 mm at f/1.76, with a half field of 38.75 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ The focal length is 3.597 mm at f/1.76, with a half field of 19.375 degrees.
 - Object at infinity.
 - Stop: 0.393 behind surface 1, as printed in the patent.
 - F-number 1.76 (focal length divided by entrance pupil diameter).
-- Half field: 19.375 degrees.
+- Half field: 38.75 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

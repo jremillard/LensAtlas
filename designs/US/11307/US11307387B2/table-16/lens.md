@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.23 mm
+# Miniature camera lens, 7 elements, 4.25 mm, f/1.27
 
 - lens: US11307387B2/table-16
 - source: US11307387B2
@@ -9,7 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.23
+- focal_length_mm: 4.25
+- f_number: 1.27
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +18,7 @@
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system
 including seven lenses of +−++−+−, +−+−++− or +−+−+−− refractive powers". It has 7 elements and 14
-aspheric surfaces. The focal length is 4.23 mm.
+aspheric surfaces. The focal length is 4.25 mm at f/1.27.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ aspheric surfaces. The focal length is 4.23 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 1.27 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 3.65.
 - Image plane at the printed distance, the last thickness.
 
@@ -68,7 +69,7 @@ Materials are index / Abbe number.
 | 5 | 0.4289 | -5.5627E-02 | 2.8673E-02 | -5.2592E-04 | -9.2455E-02 | 1.7659E-01 | -1.6302E-01 | 7.9165E-02 | -1.5812E-02 | 0 |
 | 6 | 5 | -1.548E-02 | 4.9773E-03 | -6.802E-02 | 1.4936E-01 | -2.0304E-01 | 1.5682E-01 | -6.1372E-02 | 9.2323E-03 | 0 |
 | 8 | 5 | -1.1006E-01 | 1.8973E-01 | -8.2963E-01 | 2.1588E+00 | -3.6614E+00 | 3.9601E+00 | -2.6023E+00 | 9.516E-01 | -1.4991E-01 |
-| 9 | 5 | -1.4063E-01 | 2.0425E-01 | 0 | 6.2004E-01 | -5.1594E-01 | 2.5959E-01 | -5.0349E-02 | -1.0104E-02 | 4.1242E-03 |
+| 9 | 5 | -1.4063E-01 | 2.0425E-01 | -4.6558E-01 | 6.2004E-01 | -5.1594E-01 | 2.5959E-01 | -5.0349E-02 | -1.0104E-02 | 4.1242E-03 |
 | 10 | -99 | -1.0653E-01 | 1.4984E-01 | -8.7116E-02 | -1.6328E-01 | 2.7403E-01 | -2.0912E-01 | 1.1445E-01 | -4.2087E-02 | 6.8422E-03 |
 | 11 | -86.3823 | -1.4597E-01 | 1.2989E-01 | 2.5213E-02 | -1.4615E-01 | 5.3189E-02 | 5.7403E-02 | -5.351E-02 | 1.6305E-02 | -1.754E-03 |
 | 12 | -99 | 1.8204E-01 | -6.1383E-01 | 8.412E-01 | -7.3857E-01 | 4.0131E-01 | -1.3397E-01 | 2.6826E-02 | -2.9419E-03 | 1.3424E-04 |
@@ -80,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.23 | mm | 0.0442 | printed | TABLE-US-00016 or the text next to it |
+| f | focal length |  | 4.25 | mm | 0.064 | printed | TABLE-US-00016 or the text next to it |
 
 ## Printed but not compared
 
@@ -90,8 +91,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals, so the focal length that follows from the table
-  (4.193 mm) can differ a little from the printed one.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   none, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+- A8 of surface 9 is printed as "4.6558E411". It is read as -4.6558E-01: only with this value do the
+  rays meet, and the other examples have -0.38 to -0.68 there.
+- The focal length printed next to the table is 4.25 mm; the table gives 4.193 mm (1.3 % off). The
+  patent rounds the indices to two decimals.

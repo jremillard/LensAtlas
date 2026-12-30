@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | 1 | -9.413 | 4.1168E-01 | -7.3665E-01 | 1.7487E+00 | -3.5538E+00 | 5.5163E+00 | -5.968E+00 | 4.1859E+00 | -1.6995E+00 | 3.0346E-01 |
 | 2 | 5.7434 | -1.0317E-02 | 7.2165E-02 | -3.4916E-01 | 1.2846E+00 | -3.051E+00 | 4.6162E+00 | -4.2951E+00 | 2.2432E+00 | -5.033E-01 |
 | 3 | -2.5186 | 1.3172E-02 | 7.2797E-02 | 2.094E-01 | -1.3656E+00 | 3.5371E+00 | -5.2542E+00 | 4.5733E+00 | -2.1455E+00 | 4.0801E-01 |
-| 4 | -73.3485 | 5.07E-02 | 2.0417E-01 | -5.4719E-01 | 1.8994E+00 | 4.4621E+00 | 6.8427E+00 | -6.1422E+00 | 2.8439E+00 | -4.481E-01 |
+| 4 | -73.3485 | 5.07E-02 | 2.0417E-01 | -5.4719E-01 | 1.8994E+00 | -4.4621E+00 | 6.8427E+00 | -6.1422E+00 | 2.8439E+00 | -4.481E-01 |
 | 5 | 99 | -1.4561E-01 | 1.1719E-01 | -2.5713E-01 | 1.2581E+00 | -3.3013E+00 | 5.5925E+00 | -5.8305E+00 | 3.3563E+00 | -8.1976E-01 |
 | 6 | -99 | -1.0628E-01 | 1.7413E-01 | -4.8834E-01 | 1.5359E+00 | -2.892E+00 | 3.56E+00 | -2.756E+00 | 1.2084E+00 | -2.3179E-01 |
 | 7 | -4.2644 | -1.4188E-01 | 2.5341E-02 | -4.6865E-02 | 6.6386E-02 | -5.0989E-02 | 2.4959E-02 | -7.5636E-03 | 1.2831E-03 | -9.3491E-05 |
@@ -89,3 +89,5 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 6.6 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- The patent prints A12 of surface 4 without the minus sign. With it the rays meet over nearly the
+  whole field, without it they do not, and the other examples have it negative.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 3.64 mm, f/3.64
+# Miniature camera lens, 4 elements, 3.64 mm, f/2.27
 
 - lens: US11333848B2/example-1
 - source: US11333848B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.64
-- f_number: 3.64
+- f_number: 2.27
 - half_field_deg: 38.28
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Four-piece optical lens
-system". It has 4 elements and 8 aspheric surfaces. The focal length is 3.64 mm at f/3.64, with a
+system". It has 4 elements and 8 aspheric surfaces. The focal length is 3.64 mm at f/2.27, with a
 half field of 38.28 degrees.
 
 ## Conventions
@@ -33,7 +33,7 @@ half field of 38.28 degrees.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number 3.64 (focal length divided by entrance pupil diameter).
+- F-number 2.27 (focal length divided by entrance pupil diameter).
 - Half field: 38.28 degrees.
 - Image plane at the printed distance, the last thickness.
 

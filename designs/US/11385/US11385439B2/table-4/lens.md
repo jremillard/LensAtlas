@@ -1,4 +1,4 @@
-# Telephoto lens, 5 elements, 5.42 mm
+# Telephoto lens, 5 elements, 5.51 mm
 
 - lens: US11385439B2/table-4
 - source: US11385439B2
@@ -9,15 +9,15 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.42
-- half_field_deg: 6
+- focal_length_mm: 5.51
+- half_field_deg: 23.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging lens set". It
-has 5 elements and 10 aspheric surfaces. The focal length is 5.42 mm, with a half field of 6
+has 5 elements and 10 aspheric surfaces. The focal length is 5.51 mm, with a half field of 23.2
 degrees.
 
 ## Conventions
@@ -33,7 +33,7 @@ degrees.
 - Object at infinity.
 - Stop: 0.525 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 6 degrees.
+- Half field: 23.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.42 | mm | 0.0217 | printed | TABLE-US-00004 or the text next to it |
+| f | focal length |  | 5.51 | mm | 0.099 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,5 +82,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals, so the focal length that follows from the table
-  (5.419 mm) can differ a little from the printed one.
+- The focal length printed next to the table is 5.51 mm; the table gives 5.419 mm (1.7 % off). The
+  patent rounds the indices to two decimals.

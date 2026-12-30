@@ -1,4 +1,4 @@
-# Telephoto lens, 5 elements, 2 mm, f/1.28
+# Telephoto lens, 5 elements, 2.06 mm, f/1.28
 
 - lens: US11525980B2/table-25
 - source: US11525980B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: 2
+- focal_length_mm: 2.06
 - f_number: 1.28
-- half_field_deg: 6
+- half_field_deg: 89.0
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Camera lens group". It has 5
-elements and 6 aspheric surfaces. The focal length is 2 mm at f/1.28, with a half field of 6
+elements and 6 aspheric surfaces. The focal length is 2.06 mm at f/1.28, with a half field of 89.0
 degrees.
 
 ## Conventions
@@ -34,7 +34,7 @@ degrees.
 - Object at a distance of 2500 from surface 1.
 - Stop: surface 5.
 - F-number 1.28 (focal length divided by entrance pupil diameter).
-- Half field: 6 degrees.
+- Half field: 89.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2 | mm | 0.52 | printed | TABLE-US-00025 or the text next to it |
+| f | focal length |  | 2.06 | mm | 0.52 | printed | TABLE-US-00025 or the text next to it |
 
 ## Printed but not compared
 
