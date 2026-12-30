@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- magnification: 0.16666666666666666
+- magnification: 0.166667
 - numerical_aperture: 0.73
 - wavelength_um: 0.2484
 - reading: AI
@@ -104,7 +104,7 @@ The number in the material column is the index at 248.4 nm.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| magnification | magnification |  | 0.1666666667 |  | 0.000667 | printed | text |
+| magnification | magnification |  | 0.166667 |  | 0.000667 | printed | text |
 
 ## Printed but not compared
 
