@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Nikon Corporation from the patent "Aspherical lens and optical instrument using
-the same". It has 17 elements and 2 aspheric surfaces. The focal length is 9.6 mm at f/2.8, with a
+the same". It has 17 elements and 3 aspheric surfaces. The focal length is 9.6 mm at f/2.8, with a
 half field of 56.45 degrees.
 
 ## Conventions
@@ -45,7 +45,7 @@ half field of 56.45 degrees.
 | 1 | 46.0209 | 3 | 1.83481 / 42.72 | element 1 |
 | 2 | 29.8742 | 6.55 | air |  |
 | 3 | 33.4995 | 2.47 | 1.74443 / 49.52 | element 2 |
-| 4 | 13.7722 | 0.03 | 1.6935 / 53.22 | element 3 |
+| 4 | 13.7722 | 0.03 | 1.6935 / 53.22 | element 3, asphere |
 | 5 | 13.7722 | 8.5 | air | asphere |
 | 6 | 163.1457 | 2 | 1.603 / 65.47 | element 4 |
 | 7 | 23.1139 | 4.87 | air |  |
@@ -75,14 +75,15 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | -1.5636 | 7.8427E-06 | -5.7179E-08 | -1.7445E-10 | 4.1395E-13 |
-| 8 | -3.4604 | -6.0804E-05 | -3.8043E-08 | -8.5317E-10 | 6.4739E-12 |
+| 4 | -1.5636 | 7.8427e-06 | -5.7179e-08 | -1.7445e-10 | 4.1395e-13 |
+| 5 | -1.5636 | 7.8427e-06 | -5.7179e-08 | -1.7445e-10 | 4.1395e-13 |
+| 8 | -3.4604 | -6.0804e-05 | -3.8043e-08 | -8.5317e-10 | 6.4739e-12 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 9.6 | mm | 0.051 | printed | lens table of Example 3 in text.md |
+| f | focal length |  | 9.6 | mm | 0.05 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -93,3 +94,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 4, the face between the glass and the thin aspheric layer, has the same asphere as surface
+  5. The patent adds a cosine ripple (amplitude A = 0.010, period T = 17.99) to surface 4, to show
+  the effect of a small error of shape. The ripple is left out here.

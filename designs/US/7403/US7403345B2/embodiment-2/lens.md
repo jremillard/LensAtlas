@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 6.42 to 18.49 mm, f/1.88 to 3.43
+# Zoom lens, 8 elements, 6.42 to 18.48952 mm, f/1.8778 to 3.4338
 
 - lens: US7403345B2/embodiment-2
 - source: US7403345B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.42 to 18.49
-- f_number: 1.88 to 3.43
+- focal_length_mm: 6.42 to 18.48952
+- f_number: 1.8778 to 3.4338
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Corporation from the patent "Zoom optical system and electronic imaging
 apparatus using the same". It has 8 elements and 7 aspheric surfaces. The focal length is 6.42 to
-18.49 mm at f/1.88 to 3.43. The table gives 3 positions.
+18.48952 mm at f/1.8778 to 3.4338. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ apparatus using the same". It has 8 elements and 7 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 4 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -72,13 +72,13 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 1 | -6.7681 | 0 | 1.0812E-06 | -1.3937E-08 |
-| 3 | -7.1823 | 2.5037E-04 | 4.0271E-07 | -1.3487E-08 |
-| 5 | -1.0055 | -2.1413E-04 | 0 | 0 |
-| 6 | -43.9099 | -1.2952E-04 | 0 | 0 |
-| 10 | 0 | -3.691E-03 | 8.6183E-05 | -2.7146E-05 |
-| 11 | 0 | -4.8312E-04 | 1.1957E-05 | 0 |
-| 13 | 0 | -3.7266E-04 | 0 | 0 |
+| 1 | -6.7681 |  | 1.0812e-06 | -1.3937e-08 |
+| 3 | -7.1823 | 0.00025037 | 4.0271e-07 | -1.3487e-08 |
+| 5 | -1.0055 | -0.00021413 |  |  |
+| 6 | -43.9099 | -0.00012952 |  |  |
+| 10 | 0 | -0.003691 | 8.6183e-05 | -2.7146e-05 |
+| 11 | 0 | -0.00048312 | 1.1957e-05 |  |
+| 13 | 0 | -0.00037266 |  |  |
 
 ## Expected results
 

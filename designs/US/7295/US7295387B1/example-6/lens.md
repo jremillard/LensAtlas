@@ -1,25 +1,25 @@
-# Miniature camera lens, 7 elements, 5.2 mm, f/2.75
+# Zoom lens, 7 elements, 5.2 to 12.2 mm, f/2.75 to 4.1
 
 - lens: US7295387B1/example-6
 - source: US7295387B1
 - example: Example 6, in text.md
-- type: miniature camera lens
+- type: zoom lens
 - elements: 7
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5.2
-- f_number: 2.75
-- half_field_deg: 30.9
+- focal_length_mm: 5.2 to 12.2
+- f_number: 2.75 to 4.1
+- half_field_deg: 30.9 to 6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Minolta Co., Ltd. from the patent "Lens optical system". It has 7
-elements and 11 aspheric surfaces. The focal length is 5.2 mm at f/2.75, with a half field of 30.9
-degrees.
+A zoom lens by Minolta Co., Ltd. from the patent "Lens optical system". It has 7
+elements and 11 aspheric surfaces. The focal length is 5.2 to 12.2 mm at f/2.75 to 4.1, with a half
+field of 30.9 to 6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,14 +28,24 @@ degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: optical path added = C2 r² + C4 r⁴ + …, in mm, for 0.5876 um in the first
+  order.
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 30.9 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d3 | d8 | d13 |
+|---|---|---|---|---|---|---|
+| 1 | 5.2 | 2.75 | 30.9 | 0.3 | 12.8 | 6.53 |
+| 2 | 12.2 | 3.5 | 14.2 | 2.8 | 5.1 | 10.3 |
+| 3 | not given | 4.1 | 6 | 5.9 | 0.1 | 14.6 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,41 +53,46 @@ degrees.
 |---|---|---|---|---|
 | 1 | 9.99 | 0.28 | 1.755 / 27.6 | element 1, asphere |
 | 2 | 6.17 | 2.41 | 1.667 / 52.6 | element 2, asphere |
-| 3 | 59.98 | 0.3 | air | asphere |
+| 3 | 59.98 | d3 | air | asphere |
 | 4 | 23.81 | 0.28 | 1.72 / 50.3 | element 3, asphere |
 | 5 | 3.63 | 2.15 | air | asphere |
 | 6 | 19.99 | 1.56 | 1.805 / 25.4 | element 4, asphere |
 | 7 | -4.72 | 0.28 | 1.75 / 35.2 | element 5 |
-| 8 | 12.5 | 12.8 | air | asphere |
+| 8 | 12.5 | d8 | air | asphere |
 | 9 | infinity | 0.1 | air | stop |
 | 10 | 5.63 | 2.97 | 1.713 / 53.9 | element 6, asphere |
-| 11 | -8.33 | 0.1 | air | asphere |
+| 11 | -8.33 | 0.1 | air | asphere, diffractive |
 | 12 | -6.42 | 1.34 | 1.805 / 25.4 | element 7, asphere |
-| 13 | -27.54 | 6.53 | air | asphere |
+| 13 | -27.54 | d13 | air | asphere |
 | 14 | infinity | 3.4 | 1.517 / 64.1 |  |
 | 15 | infinity | 1.42 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A2 | A4 | A6 | A8 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | -1.14E-04 | 3.31E-06 | -1.21E-07 | 2.55E-09 |
-| 2 | 0 | -8.21E-04 | 3.13E-05 | -1.58E-06 | 2.13E-08 |
-| 3 | 0 | -5.33E-06 | -1.34E-07 | 6.52E-08 | -2.45E-10 |
-| 4 | 0 | -1.9E-04 | 2.79E-06 | 1.01E-06 | -2.38E-08 |
-| 5 | 0 | -1.93E-03 | -2.31E-05 | -3.04E-06 | -1.01E-07 |
-| 6 | 0 | -3.98E-03 | 7.53E-05 | -2.21E-06 | -2.84E-08 |
-| 8 | 0 | -4.4E-03 | 1.48E-04 | -5.67E-06 | 0 |
-| 10 | 0 | -7.81E-04 | -5.46E-05 | -7.39E-06 | -4.74E-07 |
-| 11 | 0 | -1.28E-03 | 3.05E-05 | -1.4E-05 | 7.32E-07 |
-| 12 | 0 | 8.1E-03 | -2.3E-04 | 4E-06 | 0 |
-| 13 | 0 | 6.58E-03 | 6.09E-05 | 1.33E-05 | 0 |
+| 1 | 0 | -0.000114 | 3.31e-06 | -1.21e-07 | 2.55e-09 |
+| 2 | 0 | -0.000821 | 3.13e-05 | -1.58e-06 | 2.13e-08 |
+| 3 | 0 | -5.33e-06 | -1.34e-07 | 6.52e-08 | -2.45e-10 |
+| 4 | 0 | -0.00019 | 2.79e-06 | 1.01e-06 | -2.38e-08 |
+| 5 | 0 | -0.00193 | -2.31e-05 | -3.04e-06 | -1.01e-07 |
+| 6 | 0 | -0.00398 | 7.53e-05 | -2.21e-06 | -2.84e-08 |
+| 8 | 0 | -0.0044 | 0.000148 | -5.67e-06 |  |
+| 10 | 0 | -0.000781 | -5.46e-05 | -7.39e-06 | -4.74e-07 |
+| 11 | 0 | -0.00199 | -0.000156 | -1.4e-05 | 7.32e-07 |
+| 12 | 0 | 0.0081 | -0.00023 | 4e-06 |  |
+| 13 | 0 | 0.00658 | 6.09e-05 | 1.33e-05 |  |
+
+| surface | C2 | C4 |
+|---|---|---|
+| 11 | -0.00128 | 3.05e-05 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.2 | mm | 0.051 | printed | lens table of Example 6 in text.md |
+| f_1 | focal length | position 1 | 5.2 | mm | 0.05 | printed | lens table of Example 6 in text.md |
+| f_2 | focal length | position 2 | 12.2 | mm | 0.05 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -88,5 +103,12 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 3, 8, 13 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- **Printed values that check_first_order.py does not find:** `f_1` and `f_2`. It leaves the power
+  of the diffractive surface out (5.322 and 12.718 mm). With this power the focal lengths are 5.174
+  and 12.243 mm; printed are 5.2 and 12.2.
+- The diffractive surface has the phase 2π/λ0 · (C1 H² + C2 H⁴); C1 and C2 are the C2 and C4 of this
+  file.
+- The table is printed with few digits. At position 3 the calculated focal length is 30.4 mm, the
+  printed one is 29.4 mm. Changes smaller than the rounding of the printed numbers bring all three
+  focal lengths and the image distance to the printed values, so nothing is misprinted. The printed
+  value of position 3 is left out here.

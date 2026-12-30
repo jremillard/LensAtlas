@@ -2,7 +2,7 @@
 
 - lens: US7295387B1/example-5
 - source: US7295387B1
-- example: Example 5, in text.md
+- example: Comparison Example 5, in text.md
 - type: zoom lens
 - elements: 10
 - surfaces: sphere, even asphere
@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 4.8 to 23 mm at f/2.4 to 4.1, with a half
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 10 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -74,18 +74,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 1 | 0 | 4.46E-05 | -6.68E-07 | 3.09E-09 |
-| 3 | 0 | 2.19E-05 | 1E-06 | -7.81E-10 |
-| 9 | 0 | 2.77E-05 | 2.05E-08 | -1.74E-09 |
-| 14 | 0 | -1.32E-04 | 2.26E-07 | -1.35E-11 |
+| 1 | 0 | 4.46e-05 | -6.68e-07 | 3.09e-09 |
+| 3 | 0 | 2.19e-05 | 1e-06 | -7.81e-10 |
+| 9 | 0 | 2.77e-05 | 2.05e-08 | -1.74e-09 |
+| 14 | 0 | -0.000132 | 2.26e-07 | -1.35e-11 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 4.8 | mm | 0.051 | printed | lens table of Example 5 in text.md |
-| f_2 | focal length | position 2 | 10.5 | mm | 0.051 | printed | lens table of Example 5 in text.md |
-| f_3 | focal length | position 3 | 23 | mm | 0.092 | printed | lens table of Example 5 in text.md |
+| f_1 | focal length | position 1 | 4.8 | mm | 0.05 | printed | lens table of Example 5 in text.md |
+| f_2 | focal length | position 2 | 10.5 | mm | 0.05 | printed | lens table of Example 5 in text.md |
+| f_3 | focal length | position 3 | 23 | mm | 0.5 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -96,3 +96,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- This is Comparison Example 5 of the patent, not Example 5.

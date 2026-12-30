@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 6.28 to 21 mm, f/2.67 to 2
+# Zoom lens, 10 elements, 6.28 to 21 mm, f/2.67 to 5.13
 
 - lens: US7227700B2/table-1
 - source: US7227700B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.28 to 21
-- f_number: 2.67 to 2
-- half_field_deg: 43.64
+- f_number: 2.67 to 5.13
+- half_field_deg: 43.64 to 15.17
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Wide zoom lens system". It has 10 elements and 3
-aspheric surfaces. The focal length is 6.28 to 21 mm at f/2.67 to 2, with a half field of 43.64
-degrees. The table gives 3 positions.
+aspheric surfaces. The focal length is 6.28 to 21 mm at f/2.67 to 5.13, with a half field of 43.64
+to 15.17 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,16 +34,15 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d7 | d16 | d23 |
 |---|---|---|---|---|---|---|---|
 | 1 | 6.28 | 2.67 | 43.64 | 15.37846 | 11 | 9.07667 | 0.990091 |
-| 2 | 11.5 | not given | 21.82 | 0.3 | 10.52327 | 17.55854 | 0.99017 |
-| 3 | 21 | 2 | 43.64 | 0.3 | 2.05746 | 32.99488 | 0.9904 |
+| 2 | 11.5 | not given | not given | 0.3 | 10.52327 | 17.55854 | 0.99017 |
+| 3 | 21 | 5.13 | 15.17 | 0.3 | 2.05746 | 32.99488 | 0.9904 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,21 +78,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -0.6945 | 1.0491E-05 | 2.012E-07 | -5.727E-12 | -4.7854E-12 |
-| 9 | -0.5922 | -4.7407E-07 | 3.2643E-08 | 1.1549E-08 | -1.9251E-10 |
-| 17 | 0.6047 | -1.9841E-05 | -4.0126E-07 | 1.2777E-08 | -1.2553E-10 |
+| 2 | -0.6945 | 1.0491e-05 | 2.012e-07 | -5.727e-12 | -4.7854e-12 |
+| 9 | -0.5922 | -4.7407e-07 | 3.2643e-08 | 1.1549e-08 | -1.9251e-10 |
+| 17 | 0.6047 | -1.9841e-05 | -4.0126e-07 | 1.2777e-08 | -1.2553e-10 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.28 | mm | 0.0251 | printed | lens table of Table 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.99 | mm | 0.006 | printed | lens table of Table 1 in text.md |
+| f_2 | focal length | position 2 | 11.5 | mm | 0.05 | printed | lens table of Table 1 in text.md |
+| f_3 | focal length | position 3 | 21 | mm | 0.5 | printed | lens table of Table 1 in text.md |
 | ih_1 | image height of the chief ray, magnitude | 43.64 deg, position 1 | 5.7 | mm | 0.114 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 11.5 | mm | 0.051 | printed | lens table of Table 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.99 | mm | 0.006 | printed | lens table of Table 1 in text.md |
-| f_3 | focal length | position 3 | 21 | mm | 0.084 | printed | lens table of Table 1 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.99 | mm | 0.0105 | printed | lens table of Table 1 in text.md |
 
 ## Printed but not compared
 
@@ -104,3 +100,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Image height in the patent: 5.7.

@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 6.42 to 18.49 mm, f/1.87 to 3.39
+# Zoom lens, 7 elements, 6.42002 to 18.48966 mm, f/1.8657 to 3.3907
 
 - lens: US7403345B2/embodiment-5
 - source: US7403345B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.42 to 18.49
-- f_number: 1.87 to 3.39
+- focal_length_mm: 6.42002 to 18.48966
+- f_number: 1.8657 to 3.3907
 - half_field_deg: 6.42
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom optical system and electronic imaging
-apparatus using the same". It has 7 elements and 7 aspheric surfaces. The focal length is 6.42 to
-18.49 mm at f/1.87 to 3.39, with a half field of 6.42 degrees. The table gives 3 positions.
+apparatus using the same". It has 7 elements and 7 aspheric surfaces. The focal length is 6.42002 to
+18.48966 mm at f/1.8657 to 3.3907, with a half field of 6.42 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ apparatus using the same". It has 7 elements and 7 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 4 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d11 | d13 | d17 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.42002 | 1.8657 | 6.42001 | 15.06615 | 2.266 | 2.3547 | 3.40002 | 0.49999 |
+| 1 | 6.42002 | 1.8657 | not given | 15.06615 | 2.266 | 2.3547 | 3.40002 | 0.49999 |
 | 2 | 11.01033 | 2.4657 | not given | 7.17979 | 6.47996 | 2.37949 | 2.48924 | 0.49993 |
 | 3 | 18.48966 | 3.3907 | not given | 2.39997 | 11.11473 | 3.15731 | 1.66172 | 0.4999 |
 
@@ -71,13 +71,13 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 1 | -6.5076 | 0 | 7.3145E-07 | 3.2389E-09 |
-| 3 | -10.1897 | 2.5563E-04 | -1.1974E-06 | 4.2009E-08 |
-| 5 | -1.8853 | -2.8576E-04 | 2.3333E-06 | 0 |
-| 6 | -79.0789 | -3.3949E-04 | 5.6336E-06 | 0 |
-| 9 | -0.1243 | -2.0875E-03 | 8.0147E-05 | -1.7393E-05 |
-| 10 | 0 | -4.0527E-04 | 6.6267E-06 | 0 |
-| 12 | 0 | -3.024E-04 | 0 | 0 |
+| 1 | -6.5076 |  | 7.3145e-07 | 3.2389e-09 |
+| 3 | -10.1897 | 0.00025563 | -1.1974e-06 | 4.2009e-08 |
+| 5 | -1.8853 | -0.00028576 | 2.3333e-06 |  |
+| 6 | -79.0789 | -0.00033949 | 5.6336e-06 |  |
+| 9 | -0.1243 | -0.0020875 | 8.0147e-05 | -1.7393e-05 |
+| 10 | 0 | -0.00040527 | 6.6267e-06 |  |
+| 12 | 0 | -0.0003024 |  |  |
 
 ## Expected results
 

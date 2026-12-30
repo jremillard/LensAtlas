@@ -34,12 +34,12 @@ at f/3.53 to 5.8, with a half field of 3 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d18 | d20 | d22 | d24 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 5.3 | 3.53 | 3 | 0.7 | 19.793 | 3.173 | 6.448 | 1.631 | 1.199121 |
+| 1 | 5.3 | 3.53 | not given | 0.7 | 19.793 | 3.173 | 6.448 | 1.631 | 1.199121 |
 | 2 | 16.75 | 4.42 | not given | 13.471 | 6.005 | 8.817 | 3.86 | 4.219 | 1.197717 |
 | 3 | 52.97 | 5.8 | not given | 25.902 | 0.78 | 15.247 | 5.081 | 2.999 | 1.191864 |
 
@@ -78,16 +78,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 17 | 0 | 4.5124761E-06 | -6.8234929E-05 | -1.0835705E-06 | -1.9800958E-07 |
-| 18 | 0 | 1.0962148E-03 | -6.7970375E-05 | -1.852802E-08 | -2.8705809E-07 |
-| 20 | 0 | -4.0020783E-05 | 8.120742E-06 | -8.4541484E-07 | 4.1331968E-08 |
-| 22 | 0 | 2.7996326E-04 | -4.9335459E-06 | 2.8869081E-07 | -8.9376603E-09 |
+| 17 | 0 | 4.5124761e-06 | -6.8234929e-05 | -1.0835705e-06 | -1.9800958e-07 |
+| 18 | 0 | 0.0010962148 | -6.7970375e-05 | -1.852802e-08 | -2.8705809e-07 |
+| 20 | 0 | -4.0020783e-05 | 8.120742e-06 | -8.4541484e-07 | 4.1331968e-08 |
+| 22 | 0 | 0.00027996326 | -4.9335459e-06 | 2.8869081e-07 | -8.9376603e-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 5.3 | mm | 0.051 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 5.3 | mm | 0.05 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 16.75 | mm | 0.067 | printed | lens table of Example 1 in text.md |
 | f_3 | focal length | position 3 | 52.97 | mm | 0.212 | printed | lens table of Example 1 in text.md |
 

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.77 to 19.78
 - f_number: 3.15 to 5.9
-- half_field_deg: 3
+- half_field_deg: 30.695 to 10.845
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens system and image pickup apparatus
 including the same". It has 7 elements and 4 aspheric surfaces. The focal length is 6.77 to 19.78 mm
-at f/3.15 to 5.9, with a half field of 3 degrees. The table gives 3 positions.
+at f/3.15 to 5.9, with a half field of 30.695 to 10.845 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ at f/3.15 to 5.9, with a half field of 3 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d2 | d6 | d12 | d14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 6.77 | 3.15 | 3 | 1.43 | 9.8 | 7.1 | 0.99 |
-| 2 | 11.62 | 4.18 | not given | 1.6 | 3.9 | 7.42 | 3.6 |
-| 3 | 19.78 | 5.9 | not given | 1.98 | 0.54 | 7.72 | 8.07 |
+| 1 | 6.77 | 3.15 | 30.695 | 1.43 | 9.8 | 7.1 | 0.99 |
+| 2 | 11.62 | 4.18 | 18.165 | 1.6 | 3.9 | 7.42 | 3.6 |
+| 3 | 19.78 | 5.9 | 10.845 | 1.98 | 0.54 | 7.72 | 8.07 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,10 +72,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 4 | 0 | -4.0435E-04 | -7.3924E-06 | 1.68022E-07 | -2.57246E-08 |
-| 8 | 0 | -8.82642E-04 | -2.38183E-05 | 1.33282E-06 | 0 |
-| 13 | -79.924 | -1.7318E-02 | 1.99882E-03 | -3.04575E-04 | 1.82465E-05 |
-| 14 | 0 | -8.50397E-03 | 7.36188E-04 | -7.27057E-05 | 3.35198E-06 |
+| 4 | 0 | -0.00040435 | -7.3924e-06 | 1.68022e-07 | -2.57246e-08 |
+| 8 | 0 | -0.000882642 | -2.38183e-05 | 1.33282e-06 |  |
+| 13 | -79.924 | -0.017318 | 0.00199882 | -0.000304575 | 1.82465e-05 |
+| 14 | 0 | -0.00850397 | 0.000736188 | -7.27057e-05 | 3.35198e-06 |
 
 ## Expected results
 

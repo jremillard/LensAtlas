@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.7
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 34
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Olympus Corporation from the patent "Image-formation optical system, and
 imaging system incorporating the same". It has 4 elements and 6 aspheric surfaces. The focal length
-is 4.7 mm.
+is 4.7 mm, with a half field of 34 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ is 4.7 mm.
 - Object at infinity.
 - Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 34 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -57,18 +57,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 4 | 13.4593 | -1.1668E-02 | -2.8971E-02 | 1.7719E-02 |
-| 5 | 0 | 3.5029E-02 | -3.7895E-02 | -2.0912E-02 |
-| 6 | 0 | 1.5738E-01 | -4.564E-02 | -1.6164E-02 |
-| 7 | -1.1579 | 1.0562E-02 | 9.7077E-03 | 1.116E-03 |
-| 8 | -5.0422 | -2.1966E-02 | -8.169E-03 | 1.1173E-03 |
-| 9 | -3.7633 | -3.7055E-02 | 1.2836E-03 | -8.2364E-05 |
+| 4 | 13.4593 | -0.011668 | -0.028971 | 0.017719 |
+| 5 | 0 | 0.035029 | -0.037895 | -0.020912 |
+| 6 | 0 | 0.15738 | -0.04564 | -0.016164 |
+| 7 | -1.1579 | 0.010562 | 0.0097077 | 0.001116 |
+| 8 | -5.0422 | -0.021966 | -0.008169 | 0.0011173 |
+| 9 | -3.7633 | -0.037055 | 0.0012836 | -8.2364e-05 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.7 | mm | 0.051 | printed | lens table of Example 5 lens table 13 in text.md |
+| f | focal length |  | 4.7 | mm | 0.05 | printed | lens table of Example 5 lens table 13 in text.md |
 
 ## Printed but not compared
 
@@ -79,3 +79,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Image height in the patent: 3.17 mm.

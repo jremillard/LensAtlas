@@ -31,7 +31,7 @@ surface. The focal length is 74.98 mm.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 14.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 15 | 0 | 3.704E-10 | -5.545E-13 |
+| 15 | 0 | 3.704e-10 | -5.545e-13 |
 
 ## Expected results
 
