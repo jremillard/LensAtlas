@@ -1,37 +1,37 @@
-# Camera lens, 3 elements, 90 mm
+# End lens of the illumination of a stereo microscope, 90 mm
 
 - lens: US6809861B2/table-5
 - source: US6809861B2
 - example: Table 5, in text.md
-- type: camera lens
+- type: microscope illuminator
 - elements: 3
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 90
-- numerical_aperture: 0.022
+- numerical_aperture: 0.111
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.48
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Corporation from the patent "Optical apparatus". It has 3 elements with
-spherical surfaces only. The focal length is 90 mm.
+The last part of the illumination of a fluorescence stereo microscope by Olympus Corporation, from
+the patent "Optical apparatus". It brings the light from the side to the sample, so that the light
+does not go through the objective. The focal length is 90 mm.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 480 nm, the Abbe number at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 2 is the only plane surface in air, so it is taken as the stop.
-- Entrance pupil diameter: 2 × focal length × numerical aperture = 3.96. The patent prints the
-  numerical aperture, 0.022, and no F-number.
+- Stop: surface 2.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 19.98.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -64,6 +64,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 90 | mm | 0.36 | printed | lens table of Table 5 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 78 | mm | 0.312 | printed | lens table of Table 5 in text.md |
 
 ## Printed but not compared
 
@@ -74,3 +75,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints three numerical apertures at the sample, 0.022, 0.06 and 0.111, for the three
+  positions of the zoom in front. The largest was taken.

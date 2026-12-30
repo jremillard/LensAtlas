@@ -56,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | 74.8539 | 0.2 | air |  |
 | 5 | 11.5684 | 1.6 | 1.84666 / 23.78 | element 3 |
 | 6 | 20.812 | d6 | air |  |
-| 7 | infinity | 1.2 | air |  |
+| 7 | infinity | 1.2 | air | stop |
 | 8 | 6.3335 | 1.7 | 1.8061 / 40.92 | element 4, asphere |
 | 9 | -20.9376 | 0.2 | air |  |
 | 10 | 14.9502 | 1.5 | 1.7725 / 49.6 | element 5 |
@@ -69,7 +69,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | infinity | 1.6 | 1.54771 / 62.84 |  |
 | 18 | infinity | 0.8 | air |  |
 | 19 | infinity | 0.75 | 1.51633 / 64.14 |  |
-| 20 | infinity | 3.983522 | air | to the image |
+| 20 | infinity | 1.2055 | air | to the image |
 
 Materials are index / Abbe number.
 

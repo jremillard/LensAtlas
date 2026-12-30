@@ -32,17 +32,17 @@ aspheric surfaces. The focal length is 7.8 to 39 mm at f/2.8 to 4.6, with a half
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 9, at the distance s9 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d3 | d9 | d14 | d16 |
-|---|---|---|---|---|---|---|---|
-| 1 | 7.8 | 2.8 | 32.3 | 0.4 | 21.33 | 8.65 | 1.93 |
-| 2 | 11.7 | 3.3 | 21.4 | 5.42 | 16.32 | 12.44 | 0.83 |
-| 3 | 18 | 3.6 | 14.1 | 11.04 | 10.7 | 14.32 | 1.76 |
-| 4 | 39 | 4.6 | 6.7 | 18.82 | 2.91 | 20.73 | 2.91 |
+| position | focal length | F-number | half field (deg) | d3 | d9 | s9 | d14 | d16 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 7.8 | 2.8 | 32.3 | 0.4 | 21.33 | 20.36 | 8.65 | 1.93 |
+| 2 | 11.7 | 3.3 | 21.4 | 5.42 | 16.32 | 15.35 | 12.44 | 0.83 |
+| 3 | 18 | 3.6 | 14.1 | 11.04 | 10.7 | 9.73 | 14.32 | 1.76 |
+| 4 | 39 | 4.6 | 6.7 | 18.82 | 2.91 | 1.94 | 20.73 | 2.91 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -97,3 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent says that the stop is 0.97 mm in front of surface 10. s9 is the space d9 less these
+  0.97 mm.

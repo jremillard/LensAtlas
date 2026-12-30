@@ -92,3 +92,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - Example 7 of the patent is the same lens with a longer long end: f = 144.50 mm with d8 = 0.85 mm.
+- **Doubtful values:** a ray tracer gives another value than this: `bf_3` (calculated 71.2508). The
+  focal length there is 0.35 % longer than printed too.
