@@ -32,8 +32,8 @@ the color.
 
 - Object at a distance of 0.5 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Numerical aperture at the object 0.0833.
+- Field: image heights up to 3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -126,4 +126,7 @@ Materials are index / Abbe number.
 - Object distance: half of the gap between the pairs, 0.5 mm.
 - The patent prints one rod. The other five are the same, with 0.50 mm inside each pair and 1.00 mm
   between the pairs.
+- Aperture: the text gives about f/6 in air for the relay; at a magnification of -1 that is 0.0833
+  on both sides.
+- Field: the plots of the patent go to 3 mm off the axis.
 - The table was read by an AI from the text of the patent and traced before it was taken.
