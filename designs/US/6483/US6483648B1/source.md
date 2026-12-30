@@ -32,3 +32,5 @@
 - [example-15](example-15/lens.md)
 - [example-16](example-16/lens.md)
 - [example-17](example-17/lens.md)
+- [example-3](example-3/lens.md)
+- [example-5](example-5/lens.md)
