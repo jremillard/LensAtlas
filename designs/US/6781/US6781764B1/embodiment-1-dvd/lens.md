@@ -1,4 +1,4 @@
-# Objective with diffractive rings for DVD and CD, DVD, 2.4 mm, NA 0.6
+# Objective with diffractive rings for DVD and CD, DVD, 2.4 mm, NA 0.5
 
 - lens: US6781764B1/embodiment-1-dvd
 - source: US6781764B1
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.4
-- numerical_aperture: 0.6
+- numerical_aperture: 0.5
 - wavelength_um: 0.66
 - reading: AI
 
@@ -72,9 +72,12 @@ Diffractive terms, in mm of light path at 0.66 µm:
 
 ## Notes
 
+- The printed numerical aperture with the DVD is 0.6. It needs the outer zone too; the inner zone
+  of the table gives 0.5.
 - Surface 1 has two zones. The table here has the inner one, up to 1.2 mm from the axis. The outer
-  one has the radius 1.575, K -0.5, A4 0.2833, A6 -0.0008582, A8 4.16e-05, A10 -6.5e-05, A12
+  one has the radius 1.575, K -0.5, A4 0.002833, A6 -0.0008582, A8 4.16e-05, A10 -6.5e-05, A12
   -0.000147, P2 -1.156, P4 0.3532, P6 -0.22 (P are the terms of the path of the rings in waves).
+  The patent text prints this A4 as 2.8330E-1, which would be almost a millimeter; E-3 is meant.
 - The patent prints only nd 1.5436 and the Abbe number 55.7. The indices at the laser wavelengths,
   1.54044 at 660 nm and 1.53677 at 780 nm, are those of the same plastic in other patents of this
   company.

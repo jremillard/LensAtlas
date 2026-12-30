@@ -4,7 +4,7 @@
 - source: US5764613A
 - example: Tables 1 and 2 in text.md
 - type: optical disc objective
-- elements: 1
+- elements: 2
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1

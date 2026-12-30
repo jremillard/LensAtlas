@@ -75,7 +75,7 @@ Diffractive terms, in mm of light path at 0.785 µm:
 - Surface 1 has two zones. The table has the inner one, for DVD and CD, up to 1.589 mm from the
   axis. The outer one, only for the DVD: radius 2.0461, K -0.94571, A0 -9.2e-05, A4 -0.0071766, A6
   0.0022885, A8 0.0007663, A10 -0.00029419, A12 1.7308e-05, A14 1.1369e-06; light path of the rings
-  in mm at 655 nm: C2 0.0090562, C4 -0.014106, C6 0.0062345, C8 -1.2605, C10 9.5355e-05.
+  in mm at 655 nm: C2 0.0090562, C4 -0.014106, C6 0.0062345, C8 -0.0012605, C10 9.5355e-05.
 - The rings are made for 655 nm; the table has their light path at 785 nm, first order.
 - Check: with the paraxial focus behind the cover layer, the wave error on the axis is 0.004 waves
   (rms) at the best focus over the inner zone.

@@ -25,3 +25,5 @@
 - [example-11-dvd](example-11-dvd/lens.md)
 - [example-12-blue](example-12-blue/lens.md)
 - [example-12-dvd](example-12-dvd/lens.md)
+- [example-10-blue](example-10-blue/lens.md)
+- [example-10-dvd](example-10-dvd/lens.md)
