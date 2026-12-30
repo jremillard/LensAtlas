@@ -33,7 +33,8 @@ system for video disc". It has 4 elements with spherical surfaces only. The foca
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 4.5. The patent prints the
   numerical aperture, 0.5, and no F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the back of the cover glass. The last thickness is what is left to the paraxial
+  focus.
 
 ## Prescription
 
@@ -46,7 +47,9 @@ system for video disc". It has 4 elements with spherical surfaces only. The foca
 | 5 | -4.726 | 2 | 1.74411 | element 3 |
 | 6 | -5.197 | 0.1 | air |  |
 | 7 | 4.352 | 1.1 | 1.74411 | element 4 |
-| 8 | 24.402 | 2.203544 | air | to the image |
+| 8 | 24.402 | 1.4 | air |  |
+| 9 | infinity | 1.2 | 1.49 | cover glass of the disc |
+| 10 | infinity | -0.001825 | air | to the image |
 
 ## Expected results
 

@@ -30,7 +30,7 @@ half field of 13.46 to 5.85 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 10. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -87,6 +87,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the diaphragm is between the second and the third lens group, that is in
+  front of surface 10. Its distance is not printed.
+- Field: the patent prints 26.92 degrees for the full field of position 1. The other two examples
+  with the same focal length print 34.7 degrees, so this is most likely a misprint.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

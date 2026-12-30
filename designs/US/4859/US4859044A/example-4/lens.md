@@ -1,9 +1,9 @@
-# Camera lens, 6 elements, 99.997 mm, f/5
+# Copying lens, 6 elements, 99.997 mm, f/5
 
 - lens: US4859044A/example-4
 - source: US4859044A
 - example: Example 4, in text.md
-- type: camera lens
+- type: copying lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -18,7 +18,7 @@
 
 ## Description
 
-A camera lens by Ricoh Company, Ltd. from the patent "Large aperture lens system for use in a
+A copying lens by Ricoh Company, Ltd. from the patent "Large aperture lens system for use in a
 copier". It has 6 elements with spherical surfaces only. The focal length is 99.997 mm at f/5.
 
 ## Conventions
@@ -30,9 +30,9 @@ copier". It has 6 elements with spherical surfaces only. The focal length is 99.
 ## System
 
 - Object at a distance of 184.386 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.649 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Fields, object height in mm, in y: 69.1.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,4 +68,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the lens is symmetrical about the stop, says the text, so the stop is in the middle of the
+  lens.
+- Field: the patent prints an image height y of 69.1 mm. At 1:1 this is also the height of the
+  object.
 - Object distance: calculated from the printed magnification, -1, like the distance of the image.

@@ -1,4 +1,4 @@
-# Camera lens, 3 elements, 10 mm
+# Camera lens, 3 elements, 254 mm, f/10
 
 - lens: US4932762A/table-iii
 - source: US4932762A
@@ -9,16 +9,15 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 10
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 254
+- f_number: 10
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Lockheed Missiles Space Company, Inc. from the patent "Lens triplets". It has 3
-elements with spherical surfaces only. The focal length is 10 mm.
+elements with spherical surfaces only. The focal length is 254 mm at f/10.
 
 ## Conventions
 
@@ -29,19 +28,19 @@ elements with spherical surfaces only. The focal length is 10 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 8.999 | 0.067 | 1.52249 / 59.48 | element 1 |
-| 2 | -41.236 | 0.001 | 1.85044 / 17.35 | element 2 |
-| 3 | 41.236 | 0.067 | 1.52249 / 59.48 | element 3 |
-| 4 | -8.996 | 9.931 | air | to the image |
+| 1 | 228.5746 | 1.7018 | 1.52249 / 59.48 | element 1 |
+| 2 | -1047.3944 | 0.0254 | 1.85044 / 17.35 | element 2 |
+| 3 | 1047.3944 | 1.7018 | 1.52249 / 59.48 | element 3 |
+| 4 | -228.4984 | 252.2474 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -49,7 +48,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10 | mm | 0.051 | printed | lens table of Table III in text.md |
+| f | focal length |  | 254 | mm | 1.3 | printed | lens table of Table III in text.md |
 
 ## Printed but not compared
 
@@ -57,6 +56,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent gives lengths in inches. They were multiplied by 25.4 here.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

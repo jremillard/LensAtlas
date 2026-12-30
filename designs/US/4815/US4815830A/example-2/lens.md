@@ -1,4 +1,4 @@
-# Zoom lens, 4 elements, 40 mm, f/5.6
+# Zoom lens, 4 elements, 40 to 60 mm, f/5.6 to 8
 
 - lens: US4815830A/example-2
 - source: US4815830A
@@ -7,18 +7,19 @@
 - elements: 4
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 40
-- f_number: 5.6
-- half_field_deg: 28.4
+- focal_length_mm: 40 to 60
+- f_number: 5.6 to 8
+- half_field_deg: 28.4 to 19.85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Small sized zoom lens". It has 4 elements
-with spherical surfaces only. The focal length is 40 mm at f/5.6, with a half field of 28.4 degrees.
+with spherical surfaces only. The focal length is 40 to 60 mm at f/5.6 to 8, with a half field of
+28.4 to 19.85 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -31,8 +32,15 @@ with spherical surfaces only. The focal length is 40 mm at f/5.6, with a half fi
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 28.4 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d6 | d8 |
+|---|---|---|---|---|---|
+| 1 | 40 | 5.6 | 28.4 | 22.05 | 9.95645 |
+| 2 | 60 | 8 | 19.85 | 8.69 | 42.559579 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,9 +51,9 @@ with spherical surfaces only. The focal length is 40 mm at f/5.6, with a half fi
 | 3 | -31.27 | 1 | 1.80518 / 25.4 | element 2 |
 | 4 | 19.74 | 4.72 | air |  |
 | 5 | 38.1 | 3.51 | 1.691 / 54.8 | element 3 |
-| 6 | -20.17 | 22.05 | air |  |
+| 6 | -20.17 | d6 | air |  |
 | 7 | -18.94 | 1.5 | 1.7725 / 49.6 | element 4 |
-| 8 | -41.62 | 9.95645 | air | to the image |
+| 8 | -41.62 | d8 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -53,7 +61,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 40 | mm | 0.16 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 40 | mm | 0.16 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 60 | mm | 3 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -61,7 +70,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints 8.69 mm for the space of position 2, which gives a focal length of 62.5 mm. With
+  9.69 mm it is 59.9 mm, and the printed change of the space, 0.309 x 40 mm = 12.36 mm, fits as
+  well. So 8.69 is most likely a misprint. It is kept as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 6 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.

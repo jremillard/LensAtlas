@@ -66,6 +66,9 @@ f/3, with a half field of 10 degrees.
 
 ## Notes
 
+- The spaces add up to 97.65 mm and the patent prints a sum of 97.950 mm. With 4.923 instead of
+  4.623 for the space after surface 11 the sum, the focal length (49.997 mm) and the image distance
+  (28.542 mm) all agree with the print. So 4.623 is most likely a misprint. It is kept as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

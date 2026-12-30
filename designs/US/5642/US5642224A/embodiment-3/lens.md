@@ -30,7 +30,7 @@ f/4.62 to 5.84, with a half field of 14.46 to 7.14 degrees. The table gives 2 po
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 8. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -81,6 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the aperture stop is between the second and the third lens unit, that is
+  in front of surface 8. Its distance is not printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -90,17 +90,17 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.8 | mm | 0.115 | printed | lens table of Table 4 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 28.8 | mm | 0.115 | printed | lens table of Table 4 in text.md |
 | f_2 | focal length | position 2 | 35 | mm | 0.14 | printed | lens table of Table 4 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.7417 | mm | 0.0175 | printed | lens table of Table 4 in text.md |
 | f_3 | focal length | position 3 | 50 | mm | 0.2 | printed | lens table of Table 4 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 23.4631 | mm | 0.0939 | printed | lens table of Table 4 in text.md |
 | f_4 | focal length | position 4 | 70 | mm | 0.28 | printed | lens table of Table 4 in text.md |
-| bf_4 | paraxial focus from the last surface of the table | position 4 | 1.9772 | mm | 0.035 | printed | lens table of Table 4 in text.md |
 | f_5 | focal length | position 5 | 105 | mm | 0.42 | printed | lens table of Table 4 in text.md |
-| bf_5 | paraxial focus from the last surface of the table | position 5 | 12.1598 | mm | 0.0525 | printed | lens table of Table 4 in text.md |
 | f_6 | focal length | position 6 | 146 | mm | 0.584 | printed | lens table of Table 4 in text.md |
-| bf_6 | paraxial focus from the last surface of the table | position 6 | 39.9197 | mm | 0.16 | printed | lens table of Table 4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 39.9197 | mm | 0.02 | printed | lens table of Table 4 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 43.5116 | mm | 0.02 | printed | lens table of Table 4 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 49.911 | mm | 0.02 | printed | lens table of Table 4 in text.md |
+| bf_4 | paraxial focus from the last surface of the table | position 4 | 57.3199 | mm | 0.02 | printed | lens table of Table 4 in text.md |
+| bf_5 | paraxial focus from the last surface of the table | position 5 | 69.0158 | mm | 0.02 | printed | lens table of Table 4 in text.md |
+| bf_6 | paraxial focus from the last surface of the table | position 6 | 85.7564 | mm | 0.02 | printed | lens table of Table 4 in text.md |
 
 ## Printed but not compared
 
@@ -111,7 +111,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 39.9186),
-  `bf_2` (calculated 43.5103), `bf_3` (calculated 49.9094), `bf_4` (calculated 57.3177), `bf_5`
-  (calculated 69.0125), `bf_6` (calculated 85.7512). The patent means something else, or the number
-  was misread.

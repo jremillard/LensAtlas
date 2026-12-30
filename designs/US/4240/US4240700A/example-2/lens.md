@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 35.996 to 82.997 mm
+# Zoom lens, 11 elements, 36 to 83 mm, f/2.8 to 3.5
 
 - lens: US4240700A/example-2
 - source: US4240700A
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 35.996 to 82.997
-- f_number: not given
+- focal_length_mm: 36 to 83
+- f_number: 2.8 to 3.5
 - half_field_deg: 32.1 to 13.9
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Asahi Kogaku Kabushiki Kaisha from the patent "Wide angle zoom lens having a high
-variation ratio". It has 11 elements with spherical surfaces only. The focal length is 35.996 to
-82.997 mm, with a half field of 32.1 to 13.9 degrees. The table gives 3 positions.
+variation ratio". It has 11 elements with spherical surfaces only. The focal length is 36 to 83 mm
+at f/2.8 to 3.5, with a half field of 32.1 to 13.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,15 +31,15 @@ variation ratio". It has 11 elements with spherical surfaces only. The focal len
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d21 |
 |---|---|---|---|---|---|---|
-| 1 | 35.996 | not given | 32.1 | 0.98 | 27.77 | 46.404352 |
-| 2 | not given | not given | not given | 13.236 | 15.077 | 52.331066 |
-| 3 | 82.997 | not given | 13.9 | 19.746 | 2.376 | 62.582102 |
+| 1 | 35.996 | 2.8 | 32.1 | 0.98 | 27.77 | 46.404352 |
+| 2 | 54.993 | 3.1 | not given | 13.236 | 15.077 | 52.331066 |
+| 3 | 82.997 | 3.5 | 13.9 | 19.746 | 2.376 | 62.582102 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 35.996 | mm | 0.144 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 54.993 | mm | 0.27 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 82.997 | mm | 0.332 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
@@ -87,4 +88,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.

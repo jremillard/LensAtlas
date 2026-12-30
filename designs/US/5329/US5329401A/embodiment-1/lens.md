@@ -5,7 +5,7 @@
 - example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 13
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,26 +18,28 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Super wide angle zoom lens". It has 13 elements
-with spherical surfaces only. The focal length is 15.45 to 27.3 mm at f/4.1, with a half field of
-55.6 to 38.2 degrees. The table gives 3 positions.
+and one aspheric surface. The focal length is 15.45 to 27.3 mm at f/4.1, with a half field of 55.6
+to 38.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 15.45 | 4.1 | 55.6 | 21.412 | 6.575 | 7.671 | 38.210732 |
+| 1 | 15.45 | 4.1 | 55.6 | 21.412, asphere | 6.575 | 7.671 | 38.210732 |
 | 2 | 24 | 4.1 | not given | 3.704 | 11.685 | 2.561 | 47.499271 |
 | 3 | 27.3 | 4.1 | 38.2 | 0.398 | 13.61 | 0.636 | 50.998019 |
 
@@ -73,6 +75,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 7.9789E-06 | -3.9445E-09 | 2.4046E-12 | 3.156E-15 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -90,6 +96,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the aperture stop is on the object side of the third lens group, which
+  begins with surface 12. Its distance is not printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: not given
 - half_field_deg: 50.13
@@ -29,11 +29,11 @@ field of 50.13 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 42.796 from surface 1.
 - Stop: surface 6.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 50.135 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -59,7 +59,7 @@ field of 50.13 degrees.
 | 18 | 2.7832 | 0.4993 | 1.7725 / 49.66 | element 6 |
 | 19 | infinity | 0.9344 | 1.54814 / 45.78 |  |
 | 20 | infinity | 0.2853 | 1.52287 / 59.89 |  |
-| 21 | infinity | -0.001779 | air | to the image |
+| 21 | infinity | 0.021 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -68,6 +68,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial image of the object from the last surface of the table |  | 0.021 | mm | 0.001 | printed | text.md, fB |
+| ih | image height of the chief ray, magnitude | 50.135 deg | 0.8088 | mm | 0.002 | printed | text.md, image height |
 
 ## Printed but not compared
 

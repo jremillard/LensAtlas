@@ -33,7 +33,8 @@ optical disc". It has 4 elements with spherical surfaces only. The focal length 
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 1.1. The patent prints the
   numerical aperture, 0.55, and no F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the back of the cover glass. The last thickness is what is left to the paraxial
+  focus.
 
 ## Prescription
 
@@ -45,7 +46,9 @@ optical disc". It has 4 elements with spherical surfaces only. The focal length 
 | 4 | 1.8518 | 0.3217 | 1.78151 | element 3 |
 | 5 | 114.1643 | 0.0268 | air |  |
 | 6 | 0.8206 | 0.4558 | 1.78151 | element 4 |
-| 7 | 1.0568 | 0.678109 | air | to the image |
+| 7 | 1.0568 | 0.41 | air |  |
+| 8 | infinity | 0.4021 | 1.5 | cover glass of the disc |
+| 9 | infinity | 4.2e-05 | air | to the image |
 
 ## Expected results
 

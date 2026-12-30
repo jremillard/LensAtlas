@@ -1,14 +1,14 @@
 # Endoscope objective, 7 elements, 1 mm
 
-- lens: US5547457A/lens-table-2
+- lens: US5547457A/embodiment-1-short-distance
 - source: US5547457A
-- example: Lens table 2, in text.md
+- example: Embodiment 1, short object distance, in text.md
 - type: endoscope objective
 - elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: not given
 - half_field_deg: 50.17
@@ -29,11 +29,11 @@ field of 50.17 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10.3374 from surface 1.
 - Stop: surface 6.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 50.17 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -59,7 +59,7 @@ field of 50.17 degrees.
 | 18 | 2.8011 | 0.5025 | 1.7725 / 49.66 | element 7 |
 | 19 | infinity | 0.9404 | 1.54814 / 45.78 |  |
 | 20 | infinity | 0.2872 | 1.52287 / 59.89 |  |
-| 21 | infinity | -0.079464 | air | to the image |
+| 21 | infinity | 0.011 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -67,7 +67,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Lens table 2 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 1, short object distance in text.md |
+| bf | paraxial image of the object from the last surface of the table |  | 0.011 | mm | 0.001 | printed | text.md, fB |
+| ih | image height of the chief ray, magnitude | 50.17 deg | 0.8141 | mm | 0.002 | printed | text.md, image height |
 
 ## Printed but not compared
 

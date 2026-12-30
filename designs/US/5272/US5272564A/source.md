@@ -18,10 +18,10 @@
 ## Lenses in this file
 
 - [embodiment-1](embodiment-1/lens.md)
-- [table-2](table-2/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
 - [embodiment-4](embodiment-4/lens.md)
 - [embodiment-5](embodiment-5/lens.md)
 - [embodiment-6](embodiment-6/lens.md)
 - [embodiment-7](embodiment-7/lens.md)
 - [embodiment-8](embodiment-8/lens.md)
-- [claim-27](claim-27/lens.md)
+- [embodiment-9](embodiment-9/lens.md)

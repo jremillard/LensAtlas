@@ -60,5 +60,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- This is the illumination lens of an endoscope. The light comes from a fiber bundle and leaves
+  through the lens. The last element is a glass rod (mono-fiber), 1.6 mm in diameter.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

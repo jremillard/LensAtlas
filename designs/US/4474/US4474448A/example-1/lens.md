@@ -1,14 +1,15 @@
-# Camera lens, 3 elements, 3.33 mm
+# Copying lens, 3 elements, 3.33 mm
 
 - lens: US4474448A/example-1
 - source: US4474448A
 - example: Example 1, in text.md
-- type: camera lens
+- type: copying lens
 - elements: 3
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
+- magnification: -0.5
 - focal_length_mm: 3.33
 - f_number: not given
 - half_field_deg: not given
@@ -17,7 +18,7 @@
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Focus detection device". It has 3 elements
+A copying lens by Canon Kabushiki Kaisha from the patent "Focus detection device". It has 3 elements
 and one aspheric surface. The focal length is 3.33 mm.
 
 ## Conventions
@@ -30,11 +31,11 @@ and one aspheric surface. The focal length is 3.33 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 9.369 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -45,7 +46,7 @@ and one aspheric surface. The focal length is 3.33 mm.
 | 3 | -4.532 | 0.3 | 1.5835 / 30.3 | element 2 |
 | 4 | 1.7362 | 0.189 | air |  |
 | 5 | 4.9489 | 0.8 | 1.49171 / 57.4 | element 3 |
-| 6 | -2.3138 | 2.084058 | air | to the image |
+| 6 | -2.3138 | 3.749143 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -65,5 +66,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Object distance: calculated from the printed magnification, -0.5. The patent does not print the
+  distance.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
