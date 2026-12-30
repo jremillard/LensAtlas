@@ -68,8 +68,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -21.86 | -1.1245E-04 | -2.6858E-06 | 8.236E-08 | -1.3162E-09 |
-| 9 | 2050.01 | 8.3565E-05 | -9.286E-07 | 2.6989E-08 | -2.1888E-10 |
+| 3 | -22.86 | -1.1245E-04 | -2.6858E-06 | 8.236E-08 | -1.3162E-09 |
+| 9 | 2049.01 | 8.3565E-05 | -9.286E-07 | 2.6989E-08 | -2.1888E-10 |
 
 ## Expected results
 
@@ -88,3 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Conic constants corrected: formula (A) of the patent has 1 - K C^2 Y^2 under the root, so its K
+  is 1 more than the K of this table. The patent prints -21.8600 and 2050.0100.
