@@ -7,8 +7,8 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 9
+- object: finite
 - focal_length_mm: 4.06 to 40.337
 - f_number: 1.844 to 2.391
 - wavelength_um: 0.5876
@@ -30,17 +30,23 @@ The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d5 | d10 | d12 | d17 | d20 |
-|---|---|---|---|---|---|---|---|
-| 1 | 4.06 | 1.844 | 0.7 | 13.549 | 4.75 | 1 | 2.014312 |
-| 2 | 19.349 | 2.214 | 9.105 | 5.145 | 1.808 | 3.942 | 2.028892 |
-| 3 | 40.337 | 2.391 | 11.771 | 2.478 | 4.75 | 1 | 2.012712 |
+| position | focal length | object distance | F-number | d5 | d10 | d12 | d17 | d20 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 4.06 | infinity | 1.844 | 0.7 | 13.549 | 4.75 | 1 | 2.014312 |
+| 2 | 19.349 | infinity | 2.214 | 9.105 | 5.145 | 1.808 | 3.942 | 2.028892 |
+| 3 | 40.337 | infinity | 2.391 | 11.771 | 2.478 | 4.75 | 1 | 2.012712 |
+| 4 | 4.06 | 2000 | 1.844 | 0.7 | 13.549 | 4.742 | 1.008 | 2.01449 |
+| 5 | 20.67 | 2000 | 2.24 | 9.346 | 4.903 | 1.587 | 4.162 | 2.014128 |
+| 6 | 40.283 | 2000 | 2.28 | 11.771 | 2.478 | 3.978 | 1.772 | 2.012742 |
+| 7 | 4.06 | 1000 | 1.845 | 0.7 | 13.549 | 4.734 | 1.016 | 2.014542 |
+| 8 | 22.138 | 1000 | 2.268 | 9.595 | 4.654 | 1.384 | 4.366 | 2.030179 |
+| 9 | 40.232 | 1000 | 2.274 | 11.771 | 2.478 | 3.277 | 2.473 | 2.016906 |
 
 ## Prescription
 
@@ -82,6 +88,12 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 4.06 | mm | 0.0162 | printed | Table 1 in text.md |
 | f_2 | focal length | position 2 | 19.349 | mm | 0.0774 | printed | Table 1 in text.md |
 | f_3 | focal length | position 3 | 40.337 | mm | 0.161 | printed | Table 1 in text.md |
+| f_4 | focal length | position 4 | 4.06 | mm | 0.0162 | printed | Table 4 in text.md |
+| f_5 | focal length | position 5 | 20.67 | mm | 0.0827 | printed | Table 4 in text.md |
+| f_6 | focal length | position 6 | 40.283 | mm | 0.161 | printed | Table 4 in text.md |
+| f_7 | focal length | position 7 | 4.06 | mm | 0.0162 | printed | Table 5 in text.md |
+| f_8 | focal length | position 8 | 22.138 | mm | 0.0886 | printed | Table 5 in text.md |
+| f_9 | focal length | position 9 | 40.232 | mm | 0.161 | printed | Table 5 in text.md |
 
 ## Printed but not compared
 
@@ -89,10 +101,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Positions 1 to 3 are for a distant object (table 3), 4 to 6 for an object at 2 m (table 4) and 7
+  to 9 at 1 m (table 5). The first two values of d10 in tables 4 and 5 have the same misprint as in
+  table 3 (11.948, 3.302 and 11.948, 3.053). Used here: 13.549, 4.903 and 13.549, 4.654, which keep
+  d5 + d10 at 14.249. Then all focal lengths follow and the image stays in place.
 - The first two values of d10 are printed as 11.948 and 3.544. Used here: 13.549 and 5.145. The
   first and third group do not move, so d5 + d10 must be constant; the telephoto values give the
   sum. With it all three focal lengths fit within 0.02 % and the image stays in place; as printed
   they are 9 and 17 % off.
-- The zoom distances are those for a distant object (table 3); tables 4 and 5 give them for 2 m and
-  1 m.
 - The table was read by an AI from the text of the patent and traced before it was taken.

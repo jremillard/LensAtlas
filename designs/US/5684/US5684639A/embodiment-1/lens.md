@@ -7,8 +7,8 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 9
+- object: finite
 - focal_length_mm: 28.9587 to 80.5989
 - f_number: 3.29 to 6.8
 - half_field_deg: 37.41 to 14.795
@@ -31,17 +31,23 @@ with a half field of 37.41 to 14.795 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d4 | d7 | d14 | d17 | d21 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 28.9587 | 3.29 | 37.41 | 19.6515 | 1.664 | 1.408 | 8.2689 | 12.2343 |
-| 2 | 44.8513 | 4.38 | 25.505 | 9.7382 | 2.048 | 1.024 | 4.7129 | 26.1863 |
-| 3 | 80.5989 | 6.8 | 14.795 | 1.28 | 2.432 | 0.64 | 2.432 | 52.3914 |
+| position | focal length | magnification | object distance | F-number | half field (deg) | d4 | d7 | d14 | d17 | d21 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 28.9587 | not given | infinity | 3.29 | 37.41 | 19.6515 | 1.664 | 1.408 | 8.2689 | 12.2343 |
+| 2 | 44.8513 | not given | infinity | 4.38 | 25.505 | 9.7382 | 2.048 | 1.024 | 4.7129 | 26.1863 |
+| 3 | 80.5989 | not given | infinity | 6.8 | 14.795 | 1.28 | 2.432 | 0.64 | 2.432 | 52.3914 |
+| 4 | not given | -0.03333 | 859.102 | not given | not given | 19.6515 | 1.1767 | 1.8953 | 8.2689 | 12.2343 |
+| 5 | not given | -0.03333 | 1342.41 | not given | not given | 9.7382 | 1.5647 | 1.5073 | 4.7129 | 26.1863 |
+| 6 | not given | -0.03333 | 2423.58 | not given | not given | 1.28 | 2.0049 | 1.0671 | 2.432 | 52.3914 |
+| 7 | not given | not given | 920.075 | not given | not given | 19.6515 | 1.2085 | 1.8635 | 8.2689 | 12.2343 |
+| 8 | not given | not given | 919.451 | not given | not given | 9.7382 | 1.3445 | 1.7275 | 4.7129 | 26.1863 |
+| 9 | not given | not given | 904.05 | not given | not given | 1.28 | 1.2876 | 1.7844 | 2.432 | 52.3914 |
 
 ## Prescription
 
@@ -85,6 +91,9 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface | position 2 | 26.1863 | mm | 0.05 | printed | Embodiment 1 in text.md |
 | f_3 | focal length | position 3 | 80.5989 | mm | 0.322 | printed | Embodiment 1 in text.md |
 | bf_3 | paraxial focus from the last surface | position 3 | 52.3914 | mm | 0.05 | printed | Embodiment 1 in text.md |
+| magnification_4 | magnification | position 4 | -0.03333 |  | 0.0002 | printed | Embodiment 1 in text.md |
+| magnification_5 | magnification | position 5 | -0.03333 |  | 0.0002 | printed | Embodiment 1 in text.md |
+| magnification_6 | magnification | position 6 | -0.03333 |  | 0.0002 | printed | Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -92,6 +101,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The movement for 1 m at the longest focal length is printed as 1.4444. Used here: 1.1444. Then the
+  object is 999.8 mm from the film; as printed it would be 812 mm.
+- Positions 4 to 6 are the near settings for a magnification of -1/30, positions 7 to 9 those for an
+  object 1 m in front of the film. The patent prints how far the third group moves toward the
+  object. The object distances are calculated from the printed image distance; the magnification of
+  -1/30 and the 1 m (999.9, 999.8 and 999.8 mm) then follow.
 - Three misprints are corrected. The radius of surface 3 is printed as 24.4639, used 24.4369 (two
   digits exchanged). The radius of surface 7 is printed as -41.6517, used -42.6517. The index of the
   lens at surface 13 is printed as 1.63011, used 1.60311, which is the glass with the printed Abbe
@@ -100,6 +115,4 @@ Materials are index / Abbe number.
   three positions; as printed they are 10 to 18 % off.
 - The Abbe number of the lens at surface 3 is printed as "25350". Used here: 25.35.
 - Surface 8 is a second diaphragm, which only limits the light of the group behind it.
-- The patent also gives how far the third group moves for near objects. These settings are not
-  entered.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -1,4 +1,4 @@
-# Camera lens with room for a converter, 29.9 mm f/3.6
+# Camera lens with room for a converter, 29.9 mm f/3.6, f/3.6
 
 - lens: US5513042A/table-3a
 - source: US5513042A
@@ -7,8 +7,8 @@
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 29.9
 - f_number: 3.6
 - half_field_deg: 35.3
@@ -31,11 +31,16 @@ f/3.6, with a half field of 35.3 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | object distance | F-number | half field (deg) | d9 |
+|---|---|---|---|---|---|
+| 1 | 29.9 | infinity | 3.6 | 35.3 | 15.6979 |
+| 2 | not given | 314.887 | not given | not given | 18.83731 |
 
 ## Prescription
 
@@ -49,7 +54,7 @@ f/3.6, with a half field of 35.3 degrees.
 | 6 | -26.046 | 0.5 | air |  |
 | 7 | infinity | 6.834 | air | stop |
 | 8 | -6.098 | 2 | 1.49154 / 57.82 | element 4, asphere |
-| 9 | -8.962 | 15.6979 | air | to the image |
+| 9 | -8.962 | d9 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,7 +66,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 29.9 | mm | 0.12 | printed | Table 3a in text.md |
+| f_1 | focal length | position 1 | 29.9 | mm | 0.12 | printed | Table 3a in text.md |
 
 ## Printed but not compared
 
@@ -69,4 +74,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Position 2 is the near setting: the object is 350 mm in front of the film. For it the whole lens
+  moves toward the object. The patent prints 3.59 mm; the table gives 3.139 mm, used here. In the
+  other seven lenses of the patent the printed movement follows to the last digit, so 3.59 is a
+  misprint.
 - The table was read by an AI from the text of the patent and traced before it was taken.

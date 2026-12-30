@@ -32,7 +32,7 @@ field of 30.3 to 15.6 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 10. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -84,4 +84,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the first lens of the second group stands directly behind a diaphragm at the
+  telephoto position. The place is not printed; surface 10 is the front of that lens.
 - The table was read by an AI from the text of the patent and traced before it was taken.

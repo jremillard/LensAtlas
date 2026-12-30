@@ -32,7 +32,7 @@ It has 8 elements and 1 aspheric surface. The focal length is 6.2 mm at f/0.75, 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 9. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -77,6 +77,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the diaphragm in the long space between the front group (four lenses) and the rear
+  group, surfaces 8 and 9, and does not print its distance.
 - The aspheric coefficient A6 is printed as 0.12483e-7. Used here: 0.12483e-6, as US5602682A prints
   it for the same lens. With it the light on the axis is sharp; with the other value the edge ray
   misses by 0.33 mm.

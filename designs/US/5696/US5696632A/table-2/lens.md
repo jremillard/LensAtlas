@@ -93,9 +93,15 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The light on the axis is not sharp: the edge of the beam meets the axis 0.8 mm (shortest focal
+  length) to 3.9 mm (longest) in front of the focus. In embodiment 1 these errors are ten times
+  smaller. The patent prints no aspheric terms; the weak lens behind the stop looks as if it had
+  some. No single changed number explains it.
+- The patent also gives more zoom positions between these, and how far the third group (surfaces 10
+  and 11) moves toward the film for near objects: 1.324, 2.204, 2.9163 and 3.8368 mm for an object 1
+  m from the film in the four positions. The table here gives 977 to 986 mm for them. The list of
+  movements for a magnification of -1/30 repeats the numbers of table 1 and does not fit this lens.
 - The glass of surface 6 is printed as 1.72825 / 25.80. Used here: 1.78472 / 25.80, a real glass
   (dense flint) with this Abbe number; 1.72825 belongs to 28.34 in table 1. As printed the focal
   length is 47 mm instead of 38.8 mm; now all four follow within 0.4 %.
-- The patent also gives more zoom positions between these and the shifts for near focusing by the
-  second group; see the text.
 - The table was read by an AI from the text of the patent and traced before it was taken.

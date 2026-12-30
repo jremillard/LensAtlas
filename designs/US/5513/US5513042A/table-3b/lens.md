@@ -1,4 +1,4 @@
-# Camera lens with an inserted wide-angle converter, 24.7 mm f/8.2
+# Camera lens with an inserted wide-angle converter, 24.7 mm f/8.2, f/8.2
 
 - lens: US5513042A/table-3b
 - source: US5513042A
@@ -7,8 +7,8 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 24.7
 - f_number: 8.2
 - half_field_deg: 38.9
@@ -31,11 +31,16 @@ f/8.2, with a half field of 38.9 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.9 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | object distance | F-number | half field (deg) | d14 |
+|---|---|---|---|---|---|
+| 1 | 24.7 | infinity | 8.2 | 38.9 | 13.28892 |
+| 2 | not given | 318.37 | not given | not given | 15.35401 |
 
 ## Prescription
 
@@ -54,7 +59,7 @@ f/8.2, with a half field of 38.9 degrees.
 | 11 | -9.551 | 0.8 | 1.585 / 29.3 | element 5 |
 | 12 | 237.836 | 3.138 | air | asphere |
 | 13 | -6.098 | 2 | 1.49154 / 57.82 | element 6, asphere |
-| 14 | -8.962 | 13.28892 | air | to the image |
+| 14 | -8.962 | d14 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -67,7 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 24.7 | mm | 0.0988 | printed | Table 3b in text.md |
+| f_1 | focal length | position 1 | 24.7 | mm | 0.0988 | printed | Table 3b in text.md |
 
 ## Printed but not compared
 
@@ -75,6 +80,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Position 2 is the near setting: the object is 350 mm in front of the film. For it the whole lens
+  moves toward the object by 2.065 mm, as printed; the table gives 2.065 mm.
 - The two lenses of table 3b stand in the space between surfaces 7 and 8 of the lens of table 3a and
   fill it exactly. The first diaphragm (surface 7) stays, the second one (surface 8) limits the
   light.

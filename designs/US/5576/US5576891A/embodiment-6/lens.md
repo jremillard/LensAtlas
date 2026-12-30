@@ -53,8 +53,8 @@ positive focal length and a second lens group having a negative focal length". I
 | 3 | -16.014 | 1.5 | 1.835 / 42.98 | element 2 |
 | 4 | 16.154 | 0.1 | air |  |
 | 5 | 15.971 | 4.48 | 1.58913 / 61.25 | element 3 |
-| 6 | -18.21 | 0.82 | air | asphere |
-| 7 | 71.346 | 3.2 | 1.58313 / 59.46 | element 4 |
+| 6 | -18.21 | 0.82 | air |  |
+| 7 | 71.346 | 3.2 | 1.58313 / 59.46 | element 4, asphere |
 | 8 | -18.922 | 0.5 | air |  |
 | 9 | infinity | d9 | air | stop |
 | 10 | -54.159 | 2.83 | 1.70154 / 41.15 | element 5 |
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 6 | -2.00771 | -2.23797E-05 | 3.20285E-07 | -1.12701E-08 | 8.99475E-11 |
+| 7 | 20.0771 | -2.23797E-05 | 3.20285E-07 | -1.12701E-08 | 8.99475E-11 |
 
 ## Expected results
 
@@ -84,6 +84,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The conic constant of surface 6 is printed as -20.07710. Used here: -2.00771. As printed the light
-  on the axis has a blur of 1.8 mm at wide angle, with the change 0.01 mm.
+- The aspheric terms are printed for the sixth surface with K = -20.07710. Used here: the seventh
+  surface with K = +20.0771. Embodiments 14 and 20 have the same kind of asphere (K = 19.4 and 10.3
+  with A negative, B positive, C negative, D positive). Then the light on the axis is as sharp as in
+  the other embodiments, within 0.8 mm along the axis at the longest focal length; as printed, or
+  with K = -2.00771 on surface 6, it is up to 5 mm off or worse.
 - The table was read by an AI from the text of the patent and traced before it was taken.

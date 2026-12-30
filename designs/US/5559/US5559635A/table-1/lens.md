@@ -30,7 +30,7 @@ to 4.6, with a half field of 31 to 17.6 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -58,7 +58,7 @@ to 4.6, with a half field of 31 to 17.6 degrees. The table gives 3 positions.
 | 11 | 16.727 | 4.1 | 1.6516 / 58.497 | element 5 |
 | 12 | 325.097 | 1.1 | 1.65128 / 38.183 | element 6 |
 | 13 | 17 | 2.5 | air |  |
-| 14 | infinity | 1.5 | air |  |
+| 14 | infinity | 1.5 | air | stop |
 | 15 | -23.459 | 1.4 | 1.72825 / 28.341 | element 7 |
 | 16 | -60.009 | 0.1 | air |  |
 | 17 | 139.184 | 1.4 | 1.72825 / 28.341 | element 8 |
@@ -86,5 +86,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The plane rows without glass are diaphragms.
+- The aperture stop is the plane row at the front of the rear part of the second group, as the text
+  says. Surface 21, behind the last lens, is a second diaphragm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

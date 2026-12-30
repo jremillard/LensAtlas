@@ -7,8 +7,8 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 6
+- object: finite
 - focal_length_mm: 39.0812 to 154.3565
 - f_number: 3.9 to 10.04
 - half_field_deg: 29.48 to 7.78
@@ -31,17 +31,20 @@ has 12 elements and 1 aspheric surface. The focal length is 39.0812 to 154.3565 
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d3 | d9 | d11 | d17 | d23 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 39.0812 | 3.9 | 29.48 | 2.1497 | 4.4376 | 4.159 | 17.9465 | 9.1422 |
-| 2 | 75.5687 | 6.22 | 15.485 | 12.6428 | 2.4494 | 6.1472 | 10.0271 | 30.9642 |
-| 3 | 154.3565 | 10.04 | 7.78 | 25.1795 | 1.264 | 7.3326 | 2.9123 | 70.6673 |
+| position | focal length | magnification | object distance | F-number | half field (deg) | d3 | d9 | d11 | d17 | d23 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 39.0812 | not given | infinity | 3.9 | 29.48 | 2.1497 | 4.4376 | 4.159 | 17.9465 | 9.1422 |
+| 2 | 75.5687 | not given | infinity | 6.22 | 15.485 | 12.6428 | 2.4494 | 6.1472 | 10.0271 | 30.9642 |
+| 3 | 154.3565 | not given | infinity | 10.04 | 7.78 | 25.1795 | 1.264 | 7.3326 | 2.9123 | 70.6673 |
+| 4 | not given | -0.03333 | 1123.79 | not given | not given | 2.1497 | 5.4871 | 3.1095 | 17.9465 | 9.1422 |
+| 5 | not given | -0.03333 | 2189.52 | not given | not given | 12.6428 | 3.2375 | 5.3591 | 10.0271 | 30.9642 |
+| 6 | not given | -0.03333 | 4493.82 | not given | not given | 25.1795 | 1.9547 | 6.6419 | 2.9123 | 70.6673 |
 
 ## Prescription
 
@@ -87,6 +90,9 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface | position 2 | 30.9642 | mm | 0.05 | printed | Embodiment 2 in text.md |
 | f_3 | focal length | position 3 | 154.3565 | mm | 0.617 | printed | Embodiment 2 in text.md |
 | bf_3 | paraxial focus from the last surface | position 3 | 70.6673 | mm | 0.05 | printed | Embodiment 2 in text.md |
+| magnification_4 | magnification | position 4 | -0.03333 |  | 0.0002 | printed | Embodiment 2 in text.md |
+| magnification_5 | magnification | position 5 | -0.03333 |  | 0.0002 | printed | Embodiment 2 in text.md |
+| magnification_6 | magnification | position 6 | -0.03333 |  | 0.0002 | printed | Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -94,11 +100,13 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Positions 4 to 6 are the near settings for a magnification of -1/30. The patent prints how far the
+  third group moves and calls a movement toward the object positive. Used here: toward the film.
+  Then the magnification comes out as -0.0333 at all three positions; in the other direction there
+  is no such object distance. The object distances are calculated from the printed image distance.
 - Three misprints are corrected. The radius of surface 15 is printed as 25.3665, used 25.2665. The
   thickness d1 is printed as 4.148, used 4.048. The radius of surface 20 is printed as "-76.7.89",
   used -76.7389. With them the printed focal lengths of the groups follow to 5 digits (90.6177,
   37.6813 and -28.2563 mm), and so do the focal lengths and image distances of the whole lens at all
   three positions, which are 1 % off as printed.
-- The patent also gives how far the third group moves for near objects. These settings are not
-  entered.
 - The table was read by an AI from the text of the patent and traced before it was taken.

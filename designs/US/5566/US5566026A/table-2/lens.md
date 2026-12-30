@@ -30,7 +30,7 @@ of 28.2 to 9.2 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 10. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -85,6 +85,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the aperture stop between the two parts of the second lens group, surfaces 9 and 10,
+  and does not print its distance.
 - The columns of the table are shifted against each other: thickness and index stand in the line of
   the surface behind the glass. Here they are counted by their numbers (d1 is the space behind r1).
 - Index n7 is printed in the line of d11 (0.150 mm). It belongs to d12 (4.250 mm), as in table 1;

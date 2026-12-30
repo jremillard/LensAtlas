@@ -1,4 +1,4 @@
-# Wide-angle zoom lens for a video camera, 7 elements, 3 to 8.58 mm, f/2.08 to 3.18
+# Wide-angle zoom lens for a video camera, 7 elements, 3 to 8.58 mm, f/2.079 to 3.176
 
 - lens: US5552937A/table-33
 - source: US5552937A
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives a half field of about 40 degrees at the shortest focal length; the tables print no
+  field.
 - The patent gives the zoom distances for an object at 2 m; so the object is put there. The printed
   focal lengths are those for a distant object. The image moves by 0.07 mm over the zoom range, more
   than in the other examples; a small misprint is possible.

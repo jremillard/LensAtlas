@@ -1,4 +1,4 @@
-# Camera lens with room for a converter, 29.2 mm f/3.6
+# Camera lens with room for a converter, 29.2 mm f/3.6, f/3.6
 
 - lens: US5513042A/table-4a
 - source: US5513042A
@@ -7,8 +7,8 @@
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 29.2
 - f_number: 3.6
 - half_field_deg: 35.8
@@ -31,11 +31,16 @@ f/3.6, with a half field of 35.8 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | object distance | F-number | half field (deg) | d9 |
+|---|---|---|---|---|---|
+| 1 | 29.2 | infinity | 3.6 | 35.8 | 13.41373 |
+| 2 | not given | 318.067 | not given | not given | 16.4332 |
 
 ## Prescription
 
@@ -49,7 +54,7 @@ f/3.6, with a half field of 35.8 degrees.
 | 6 | -24.031 | 0.5 | air |  |
 | 7 | infinity | 7.25 | air | stop |
 | 8 | -5.356 | 0.8 | 1.49154 / 57.82 | element 4, asphere |
-| 9 | -8.271 | 13.41373 | air | to the image, asphere |
+| 9 | -8.271 | d9 | air | to the image, asphere |
 
 Materials are index / Abbe number.
 
@@ -62,7 +67,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 29.2 | mm | 0.117 | printed | Table 4a in text.md |
+| f_1 | focal length | position 1 | 29.2 | mm | 0.117 | printed | Table 4a in text.md |
 
 ## Printed but not compared
 
@@ -70,4 +75,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Position 2 is the near setting: the object is 350 mm in front of the film. For it the whole lens
+  moves toward the object by 3.019 mm, as printed; the table gives 3.019 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

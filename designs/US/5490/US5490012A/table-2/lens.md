@@ -30,7 +30,7 @@ a half field of 40.3 to 25.9 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 15. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -89,6 +89,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the aperture stop between the two positive lenses (one of them cemented) at the
+  front of the third group, surfaces 14 and 15, and does not print its distance. A second, fixed
+  stop stands in front of the third group.
 - Surface 1 is not a part of the lens: it is a plane with water behind it, because the object lies
   in water. The surfaces of the patent begin at 2 here.
 - The printed focal length is the one on the picture side with water in front.

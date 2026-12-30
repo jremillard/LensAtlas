@@ -83,6 +83,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints -1.29, -0.98, -0.82 and -1.30 diopters on the axis for the positions 1 to 4, as
+  a mean over the light beam: the rays at the edge of the pupil leave with more diopters than those
+  near the axis.
 - Calculated for an object at infinity: magnifications 0.315, 0.391, 0.483, 0.596 in the positions 1
   to 4; the light reaches the eye with -1.17 to -0.73 diopters. The picture is upside down in the
   calculation (minus sign); the prism of the real finder turns it upright.

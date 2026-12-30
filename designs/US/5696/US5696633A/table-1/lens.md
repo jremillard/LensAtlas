@@ -17,7 +17,7 @@
 
 A zoom lens by Nikon for making photographic prints. It stands between paper and film, whose
 distance of 556.54 mm does not change. By moving the lens and its front group, the size changes from
-1.3 to 3 times. The focal length is 95.4 to 122.9 mm.
+1.3 to 3 times. The focal length is 95.374 to 122.87 mm.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ distance of 556.54 mm does not change. By moving the lens and its front group, t
 - The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 9. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Field: image heights up to 34.5.
 - Image plane at the printed distance, the last thickness.
 
 | position | magnification | object distance | d4 | d19 |

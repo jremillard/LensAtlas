@@ -1,4 +1,4 @@
-# Camera lens with room for a converter, 30 mm f/3.6
+# Camera lens with room for a converter, 30 mm f/3.6, f/3.6
 
 - lens: US5513042A/table-2a
 - source: US5513042A
@@ -7,8 +7,8 @@
 - elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 30
 - f_number: 3.6
 - half_field_deg: 35.2
@@ -31,11 +31,16 @@ with a half field of 35.2 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | object distance | F-number | half field (deg) | d9 |
+|---|---|---|---|---|---|
+| 1 | 30 | infinity | 3.6 | 35.2 | 14.59037 |
+| 2 | not given | 316.597 | not given | not given | 17.77694 |
 
 ## Prescription
 
@@ -49,7 +54,7 @@ with a half field of 35.2 degrees.
 | 6 | -23.816 | 0.5 | air |  |
 | 7 | infinity | 6.798 | air | stop |
 | 8 | -5.723 | 1.678 | 1.49154 / 57.82 | element 4, asphere |
-| 9 | -9.546 | 14.59037 | air | to the image |
+| 9 | -9.546 | d9 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,7 +66,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 30 | mm | 0.12 | printed | Table 2a in text.md |
+| f_1 | focal length | position 1 | 30 | mm | 0.12 | printed | Table 2a in text.md |
 
 ## Printed but not compared
 
@@ -69,4 +74,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Position 2 is the near setting: the object is 350 mm in front of the film. For it the whole lens
+  moves toward the object by 3.187 mm, as printed; the table gives 3.187 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
