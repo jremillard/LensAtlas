@@ -29,3 +29,4 @@
 - [embodiment-6-with-auxiliary-lens](embodiment-6-with-auxiliary-lens/lens.md)
 - [embodiment-7-main-lens](embodiment-7-main-lens/lens.md)
 - [embodiment-7-with-auxiliary-lens](embodiment-7-with-auxiliary-lens/lens.md)
+- [embodiment-1-with-auxiliary-lens](embodiment-1-with-auxiliary-lens/lens.md)
