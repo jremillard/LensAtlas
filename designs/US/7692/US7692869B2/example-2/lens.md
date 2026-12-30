@@ -1,24 +1,25 @@
-# Camera lens, 14 elements, 7.41 mm, f/3.43
+# Zoom lens, 14 elements, 7.41 to 73.93 mm, f/3.43 to 5.35
 
 - lens: US7692869B2/example-2
 - source: US7692869B2
 - example: Example 2, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 7.41
-- f_number: 3.43
+- focal_length_mm: 7.41 to 73.93
+- f_number: 3.43 to 5.35
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-taking lens unit". It has
-14 elements and 5 aspheric surfaces. The focal length is 7.41 mm at f/3.43.
+A zoom lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-taking lens unit". It has
+14 elements and 5 aspheric surfaces. The focal length is 7.41 to 73.93 mm at f/3.43 to 5.35. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -36,6 +37,14 @@ A camera lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-takin
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
+| position | focal length | F-number | half field (deg) | d6 | d15 | d25 | d29 |
+|---|---|---|---|---|---|---|---|
+| 1 | 7.41 | 3.43 | not given | 0.921 | 16.357 | 4.196 | 5.219 |
+| 2 | 36.97 | 4.92 | not given | 14.676 | 3.005 | 5.484 | 17.285 |
+| 3 | 73.93 | 5.35 | not given | 19.187 | 0.5 | 18.1 | 7.173 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
@@ -45,7 +54,7 @@ A camera lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-takin
 | 3 | 21.887 | 2.986 | 1.4875 / 70.44 | element 2 |
 | 4 | 244.645 | 0.2 | air |  |
 | 5 | 24.403 | 2.456 | 1.70724 / 46.83 | element 3 |
-| 6 | 200.353 | 0.921 | air |  |
+| 6 | 200.353 | d6 | air |  |
 | 7 | -61.699 | 0.8 | 1.87957 / 38.32 | element 4 |
 | 8 | 8.735 | 7.622 | air | asphere |
 | 9 | infinity | 6.618 | air |  |
@@ -54,7 +63,7 @@ A camera lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-takin
 | 12 | 28.977 | 1.658 | 1.84666 / 23.78 | element 6 |
 | 13 | -20.746 | 0.2 | air |  |
 | 14 | -4476.075 | 0.6 | 1.8727 / 34.13 | element 7 |
-| 15 | 11210.762 | 16.357 | air |  |
+| 15 | 11210.762 | d15 | air |  |
 | 16 | infinity | 0.5 | air |  |
 | 17 | 7.985 | 4 | 1.56625 / 40.95 | element 8, asphere |
 | 18 | 41.008 | 2.257 | air |  |
@@ -64,11 +73,11 @@ A camera lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-takin
 | 22 | -23.246 | 3.141 | 1.883 / 40.8 | element 11 |
 | 23 | 17.164 | 0.5 | air | asphere |
 | 24 | 11.797 | 1.738 | 1.59701 / 36.17 | element 12 |
-| 25 | -142.881 | 4.196 | air |  |
+| 25 | -142.881 | d25 | air |  |
 | 26 | 26.735 | 5 | 1.53048 / 55.72 | element 13, asphere |
 | 27 | -12.686 | 0.5 | air | asphere |
 | 28 | -13.062 | 1 | 1.883 / 40.8 | element 14 |
-| 29 | -37.955 | 5.219 | air |  |
+| 29 | -37.955 | d29 | air |  |
 | 30 | infinity | 1.357 | 1.5168 / 64.2 |  |
 | 31 | infinity | 1 | air | to the image |
 
@@ -86,7 +95,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.41 | mm | 0.0296 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 7.41 | mm | 0.0296 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 36.97 | mm | 0.148 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 73.93 | mm | 0.296 | printed | lens table of Example 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.049 | printed | lens table of Example 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.045 | printed | lens table of Example 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.11 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -97,5 +111,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 6, 15, 25, 29 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The positions were added in the second check: the printed focal length follows from the spaces at
+  each of them.

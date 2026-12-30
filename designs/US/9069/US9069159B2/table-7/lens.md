@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 4.43 mm
+# Zoom lens, 7 elements, 4.43 to 21.04 mm
 
 - lens: US9069159B2/table-7
 - source: US9069159B2
@@ -7,9 +7,9 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.43
+- focal_length_mm: 4.43 to 21.04
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by SINTAI OPTICAL (SHENZHEN) CO., LTD. from the patent "Zoom lens". It has 7 elements
-and 7 aspheric surfaces. The focal length is 4.43 mm.
+and 7 aspheric surfaces. The focal length is 4.43 to 21.04 mm. The table gives 3 positions.
 
 ## Conventions
 
@@ -36,6 +36,14 @@ and 7 aspheric surfaces. The focal length is 4.43 mm.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
+| position | focal length | F-number | half field (deg) | d6 | d13 | d15 |
+|---|---|---|---|---|---|---|
+| 1 | 4.43 | not given | not given | 11.9509 | 3.7601 | 1.2137 |
+| 2 | 9.73 | not given | not given | 3.4759 | 6.3573 | 3.5726 |
+| 3 | 21.04 | not given | not given | 0.7 | 18.5324 | 2.1267 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
+
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
@@ -45,16 +53,16 @@ and 7 aspheric surfaces. The focal length is 4.43 mm.
 | 3 | 52.917 | 1.65 | 1.74 / 28.3 | element 2 |
 | 4 | -9.495 | 0.1 | air |  |
 | 5 | -7.715 | 0.6 | 1.6 / 62 | element 3, asphere |
-| 6 | -416.65 | 11.9509 | air |  |
+| 6 | -416.65 | d6 | air |  |
 | 7 | infinity | 0.1 | air | stop |
 | 8 | 4.896 | 1.346 | 1.6 / 68 | element 4, asphere |
 | 9 | -62.185 | 0.1 | air | asphere |
 | 10 | 7.956 | 1.69 | 1.89 / 41 | element 5 |
 | 11 | -91.733 | 0.1 | air |  |
 | 12 | 678.344 | 1.579 | 1.83 / 24 | element 6 |
-| 13 | 3.579 | 3.7601 | air | asphere |
+| 13 | 3.579 | d13 | air | asphere |
 | 14 | 60 | 1.6 | 1.6 / 68 | element 7, asphere |
-| 15 | -15.854 | 1.2137 | air | asphere |
+| 15 | -15.854 | d15 | air | asphere |
 | 16 | infinity | 0.72 | 1.51633 / 64.142 |  |
 | 17 | infinity | 0.59 | air | to the image |
 
@@ -74,7 +82,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.43 | mm | 0.0177 | printed | lens table of Table 7 in text.md |
+| f_1 | focal length | position 1 | 4.43 | mm | 0.0177 | printed | lens table of Table 7 in text.md |
+| f_2 | focal length | position 2 | 9.73 | mm | 0.0389 | printed | lens table of Table 7 in text.md |
+| f_3 | focal length | position 3 | 21.04 | mm | 0.0842 | printed | lens table of Table 7 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.59 | mm | 0.03 | printed | lens table of Table 7 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.59 | mm | 0.03 | printed | lens table of Table 7 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.59 | mm | 0.03 | printed | lens table of Table 7 in text.md |
 
 ## Printed but not compared
 
@@ -85,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The positions were added in the second check: the printed focal length follows from the spaces at
+  each of them.

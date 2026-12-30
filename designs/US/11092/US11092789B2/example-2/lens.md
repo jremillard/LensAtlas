@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6 mm, f/2.2
+# Miniature camera lens, 7 elements, 6 to 9 mm
 
 - lens: US11092789B2/example-2
 - source: US11092789B2
@@ -7,10 +7,10 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
-- focal_length_mm: 6
-- f_number: 2.2
+- focal_length_mm: 6 to 9
+- f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 13 aspheric surfaces. The focal length is 6 mm at f/2.2.
+system". It has 7 elements and 13 aspheric surfaces. The focal length is 6 to 9 mm. The table gives
+2 positions.
 
 ## Conventions
 
@@ -32,9 +33,16 @@ system". It has 7 elements and 13 aspheric surfaces. The focal length is 6 mm at
 
 - Object at infinity.
 - Stop: surface 8.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d8 | d14 | d18 |
+|---|---|---|---|---|---|---|
+| 1 | 6 | not given | not given | 1.6378 | 1.6826 | 0.8 |
+| 2 | 9 | not given | not given | 0.2 | 0.9104 | 3 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -47,17 +55,17 @@ system". It has 7 elements and 13 aspheric surfaces. The focal length is 6 mm at
 | 5 | -18.64867 | 0.25 | air | asphere |
 | 6 | 4.110698 | 0.8 | 1.5311 / 55.7 | element 2, asphere |
 | 7 | 1.91775 | 0.3725 | air | asphere |
-| 8 | infinity | 1.6378 | air | stop |
+| 8 | infinity | d8 | air | stop |
 | 9 | 2.40281 | 1 | 1.5311 / 55.7 | element 3, asphere |
 | 10 | -5.54501 | 0.1958 | air | asphere |
 | 11 | -3.570563 | 0.7043 | 1.66 / 20.4 | element 4, asphere |
 | 12 | -8.791745 | 0.12 | air | asphere |
 | 13 | 15.54871 | 0.5283 | 1.5311 / 55.7 | element 5, asphere |
-| 14 | -10.30075 | 1.6826 | air | asphere |
+| 14 | -10.30075 | d14 | air | asphere |
 | 15 | -3.953767 | 1.2805 | 1.66 / 20.4 | element 6, asphere |
 | 16 | -3.767758 | 0.4127 | air | asphere |
 | 17 | 11.06313 | 0.5 | 1.5311 / 55.7 | element 7, asphere |
-| 18 | 2.442708 | 0.8 | air |  |
+| 18 | 2.442708 | d18 | air |  |
 | 19 | infinity | 0.21 | 1.5167 / 64.1 |  |
 | 20 | infinity | 0.339993 | air | to the image |
 
@@ -83,7 +91,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6 | mm | 0.051 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 6 | mm | 0.024 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 9 | mm | 0.036 | printed | lens table of Example 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.339993 | mm | 0.03 | printed | lens table of Example 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.339993 | mm | 0.03 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -94,5 +105,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 8, 14, 18 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The positions were added in the second check: the printed focal length follows from the spaces at
+  each of them.

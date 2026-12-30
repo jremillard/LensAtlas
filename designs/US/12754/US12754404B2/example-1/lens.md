@@ -1,4 +1,4 @@
-# Zoom lens, 24 elements, 7.58 mm, f/1.8
+# Zoom lens, 24 elements, 7.58 to 196.36 mm, f/1.8 to 2.95
 
 - lens: US12754404B2/example-1
 - source: US12754404B2
@@ -7,18 +7,19 @@
 - elements: 24
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 7.58
-- f_number: 1.8
-- half_field_deg: not given
+- focal_length_mm: 7.58 to 196.36
+- f_number: 1.8 to 2.95
+- half_field_deg: 35.97 to 1.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and imaging apparatus including the
-same". It has 24 elements and 2 aspheric surfaces. The focal length is 7.58 mm at f/1.8.
+same". It has 24 elements and 2 aspheric surfaces. The focal length is 7.58 to 196.36 mm at f/1.8 to
+2.95, with a half field of 35.97 to 1.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,8 +34,16 @@ same". It has 24 elements and 2 aspheric surfaces. The focal length is 7.58 mm a
 - Object at infinity.
 - Stop: surface 29.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d12 | d20 | d23 | d28 |
+|---|---|---|---|---|---|---|---|
+| 1 | 7.58 | 1.8 | 35.97 | 0.7 | 68.05 | 1.81 | 3.17 |
+| 2 | 29.35 | 1.8 | 10.61 | 37.21 | 12.89 | 14.62 | 9.01 |
+| 3 | 196.36 | 2.95 | 1.6 | 58.25 | 3.4 | 1.1 | 10.98 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -51,7 +60,7 @@ same". It has 24 elements and 2 aspheric surfaces. The focal length is 7.58 mm a
 | 9 | 126.151 | 11.11 | 1.43387 / 95.1 | element 5 |
 | 10 | -221.313 | 0.49 | air |  |
 | 11 | 63.698 | 5.87 | 1.76385 / 48.5 | element 6 |
-| 12 | 108.416 | 0.7 | air |  |
+| 12 | 108.416 | d12 | air |  |
 | 13 | 107.013 | 0.85 | 2.0509 / 26.9 | element 7, asphere |
 | 14 | 12.679 | 5.36 | air |  |
 | 15 | -30.111 | 0.6 | 1.883 / 40.8 | element 8 |
@@ -59,15 +68,15 @@ same". It has 24 elements and 2 aspheric surfaces. The focal length is 7.58 mm a
 | 17 | -10.83 | 0.65 | 2.001 / 29.1 | element 10 |
 | 18 | -126.5 | 0.18 | air |  |
 | 19 | 53.124 | 2.75 | 1.78472 / 25.7 | element 11 |
-| 20 | -139.718 | 68.05 | air |  |
+| 20 | -139.718 | d20 | air |  |
 | 21 | -36.661 | 0.9 | 1.95375 / 32.3 | element 12 |
 | 22 | 125.708 | 3.28 | 1.92286 / 18.9 | element 13 |
-| 23 | -79.329 | 1.81 | air |  |
+| 23 | -79.329 | d23 | air |  |
 | 24 | 270.503 | 6.86 | 1.7725 / 49.6 | element 14 |
 | 25 | -47.332 | 0.15 | air | asphere |
 | 26 | 43.458 | 1.1 | 1.89286 / 20.4 | element 15 |
 | 27 | 25.98 | 7.23 | 1.64 / 60.1 | element 16 |
-| 28 | 201.186 | 3.17 | air |  |
+| 28 | 201.186 | d28 | air |  |
 | 29 | infinity | 2.48 | air | stop |
 | 30 | -131.227 | 3.4 | 1.84666 / 23.8 | element 17 |
 | 31 | -38.975 | 0.9 | 1.816 / 46.6 | element 18 |
@@ -97,8 +106,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.58 | mm | 0.0303 | printed | lens table of Example 1 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 40.21 | mm | 0.161 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 7.58 | mm | 0.0303 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 29.35 | mm | 0.117 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 196.36 | mm | 0.785 | printed | lens table of Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 6.99 | mm | 0.03 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 6.99 | mm | 0.03 | printed | lens table of Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 6.99 | mm | 0.033 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -109,5 +122,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 12, 20, 23, 28 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The positions were added in the second check: the printed focal length follows from the spaces at
+  each of them.
