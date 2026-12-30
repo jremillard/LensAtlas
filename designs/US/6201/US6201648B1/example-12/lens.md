@@ -1,4 +1,4 @@
-# Folded camera lens with a freeform prism, 56.4 mm, 40 x 30 degrees
+# Folded camera lens with a freeform prism, 55.6 mm, 40 x 30 degrees
 
 - lens: US6201648B1/example-12
 - source: US6201648B1
@@ -85,8 +85,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_x | focal length in x | H / sin of the angle between the ray at height H and the axial ray behind the system | 55.61735 | mm | 1.2 | printed | text, description of the examples |
-| f_y | focal length in y | the same in y | 45.53734 | mm | 1.8 | printed | text, description of the examples |
+| f_x | focal length in x | H / sin of the angle between the ray at height H and the axial ray behind the system | 55.61735 | mm | 1.2 | printed | table of the example, FX and FY |
+| f_y | focal length in y | the same in y | 45.53734 | mm | 1.8 | printed | table of the example, FX and FY |
 | center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.02 | printed | place of the image in the table |
 
 ## Printed but not compared

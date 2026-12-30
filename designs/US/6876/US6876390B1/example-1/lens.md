@@ -101,6 +101,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f_x | focal length in x | H / sin of the angle between the ray at height H and the axial ray behind the system, H = 1 mm | 6.68 | mm | 0.067 | printed | text, table of the values of the conditions |
+| f_y | focal length in y | the same in y | 6.50 | mm | 0.065 | printed | text, table of the values of the conditions |
 | center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.02 | printed | place of the image in the table |
 | height_x | image height in x | (23.45, 0) | 2.7 | mm | 0.14 | printed | text, description of the examples |
 | height_y | image height in y, sign left out | (0, 17.8) | 2.0 | mm | 0.16 | printed | text, description of the examples |
@@ -113,8 +115,8 @@ Materials are index / Abbe number.
 
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.005 to
   0.024 mm (rms diameter).
-- Focal length: the patent prints none for this example. 6.68 mm was traced with a ray close to
-  the axial ray (in y it is 6.50 mm).
+- Focal length: the patent prints Fx = 6.68 mm and Fy = 6.50 mm. Traced with a ray close to the
+  axial ray they are 6.69 mm and 6.51 mm.
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

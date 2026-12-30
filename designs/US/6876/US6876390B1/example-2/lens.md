@@ -1,4 +1,4 @@
-# Folded camera lens with freeform prisms, 4.71 mm, F/3.3
+# Folded camera lens with freeform prisms, 4.72 mm, F/3.3
 
 - lens: US6876390B1/example-2
 - source: US6876390B1
@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.71
+- focal_length_mm: 4.72
 - f_number: 3.3
 - half_field_deg: 38.7
 - wavelength_um: 0.58756
@@ -109,6 +109,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f_x | focal length in x | H / sin of the angle between the ray at height H and the axial ray behind the system, H = 1 mm | 4.72 | mm | 0.047 | printed | text, table of the values of the conditions |
+| f_y | focal length in y | the same in y | 4.62 | mm | 0.046 | printed | text, table of the values of the conditions |
 | center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.02 | printed | place of the image in the table |
 | height_x | image height in x | (32.7, 0) | 2.7 | mm | 0.14 | printed | text, description of the examples |
 | height_y | image height in y, sign left out | (0, 25.5) | 2.0 | mm | 0.16 | printed | text, description of the examples |
@@ -121,8 +123,8 @@ Materials are index / Abbe number.
 
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.008 to
   0.037 mm (rms diameter).
-- Focal length: the patent prints none for this example. 4.71 mm was traced with a ray close to
-  the axial ray (in y it is 4.61 mm).
+- Focal length: the patent prints Fx = 4.72 mm and Fy = 4.62 mm. Traced with a ray close to the
+  axial ray they are 4.72 mm and 4.62 mm.
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

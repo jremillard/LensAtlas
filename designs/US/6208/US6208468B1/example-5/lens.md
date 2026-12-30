@@ -72,8 +72,7 @@ Materials are index / Abbe number.
 | x^0 y^2 | 0.01573 | 0.032524 | 0.027073 |
 | x^2 y^1 | 2.978700E-04 | -6.867400E-04 | -3.822700E-05 |
 | x^0 y^3 | 4.514900E-04 | -0.0017137 | -3.608200E-04 |
-| x^4 y^0 | 3.147700E-04 |  | -5.044600E-05 |
-| x^3 y^1 |  | 2.060100E-05 |  |
+| x^4 y^0 | 3.147700E-04 | 2.060100E-05 | -5.044600E-05 |
 | x^2 y^2 | 4.586500E-04 | -5.187800E-04 | -1.475300E-04 |
 | x^0 y^4 | -5.589200E-05 | -3.912500E-04 | 1.038000E-05 |
 | x^4 y^1 | -1.006500E-05 |  | 3.179900E-07 |
@@ -109,3 +108,6 @@ Materials are index / Abbe number.
   0.008 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- Misprint: for the first mirror the patent prints C_15 (x^3 y), 2.0601 x 10^-5. The lens is the
+  same on both sides and all its other faces have no such term but C_16 (x^4), so it is read as
+  C_16. The picture is as sharp with either; with a wider pupil it is sharper with C_16.

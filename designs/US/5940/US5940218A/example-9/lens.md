@@ -59,7 +59,7 @@ patent "Optical system and optical apparatus".
 | 4 | coordinate break |  | 0 |  |  |
 | 5 | sphere | -977.974 | 12.3670535 | 1.7201 / 46.7 | surface 3 in the patent |
 | 6 | coordinate break |  | 0 |  |  |
-| 7 | anamorphic asphere | y: 731.548, x: 1000000000000000160622113193984 | -18.3181114 | mirror | mirror inside the prism, surface 4 in the patent |
+| 7 | anamorphic asphere | y: 731.548, x: infinity | -18.3181114 | mirror | mirror inside the prism, surface 4 in the patent |
 | 8 | coordinate break |  | 0 |  |  |
 | 9 | sphere | 45.954 | 4.8221329 | 1.755 / 27.6 | surface 5 in the patent |
 | 10 | coordinate break |  | 0 |  |  |
@@ -67,7 +67,7 @@ patent "Optical system and optical apparatus".
 | 12 | coordinate break |  | 0 |  |  |
 | 13 | sphere | 45.954 | 25.6600328 | 1.7201 / 46.7 | surface 7 in the patent |
 | 14 | coordinate break |  | 0 |  |  |
-| 15 | anamorphic asphere | y: 731.548, x: 1000000000000000160622113193984 | 17.859748 | air | surface 8 in the patent |
+| 15 | anamorphic asphere | y: 731.548, x: infinity | 17.859748 | air | surface 8 in the patent |
 | 16 | coordinate break |  | 0 |  |  |
 | 17 | sphere | infinity |  |  | image |
 

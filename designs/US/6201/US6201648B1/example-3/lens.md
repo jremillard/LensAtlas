@@ -1,4 +1,4 @@
-# Objective lens with a freeform face, 36.2 mm
+# Objective lens with a freeform face, 35.6 mm
 
 - lens: US6201648B1/example-3
 - source: US6201648B1
@@ -77,8 +77,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_x | focal length in x | H / sin of the angle between the ray at height H and the axial ray behind the system | 35.5619 | mm | 0.9 | printed | text, description of the examples |
-| f_y | focal length in y | the same in y | 35.2237 | mm | 1.3 | printed | text, description of the examples |
+| f_x | focal length in x | H / sin of the angle between the ray at height H and the axial ray behind the system | 35.5619 | mm | 0.9 | printed | table of the example, FX and FY |
+| f_y | focal length in y | the same in y | 35.2237 | mm | 1.3 | printed | table of the example, FX and FY |
 | center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 1.5 | printed | place of the image in the table |
 
 ## Printed but not compared
@@ -89,7 +89,7 @@ Materials are index / Abbe number.
 
 - The ray straight ahead through the middle of the pupil meets the image 0.97 mm beside the zero
   point of the image plane as the patent places it. The picture is sharp, so this may be meant:
-  the display does not have to be centered on this ray.
+  the picture does not have to be centered on this ray.
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.011 to
   0.059 mm (rms diameter).
 - A face that is used more than once has a row for each pass.

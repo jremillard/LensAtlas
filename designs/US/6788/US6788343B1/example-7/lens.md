@@ -80,8 +80,7 @@ Materials are index / Abbe number.
 | K | 0 | 0 | 0 | 0 | 0 | 0 |
 | x^2 y^0 | 0.0018037 | 0.02979 | 0.0018037 | -0.02437 | 0.0039939 | -0.039043 |
 | x^0 y^2 | 5.997900E-04 | 0.01597 | 5.997900E-04 | -0.011867 | 0.018938 | 0.038003 |
-| x^3 y^0 |  |  |  |  | -3.141800E-05 |  |
-| x^2 y^1 | -0.0042189 | -0.0066963 | -0.0042189 | -2.735800E-04 |  | 0.025494 |
+| x^2 y^1 | -0.0042189 | -0.0066963 | -0.0042189 | -2.735800E-04 | -3.141800E-05 | 0.025494 |
 | x^0 y^3 | -6.162200E-04 | -0.0022231 | -6.162200E-04 | 1.022600E-04 | 1.522600E-04 |  |
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
@@ -119,3 +118,6 @@ Materials are index / Abbe number.
 - The patent gives the size of the picture as 3.2 mm x 2.4 mm for all examples.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- Misprint: for the second mirror of the prism the patent prints C_7 (x^3). The lens is the same on
+  both sides and all its other faces have C_8 (x^2 y) in this place, so it is read as C_8. The
+  picture is as sharp with either.
