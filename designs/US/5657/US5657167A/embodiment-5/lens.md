@@ -32,7 +32,7 @@ at f/9.6 to 11.3, with a half field of 39.75 to 31.7 degrees. The table gives 2 
 ## System
 
 - Object at infinity.
-- Stop: 0.7 behind surface 4, as printed in the patent. The text says so for the first embodiment.
+- Stop: 0.7 behind surface 4, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

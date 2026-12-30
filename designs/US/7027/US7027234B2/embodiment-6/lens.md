@@ -57,7 +57,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | 0 | -2.25175E-01 | -3.19327E-01 | -9.15425E-01 | -6.00012E-01 |
-| 4 | -0.062686 | 6.09215E-02 | -7.55352E-02 | 2.90687E-02 | -1.90899E-01 |
+| 4 | -0.062686 | 6.09215E-02 | -7.55352E-02 | 2.90687E-02 | 1.90899E-01 |
 | 5 | -0.872817 | -1.69716E-01 | 1.99671E+00 | -1.23634E+00 | 1.2567E-01 |
 | 6 | -0.855823 | -2.79271E-02 | 3.40077E-01 | 1.96164E-01 | -1.87546E-01 |
 
@@ -74,6 +74,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The term A10 of surface 4 is printed as -0.190899. With this sign oblique light is blurred by up
+  to 0.14 mm. With +0.190899 the picture is sharp to 0.006 mm over the whole field. No other single
+  change does this. It is corrected here.
 - The patent prints 29.62 degrees as 2ω. It is taken as the half field.
 - The focal length calculated from the table is 2.368 mm, the printed one 2.358 mm. The indices of
   the table seem to belong to another line of the spectrum than the printed focal length.

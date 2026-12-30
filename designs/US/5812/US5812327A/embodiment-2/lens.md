@@ -32,7 +32,7 @@ surfaces. The focal length is 7.408 mm at f/2.1.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 2.25.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

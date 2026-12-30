@@ -32,7 +32,7 @@ surfaces. The focal length is 3.89 mm at f/2.5.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -67,6 +67,8 @@ Materials are the refractive index / Abbe number, where printed.
 
 ## Notes
 
+- The field is not printed as an angle. The curves of astigmatism and distortion go to 3 mm beside
+  the axis, says the text.
 - Behind the cover glass the paraxial focus lies at 1.232 mm. The patent does not print this
   distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.

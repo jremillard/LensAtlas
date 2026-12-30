@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The third thickness is printed as ".3". It is read as 3.0: with it the printed back focal length
+- The third thickness is printed as "0.3". It is read as 3.0: with it the printed back focal length
   of 6.66 mm follows (2.3 of air, the filter counted as 4.3 / 1.51824, and the rest).
 - The focal length calculated from the table is 6.288 mm, the printed one 6.25 mm.
 - The patent gives the indices for the e line.

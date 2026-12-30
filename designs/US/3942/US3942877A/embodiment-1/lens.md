@@ -10,6 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 7.3762
+- half_field_deg: 2.58
 - wavelength_um: 0.6328
 - reading: AI
 
@@ -31,7 +32,7 @@ optical system". It has 4 elements with spherical surfaces only. The focal lengt
 - Object at a distance of 139.7 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Aperture: numerical aperture 0.45. This is on the side of the image.
-- Field: not given in the text.
+- Half field: 2.58 degrees.
 - Image plane: the last thickness is the paraxial image of the object.
 
 ## Prescription

@@ -62,6 +62,9 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- Doubtful: the formula of the asphere is lost in the text. With K = k - 1 the lens is far from
+  sharp at full aperture. With K = -k it would be sharper.
+- The lens of the lamp has an outer diameter of 13 mm.
 - The printed distance to the diode is 12.9 mm. The paraxial focus for a far subject lies at 12.84
   mm, for one at 4 m at 12.90 mm.
 - The table prints the light projecting lens too. It has the same numbers in the other direction, so

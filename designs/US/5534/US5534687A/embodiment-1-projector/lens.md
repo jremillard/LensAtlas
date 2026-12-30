@@ -63,6 +63,9 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- Doubtful: the formula of the asphere is lost in the text. With K = k - 1 the lens is far from
+  sharp at full aperture. With K = -k it would be sharper.
+- The lens of the lamp has an outer diameter of 15 mm.
 - The diode is on surface 1. The light comes to a focus 4.0 m in front of the camera; the patent
   speaks of subjects at 1 to 4 m.
 - The lens in the camera is shifted by 1.2 mm and the diode by 1.5 mm, and the lens is tilted by 1
