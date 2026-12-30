@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 3.33 to 10.26 mm
+# Zoom lens, 12 elements, 3.33 to 31.57 mm
 
 - lens: US7215485B2/example-3
 - source: US7215485B2
@@ -7,16 +7,16 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 3.33 to 10.26
+- focal_length_mm: 3.33 to 31.57
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Konica Minolta Opto, Inc. from the patent "Zoom lens for image capturing element". It
-has 12 elements and 4 aspheric surfaces. The focal length is 3.33 to 10.26 mm. The table gives 2
+has 12 elements and 4 aspheric surfaces. The focal length is 3.33 to 31.57 mm. The table gives 3
 positions.
 
 ## Conventions
@@ -30,7 +30,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 13.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given.
@@ -40,6 +40,7 @@ positions.
 |---|---|---|---|---|---|---|
 | 1 | 3.33 | 0.6 | 18.77 | 8 | 0.82 | 1.18231 |
 | 2 | 10.26 | 11.08 | 8.28 | 6.05 | 2.77 | 1.2041 |
+| 3 | 31.57 | 17.37 | 2 | 6.45 | 2.37 | 1.20375 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,6 +92,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 3.33 | mm | 0.0133 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 10.26 | mm | 0.041 | printed | TABLE-US-00003 or the text next to it |
+| f_3 | focal length | position 3 | 31.57 | mm | 0.126 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -102,3 +104,5 @@ Materials are index / Abbe number.
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
 - The table ends with a glass. A plane surface behind it is added.
+- The stop is not in the table: the text puts it on the object side of the third lens group and
+  prints no distance. The first surface of that group is used here.

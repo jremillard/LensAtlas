@@ -8,7 +8,7 @@
 - surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 8.212 to 238.048
 - f_number: 1.97 to 3.98
 - half_field_deg: 35.4 to 1.3
@@ -102,7 +102,7 @@ Materials are index / Abbe number.
 | f_2 | focal length | position 2 | 238.147 | mm | 0.953 | printed | TABLE-US-00021 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 8.429 | mm | 0.119 | printed | TABLE-US-00021 or the text next to it |
 | f_3 | focal length | position 3 | 238.048 | mm | 0.952 | printed | TABLE-US-00021 or the text next to it |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 8.429 | mm | 0.119 | printed | TABLE-US-00021 or the text next to it |
+| bf_3 | paraxial image distance from the last surface | position 3, object at 1288.562 mm | 8.429 | mm | 0.119 | printed | TABLE-US-00021 or the text next to it |
 
 ## Printed but not compared
 

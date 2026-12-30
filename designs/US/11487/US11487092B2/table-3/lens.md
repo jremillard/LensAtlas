@@ -7,8 +7,8 @@
 - elements: 16
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 6
+- object: finite
 - focal_length_mm: 14.305 to 271.978
 - f_number: 1.931 to 5.245
 - half_field_deg: 37.407 to 2.125
@@ -19,7 +19,7 @@
 
 A zoom lens by TAMRON CO., LTD. from the patent "Zoom lens and imaging device". It has 16 elements
 and 7 aspheric surfaces. The focal length is 14.305 to 271.978 mm at f/1.931 to 5.245, with a half
-field of 37.407 to 2.125 degrees. The table gives 3 positions.
+field of 37.407 to 2.125 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -31,17 +31,20 @@ field of 37.407 to 2.125 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d14 | d19 | d24 | d27 | d29 | d31 |
+| position | focal length | F-number | half field (deg) | object distance | d7 | d14 | d19 | d24 | d27 | d29 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 14.305 | 1.931 | 37.407 | 1.18 | 48.117 | 15.603 | 8.041 | 3.124 | 12.839 | 0.99385 |
-| 2 | 50.82 | 3.5 | 11.007 | 25.106 | 24.191 | 2.2 | 12.559 | 14.028 | 10.821 | 1.06102 |
-| 3 | 271.978 | 5.245 | 2.125 | 47.097 | 2.2 | 1.7 | 1.817 | 32.19 | 3.9 | 0.88538 |
+| 1 | 14.305 | 1.931 | 37.407 | infinity | 1.18 | 48.117 | 15.603 | 8.041 | 3.124 | 12.839 |
+| 2 | 50.82 | 3.5 | 11.007 | infinity | 25.106 | 24.191 | 2.2 | 12.559 | 14.028 | 10.821 |
+| 3 | 271.978 | 5.245 | 2.125 | infinity | 47.097 | 2.2 | 1.7 | 1.817 | 32.19 | 3.9 |
+| 4 | not given | not given | not given | 100 | 1.18 | 48.117 | 15.603 | 8.847 | 2.318 | 12.839 |
+| 5 | not given | not given | not given | 3000 | 25.106 | 24.191 | 2.2 | 12.869 | 13.718 | 10.821 |
+| 6 | not given | not given | not given | 5000 | 47.097 | 2.2 | 1.7 | 4.715 | 29.292 | 3.9 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +82,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 28 | 52.740 | 4.431 | 1.5891 / 61.25 | element 16, asphere |
 | 29 | -44.687 | d29 | air | asphere |
 | 30 | infinity | 1.2 | 1.5163 / 64.14 | prism, filter or cover glass |
-| 31 | infinity | d31 | air | to the image |
+| 31 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -98,11 +101,17 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14.305 | mm | 0.0572 | printed | TABLE-US-00003 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.00715 | printed | TABLE-US-00003 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 37.407 deg, position 1 | 10.75 | mm | 0.215 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 50.82 | mm | 0.203 | printed | TABLE-US-00003 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.0671 | printed | TABLE-US-00003 or the text next to it |
 | ih_2 | image height of the chief ray, magnitude | 11.007 deg, position 2 | 10.75 | mm | 0.215 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 271.978 | mm | 1.09 | printed | TABLE-US-00003 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.136 | printed | TABLE-US-00003 or the text next to it |
 | ih_3 | image height of the chief ray, magnitude | 2.125 deg, position 3 | 10.75 | mm | 0.215 | printed | TABLE-US-00003 or the text next to it |
+| bf_4 | paraxial image distance from the last surface | position 4, object at 100 mm | 1 | mm | 0.0901 | printed | TABLE-US-00003 or the text next to it |
+| bf_5 | paraxial image distance from the last surface | position 5, object at 3000 mm | 1 | mm | 0.0964 | printed | TABLE-US-00003 or the text next to it |
+| bf_6 | paraxial image distance from the last surface | position 6, object at 5000 mm | 1 | mm | 0.14 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -113,6 +122,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 19.01 for the last distance. The rays do not meet there at every position, so the
-  paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
+- The settings for a near object are printed too: focal length, F-number and field are not printed
+  for them.

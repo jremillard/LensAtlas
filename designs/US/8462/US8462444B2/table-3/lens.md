@@ -7,18 +7,19 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 6
+- object: finite
 - focal_length_mm: 20.62 to 48.52
 - f_number: 3.57 to 5.88
+- half_field_deg: 37 to 16.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Compact zoom lens". It has 9 elements
-and 2 aspheric surfaces. The focal length is 20.62 to 48.52 mm at f/3.57 to 5.88. The table gives 3
-positions.
+and 2 aspheric surfaces. The focal length is 20.62 to 48.52 mm at f/3.57 to 5.88, with a half field
+of 37 to 16.3 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -30,17 +31,20 @@ positions.
 
 ## System
 
-- Object at infinity.
-- Stop: surface 8.
+- The object distance from surface 1 changes: see the table.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d6 | d11 | d13 | d17 | d19 |
-|---|---|---|---|---|---|---|---|
-| 1 | 20.62 | 3.57 | 16.8337 | 2.48847 | 5.02005 | 20.78755 | 1.18213 |
-| 2 | 31.63 | 4.47 | 7.30837 | 3.95412 | 3.5544 | 29.56902 | 1.1226 |
-| 3 | 48.52 | 5.88 | 1.29865 | 6.00847 | 1.50005 | 42.47601 | 1.0587 |
+| position | focal length | F-number | half field (deg) | object distance | d6 | d12 | d14 | d18 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 20.62 | 3.57 | 37 | infinity | 16.8337 | 2.48847 | 5.02005 | 20.78755 |
+| 2 | 31.63 | 4.47 | 24.6 | infinity | 7.30837 | 3.95412 | 3.5544 | 29.56902 |
+| 3 | 48.52 | 5.88 | 16.3 | infinity | 1.29865 | 6.00847 | 1.50005 | 42.47601 |
+| 4 | not given | not given | not given | 190 | 19.61625 | 2.48847 | 5.02005 | 20.78755 |
+| 5 | not given | not given | not given | 190 | 10.09092 | 3.95412 | 3.5544 | 29.56902 |
+| 6 | not given | not given | not given | 190 | 4.0812 | 6.00847 | 1.50005 | 42.47601 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -56,32 +60,39 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 50.46600 | d6 | air |  |
 | 7 | 20.20000 | 2.48 | 1.48749 / 70.44 | element 4 |
 | 8 | -44.10200 | 1.1 | air |  |
-| 9 | 16.09700 | 3.72 | 1.63854 / 55.45 | element 5 |
-| 10 | -71.17200 | 1.2 | 1.84666 / 23.78 | element 6 |
-| 11 | 29.01700 | d11 | air |  |
-| 12 | -42.24100 | 0.7 | 1.49700 / 81.61 | element 7 |
-| 13 | 53.85100 | d13 | air |  |
-| 14 | 28.68900 | 3.5 | 1.52470 / 56.24 | element 8 |
-| 15 | -25.15600 | 1.49 | air | asphere |
-| 16 | -19.95200 | 1.1 | 1.58913 / 61.25 | element 9 |
-| 17 | -72.06500 | d17 | air |  |
-| 18 | infinity | 2 | 1.51680 / 64.20 | prism, filter or cover glass |
-| 19 | infinity | d19 | air | to the image |
+| 9 | infinity | 0.51 | air | stop |
+| 10 | 16.09700 | 3.72 | 1.63854 / 55.45 | element 5 |
+| 11 | -71.17200 | 1.2 | 1.84666 / 23.78 | element 6 |
+| 12 | 29.01700 | d12 | air |  |
+| 13 | -42.24100 | 0.7 | 1.49700 / 81.61 | element 7 |
+| 14 | 53.85100 | d14 | air |  |
+| 15 | 28.68900 | 3.5 | 1.52470 / 56.24 | element 8 |
+| 16 | -25.15600 | 1.49 | air | asphere |
+| 17 | -19.95200 | 1.1 | 1.58913 / 61.25 | element 9 |
+| 18 | -72.06500 | d18 | air |  |
+| 19 | infinity | 2 | 1.51680 / 64.20 | prism, filter or cover glass |
+| 20 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 4 | 0 | -2.68622E-06 | 1.24533E-08 | -4.00652E-10 |
-| 15 | 0 | 9.85382E-05 | 2.1736E-07 | 2.88136E-09 |
+| 16 | 0 | 9.85382E-05 | 2.1736E-07 | 2.88136E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 20.62 | mm | 0.0825 | printed | TABLE-US-00003 or the text next to it |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.0103 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 31.63 | mm | 0.127 | printed | TABLE-US-00003 or the text next to it |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.0158 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 48.52 | mm | 0.194 | printed | TABLE-US-00003 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.0243 | printed | TABLE-US-00003 or the text next to it |
+| bf_4 | paraxial image distance from the last surface | position 4, object at 190 mm | 1 | mm | 0.00934 | printed | TABLE-US-00003 or the text next to it |
+| bf_5 | paraxial image distance from the last surface | position 5, object at 190 mm | 1 | mm | 0.0136 | printed | TABLE-US-00003 or the text next to it |
+| bf_6 | paraxial image distance from the last surface | position 6, object at 190 mm | 1 | mm | 0.0193 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -92,11 +103,10 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 1 for the last distance. The rays do not meet there at every position, so the
-  paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
-- The patent prints other settings, for example for a near object, in a further table. They were not
-  read.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20.
+- The printed angle is the full field; half of it is given here.
+- The settings for a near object are printed too: focal length, F-number and field are not printed
+  for them.
+- The row of the stop (STO) of the patent is surface 9 here.

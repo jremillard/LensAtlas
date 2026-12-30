@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 6.421 to 18.472 mm, f/6.421 to 18.472
+# Zoom lens, 6 elements, 6.421 to 18.472 mm, f/3.069 to 5.436
 
 - lens: US7212351B2/table-16
 - source: US7212351B2
@@ -10,7 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.421 to 18.472
-- f_number: 6.421 to 18.472
+- f_number: 3.069 to 5.436
+- half_field_deg: 32.2 to 11.05
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom optical system and image taking apparatus
 using the same". It has 6 elements and 4 aspheric surfaces. The focal length is 6.421 to 18.472 mm
-at f/6.421 to 18.472. The table gives 3 positions.
+at f/3.069 to 5.436, with a half field of 32.2 to 11.05 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ at f/6.421 to 18.472. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d4 | d9 | d11 |
-|---|---|---|---|---|---|
-| 1 | 6.421 | 6.421 | 10.672 | 5.505 | 1.936 |
-| 2 | 10.981 | 10.981 | 4.621 | 5.064 | 5.938 |
-| 3 | 18.472 | 18.472 | 0.61 | 6.622 | 9.405 |
+| position | focal length | F-number | half field (deg) | d4 | d9 | d11 |
+|---|---|---|---|---|---|---|
+| 1 | 6.421 | 3.069 | 32.2 | 10.672 | 5.505 | 1.936 |
+| 2 | 10.981 | 4.032 | 18.6 | 4.621 | 5.064 | 5.938 |
+| 3 | 18.472 | 5.436 | 11.05 | 0.61 | 6.622 | 9.405 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -93,3 +94,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
+- The printed angle is the full field; half of it is given here.

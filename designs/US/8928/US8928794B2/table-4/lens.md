@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 2.5 to 8
 - f_number: 1.29 to 1.94
-- half_field_deg: 76 to 15.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +18,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus equipped
 with the same". It has 8 elements and 4 aspheric surfaces. The focal length is 2.5 to 8 mm at f/1.29
-to 1.94, with a half field of 76 to 15.1 degrees. The table gives 3 positions.
+to 1.94. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +33,14 @@ to 1.94, with a half field of 76 to 15.1 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: image heights up to 3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d7 | d11 | d15 | d17 | d19 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 2.5 | 1.29 | 76 | 28.78 | 8.64 | 0.5 | 2.2 | 2.92 | 1.12192 |
-| 2 | 4.59 | 1.48 | 26.3 | 9.73 | 5.81 | 0.51 | 3.36 | 4.59 | 1.0706 |
-| 3 | 8 | 1.94 | 15.1 | 1.88 | 1.7 | 0.98 | 4.1 | 7.48 | 1.1243 |
+| position | focal length | F-number | d6 | d7 | d11 | d15 | d17 | d19 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 2.5 | 1.29 | 28.78 | 8.64 | 0.5 | 2.2 | 2.92 | 1.12192 |
+| 2 | 4.59 | 1.48 | 9.73 | 5.81 | 0.51 | 3.36 | 4.59 | 1.0706 |
+| 3 | 8 | 1.94 | 1.88 | 1.7 | 0.98 | 4.1 | 7.48 | 1.1243 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,3 +95,6 @@ Materials are index / Abbe number.
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
 - The table ends with a glass. A plane surface behind it is added.
+- The table prints the half angles 76.0, 26.3 and 15.1 degrees with an image height of 3.00. In
+  positions 2 and 3 traced rays reach only 2.1 mm at these angles, 0.7 of the image height; 3.00 mm
+  needs 37.6 and 21.6 degrees. So the field is given as image height.

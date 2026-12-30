@@ -113,9 +113,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 11 | 1 | 2.7395225E-07 | -4.8949478E-11 | 1.8491556E-13 | -1.9679971E-16 |
-| 22 | 1 | 1.1987876E-07 | 2.4237606E-11 | -2.9894229E-15 | -3.3833557E-19 |
-| 26 | 1 | -4.888378E-07 | 2.3182674E-11 | -3.2052197E-15 | 9.7256769E-20 |
+| 11 | 0 | 2.7395225E-07 | -4.8949478E-11 | 1.8491556E-13 | -1.9679971E-16 |
+| 22 | 0 | 1.1987876E-07 | 2.4237606E-11 | -2.9894229E-15 | -3.3833557E-19 |
+| 26 | 0 | -4.888378E-07 | 2.3182674E-11 | -3.2052197E-15 | 9.7256769E-20 |
 
 ## Expected results
 
@@ -138,3 +138,5 @@ Materials are index / Abbe number.
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
 - The printed angle is the full field; half of it is given here.
+- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
+  the rays meet.

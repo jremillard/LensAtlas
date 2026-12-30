@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 18.382 to 229.769
 - f_number: 3.62 to 6.08
+- half_field_deg: 38.305 to 3.365
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 18
-elements and 6 aspheric surfaces. The focal length is 18.382 to 229.769 mm at f/3.62 to 6.08. The
-table gives 3 positions.
+elements and 6 aspheric surfaces. The focal length is 18.382 to 229.769 mm at f/3.62 to 6.08, with a
+half field of 38.305 to 3.365 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d5 | d13 | d23 | d28 | d32 | d34 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 18.382 | 3.62 | 0.999 | 42.746 | 11.516 | 1.951 | 35.49 | 1.99697 |
-| 2 | 64.988 | 5.22 | 31.879 | 17.373 | 5.965 | 3.394 | 64.031 | 1.99497 |
-| 3 | 229.769 | 6.08 | 61.061 | 4.203 | 3.499 | 1.885 | 78.012 | 1.9953 |
+| position | focal length | F-number | half field (deg) | d5 | d13 | d23 | d28 | d32 | d34 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 18.382 | 3.62 | 38.305 | 0.999 | 42.746 | 11.516 | 1.951 | 35.49 | 1.99697 |
+| 2 | 64.988 | 5.22 | 11.665 | 31.879 | 17.373 | 5.965 | 3.394 | 64.031 | 1.99497 |
+| 3 | 229.769 | 6.08 | 3.365 | 61.061 | 4.203 | 3.499 | 1.885 | 78.012 | 1.9953 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,12 +88,12 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 | A13 | A14 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 8 | 1.464546 | 0 | 2.212057E-06 | 0 | -8.50932E-09 | 0 | 1.827402E-11 | 0 | -1.356278E-13 | 0 | 0 | 0 | 0 |
-| 20 | 1 | -6.784837E-06 | 1.073941E-05 | -6.120021E-07 | 2.983909E-08 | 2.765409E-09 | -7.300686E-11 | -1.7542E-11 | 5.200665E-13 | 4.577131E-17 | -1.519797E-16 | -5.440776E-17 | -1.137249E-17 |
-| 24 | 1 | 2.196427E-05 | -1.784348E-05 | -3.189917E-07 | 1.875408E-07 | -2.50135E-08 | 1.241716E-09 | -2.534825E-13 | -1.369651E-12 | 2.121105E-16 | 1.643937E-17 | 1.428068E-18 | 1.494776E-19 |
-| 25 | 1 | 1.19566E-05 | 8.656127E-07 | 2.476411E-08 | -4.076491E-11 | -6.934857E-11 | -6.189639E-12 | -3.333725E-13 | -3.716054E-15 | -2.243534E-16 | -1.434839E-17 | -9.633478E-19 | -8.031938E-20 |
-| 31 | 1 | -1.149323E-05 | -3.692099E-07 | -3.237427E-07 | -4.237706E-09 | 2.612386E-09 | 7.725014E-11 | -2.592973E-11 | 1.087591E-12 | 2.093262E-16 | -8.26962E-18 | -2.966776E-18 | -4.355006E-19 |
-| 32 | 1 | -1.143922E-06 | 8.049956E-10 | -3.487018E-10 | -1.612101E-10 | -2.141371E-11 | -1.924803E-12 | -1.269553E-13 | -4.597426E-15 | 3.219858E-16 | 9.836844E-17 | 1.4943E-17 | 1.856954E-18 |
+| 8 | 0.464546 | 0 | 2.212057E-06 | 0 | -8.50932E-09 | 0 | 1.827402E-11 | 0 | -1.356278E-13 | 0 | 0 | 0 | 0 |
+| 20 | 0 | -6.784837E-06 | 1.073941E-05 | -6.120021E-07 | 2.983909E-08 | 2.765409E-09 | -7.300686E-11 | -1.7542E-11 | 5.200665E-13 | 4.577131E-17 | -1.519797E-16 | -5.440776E-17 | -1.137249E-17 |
+| 24 | 0 | 2.196427E-05 | -1.784348E-05 | -3.189917E-07 | 1.875408E-07 | -2.50135E-08 | 1.241716E-09 | -2.534825E-13 | -1.369651E-12 | 2.121105E-16 | 1.643937E-17 | 1.428068E-18 | 1.494776E-19 |
+| 25 | 0 | 1.19566E-05 | 8.656127E-07 | 2.476411E-08 | -4.076491E-11 | -6.934857E-11 | -6.189639E-12 | -3.333725E-13 | -3.716054E-15 | -2.243534E-16 | -1.434839E-17 | -9.633478E-19 | -8.031938E-20 |
+| 31 | 0 | -1.149323E-05 | -3.692099E-07 | -3.237427E-07 | -4.237706E-09 | 2.612386E-09 | 7.725014E-11 | -2.592973E-11 | 1.087591E-12 | 2.093262E-16 | -8.26962E-18 | -2.966776E-18 | -4.355006E-19 |
+| 32 | 0 | -1.143922E-06 | 8.049956E-10 | -3.487018E-10 | -1.612101E-10 | -2.141371E-11 | -1.924803E-12 | -1.269553E-13 | -4.597426E-15 | 3.219858E-16 | 9.836844E-17 | 1.4943E-17 | 1.856954E-18 |
 
 ## Expected results
 
@@ -111,6 +112,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The table prints 0.999 for the last distance. The rays do not meet there at every position, so the
-  paraxial focus is used here. The printed distance may be one of a cover glass, of one position
-  only or of another focus setting.
+- The printed angle is the full field; half of it is given here.
+- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
+  the rays meet. The formula of the patent has K in place of 1 + K.

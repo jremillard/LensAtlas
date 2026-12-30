@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 3 to 11.2 mm, f/3.4 to 2.8306
+# Zoom lens, 8 elements, 3 to 11.2 mm, f/1.3 to 3.4
 
 - lens: US7944620B2/table-4
 - source: US7944620B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 3 to 11.2
-- f_number: 3.4 to 2.8306
+- f_number: 1.3 to 3.4
 - half_field_deg: 62.65 to 15.2
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Young Optics Inc. from the patent "Zoom lens". It has 8 elements and 2 aspheric
-surfaces. The focal length is 3 to 11.2 mm at f/3.4 to 2.8306, with a half field of 62.65 to 15.2
+surfaces. The focal length is 3 to 11.2 mm at f/1.3 to 3.4, with a half field of 62.65 to 15.2
 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -39,9 +39,9 @@ degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d9 | d17 |
 |---|---|---|---|---|---|---|
-| 1 | 3 | 3.4 | 62.65 | 10.1546 | 10.2358 | 5.44702 |
-| 2 | 7.8 | 30.4 | 21.9 | 1.5 | 4.5436 | 11.13101 |
-| 3 | 11.2 | 2.8306 | 15.2 | 2.8306 | 0.5 | 15.15915 |
+| 1 | 3 | 1.3 | 62.65 | 10.1546 | 10.2358 | 5.44702 |
+| 2 | 7.8 | 2.2 | 21.9 | 1.5 | 4.5436 | 11.13101 |
+| 3 | 11.2 | 3.4 | 15.2 | 2.8306 | 0.5 | 15.15915 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

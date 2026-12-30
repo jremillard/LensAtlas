@@ -8,17 +8,18 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 87.8766 to 25.9505
 - f_number: 2.9 to 8.7
+- half_field_deg: 12.9523 to 5.1482
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by TAMRON CO., LTD. from the patent "Optical system and imaging apparatus". It has 13
-elements and 2 aspheric surfaces. The focal length is 87.8766 to 25.9505 mm at f/2.9 to 8.7. The
-table gives 3 positions.
+elements and 2 aspheric surfaces. The focal length is 87.8766 to 25.9505 mm at f/2.9 to 8.7, with a
+half field of 12.9523 to 5.1482 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ table gives 3 positions.
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: image heights up to 21.633.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | object distance | magnification | d9 | d11 | d18 | d21 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 87.8766 | 2.9 | infinity | 0 | 1.5 | 21.0666 | 2.2 | 12.7945 |
-| 2 | 39.7703 | 5.85 | 63.418 | -0.9999 | 8.9551 | 13.6116 | 11.9944 | 3 |
-| 3 | 25.9505 | 8.7 | 27.465 | -2.001 | 18.0666 | 4.5 | 21.106 | 3 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d9 | d11 | d18 | d21 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 87.8766 | 2.9 | 12.9523 | infinity | 0 | 1.5 | 21.0666 | 2.2 | 12.7945 |
+| 2 | 39.7703 | 5.85 | 8.4795 | 63.418 | -0.9999 | 8.9551 | 13.6116 | 11.9944 | 3 |
+| 3 | 25.9505 | 8.7 | 5.1482 | 27.465 | -2.001 | 18.0666 | 4.5 | 21.106 | 3 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,9 +91,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 87.8766 | mm | 0.352 | printed | TABLE-US-00003 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.0439 | printed | TABLE-US-00003 or the text next to it |
 | f_2 | focal length | position 2 | 39.7703 | mm | 0.159 | printed | TABLE-US-00003 or the text next to it |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.0199 | printed | TABLE-US-00003 or the text next to it |
+| bf_2 | paraxial image distance from the last surface | position 2, object at 63.418 mm | 1 | mm | 0.0199 | printed | TABLE-US-00003 or the text next to it |
 | f_3 | focal length | position 3 | 25.9505 | mm | 0.104 | printed | TABLE-US-00003 or the text next to it |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.013 | printed | TABLE-US-00003 or the text next to it |
+| bf_3 | paraxial image distance from the last surface | position 3, object at 27.465 mm | 1 | mm | 0.013 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 

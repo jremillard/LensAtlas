@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 2.7 to 8.06 mm, f/1.81 to 3
+# Zoom lens, 8 elements, 2.7 to 8.06 mm, f/1.1 to 1.81
 
 - lens: US8564887B2/example-3
 - source: US8564887B2
@@ -10,14 +10,14 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 2.7 to 8.06
-- f_number: 1.81 to 3
+- f_number: 1.1 to 1.81
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus". It has
-8 elements and 2 aspheric surfaces. The focal length is 2.7 to 8.06 mm at f/1.81 to 3. The table
+8 elements and 2 aspheric surfaces. The focal length is 2.7 to 8.06 mm at f/1.1 to 1.81. The table
 gives 3 positions.
 
 ## Conventions
@@ -38,9 +38,9 @@ gives 3 positions.
 
 | position | focal length | F-number | d6 | d7 | d15 | d17 | d19 |
 |---|---|---|---|---|---|---|---|
-| 1 | 2.7 | 1.81 | 34.92 | 7.27 | 3.35 | 2.8 | 1.19486 |
-| 2 | 5.35 | 10.6 | 11.61 | 4.23 | 3.03 | 6.16 | 1.18592 |
-| 3 | 8.06 | 3 | 5.69 | 1.2 | 2.71 | 9.51 | 1.18171 |
+| 1 | 2.7 | 1.1 | 34.92 | 7.27 | 3.35 | 2.8 | 1.19486 |
+| 2 | 5.35 | 1.45 | 11.61 | 4.23 | 3.03 | 6.16 | 1.18592 |
+| 3 | 8.06 | 1.81 | 5.69 | 1.2 | 2.71 | 9.51 | 1.18171 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -93,3 +93,6 @@ Materials are index / Abbe number.
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
 - The table ends with a glass. A plane surface behind it is added.
+- The table prints the angles of view 69.5, 16.1 and 10.6 degrees with an image height of 3.0. The
+  first is the half angle. In positions 2 and 3 traced rays reach 3.0 mm at a half angle of 32.2 and
+  21.3 degrees, twice the printed ones. So the field is given as image height.

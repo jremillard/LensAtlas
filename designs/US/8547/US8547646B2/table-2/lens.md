@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.04 to 23.95
 - f_number: 3.64 to 6.44
+- half_field_deg: 37.54 to 9.19
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Compact zoom lens". It has 6 elements
-and 6 aspheric surfaces. The focal length is 5.04 to 23.95 mm at f/3.64 to 6.44. The table gives 3
-positions.
+and 6 aspheric surfaces. The focal length is 5.04 to 23.95 mm at f/3.64 to 6.44, with a half field
+of 37.54 to 9.19 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d4 | d10 | d12 |
-|---|---|---|---|---|---|
-| 1 | 5.04 | 3.64 | 18.2761 | 4.6801 | 2.2637 |
-| 2 | 11.09 | 5.52 | 6.165 | 9.8188 | 2.1361 |
-| 3 | 23.95 | 6.44 | 0.61 | 20.3133 | 2.4348 |
+| position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
+|---|---|---|---|---|---|---|
+| 1 | 5.04 | 3.64 | 37.54 | 18.2761 | 4.6801 | 2.2637 |
+| 2 | 11.09 | 5.52 | 19.25 | 6.165 | 9.8188 | 2.1361 |
+| 3 | 23.95 | 6.44 | 9.19 | 0.61 | 20.3133 | 2.4348 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,3 +100,4 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   7, 8, 9, none, 11, 12, 13, 14, 15, 16.
+- The printed angle is the full field; half of it is given here.

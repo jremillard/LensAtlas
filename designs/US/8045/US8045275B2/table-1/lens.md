@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 12.3 to 23.3 mm
+# Zoom lens, 12 elements, 12.3 to 23.3 mm, f/4.1
 
 - lens: US8045275B2/table-1
 - source: US8045275B2
@@ -7,17 +7,19 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 6
+- object: finite
 - focal_length_mm: 12.3 to 23.3
+- f_number: 4.1
+- half_field_deg: 50.1 to 31.35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Zoom lens and image pickup device
-having the same". It has 12 elements and 2 aspheric surfaces. The focal length is 12.3 to 23.3 mm.
-The table gives 3 positions.
+having the same". It has 12 elements and 2 aspheric surfaces. The focal length is 12.3 to 23.3 mm at
+f/4.1, with a half field of 50.1 to 31.35 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -29,18 +31,20 @@ The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 13.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | d10 | d21 |
-|---|---|---|---|
-| 1 | 12.3 | 21.94721 | 21.79509 |
-| 2 | 16.5 | 10.89371 | 27.33571 |
-| 3 | 23.3 | 1.4464 | 36.30622 |
+| position | focal length | F-number | half field (deg) | object distance | d10 | d12 | d21 |
+|---|---|---|---|---|---|---|---|
+| 1 | 12.3 | 4.1 | 50.1 | infinity | 21.94721 | 3.71354 | 21.79509 |
+| 2 | 16.5 | 4.1 | 40.95 | infinity | 10.89371 | 3.71354 | 27.33571 |
+| 3 | 23.3 | 4.1 | 31.35 | infinity | 1.4464 | 3.71354 | 36.30622 |
+| 4 | not given | not given | not given | 180 | 24.02628 | 1.63447 | 21.79509 |
+| 5 | not given | not given | not given | 173.27171 | 12.97278 | 1.63447 | 27.33571 |
+| 6 | not given | not given | not given | 179.55702 | 3.52547 | 1.63447 | 36.30622 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -59,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | 39.62400 | 4.74 | 1.68893 / 31.16 | element 6 |
 | 10 | -39.62400 | d10 | air |  |
 | 11 | 62.78900 | 2.22 | 1.71300 / 53.94 | element 7 |
-| 12 | -113.00000 | 3.71354 | air |  |
+| 12 | -113.00000 | d12 | air |  |
 | 13 | infinity | 1.89 | air | stop |
 | 14 | 14.15300 | 5.8 | 1.51823 / 58.96 | element 8 |
 | 15 | -43.75100 | 0.9 | 1.83481 / 42.72 | element 9 |
@@ -89,6 +93,9 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.00825 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 23.3 | mm | 0.0932 | printed | TABLE-US-00001 or the text next to it |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.0117 | printed | TABLE-US-00001 or the text next to it |
+| bf_4 | paraxial image distance from the last surface | position 4, object at 180 mm | 1 | mm | 0.006 | printed | TABLE-US-00001 or the text next to it |
+| bf_5 | paraxial image distance from the last surface | position 5, object at 173.27171 mm | 1 | mm | 0.00775 | printed | TABLE-US-00001 or the text next to it |
+| bf_6 | paraxial image distance from the last surface | position 6, object at 179.55702 mm | 1 | mm | 0.0108 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,5 +106,6 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The patent prints other settings, for example for a near object, in a further table. They were not
-  read.
+- The printed angle is the full field; half of it is given here.
+- The settings for a near object are printed too: focal length, F-number and field are not printed
+  for them.

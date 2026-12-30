@@ -1,4 +1,4 @@
-# Zoom lens, 21 elements, 36.0267 to 74.9717 mm
+# Zoom lens, 21 elements, 36.0267 to 145.5296 mm, f/2.0604 to 2.9089
 
 - lens: US12158567B2/table-1
 - source: US12158567B2
@@ -7,17 +7,19 @@
 - elements: 21
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
-- object: infinity
-- focal_length_mm: 36.0267 to 74.9717
+- configurations: 6
+- object: finite
+- focal_length_mm: 36.0267 to 145.5296
+- f_number: 2.0604 to 2.9089
+- half_field_deg: 30.9716 to 8.0578
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Tamron Co., Ltd. from the patent "Zoom lens and imaging apparatus". It has 21
-elements and 5 aspheric surfaces. The focal length is 36.0267 to 74.9717 mm. The table gives 2
-positions.
+elements and 5 aspheric surfaces. The focal length is 36.0267 to 145.5296 mm at f/2.0604 to 2.9089,
+with a half field of 30.9716 to 8.0578 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -29,17 +31,20 @@ positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 17.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | d5 | d16 | d29 | d32 | d37 |
-|---|---|---|---|---|---|---|
-| 1 | 36.0267 | 1 | 34.1032 | 2.2957 | 9.3997 | 13.5 |
-| 2 | 74.9717 | 29.0327 | 11.6612 | 5.3936 | 9.8819 | 19.5839 |
+| position | focal length | F-number | half field (deg) | object distance | d5 | d16 | d29 | d32 | d37 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 36.0267 | 2.0604 | 30.9716 | infinity | 1 | 34.1032 | 2.2957 | 9.3997 | 13.5 |
+| 2 | 74.9717 | 2.609 | 15.372 | infinity | 29.0327 | 11.6612 | 5.3936 | 9.8819 | 19.5839 |
+| 3 | 145.5296 | 2.9089 | 8.0578 | infinity | 59.7393 | 1.3 | 3.4962 | 13.0383 | 23.5011 |
+| 4 | not given | not given | not given | 626.8162 | 1 | 34.1032 | 3.1957 | 8.4997 | 13.5 |
+| 5 | not given | not given | not given | 611.5614 | 29.0327 | 11.6612 | 8.3197 | 6.9558 | 19.5839 |
+| 6 | not given | not given | not given | 586.0399 | 59.7393 | 1.3 | 11.9612 | 4.5732 | 23.5011 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -103,8 +108,16 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36.0267 | mm | 0.144 | printed | TABLE-US-00001 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.0483 | printed | TABLE-US-00001 or the text next to it |
+| ih_1 | image height of the chief ray, magnitude | 30.9716 deg, position 1 | 21.633 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 74.9717 | mm | 0.3 | printed | TABLE-US-00001 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.0375 | printed | TABLE-US-00001 or the text next to it |
+| ih_2 | image height of the chief ray, magnitude | 15.372 deg, position 2 | 21.633 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
+| f_3 | focal length | position 3 | 145.5296 | mm | 0.582 | printed | TABLE-US-00001 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.0728 | printed | TABLE-US-00001 or the text next to it |
+| ih_3 | image height of the chief ray, magnitude | 8.0578 deg, position 3 | 21.633 | mm | 0.433 | printed | TABLE-US-00001 or the text next to it |
+| bf_4 | paraxial image distance from the last surface | position 4, object at 626.8162 mm | 1 | mm | 0.0575 | printed | TABLE-US-00001 or the text next to it |
+| bf_5 | paraxial image distance from the last surface | position 5, object at 611.5614 mm | 1 | mm | 0.104 | printed | TABLE-US-00001 or the text next to it |
+| bf_6 | paraxial image distance from the last surface | position 6, object at 586.0399 mm | 1 | mm | 0.165 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -115,5 +128,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The patent prints other settings, for example for a near object, in a further table. They were not
-  read.
+- The settings for a near object are printed too: focal length, F-number and field are not printed
+  for them.

@@ -8,9 +8,10 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 30.6 to 22.67
 - f_number: 2.88 to 4.05
+- half_field_deg: 19.905 to 19.38
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A camera lens by OLYMPUS CORPORATION from the patent "Inner focus macrolens and image pickup device
 using the same". It has 7 elements and 6 aspheric surfaces. The focal length is 30.6 to 22.67 mm at
-f/2.88 to 4.05. The table gives 3 positions.
+f/2.88 to 4.05, with a half field of 19.905 to 19.38 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ f/2.88 to 4.05. The table gives 3 positions.
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: image heights up to 11.15.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | object distance | magnification | d10 | d12 |
-|---|---|---|---|---|---|---|
-| 1 | 30.6 | 2.88 | infinity | 0 | 1.78 | 20.65 |
-| 2 | 27.87 | 3.27 | 51.51 | -0.5 | 8.16 | 14.27 |
-| 3 | 22.67 | 4.05 | 20.396 | -1 | 16.05 | 6.38 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d10 | d12 |
+|---|---|---|---|---|---|---|---|
+| 1 | 30.6 | 2.88 | 19.905 | infinity | 0 | 1.78 | 20.65 |
+| 2 | 27.87 | 3.27 | 19.495 | 51.51 | -0.5 | 8.16 | 14.27 |
+| 3 | 22.67 | 4.05 | 19.38 | 20.396 | -1 | 16.05 | 6.38 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,9 +84,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 30.6 | mm | 0.122 | printed | TABLE-US-00004 or the text next to it |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.75 | mm | 0.0153 | printed | TABLE-US-00004 or the text next to it |
 | f_2 | focal length | position 2 | 27.87 | mm | 0.111 | printed | TABLE-US-00004 or the text next to it |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.75 | mm | 0.0139 | printed | TABLE-US-00004 or the text next to it |
+| bf_2 | paraxial image distance from the last surface | position 2, object at 51.51 mm | 0.75 | mm | 0.0139 | printed | TABLE-US-00004 or the text next to it |
 | f_3 | focal length | position 3 | 22.67 | mm | 0.0907 | printed | TABLE-US-00004 or the text next to it |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.75 | mm | 0.0113 | printed | TABLE-US-00004 or the text next to it |
+| bf_3 | paraxial image distance from the last surface | position 3, object at 20.396 mm | 0.75 | mm | 0.0113 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -98,3 +99,4 @@ Materials are index / Abbe number.
   plane.
 - Near positions: the object distance follows from the printed image distance. The magnification
   that belongs to it is printed in the patent.
+- The printed angle is the full field; half of it is given here.

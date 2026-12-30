@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 14.73 to 33.943 mm
+# Zoom lens, 15 elements, 14.73 to 78.213 mm, f/2.887 to 4.965
 
 - lens: US7286300B2/table-5
 - source: US7286300B2
@@ -7,17 +7,19 @@
 - elements: 15
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
-- object: infinity
-- focal_length_mm: 14.73 to 33.943
+- configurations: 8
+- object: finite
+- focal_length_mm: 14.73 to 78.213
+- f_number: 2.887 to 4.965
+- half_field_deg: 42.24 to 9.187
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image pickup apparatus". It has 15
-elements and 6 aspheric surfaces. The focal length is 14.73 to 33.943 mm. The table gives 2
-positions.
+elements and 6 aspheric surfaces. The focal length is 14.73 to 78.213 mm at f/2.887 to 4.965, with a
+half field of 42.24 to 9.187 degrees. The table gives 8 positions.
 
 ## Conventions
 
@@ -29,17 +31,22 @@ positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 16.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | d5 | d13 | d18 | d21 | d23 | d27 |
-|---|---|---|---|---|---|---|---|
-| 1 | 14.73 | 1 | 27.079 | 6.737 | 2.984 | 5.211 | 5.257 |
-| 2 | 33.943 | 8.134 | 6.722 | 5.767 | 3.953 | 7.054 | 18.692 |
+| position | focal length | F-number | half field (deg) | object distance | d5 | d13 | d18 | d21 | d23 | d27 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 14.73 | 2.887 | 42.24 | infinity | 1 | 27.079 | 6.737 | 2.984 | 5.211 | 5.257 |
+| 2 | 33.943 | 4.214 | 20.929 | infinity | 8.134 | 6.722 | 5.767 | 3.953 | 7.054 | 18.692 |
+| 3 | 78.213 | 4.965 | 9.187 | infinity | 39.832 | 1 | 8.22 | 1.5 | 8.548 | 29.167 |
+| 4 | not given | not given | not given | 245.31 | 1 | 27.079 | 6.288 | 3.432 | 5.211 | 5.257 |
+| 5 | not given | not given | not given | 243.26 | 8.134 | 6.722 | 4.33 | 5.391 | 7.054 | 18.692 |
+| 6 | not given | not given | not given | 205.31 | 39.832 | 1 | 2.559 | 7.161 | 8.548 | 29.167 |
+| 7 | not given | not given | not given | 425.31 | 20.44 | 1 | 8.22 | 1.5 | 8.548 | 48.559 |
+| 8 | not given | not given | not given | 85.31 | 20.44 | 1 | 2.559 | 7.161 | 8.548 | 48.559 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -99,6 +106,8 @@ Materials are index / Abbe number.
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.0112 | printed | TABLE-US-00005 or the text next to it |
 | f_2 | focal length | position 2 | 33.943 | mm | 0.136 | printed | TABLE-US-00005 or the text next to it |
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.0269 | printed | TABLE-US-00005 or the text next to it |
+| f_3 | focal length | position 3 | 78.213 | mm | 0.313 | printed | TABLE-US-00005 or the text next to it |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.0488 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared
 
@@ -109,5 +118,8 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
-- The patent prints other settings, for example for a near object, in a further table. They were not
-  read.
+- The near positions are printed for an object at 0.35 m in the three zoom positions, 0.57 and 0.23
+  m in the macro setting. The magnifications printed for them are 0.055, 0.128, 0.275, 0.150 and
+  0.600. These distances count from the image plane, only so do the magnifications follow; the
+  length of the lens is taken off here. They are printed with two digits, so no image distance is
+  compared. Focal length, F-number and field are not printed for these positions.

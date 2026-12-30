@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.28 to 16.6
 - f_number: 2.9 to 5.7
+- half_field_deg: 31 to 12.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Hoya Corporation from the patent "Zoom lens system". It has 9 elements and 5 aspheric
-surfaces. The focal length is 6.28 to 16.6 mm at f/2.9 to 5.7. The table gives 3 positions.
+surfaces. The focal length is 6.28 to 16.6 mm at f/2.9 to 5.7, with a half field of 31 to 12.1
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,16 +32,16 @@ surfaces. The focal length is 6.28 to 16.6 mm at f/2.9 to 5.7. The table gives 3
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1 behind surface 14, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d7 | d14 | d16 | d18 | d22 |
-|---|---|---|---|---|---|---|---|
-| 1 | 6.28 | 2.9 | 11.81 | 3 | 1.49 | 2.56 | 0.60603 |
-| 2 | 10.2 | 4.1 | 6.66 | 6.78 | 4.43 | 1 | 0.61076 |
-| 3 | 16.6 | 5.7 | 0.7 | 3.53 | 13.04 | 1.6 | 0.61844 |
+| position | focal length | F-number | half field (deg) | d7 | d14 | d16 | d18 | d22 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 6.28 | 2.9 | 31 | 11.81 | 3 | 1.49 | 2.56 | 0.60603 |
+| 2 | 10.2 | 4.1 | 19.7 | 6.66 | 6.78 | 4.43 | 1 | 0.61076 |
+| 3 | 16.6 | 5.7 | 12.1 | 0.7 | 3.53 | 13.04 | 1.6 | 0.61844 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -97,3 +99,4 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table at every position and real rays on the axis meet at the image
   plane.
+- The text gives the place of the stop: 1.00 mm behind the 14th surface.

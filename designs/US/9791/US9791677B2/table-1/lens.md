@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 29.4 to 20.39
 - f_number: 3.56 to 5.05
 - half_field_deg: 20.78 to 22.295
@@ -85,9 +85,9 @@ Materials are index / Abbe number.
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 0.75 | mm | 0.0147 | printed | TABLE-US-00001 or the text next to it |
 | ih_1 | image height of the chief ray, magnitude | 20.78 deg, position 1 | 11.15 | mm | 0.223 | printed | TABLE-US-00001 or the text next to it |
 | f_2 | focal length | position 2 | 25.5 | mm | 0.102 | printed | TABLE-US-00001 or the text next to it |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.75 | mm | 0.0128 | printed | TABLE-US-00001 or the text next to it |
+| bf_2 | paraxial image distance from the last surface | position 2, object at 49.748 mm | 0.75 | mm | 0.0128 | printed | TABLE-US-00001 or the text next to it |
 | f_3 | focal length | position 3 | 20.39 | mm | 0.0816 | printed | TABLE-US-00001 or the text next to it |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.75 | mm | 0.0102 | printed | TABLE-US-00001 or the text next to it |
+| bf_3 | paraxial image distance from the last surface | position 3, object at 20.073 mm | 0.75 | mm | 0.0102 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
