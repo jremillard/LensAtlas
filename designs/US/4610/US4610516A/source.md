@@ -19,3 +19,6 @@
 
 - [eyepiece-1](eyepiece-1/lens.md)
 - [eyepiece-2](eyepiece-2/lens.md)
+- [embodiment-1](embodiment-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
+- [embodiment-3](embodiment-3/lens.md)
