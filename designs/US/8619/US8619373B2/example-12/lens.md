@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | -0.0478 | 3.8614E-05 | -7.2033E-07 | 6.1427E-09 | -1.5661E-10 |
+| 7 | -0.0478 | -3.8614E-05 | -7.2033E-07 | 6.1427E-09 | -1.5661E-10 |
 | 21 | 7.3591 | -1.1844E-04 | -1.3067E-06 | 2.2047E-08 | -2.6218E-10 |
 | 23 | -4.9075 | 1.2366E-04 | 1.4884E-06 | -2.0992E-08 | 2.4454E-10 |
 
@@ -120,3 +120,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 8.02568). The
   patent means something else, or the number was misread.
+- A4 of surface 7 is printed as +3.8614E-05. All other examples have a negative term there, and with
+  the minus sign real rays at position 4 meet within 0.003 mm instead of 0.35 mm. So the table has
+  -3.8614E-05.

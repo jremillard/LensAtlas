@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 5.1 to 10.85 mm, f/3.54 to 6.6
+# Zoom lens, 7 elements, 5.1 to 24.51 mm, f/3.54 to 7.03
 
 - lens: US8587876B2/example-9
 - source: US8587876B2
@@ -7,11 +7,11 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5.1 to 10.85
-- f_number: 3.54 to 6.6
-- half_field_deg: 39.58 to 19.79
+- focal_length_mm: 5.1 to 24.51
+- f_number: 3.54 to 7.03
+- half_field_deg: 39.575 to 9.085
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens having optical path bending member
 and image pickup apparatus equipped with same". It has 7 elements and 8 aspheric surfaces. The focal
-length is 5.1 to 10.85 mm at f/3.54 to 6.6, with a half field of 39.58 to 19.79 degrees. The table
-gives 2 positions.
+length is 5.1 to 24.51 mm at f/3.54 to 7.03, with a half field of 39.58 to 9.085 degrees. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -42,6 +42,7 @@ gives 2 positions.
 |---|---|---|---|---|---|---|
 | 1 | 5.1 | 3.54 | 39.575 | 11.34 | 0.98 | 3.92 |
 | 2 | 10.85 | 6.6 | 19.7875 | 6.48 | 15.55 | 1.44 |
+| 3 | 24.51 | 7.03 | 9.085 | 0.35 | 33.25 | 0.4 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +80,7 @@ Materials are index / Abbe number.
 | 5 | 0 | -6.36678E-06 | 1.87173E-05 | 1.3976E-07 |
 | 6 | 0 | 2.45735E-05 | 1.46922E-05 | 3.86559E-07 |
 | 8 | 0 | -1.6246E-04 | -7.89415E-07 | 0 |
-| 9 | 0 | 3.91294E-04 | -2.35232E-06 | 0 |
+| 9 | 0 | 3.91294E-04 | 0 | 0 |
 | 14 | 0 | 7.41995E-04 | -2.35232E-06 | 0 |
 | 15 | 0 | -6.86825E-04 | 1.90452E-05 | 0 |
 
@@ -90,6 +91,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 5.1 | mm | 0.051 | printed | lens table of Example 9 in text.md |
 | ih_1 | image height of the chief ray, magnitude | 39.575 deg, position 1 | 3.76 | mm | 0.0752 | printed | lens table of Example 9 in text.md |
 | f_2 | focal length | position 2 | 10.85 | mm | 0.0434 | printed | lens table of Example 9 in text.md |
+| f_3 | focal length | position 3 | 24.51 | mm | 0.098 | printed | lens table of Example 9 in text.md |
 
 ## Printed but not compared
 
@@ -100,3 +102,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 24.1967). The
+  patent means something else, or the number was misread.

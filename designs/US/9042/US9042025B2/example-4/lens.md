@@ -54,8 +54,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | 147.776 | -2.05036E-04 | 5.62196E-06 | -7.13615E-08 | 3.5322E-10 |
-| 8 | -1.398146 | -6.70055E-05 | 3.36407E-06 | -4.23733E-08 | 2.34321E-10 |
+| 7 | 148.776 | -2.05036E-04 | 5.62196E-06 | -7.13615E-08 | 3.5322E-10 |
+| 8 | -0.398146 | -6.70055E-05 | 3.36407E-06 | -4.23733E-08 | 2.34321E-10 |
 
 ## Expected results
 
@@ -73,3 +73,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints KA in a formula with 1 - KA c² h², so KA is 1 + K.

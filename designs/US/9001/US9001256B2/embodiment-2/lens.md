@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8.2 to 164
 - f_number: 1.8 to 2.73
-- half_field_deg: not given
+- half_field_deg: 33.85 to 1.92
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
 including the same". It has 26 elements and one aspheric surface. The focal length is 8.2 to 164 mm
-at f/1.8 to 2.73. The table gives 3 positions.
+at f/1.8 to 2.73, with a half field of 33.85 to 1.92 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,21 +28,20 @@ at f/1.8 to 2.73. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 31 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 31.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d18 | d27 | d30 |
 |---|---|---|---|---|---|---|
-| 1 | 8.2 | 1.8 | not given | 1.12 | 54.58 | 4.4 |
-| 2 | 41 | 1.8 | not given | 39.54 | 10.87 | 9.7 |
-| 3 | 164 | 2.73 | not given | 52.16 | 7.31 | 0.64 |
+| 1 | 8.2 | 1.8 | 33.85 | 1.12 | 54.58 | 4.4 |
+| 2 | 41 | 1.8 | 7.64 | 39.54 | 10.87 | 9.7 |
+| 3 | 164 | 2.73 | 1.92 | 52.16 | 7.31 | 0.64 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -106,7 +105,7 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 19 | -112.918 | -1.42246E-05 | 1.90965E-05 | -1.78591E-06 | 1.18391E-07 | 1.54986E-09 | -7.70463E-10 | 7.21174E-11 |
+| 19 | -111.918 | -1.42246E-05 | 1.90965E-05 | -1.78591E-06 | 1.18391E-07 | 1.54986E-09 | -7.70463E-10 | 7.21174E-11 |
 
 | surface | A10 | A11 | A12 |
 |---|---|---|---|

@@ -1,8 +1,8 @@
 # Zoom lens, 15 elements, 10.51 to 107.09 mm, f/3.41 to 5.92
 
-- lens: US8619373B2/table-1
+- lens: US8619373B2/example-1
 - source: US8619373B2
-- example: Table 1, in text.md
+- example: Example 1, in text.md
 - type: zoom lens
 - elements: 15
 - surfaces: sphere, even asphere
@@ -99,15 +99,15 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 10.51 | mm | 0.042 | printed | lens table of Table 1 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 15.73 | mm | 0.0629 | printed | lens table of Table 1 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 40.37 deg, position 1 | 8.5 | mm | 0.17 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 26.91 | mm | 0.108 | printed | lens table of Table 1 in text.md |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 28.33 | mm | 0.113 | printed | lens table of Table 1 in text.md |
-| f_3 | focal length | position 3 | 70 | mm | 0.28 | printed | lens table of Table 1 in text.md |
-| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 39.26 | mm | 0.157 | printed | lens table of Table 1 in text.md |
-| f_4 | focal length | position 4 | 107.09 | mm | 0.428 | printed | lens table of Table 1 in text.md |
-| bf_4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 4 | 42.73 | mm | 0.171 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 10.51 | mm | 0.042 | printed | lens table of Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 15.73 | mm | 0.0629 | printed | lens table of Example 1 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 40.37 deg, position 1 | 8.5 | mm | 0.17 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 26.91 | mm | 0.108 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 28.33 | mm | 0.113 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 70 | mm | 0.28 | printed | lens table of Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 39.26 | mm | 0.157 | printed | lens table of Example 1 in text.md |
+| f_4 | focal length | position 4 | 107.09 | mm | 0.428 | printed | lens table of Example 1 in text.md |
+| bf_4 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 4 | 42.73 | mm | 0.171 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 

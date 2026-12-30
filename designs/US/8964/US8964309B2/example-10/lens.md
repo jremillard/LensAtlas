@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.68
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 39.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Olympus Corporation from the patent "Image pickup optical system and
 image pickup apparatus using the same". It has 5 elements and 10 aspheric surfaces. The focal length
-is 3.68 mm.
+is 3.68 mm, with a half field of 39.5 degrees.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ is 3.68 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 39.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.18 | air |  |
+| 1 | infinity | -0.18 | air | stop |
 | 2 | 1.658 | 0.49 | 1.53048 / 55.71 | element 1, asphere |
 | 3 | -10.001 | 0.08 | air | asphere |
 | 4 | infinity | 0.3 | 1.63415 / 23.96 | element 2, asphere |
@@ -59,15 +59,15 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 2 | -0.604 | -7.64923E-03 | -6.61202E-02 | -3.82529E-02 | 3.62983E-03 | -3.02117E-02 | -2.26503E-06 |
-| 3 | -19.882 | -9.76822E-02 | 1.66073E-01 | -1.97831E-01 | 7.57434E-02 | -3.02117E-02 | -2.26503E-06 |
-| 4 | -19.882 | -8.85508E-02 | 4.22964E-01 | -3.59857E-01 | 1.48005E-01 | -3.02117E-02 | -2.26503E-06 |
-| 5 | -19.882 | 8.01115E-02 | 1.722E-01 | -1.83215E-01 | 1.29753E-01 | -3.02117E-02 | -2.26503E-06 |
-| 6 | -31.766 | 3.06089E-02 | -8.6184E-02 | 1.24178E-01 | -5.67157E-02 | 1.18947E-02 | -2.26503E-06 |
-| 7 | 36.593 | -8.35223E-02 | 4.26093E-02 | -6.92873E-02 | 5.44965E-02 | -4.09131E-03 | -2.26503E-06 |
-| 8 | -6.269 | -2.2914E-02 | -5.16946E-02 | 3.35788E-02 | -1.97439E-02 | -4.94338E-03 | -2.26503E-06 |
-| 9 | -6.269 | -9.67204E-02 | 7.41646E-02 | -2.22276E-02 | 3.9206E-03 | -5.56978E-04 | -2.26503E-06 |
-| 10 | 0.264 | -7.70196E-02 | 2.3565E-02 | 3.70749E-04 | -7.9011E-04 | 8.71061E-05 | -2.26503E-06 |
+| 2 | -0.604 | -7.64923E-03 | -6.61202E-02 | -3.82529E-02 | 3.62983E-03 | 0 | 0 |
+| 3 | 0 | -9.76822E-02 | 1.66073E-01 | -1.97831E-01 | 7.57434E-02 | 0 | 0 |
+| 4 | 0 | -8.85508E-02 | 4.22964E-01 | -3.59857E-01 | 1.48005E-01 | 0 | 0 |
+| 5 | -19.882 | 8.01115E-02 | 1.72200E-01 | -1.83215E-01 | 1.29753E-01 | -3.02117E-02 | 0 |
+| 6 | -31.766 | 3.06089E-02 | -8.61840E-02 | 1.24178E-01 | -5.67157E-02 | 1.18947E-02 | 0 |
+| 7 | 36.593 | -8.35223E-02 | 4.26093E-02 | -6.92873E-02 | 5.44965E-02 | -4.09131E-03 | 0 |
+| 8 | 0 | -2.29140E-02 | -5.16946E-02 | 3.35788E-02 | -1.97439E-02 | -4.94338E-03 | 0 |
+| 9 | -6.269 | -9.67204E-02 | 7.41646E-02 | -2.22276E-02 | 3.92060E-03 | -5.56978E-04 | 0 |
+| 10 | 0.264 | -7.70196E-02 | 2.35650E-02 | 3.70749E-04 | -7.90110E-04 | 8.71061E-05 | -2.26503E-06 |
 | 11 | -8.819 | -7.18921E-02 | 2.68757E-02 | -8.85859E-03 | 1.76551E-03 | -2.03412E-04 | 9.98685E-06 |
 
 ## Expected results
