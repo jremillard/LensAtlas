@@ -120,5 +120,7 @@ Materials are index / Abbe number.
 - Check: rays were traced for all fields. In the virtual picture they meet within 2.0 to 12.3 mm
   (rms diameter), which is 2.0 to 12.3 thousandths of a radian for the eye.
 - A face that is used more than once has a row for each pass.
+- The exponent of C_5 of free-form surface 5 is damaged in the text ("10^-z"). It is taken as
+  1.0168E-02; with it the picture is sharp and the magnification is as printed.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

@@ -38,8 +38,9 @@ although the light hits them at a slant. The picture is scaled differently in x 
   other one. M(u) = (u²/R1) / (1 + sqrt(1 - (u/R1)²)) + (AD u⁴ + AE u⁶ + AF u⁸ + AG u¹⁰) + (AOD u³
   + AOE u⁵ + AOF u⁷ + AOG u⁹), with R1 the radius in the direction u.
 - S(u, v) = (v²/Rs - 2 v sin θ) / (cos θ + sqrt(cos² θ - (v/Rs)² + 2 v sin θ / Rs)) + (AD v⁴ + AE
-  v⁶ + AF v⁸ + AG v¹⁰). Rs = R2 (1 + BC u² + BD u⁴ + BE u⁶ + BF u⁸ + BG u¹⁰ + BOC u + BOD u³ + BOE
-  u⁵ + BOF u⁷ + BOG u⁹), with R2 the radius in the direction v. θ = QC u² + QD u⁴ + QE u⁶ in rad.
+  v⁶ + AF v⁸ + AG v¹⁰) + (AOD v³ + AOE v⁵ + AOF v⁷ + AOG v⁹). Rs = R2 (1 + BC u² + BD u⁴ + BE u⁶ +
+  BF u⁸ + BG u¹⁰ + BOC u + BOD u³ + BOE u⁵ + BOF u⁷ + BOG u⁹), with R2 the radius in the direction
+  v. θ = QC u² + QD u⁴ + QE u⁶ in rad.
 - The terms of A have the letter of their direction in front: YAD belongs to y⁴, YAOD to y³ and
   XAD to x⁴.
 - Field (x, y): the tangents of the two angles are the slopes of the light in x and y.
