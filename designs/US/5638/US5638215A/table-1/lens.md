@@ -3,7 +3,7 @@
 - lens: US5638215A/table-1
 - source: US5638215A
 - example: Table I
-- type: optical disc lens or collimator
+- type: telephoto lens
 - elements: 18
 - surfaces: sphere
 - materials: model glass
@@ -34,7 +34,7 @@ in front of the lens. From Panavision.
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 24.
 - F-number 2.75 (printed for all object distances).
-- Field: not given in the text.
+- Field: image heights up to 14.45.
 - Image plane at the printed distance, the last thickness.
 
 | position | object distance | a | b | c |

@@ -121,3 +121,5 @@ Materials are index / Abbe number.
   That is coarse, but the area is large enough for both eyes and for moving the head.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- Field: the text prints about 43 degrees horizontally and 55 degrees vertically. The points used
+  here reach 20 degrees, because further out some rays miss the mirrors.
