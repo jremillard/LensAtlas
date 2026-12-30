@@ -1,4 +1,4 @@
-# Studio camera lens, narrow angle, 10 elements, 55.474 mm
+# Studio camera lens, narrow angle, 10 elements, 55.474 mm, f/2.8
 
 - lens: US4249805A/table-1
 - source: US4249805A
@@ -10,6 +10,7 @@
 - configurations: 2
 - object: finite
 - focal_length_mm: 55.474
+- f_number: 2.8
 - half_field_deg: 10.89
 - wavelength_um: 0.5876
 - reading: AI
@@ -32,7 +33,7 @@ is the beam splitter of the camera.
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 11.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 10.89 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -85,4 +86,5 @@ Materials are index / Abbe number.
   from where it counts. With it the image stays in the same plane as for a far object within 0.05
   mm.
 - The table prints the index of element 5 one line too low.
+- The aperture f/2.8 is printed in the text, where it describes this lens.
 - The table was read by an AI from the text of the patent and traced before it was taken.

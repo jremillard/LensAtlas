@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 70 to 145
 - f_number: 2.8 to 4
+- half_field_deg: 16.0 to 7.9
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -28,16 +29,16 @@ surfaces only. The focal length is 70 to 145 mm at f/2.8 to 4. The table gives 3
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 5. No expected value depends on it.
+- Stop: 4.155 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d4 | d12 |
-|---|---|---|---|---|
-| 1 | 70 | 2.8 | 75.92 | 61.46739 |
-| 2 | 92 | 3.2 | 41.09 | 71.49791 |
-| 3 | 145 | 4 | 0.5 | 95.59264 |
+| position | focal length | F-number | half field (deg) | d4 | d12 |
+|---|---|---|---|---|---|
+| 1 | 70 | 2.8 | 16.0 | 75.92 | 61.46739 |
+| 2 | 92 | 3.2 | not given | 41.09 | 71.49791 |
+| 3 | 145 | 4 | 7.9 | 0.5 | 95.59264 |
 
 ## Prescription
 
@@ -74,4 +75,5 @@ Materials are index / Abbe number.
 ## Notes
 
 - The print shows a lone 2 at the place of the variable space.
+- The text only says that the diaphragm lies between the last two elements and moves with them.
 - The table was read by an AI from the text of the patent and traced before it was taken.

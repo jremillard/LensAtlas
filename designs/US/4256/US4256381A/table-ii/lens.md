@@ -92,4 +92,7 @@ Materials are index / Abbe number.
   57.6 mm. The paraxial values are used here.
 - The surface numbers of the file are one higher behind the diaphragm, which has a row of its own
   here.
+- The printed image distances belong to a near object. The patent says that the lenses of tables I
+  to III are focused at a magnification of 1:50 there. That makes the image distance longer by about
+  f/50, which explains the difference: 42.9, 48.1, 53.1 and 59.3 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

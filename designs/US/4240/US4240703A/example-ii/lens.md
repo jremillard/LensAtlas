@@ -78,4 +78,5 @@ Materials are index / Abbe number.
 
 - All lengths are for a focal length of 1.
 - The table also prints 0.8626 as the focal length at the near setting. Calculated is 0.8665.
+- The text places the diaphragm between surfaces 10 and 11, close to surface 10, without a distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -93,4 +93,9 @@ Materials are index / Abbe number.
   table gives 53.6.
 - The surface numbers of the file are one higher behind the diaphragm, which has a row of its own
   here.
+- The other printed image distances are longer than those of the table by about f/40. So they belong
+  to a lens focused at a magnification of 1:40, which the text states for tables IV and VI. At 40 mm
+  this gives 54.6, so the printed 44.6 is a misprint.
+- The Abbe number 63.0 of element 5 (index 1.835) is probably a misprint for 43.0, as in table VI.
+  It is kept as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
