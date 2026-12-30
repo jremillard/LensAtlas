@@ -12,7 +12,7 @@
 - focal_length_mm: 5.66 to 16.02
 - f_number: 3.6 to 3.92
 - half_field_deg: 35.11 to 12.97
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -25,7 +25,7 @@ lens". It has 10 elements and 4 aspheric surfaces. The focal length is 5.66 to 1
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- e
+- Index and Abbe number are at the e line (546.1 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 

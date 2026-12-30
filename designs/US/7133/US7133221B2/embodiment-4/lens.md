@@ -7,9 +7,9 @@
 - elements: 10
 - surfaces: sphere, diffractive
 - materials: model glass
-- configurations: 1
-- object: infinity
-- focal_length_mm: 99.27126
+- configurations: 3
+- object: finite
+- focal_length_mm: 70.64 to 99.2713
 - f_number: 2.89
 - half_field_deg: 12.1
 - wavelength_um: 0.5876
@@ -19,7 +19,7 @@
 
 A camera lens by Canon from the patent "Lens system and optical device having the same". It has 10
 elements with spherical surfaces and one diffractive surface that corrects the color errors. The
-focal length is 99.27126 mm at f/2.89.
+focal length is 70.64 to 99.2713 mm at f/2.89, with a half field of 12.1 degrees.
 
 ## Conventions
 
@@ -31,11 +31,17 @@ focal length is 99.27126 mm at f/2.89.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 12.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | object distance | d14 | d20 |
+|---|---|---|---|---|
+| 1 | 99.27126 | infinity | 1.34 | 42.4108 |
+| 2 | 82.54 | 259.117 | 34.44 | 42.4108 |
+| 3 | 70.64 | 159.852 | 67.54 | 42.4108 |
 
 ## Prescription
 
@@ -54,13 +60,13 @@ focal length is 99.27126 mm at f/2.89.
 | 11 | -581.487 | 4.5 | 1.83481 / 42.7 | element 6 |
 | 12 | -60.821 | 1.8 | air |  |
 | 13 | 348.604 | 4 | 1.834 / 37.2 | element 7 |
-| 14 | -114.818 | 1.34 | air |  |
+| 14 | -114.818 | d14 | air |  |
 | 15 | 50.78 | 4 | 1.83481 / 42.7 | element 8 |
 | 16 | -239.199 | 0.1 | air |  |
 | 17 | -248.58 | 3 | 1.7725 / 49.6 | element 9 |
 | 18 | 30.282 | 14.72 | air |  |
 | 19 | 31.589 | 4 | 1.48749 / 70.2 | element 10 |
-| 20 | 35.273 | 42.4108 | air | to the image |
+| 20 | 35.273 | d20 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,7 +78,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 99.27126 | mm | 0.397 | printed | Numerical embodiment 4, table 4 in text.md |
+| f_1 | focal length | position 1 | 99.27126 | mm | 0.397 | printed | Numerical embodiment 4, table 4 in text.md |
+| f_2 | focal length | position 2 | 82.54 | mm | 0.33 | printed | Numerical embodiment 4, table 4 in text.md |
+| f_3 | focal length | position 3 | 70.64 | mm | 0.283 | printed | Numerical embodiment 4, table 4 in text.md |
+| magnification_3 | magnification | position 3 | -1 |  | 0.01 | printed | Numerical embodiment 4, table 4 in text.md; text (paragraph on the figures and expression 1) |
 
 ## Printed but not compared
 
@@ -80,9 +89,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the spaces of three positions but no object distances. The object distances of
+  positions 2 and 3 are calculated so that the image stays in the same plane; the magnifications
+  then are -0.500 and -1.000, and the text gives 1 for the closest object.
 - The patent gives the added phase as (2 pi / wavelength) (C_1 h^2 + C_2 h^4 + C_3 h^6). Here C2, C4
   and C6 are these C_1, C_2 and C_3.
-- The table is for an object at infinity. For near objects the patent prints other spaces without
-  the object distance: focal length 82.54, d14 = 34.44; focal length 70.64, d14 = 67.54. These focal
-  lengths follow from the table too, within 0.2 %.
 - The table was read by an AI from the text of the patent and traced before it was taken.

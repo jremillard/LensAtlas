@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | 7 | 0 | -1.0088E-03 | -2.3761E-04 | -2.5064E-06 |
 | 11 | 0 | 1.3851E-02 | 1.8117E-03 | 7.506E-04 |
 | 13 | 0 | 1.2216E-03 | -1.3739E-03 | 1.6669E-04 |
-| 15 | 0 | 2.8889E-03 | -2.8165E-05 | 5.2766E-03 |
+| 15 | 0 | 2.8889E-03 | -2.8165E-05 | 5.2766E-06 |
 
 ## Expected results
 
@@ -92,4 +92,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A8 (c) of surface 15 is printed as 5.2766 x 10^-3, which destroys the picture away from the axis
+  (light spot 0.2 to 1.5 mm). 10^-6 is used; 10^-7 fits as well (the other embodiments have 10^-7 to
+  8 x 10^-6).
 - The table was read by an AI from the text of the patent and traced before it was taken.

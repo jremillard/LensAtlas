@@ -72,9 +72,9 @@ positions.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 12 | -0.99537 | -1.7401E-05 | -2.2296E-06 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 12 | -0.99537 | -1.7401E-05 | -2.2296E-06 | 1.6753E-07 | -3.7334E-09 |
 
 ## Expected results
 

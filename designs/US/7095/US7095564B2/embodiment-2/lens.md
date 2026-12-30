@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 4.427 to 20.339 mm
+# Zoom lens, 10 elements, 4.427 to 20.339 mm, f/3.49 to 4.53
 
 - lens: US7095564B2/embodiment-2
 - source: US7095564B2
@@ -10,6 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.427 to 20.339
+- f_number: 3.49 to 4.53
+- half_field_deg: 39.53 to 9.58
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -17,7 +19,8 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, lens unit, camera and portable
 information terminal device". It has 10 elements and 3 aspheric surfaces. The focal length is 4.427
-to 20.339 mm. The table gives 3 positions.
+to 20.339 mm at f/3.49 to 4.53, with a half field of 39.53 to 9.58 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -31,15 +34,15 @@ to 20.339 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d5 | d11 | d12 | d19 | d21 |
-|---|---|---|---|---|---|---|
-| 1 | 4.427 | 1 | 8.857 | 6.436 | 7.216 | 0.7995888 |
-| 2 | 9.488 | 6.885 | 3.532 | 3.449 | 10.186 | 0.8004823 |
-| 3 | 20.339 | 14.591 | 1.735 | 1 | 12.605 | 0.7998345 |
+| position | focal length | d5 | d11 | d12 | d19 | d21 | F-number | half field (deg) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 4.427 | 1 | 8.857 | 6.436 | 7.216 | 0.7995888 | 3.49 | 39.53 |
+| 2 | 9.488 | 6.885 | 3.532 | 3.449 | 10.186 | 0.8004823 | not given | not given |
+| 3 | 20.339 | 14.591 | 1.735 | 1 | 12.605 | 0.7998345 | 4.53 | 9.58 |
 
 ## Prescription
 

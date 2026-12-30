@@ -39,8 +39,8 @@ elements and 4 aspheric surfaces. The focal length is 5 mm at f/2.8.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1.333832 | 1.2964 | 1.53 / 55.9 | stop, asphere |
-| 2 | 2.407884 | 0.2841 | air | asphere |
+| 1 | 1.376075 | 1.2964 | 1.53 / 55.9 | stop, asphere |
+| 2 | 2.472313 | 0.2841 | air | asphere |
 | 3 | infinity | 0.5129 | air |  |
 | 4 | -1.421446 | 0.7083 | 1.59 / 30.8 | element 2 |
 | 5 | -3.015075 | 0.0929 | air |  |
@@ -70,8 +70,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The patent gives the focal length only as "about 5 mm".
 - The lens table prints the radii 1.376075 and 2.472313 for surfaces 1 and 2; the list of aspheric
-  surfaces gives the curvatures 0.7497196 and 0.4153024, that is 1.333832 and 2.407884. The
-  curvatures are used: with them the light comes together at the image.
+  surfaces gives the curvatures 0.7497196 and 0.4153024, that is 1.333832 and 2.407884. The radii of
+  the lens table are used: with them the image lies at the printed distance (0.03 against 0.025 mm)
+  and L/f is 1.16, below 1.2 as the text says; with the others the image is 0.24 mm too close and
+  L/f is 1.22. Light at the edge of the aperture still misses the focus by 0.25 mm, so the aspheric
+  terms may belong to another version.
+- The patent gives the focal length only as "about 5 mm".
 - The table was read by an AI from the text of the patent and traced before it was taken.

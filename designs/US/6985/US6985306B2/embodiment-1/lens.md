@@ -56,10 +56,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 6 | -0.51445864 | -3.773895E-02 | 2.167207E-03 | -1.712381E-04 | -3.739809E-06 | 1.238883E-07 |
-| 7 | 0.0212229 | -1.629791E-02 | -2.108944E-04 | 1.949735E-04 | -1.372312E-05 | -3.778208E-07 |
-| 8 | -13.401424 | -5.056292E-03 | -2.657496E-03 | -6.058138E-04 | 2.292696E-06 | 3.666578E-07 |
-| 9 | -6.0183648 | -2.321751E-04 | -3.355581E-03 | -5.973249E-05 | 1.220479E-05 | 1.313222E-06 |
+| 6 | -6.1445864 | -3.773895E-02 | 2.167207E-03 | -1.712381E-04 | -3.739809E-06 | 1.238883E-07 |
+| 7 | -0.9787771 | -1.629791E-02 | -2.108944E-04 | 1.949735E-04 | -1.372312E-05 | -3.778208E-07 |
+| 8 | -14.401424 | -5.056292E-03 | -2.657496E-03 | -6.058138E-04 | 2.292696E-06 | 3.666578E-07 |
+| 9 | -7.0183648 | -2.321751E-04 | -3.355581E-03 | -5.973249E-05 | 1.220479E-05 | 1.313222E-06 |
 
 ## Expected results
 
@@ -74,4 +74,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The conic number of surface 6 is printed as -0.51445864; -5.1445864 is used (the decimal point
+  moved by one place; embodiment 2 has -5.1406894): the light spot on the axis falls from 38 to 3
+  micrometers.
+- The conic numbers are printed for a formula in which a sphere has K = 1. The conic constant is one
+  less.
 - The table was read by an AI from the text of the patent and traced before it was taken.

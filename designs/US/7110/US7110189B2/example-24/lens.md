@@ -55,7 +55,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | -0.469505 | -1.6295E-04 | -3.3173E-06 | -3.3109E-08 | -6.7807E-10 |
 | 4 | -4.575959 | 2.2192E-05 | 1.936E-06 | -3.6932E-08 | 3.5578E-10 |
-| 6 | -0.336228 | -1.7623E-04 | -2.5179E-06 | -1.072E-07 | -3.211E-09 |
+| 6 | -0.336228 | -1.7623E-04 | -2.5179E-06 | 1.072E-07 | -3.211E-09 |
 
 ## Expected results
 
@@ -69,4 +69,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A8 (C) of surface 6 is printed as -1.0720 x 10^-7; the positive sign is used: with it the light
+  spot is 11 micrometers on the axis and 29 at 10 mm height, with the printed sign 200 at 10 mm and
+  670 at 15 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

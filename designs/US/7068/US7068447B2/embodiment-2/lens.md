@@ -1,4 +1,4 @@
-# Zoom lens, 4 elements, 2.2 to 4.4 mm
+# Zoom lens, 4 elements, 2.2 to 4.4 mm, f/2.88 to 3.9
 
 - lens: US7068447B2/embodiment-2
 - source: US7068447B2
@@ -10,13 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 2.2 to 4.4
+- f_number: 2.88 to 3.9
+- half_field_deg: 36.9 to 20.6
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Imaging lens". It has 4 elements and 5 aspheric
-surfaces. The focal length is 2.2 to 4.4 mm. The table gives 3 positions.
+surfaces. The focal length is 2.2 to 4.4 mm at f/2.88 to 3.9, with a half field of 36.9 to 20.6
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +33,15 @@ surfaces. The focal length is 2.2 to 4.4 mm. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | d2 | d6 | d8 | d10 |
-|---|---|---|---|---|---|
-| 1 | 2.2 | 2 | 0.5 | 0.5 | 1.41 |
-| 2 | 3.1 | 1.33 | 0.58 | 1.09 | 1.41 |
-| 3 | 4.4 | 0.71 | 0.87 | 1.42 | 1.41 |
+| position | focal length | d2 | d6 | d8 | d10 | F-number | half field (deg) |
+|---|---|---|---|---|---|---|---|
+| 1 | 2.2 | 2 | 0.5 | 0.5 | 1.41 | 2.88 | 36.9 |
+| 2 | 3.1 | 1.33 | 0.58 | 1.09 | 1.41 | not given | not given |
+| 3 | 4.4 | 0.71 | 0.87 | 1.42 | 1.41 | 3.9 | 20.6 |
 
 ## Prescription
 
@@ -82,6 +85,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- F-number and half field at both ends are told in the text.
 - The coefficient a4 of surface 6 is printed 7.3109000, a thousand times too large for this lens. It
   is taken as 0.0073109; then the light comes together at all three positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.

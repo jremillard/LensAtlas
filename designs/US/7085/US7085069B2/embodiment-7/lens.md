@@ -31,7 +31,7 @@ A television zoom lens by Fujinon Corporation from the patent "Large zoom ratio 
 - Object at infinity.
 - Stop: surface 42.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 5.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | d24 | d32 | d41 | d62 |

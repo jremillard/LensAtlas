@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | 0 | 1.03034E-03 | -7.88083E-05 | 6.96294E-06 | -1.47155E-07 |
-| 4 | 0 | -4.17851E-04 | -9.68635E-05 | 8.15844E-06 | -2.41075E-07 |
+| 4 | 0 | 1.0E-04 | -9.68635E-05 | 8.15844E-06 | -2.41075E-07 |
 | 7 | 0 | -9.17554E-04 | 6.15719E-07 | -7.55999E-06 | 9.12229E-07 |
 | 8 | 0 | -3.76849E-05 | 1.68281E-05 | -8.68074E-06 | 1.20926E-06 |
 | 12 | 0 | -9.01211E-04 | 1.13451E-04 | -7.78351E-06 | 1.90649E-07 |
@@ -90,6 +90,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A4 of surface 4 is printed as -0.417851 x 10^-3, the very number of embodiment 4, and does not
+  fit: at the longest focal length the light would miss the focus by 1 mm. The value 1.0 x 10^-4
+  used here is calculated: with it the light spot on the axis is at most 4 micrometers at all three
+  positions.
 - The conic numbers are printed for a formula in which a sphere has K = 1. The conic constant is one
   less.
 - The table was read by an AI from the text of the patent and traced before it was taken.
