@@ -6,13 +6,13 @@
 - type: telephoto lens
 - elements: 16
 - surfaces: sphere
-- materials: constant index
+- materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 390.06
 - f_number: 2.9
 - half_field_deg: 3.17
-- wavelength_um: 0.4358
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,12 +25,12 @@ at f/2.9, with a half field of 3.17 degrees.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4358 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 3.17 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.28 behind surface 4, the middle of the space.
+- Stop: 0.44 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.2 degrees.
 - Image plane at the printed distance, the last thickness.

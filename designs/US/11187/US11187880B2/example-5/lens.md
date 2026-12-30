@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 13.523 to 31.84
 - f_number: 2.2
-- half_field_deg: 46.4 to 23.2
+- half_field_deg: 46.4 to 24.04
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Minolta, Inc. from the patent "Zoom lens, image pickup optical device, and
 digital apparatus". It has 17 elements and 6 aspheric surfaces. The focal length is 13.523 to 31.84
-mm at f/2.2, with a half field of 46.4 to 23.2 degrees. The table gives 3 positions.
+mm at f/2.2, with a half field of 46.4 to 24.04 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ mm at f/2.2, with a half field of 46.4 to 23.2 degrees. The table gives 3 positi
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -40,8 +40,8 @@ mm at f/2.2, with a half field of 46.4 to 23.2 degrees. The table gives 3 positi
 | position | focal length | F-number | half field (deg) | d2 | d9 | d12 | d23 | d26 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 13.523 | 2.2 | 46.399 | 0.788 | 24.836 | 21.211 | 3.321 | 4.001 |
-| 2 | 20.742 | 2.2 | 46.399 | 16.549 | 10.385 | 9.696 | 11.112 | 4.831 |
-| 3 | 31.84 | 2.2 | 23.1995 | 31.932 | 1.313 | 2.843 | 20.463 | 9.549 |
+| 2 | 20.742 | 2.2 | 34.395 | 16.549 | 10.385 | 9.696 | 11.112 | 4.831 |
+| 3 | 31.84 | 2.2 | 24.036 | 31.932 | 1.313 | 2.843 | 20.463 | 9.549 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

@@ -5,7 +5,7 @@
 - example: Embodiment 6, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.35 behind surface 4, the middle of the space.
+- Stop: 0.52 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.1 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 | 5 | 0 | -8.15542E-02 | 3.809E-02 | -3.35865E-02 | 2.28676E-02 | -3.52597E-03 | 0 |
 | 6 | -25.2 | -1.12462E-01 | 3.25719E-02 | -3.07004E-02 | 2.44635E-02 | -4.69688E-03 | 0 |
 | 7 | 0 | -4.63028E-02 | 4.25173E-03 | -3.1889E-02 | 1.54249E-02 | -2.17794E-03 | 0 |
-| 8 | 0 | -9.91154E-03 | -2.05615E-02 | 1.00582E-02 | -1.98308E-02 | 1.14744E-04 | 0 |
+| 8 | 0 | -9.91154E-03 | -2.05615E-02 | 1.00582E-02 | -1.98308E-03 | 1.14744E-04 | 0 |
 | 9 | -5.25 | -1.00596E-02 | -1.18042E-01 | 8.51807E-02 | -2.63969E-02 | 3.94037E-03 | -2.32281E-04 |
 | 10 | -30 | -3.95957E-02 | -3.74162E-02 | 2.03739E-02 | -4.02267E-03 | 3.78066E-04 | -1.47354E-05 |
 | 11 | -76.8 | -1.50707E-01 | 4.70937E-02 | -6.51887E-03 | 4.41444E-04 | -1.18683E-05 | -1.15281E-08 |
@@ -88,3 +88,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Asphere of surface 8: the patent prints A10 = -1.98308E-02. With that the image height is 2.59 mm
+  and the edge of the field is blurred. With -1.98308E-03 it is the printed 3.80 mm and the image is
+  sharp, so that is used.

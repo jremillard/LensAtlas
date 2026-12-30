@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 4.59 to 130.1 mm
+# Zoom lens, 13 elements, 4.59 to 130.1 mm, f/1.63 to 4.54
 
 - lens: US9128274B2/embodiment-2
 - source: US9128274B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 4.59 to 130.1
-- f_number: not given
+- f_number: 1.63 to 4.54
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Hanwha Techwin Co., Ltd. from the patent "Zoom lens system". It has 13 elements and 5
-aspheric surfaces. The focal length is 4.59 to 130.1 mm. The table gives 3 positions.
+aspheric surfaces. The focal length is 4.59 to 130.1 mm at f/1.63 to 4.54. The table gives 3
+positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ aspheric surfaces. The focal length is 4.59 to 130.1 mm. The table gives 3 posit
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 14.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d19 | d24 |
 |---|---|---|---|---|---|---|---|
-| 1 | 4.59 | not given | not given | 0.5 | 27.54 | 8.71 | 10.17 |
-| 2 | 85.32 | not given | not given | 25.48 | 2.55 | 9.64 | 9.19 |
-| 3 | 130.1 | not given | not given | 26.23 | 1.8 | 15.67 | 3.17 |
+| 1 | 4.59 | 1.63 | not given | 0.5 | 27.54 | 8.71 | 10.17 |
+| 2 | 85.32 | 3.5 | not given | 25.48 | 2.55 | 9.64 | 9.19 |
+| 3 | 130.1 | 4.54 | not given | 26.23 | 1.8 | 15.67 | 3.17 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

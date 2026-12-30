@@ -6,13 +6,13 @@
 - type: zoom lens
 - elements: 23
 - surfaces: sphere, odd asphere
-- materials: constant index
+- materials: model glass
 - configurations: 3
 - object: infinity
 - focal_length_mm: 8.2 to 164
 - f_number: 1.8 to 2.68
 - half_field_deg: not given
-- wavelength_um: 0.4358
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,7 +25,7 @@ gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4358 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - The patent prints 1 + K. The table below has K.
@@ -33,16 +33,15 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 24 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: surface 24.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 5.5.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d11 | d20 | d23 |
 |---|---|---|---|---|---|---|
 | 1 | 8.2 | 1.8 | not given | 0.66 | 55.23 | 4.4 |
-| 2 | 33.29 | not given | not given | 36.64 | 13.88 | 9.77 |
+| 2 | 33.29 | 1.8 | not given | 36.64 | 13.88 | 9.77 |
 | 3 | 164 | 2.68 | not given | 53.04 | 5.98 | 1.28 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

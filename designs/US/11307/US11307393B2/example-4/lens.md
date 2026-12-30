@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 16.5 to 48.5
 - f_number: 2.9
-- half_field_deg: 42
+- half_field_deg: 42 to 16.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by RICOH COMPANY, LTD. from the patent "Zoom lens system, interchangeable lens, and
 imaging apparatus". It has 18 elements and 4 aspheric surfaces. The focal length is 16.5 to 48.5 mm
-at f/2.9, with a half field of 42 degrees. The table gives 3 positions.
+at f/2.9, with a half field of 42 to 16.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/2.9, with a half field of 42 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d20 | d25 | d30 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 16.5 | 2.9 | 42 | 1 | 7.993 | 23.724 | 2 | 12.349 | 38.613024 |
-| 2 | 28.1 | 2.9 | not given | 13.985 | 8.005 | 10.125 | 7.97 | 6.419 | 46.2957 |
-| 3 | 48.5 | 2.9 | not given | 31.376 | 8.847 | 2 | 12.349 | 2 | 58.97837 |
+| 2 | 28.1 | 2.9 | 26.7 | 13.985 | 8.005 | 10.125 | 7.97 | 6.419 | 46.2957 |
+| 3 | 48.5 | 2.9 | 16.1 | 31.376 | 8.847 | 2 | 12.349 | 2 | 58.97837 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -106,3 +106,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Half field: the patent prints 46.1 degrees for the long end. That is a misprint for 16.1: the
+  focal length is 48.5 mm and the image height 14.24 mm, and the other examples print 16.1.
