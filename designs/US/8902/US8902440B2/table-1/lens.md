@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 272
 - half_field_deg: 34.32
-- wavelength_um: 0.00067
+- wavelength_um: 0.67
 - reading: AI
 
 ## Description
@@ -29,12 +29,12 @@ out the errors of a tilted polygon face.
   terms of the aspheric table are for the YZ plane, with r = y. The curve across the line, z = c x²
   / (1 + sqrt(1 - c² x²)) with c = 1/Rs(y), is measured in the plane that contains the normal of the
   curve along the scan line.
-- Refractive index is at 0.67 nm, the wavelength of the laser.
+- Refractive index is at 670 nm, the wavelength of the laser.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The radius across the scan line changes along it: Rs(y) = Rs (1 + D2 y² + D4 y⁴ + D6 y⁶ + ...).
-  The radius cell has Rs, the value on the axis. D2s and so on are for positive y, D2e and so on for
-  negative y.
+- The curvature across the scan line changes along it. For surface 4: 1/Rs(y) = 1/Rs + D2 y² + D4 y⁴
+  + D6 y⁶ + ... For surface 3: Rs(y) = Rs (1 + D2 y² + D4 y⁴ + D6 y⁶ + ...). The radius cell has Rs,
+  the value on the axis. D2s and so on are for positive y, D2e and so on for negative y.
 - The XY terms are added to the toroid: the sum of the coefficients times x^m y^n.
 
 ## System
@@ -44,7 +44,7 @@ out the errors of a tilted polygon face.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 4 for drawings.
 - Half field: 34.32 degrees.
-- Wavelengths: 0.00067 um. The main one is 0.00067 um.
+- Wavelengths: 0.67 um. The main one is 0.67 um.
 - Image: surface 5, plane.
 
 ## Prescription
@@ -69,7 +69,7 @@ Change of the radius across the scan line:
 
 | surface | D2s | D4s | D6s | D8s | D10s | D2e | D4e | D6e | D8e | D10e |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 3 | 1.33E-04 | 1.71E-08 | -6.75E-12 | 1.21E-15 | -5.4E-20 | -1.76E-04 | 5.64E-08 | -1.09E-11 | 9.15E-16 | -2.79E-20 |
+| 3 | 1.33E-04 | -1.71E-08 | -6.75E-12 | 1.21E-15 | -5.4E-20 | -1.76E-04 | 5.64E-08 | -1.09E-11 | 9.15E-16 | -2.79E-20 |
 | 4 | 2.6E-08 | 1.27E-10 | -1.37E-14 | 2.23E-18 | -1.33E-22 | 1.84E-06 | -2.89E-10 | 2.95E-14 | 5.35E-19 | -9.04E-23 |
 
 | term | surface 4 |
@@ -95,12 +95,9 @@ Change of the radius across the scan line:
 - The radius of the circle around the polygon is printed as 34 mm. It is the diameter: only with a
   radius of 17 mm and five faces does the printed place of the axis bring the mirror face to the
   start of the axis.
-- Surface 3: D4 on the side where the scan starts is printed as -1.71E-08. It is taken as +1.71E-08,
-  with the sign of its partner 5.64E-08. The light across the line is then sharp within 1.5 mm up to
-  30 degrees and 6 mm at the end; as printed it is up to 55 mm off.
-- Not solved: on the side where the scan ends the light across the line comes together up to 80 mm
-  in front of the drum. D2 of surface 3 on that side, -1.76E-04, does not fit; a value near +7.6E-05
-  would bring the light to the drum within 4 mm. The printed number is kept.
+- The text gives surface 4 a formula of its own for the change across the line, but the formulas are
+  lost in the text. Taken as a change of the curvature for surface 4 and of the radius for surface
+  3, all printed numbers fit: the light across the line is sharp within 1 mm over the whole scan.
 - Surface 4 has a radius of -2.79E26 along the line: a plane with aspheric terms.
 - The terms with x^4 (M0 to M4 in the patent) make the last face slightly non-circular across the
   line, to sharpen the spots.
@@ -112,8 +109,8 @@ Change of the radius across the scan line:
   with the printed place of the axis and the printed size of the polygon.
 - Check over the scan of -34.32 to 34.32 degrees with a ray trace that includes all terms, for a
   beam that is parallel along the scan line and has its line focus at the mirror: along the scan
-  line the focus is 0.7 mm in front of the drum to 0.5 mm behind it, across it 81.3 mm in front of
-  the drum to 6.7 mm behind it. The beam lands 162.56 and 162.56 mm from the middle at the two ends
+  line the focus is 0.7 mm in front of the drum to 0.5 mm behind it, across it 0.4 mm in front of
+  the drum to 1.0 mm behind it. The beam lands 162.56 and 162.56 mm from the middle at the two ends
   of the line.
 - Across the line the drum is the image of the mirror face with a magnification of 1.21 in the
   middle.

@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 36.93
 - f_number: 2.8
+- half_field_deg: 44.36
 - wavelength_um: 0.55
 - reading: AI
 

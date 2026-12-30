@@ -81,7 +81,7 @@ Change of the radius across the scan line:
 | x^1 y^5 | 0 | 0 | -1.998E-11 | -1.011E-10 |
 | x^1 y^6 | 6.318E-09 | -4.677E-09 | 1.034E-10 | 2.828E-11 |
 | x^1 y^7 | 0 | 0 | 2.553E-14 | 7.097E-14 |
-| x^1 y^8 | -6.274E-12 | 9.288E-12 | -2.966E-14 | -5.017E-15 |
+| x^1 y^8 | -6.274E-12 | 9.288E-12 | -2.266E-14 | -5.017E-15 |
 
 ## Expected results
 
@@ -96,16 +96,17 @@ Change of the radius across the scan line:
 ## Notes
 
 - Not solved: the largest angle of 46.18 degrees and the f-theta coefficient of 134 mm ask for 108
-  mm at the end of the line; the light lands 105.7 mm from the middle, 3 percent less, and up to 93
+  mm at the end of the line; the light lands 105.0 mm from the middle, 3 percent less, and up to 18
   mm behind the drum there. All tables of the patent show the same difference, so it is no single
   misprint. The wide tolerance of the height covers it.
 - The light comes from a lens (anamorphic lens 2 of the patent table) that is not part of this file.
   It is close to parallel along the line.
 - Both faces of the second lens are tilted across the line, even on the axis (terms x^1 y^n): the
   light leaves almost straight on, and the line stays straight.
-- Not solved: at the two ends of the scan the light leaves the straight line by 9 to 14 mm across
-  it. One of the terms x^1 y^n of the faces seems to be misprinted; no change of one sign or power
-  of ten repairs it, so they are kept as printed.
+- Misprint corrected: the term x^1 y^8 of surface 3 is printed -2.966E-14 and taken as -2.266E-14.
+  As printed the light leaves the straight line by 10 to 12 mm at both ends of the scan and is 37 to
+  51 mm out of focus there. With the one changed digit the line is straight within 1.6 mm, and the
+  focus runs like that of the lens of Table 3.
 - The stop is the face of the turning mirror (polygon), at the printed distance in front of the
   first lens. The light goes straight on here, without the fold, and the scan angle is the field
   angle.
@@ -114,9 +115,9 @@ Change of the radius across the scan line:
   with the printed place of the axis and the printed size of the polygon.
 - Check over the scan of -46.18 to 46.18 degrees with a ray trace that includes all terms, for a
   beam that is parallel along the scan line and has its line focus at the mirror: along the scan
-  line the focus is 3.8 mm in front of the drum to 93.2 mm behind it, across it 0.7 to 19.5 mm in
-  front of the drum. The beam lands 105.66 and 105.04 mm from the middle at the two ends of the
-  line.
+  line the focus is 3.8 mm in front of the drum to 17.7 mm behind it, across it 19.5 mm in front of
+  the drum to 8.2 mm behind it. The beam lands 104.99 and 104.81 mm from the middle at the two ends
+  of the line.
 - Across the line the drum is the image of the mirror face with a magnification of 1.35 in the
   middle.
 - The table was read by an AI from the text of the patent and traced before it was taken.
