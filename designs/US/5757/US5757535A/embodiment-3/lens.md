@@ -33,7 +33,7 @@ comes to the polygon mirror from the side.
 
 - Object at infinity.
 - Stop: surface 1.
-- Entrance pupil diameter: 20.
+- Entrance pupil diameter: 16.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -62,8 +62,8 @@ Materials are given by their refractive index.
 
 ## Notes
 
-- The shape is changed on purpose: the edge of the beam gets a wave error of about 0.2 waves. That
-  makes the side lobes of the spot weaker and equal on both sides at the end of the scan line.
+- The shape is changed on purpose: the edge of the beam gets a wave error of about 0.4
+  waves, measured from the focus of the middle. That makes the side lobes of the spot weaker and equal on both sides at the end of the scan line.
 - The patent has the laser on the flat side. Here the lens is turned round and parallel light comes
   from the left, so radius and terms have the other sign.
 - The distance of the laser is not printed. The last thickness is the paraxial focus.

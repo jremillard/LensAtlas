@@ -30,7 +30,7 @@ filled with two liquids.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Aperture: 1.5 mm diameter at the stop.
 - Field: not given in the text.
 - Image: surface 5, plane.
 
@@ -61,4 +61,5 @@ Materials are index / Abbe number. The text assumes an Abbe number of 55 for all
 - The retina is printed with a radius of -12.67, optimized. It is written here as a plane.
 - The table also prints optimized values for the lens: radii 20.83 and -4.26, 16.80 to the retina.
   They give the same focus, 16.60 for a far object.
+- The text says that the models were calculated for a small pupil of 1.5 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

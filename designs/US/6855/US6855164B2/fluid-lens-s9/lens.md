@@ -32,7 +32,7 @@ reading at 250 mm, looking straight down.
 
 - Object at a distance of 250 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the text. No expected value depends on it. Use F/16 for drawings.
+- Aperture: 1.5 mm diameter at the stop.
 - Field: not given in the text.
 - Image: surface 6, plane.
 
@@ -68,4 +68,5 @@ natural materials.
   the same focus within 0.1 mm, which shows that index numbers, radii and thickness are right.
 - The text keeps the length of the eye constant, but the focus lies 0.3 to 0.6 mm behind the 20.6 mm
   from lens front to retina of Table 1. The last thickness is therefore the calculated focus.
+- The text says that the models were calculated for a small pupil of 1.5 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
