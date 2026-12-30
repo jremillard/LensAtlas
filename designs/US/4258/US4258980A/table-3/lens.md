@@ -29,7 +29,7 @@ spherical surfaces only. The focal length is 1 mm at f/2, with a half field of 3
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.0665 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 36 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -70,4 +70,5 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it is between the elements L4 and L5. The middle of the space is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

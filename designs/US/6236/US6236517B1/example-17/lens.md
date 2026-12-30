@@ -94,4 +94,7 @@ Materials are index / Abbe number.
   0.1 %.
 - Misprint corrected: C (A6) of surface 4 is printed as +2.167 x 10^-8 and taken with a minus sign,
   as in examples 6 and 7. The light is then twice as sharp.
+- C (A6) of surface 10 is printed as "22.028 x 10^-7" and read as -2.028 x 10^-7; example 6 has
+  -2.925 x 10^-7. C of surface 14 is printed without its power of ten; 10^-7 is taken, as in example
+  6.
 - The table was read by an AI from the text of the patent and traced before it was taken.

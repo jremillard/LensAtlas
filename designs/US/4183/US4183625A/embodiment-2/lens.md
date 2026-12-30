@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 12.99 behind surface 15, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 47 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -80,4 +80,6 @@ Materials are index / Abbe number.
 - The F-number 2.8 and the angle of view of 94 degrees stand in the text for all embodiments.
 - Misprint corrected: the index of the last element is printed as "1058913" and taken as 1.58913.
   The focal length is then 99.99 mm.
+- Stop: the text says that it is between the sixth and the seventh component. The middle of the
+  space is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

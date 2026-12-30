@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 1 to 9.5
 - f_number: 1.4
+- half_field_deg: 28 to 3
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system". It has 17 elements with
-spherical surfaces only. The focal length is 1 to 9.5 mm at f/1.4. The table gives 3 positions.
+spherical surfaces only. The focal length is 1 to 9.5 mm at f/1.4, with a half field of 28 to 3
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,16 +30,16 @@ spherical surfaces only. The focal length is 1 to 9.5 mm at f/1.4. The table giv
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.4625 behind surface 21, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d7 | d12 | d15 | d35 |
-|---|---|---|---|---|---|---|
-| 1 | 1 | 1.4 | 0.145 | 5.075 | 0.363 | 1.479773 |
-| 2 | 3.345 | 1.4 | 3.281 | 1.275 | 1.027 | 1.480556 |
-| 3 | 9.5 | 1.4 | 4.675 | 0.546 | 0.363 | 1.481974 |
+| position | focal length | F-number | half field (deg) | d7 | d12 | d15 | d35 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.4 | 28 | 0.145 | 5.075 | 0.363 | 1.479773 |
+| 2 | 3.345 | 1.4 | not given | 3.281 | 1.275 | 1.027 | 1.480556 |
+| 3 | 9.5 | 1.4 | 3 | 4.675 | 0.546 | 0.363 | 1.481974 |
 
 ## Prescription
 
@@ -97,5 +99,9 @@ Materials are index / Abbe number.
 
 - All three focal lengths come out 1.5 to 1.6 % longer than printed, while the image stays in place
   within 0.002. So a small misprint sits in the fixed part behind the zoom (surfaces 16 to 33); it
-  was not found.
+  was not found. The printed focal lengths of the basic objective (surfaces 22 to 33, 3.8744) and of
+  its front half (surfaces 22 to 27, 24.6779) are 3.8218 and 18.557 by the table, so part of the
+  error is in the front half.
+- Stop: the text says that it is ahead of the basic objective, which begins at surface 22. The
+  middle of the space is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

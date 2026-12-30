@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 2
+- half_field_deg: 46
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -18,7 +19,7 @@
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Large-aperture, ultra wide angle
 photographic lens system". It has 10 elements with spherical surfaces only. The focal length is 1 mm
-at f/2.
+at f/2, with a half field of 46 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ at f/2.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.0521 behind surface 11, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 46 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,4 +75,7 @@ Materials are index / Abbe number.
 
 - Misprints corrected: the radii of surfaces 15 and 16 have lost their minus signs. Focal length and
   image distance then agree to four digits.
+- The field angle of 92 degrees stands in the text for all embodiments.
+- Stop: the text says that it is between the thick cemented doublet (elements 5 and 6) and the
+  negative cemented doublet behind it. The middle of the space is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

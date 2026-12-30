@@ -99,8 +99,8 @@ Materials are index / Abbe number.
 - Misprints corrected: d9 in position 2 is printed as 2.6219 and taken as 2.2819, because d9 and d11
   add up to 6.907 in the other positions; C4 (A4) of surface 13 is printed as -2.0952 x 10^5 and
   read as x 10^-5.
-- In position 3 the table gives 148.5 mm instead of the printed 146.93 mm; a small misprint must
-  remain.
+- In position 3 the table gives 148.5 mm instead of the printed 146.93 mm, and the image at 67.15 mm
+  instead of 65.93 mm; a small misprint must remain.
 - Embodiment 6 is the same lens; three of its numbers differ in print (r3 -75.0467, r6 18.1444, r19
   -20.8522), and its focal lengths follow only with the numbers printed here.
 - The table was read by an AI from the text of the patent and traced before it was taken.
