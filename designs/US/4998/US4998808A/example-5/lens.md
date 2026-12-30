@@ -1,0 +1,85 @@
+# Zoom lens, 9 elements, 36.0456 to 78.0124 mm, f/3.6 to 7.8
+
+- lens: US4998808A/example-5
+- source: US4998808A
+- example: Example 5 in text.md
+- type: zoom lens
+- elements: 9
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 36.0456 to 78.0124
+- f_number: 3.6 to 7.8
+- half_field_deg: 30.75 to 15.6
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A zoom lens by Nikon Corporation from the patent "Compact zoom lens". It has 9 elements with
+spherical surfaces only. The focal length is 36.0456 to 78.0124 mm at f/3.6 to 7.8, with a half
+field of 30.75 to 15.6 degrees. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+
+## System
+
+- Object at infinity.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d9 | d11 | d17 |
+|---|---|---|---|---|---|---|
+| 1 | 36.0456 | 3.6 | 30.75 | 2.5319 | 10.5805 | 9.2949 |
+| 2 | 55.0977 | not given | not given | 2.5319 | 4.6315 | 27.5452 |
+| 3 | 78.0124 | 7.8 | 15.6 | 2.5319 | 1.3255 | 49.4954 |
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 15.855 | 3.3 | 1.54814 / 45.9 | element 1 |
+| 2 | 55.214 | 1.8 | air |  |
+| 3 | -32.377 | 2 | 1.79668 / 45.4 | element 2 |
+| 4 | 14.43 | 2 | air |  |
+| 5 | 23.497 | 4 | 1.51835 / 60.3 | element 3 |
+| 6 | -49.678 | 0.6 | air |  |
+| 7 | 37.615 | 4.6 | 1.53172 / 49 | element 4 |
+| 8 | -9.497 | 1.7 | 1.80458 / 25.5 | element 5 |
+| 9 | -14.401 | d9 | air |  |
+| 10 | 125.33 | 1.3 | 1.51835 / 60.3 | element 6 |
+| 11 | -125.33 | d11 | air |  |
+| 12 | -35.552 | 2.8 | 1.80458 / 25.5 | element 7 |
+| 13 | -15.907 | 1.8 | air |  |
+| 14 | -14.971 | 1 | 1.80458 / 25.5 | element 8 |
+| 15 | -38.073 | 2.6 | air |  |
+| 16 | -14.368 | 1.2 | 1.6968 / 55.6 | element 9 |
+| 17 | -76.229 | d17 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 36.0456 | mm | 0.144 | printed | Example 5 in text.md |
+| bf_1 | paraxial focus from the last surface | position 1 | 9.2949 | mm | 0.2162736 | printed | Example 5 in text.md |
+| f_2 | focal length | position 2 | 55.0977 | mm | 0.22 | printed | Example 5 in text.md |
+| bf_2 | paraxial focus from the last surface | position 2 | 27.5452 | mm | 0.3305862 | printed | Example 5 in text.md |
+| f_3 | focal length | position 3 | 78.0124 | mm | 0.312 | printed | Example 5 in text.md |
+| bf_3 | paraxial focus from the last surface | position 3 | 49.4954 | mm | 0.4680744 | printed | Example 5 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by an AI from the text of the patent and traced before it was taken.
