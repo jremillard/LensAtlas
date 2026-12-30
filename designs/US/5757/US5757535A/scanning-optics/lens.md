@@ -35,7 +35,7 @@ wider than the face of the turning mirror.
 
 - Object at infinity.
 - Stop: surface 9.
-- Entrance pupil diameter: 2.7.
+- Entrance pupil diameter: 2.4.
 - Half field: 12.8 degrees.
 - Image: surface 19, plane.
 
@@ -99,5 +99,7 @@ front of it.
 - The scanning lens is also inclined by 4 degrees across the scan line to keep reflected light away,
   and the window by 28 degrees. A plane mirror folds the way to the cylinder mirror. These three are
   left out here; the drawings show them.
-- The turning mirror has a circle of 14 mm radius inside its faces.
+- The turning mirror has a circle of 14 mm radius inside its faces. A face is 7.5 mm wide and cuts
+  the beam: of the 5.4 mm printed behind the collimator lens, which grow to 16.9 mm at the mirror, a
+  part 2.4 mm wide goes on. This is the entrance pupil.
 - The table was read by an AI from the text of the patent and traced before it was taken.
