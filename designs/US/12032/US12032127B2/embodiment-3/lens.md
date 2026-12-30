@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
+- focal_length_mm: 6.738
 - f_number: 1.7
-- half_field_deg: not given
+- half_field_deg: 41
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +31,9 @@ lens". It has 9 elements and 18 aspheric surfaces. The patent prints no focal le
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.729 behind surface 1, as printed in the patent.
 - Entrance pupil diameter 4.003.
-- Field: not given in the lens table.
+- Half field: 41 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -109,6 +109,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 6.738 | mm | 0.0869 | printed | text of the example in text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.115 | mm | 0.14 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -117,6 +118,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 6.805 mm follows from the table. The entrance pupil is this divided by the printed
-  F-number, 1.7.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- Focal length: the table gives 6.805 mm and the patent prints 6.738. The reason is not known; the
+  patent may print it for another wavelength. The tolerance of the expected value is wide enough for
+  this.

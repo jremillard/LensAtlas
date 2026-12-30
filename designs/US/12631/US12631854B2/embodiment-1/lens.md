@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.577
 - f_number: 1.68
-- half_field_deg: not given
+- half_field_deg: 41
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +31,9 @@ lens". It has 7 elements and 14 aspheric surfaces. The focal length is 5.577 mm 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.86 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

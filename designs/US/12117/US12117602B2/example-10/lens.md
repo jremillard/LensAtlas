@@ -7,10 +7,10 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
-- focal_length_mm: 0.75
-- f_number: 3.64
+- configurations: 2
+- object: finite
+- focal_length_mm: 0.75032 to 0.75450
+- f_number: 3.6403 to 3.6358
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -31,11 +31,18 @@ at f/3.64.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | object distance | d6 | d8 |
+|---|---|---|---|---|---|
+| 1 | 0.75032 | 3.6403 | 20 | 0.40585 | 0.96324 |
+| 2 | 0.75450 | 3.6358 | 2.7 | 0.95462 | 0.41446 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -46,9 +53,9 @@ at f/3.64.
 | 3 | infinity | 0.4 | 1.494 / 75.01 |  |
 | 4 | infinity | 0.1 | air |  |
 | 5 | -8.1026 | 0.435 | 1.883 / 40.76 | element 2 |
-| 6 | 2.8146 | 0.40585 | air |  |
+| 6 | 2.8146 | d6 | air |  |
 | 7 | 2.6512 | 0.4886 | 1.51633 / 64.14 | element 3, asphere |
-| 8 | 4.1408 | 0.96324 | air | asphere |
+| 8 | 4.1408 | d8 | air | asphere |
 | 9 | -10.0924 | 0.7107 | 1.816 / 46.62 | element 4 |
 | 10 | 5.6745 | 0.6175 | 1.54814 / 45.79 | element 5 |
 | 11 | -3.276 | 0.1 | air |  |
@@ -84,7 +91,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 0.75032 | mm | 0.006 | printed | lens table of Example 10 in text.md |
+| f_1 | focal length | position 1 | 0.75032 | mm | 0.003 | printed | various data of the example in text.md |
+| f_2 | focal length | position 2 | 0.75450 | mm | 0.00302 | printed | various data of the example in text.md |
+| m_1 | magnification | position 1 | -0.035629 |  | 0.00036 | printed | various data of the example in text.md |
+| m_2 | magnification | position 2 | -0.201141 |  | 0.002 | printed | various data of the example in text.md |
 
 ## Printed but not compared
 
@@ -95,5 +105,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 6, 8 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The patent prints two settings, the far point (position 1) and the near point (position 2) of the
+  object. The object distance counts from surface 1.

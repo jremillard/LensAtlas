@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 28.3
+- f_number: 0.67
+- half_field_deg: 10
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by YEJIA OPTICAL TECHNOLOGY (GUANGDONG) CORPORATION from the patent "Large-aperture
-four-piece optical lens". It has 4 elements and 4 aspheric surfaces. The patent prints no focal length; the table gives 28.27 mm.
+four-piece optical lens". It has 4 elements and 4 aspheric surfaces. The focal length is 28.3 mm.
 
 ## Conventions
 
@@ -31,16 +31,16 @@ four-piece optical lens". It has 4 elements and 4 aspheric surfaces. The patent 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 10 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 46.83 | 15.42 | 1.492 / 57.98 | element 1, asphere |
+| 1 | 46.83 | 15.42 | 1.492 / 57.98 | element 1, stop, asphere |
 | 2 | -10.4 | 4.5 | air | asphere |
 | 3 | 20.42 | 2.43 | 1.584 / 27.86 | element 2, asphere |
 | 4 | 4.62 | 6.56 | air | asphere |
@@ -62,6 +62,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 28.3 | mm | 0.113 | printed | text of the example in text.md |
 | bf | paraxial focus from the last surface of the table |  | 4.31 | mm | 0.57 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -70,5 +71,4 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 28.27 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.

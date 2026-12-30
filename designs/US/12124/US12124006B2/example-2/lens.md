@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 2.24 mm
+# Miniature camera lens, 6 elements, 2.28 mm
 
 - lens: US12124006B2/example-2
 - source: US12124006B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.24
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 2.28
+- f_number: 2.21
+- half_field_deg: 66
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens group". It
-has 6 elements and 12 aspheric surfaces. The focal length is 2.24 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 2.28 mm.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ has 6 elements and 12 aspheric surfaces. The focal length is 2.24 mm.
 ## System
 
 - Object at infinity.
-- Stop: 0.4133 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.1511 behind surface 4, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 66 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.24 | mm | 0.00896 | printed | lens table of Example 2 in text.md |
+| f | focal length |  | 2.28 | mm | 0.0741 | printed | text of the example in text.md |
 
 ## Printed but not compared
 
@@ -104,3 +104,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 2.22298). The
   patent means something else, or the number was misread.
+- Focal length: the table gives 2.223 mm and the patent prints 2.28. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

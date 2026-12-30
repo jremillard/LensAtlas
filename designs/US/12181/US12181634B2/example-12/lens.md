@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: not given
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 55.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +31,9 @@ elements with spherical surfaces only. The patent prints no focal length; the ta
 ## System
 
 - Object at infinity.
-- Stop: 0.38175 behind surface 2, the middle of the space.
+- Stop: 0.6994 behind surface 2, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 55.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

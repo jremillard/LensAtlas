@@ -32,8 +32,8 @@ head-mounted display device". It has 6 elements with spherical surfaces only. Th
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 13.1 in front of surface 1.
+- Aperture: 4 mm diameter at the stop.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 

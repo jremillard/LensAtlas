@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 30.9 mm, f/5.7
+# Camera lens, 5 elements, 30.9 mm, f/4.4
 
 - lens: US12504606B2/embodiment-4
 - source: US12504606B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 30.9
-- f_number: 5.7
-- half_field_deg: 15
+- f_number: 4.4
+- half_field_deg: 5.1
 - wavelength_um: 0.5461
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Samsung Electronics Co., Ltd. from the patent "Lens assembly and electronic
 apparatus including the same". It has 5 elements and 4 aspheric surfaces. The focal length is 30.9
-mm at f/5.7, with a half field of 15 degrees.
+mm at f/4.4.7, with a half field of 15 degrees.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ mm at f/5.7, with a half field of 15 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 15.0 degrees.
+- Half field: 5.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 7.002 | 2.3 | 1.59201 / 67.02 | element 1, asphere |
+| 1 | 7.002 | 2.3 | 1.59201 / 67.02 | element 1, stop, asphere |
 | 2 | -11.229 | 0.05 | air | asphere |
 | 3 | -13.451 | 0.7 | 1.6727 / 32.17 | element 2 |
 | 4 | 15.222 | 1.566 | air |  |

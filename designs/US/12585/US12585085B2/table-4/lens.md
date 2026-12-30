@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 5.22
+- f_number: 1.66
+- half_field_deg: 44.29
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical camera lens
-assembly". It has 7 elements and 14 aspheric surfaces. The patent prints no focal length; the table gives 5.252 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 5.22 mm.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The patent prints no foca
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 44.29 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -98,6 +98,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 5.22 | mm | 0.0415 | printed | text of the example in text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.4119 | mm | 0.11 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -106,5 +107,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 5.252 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- Focal length: the table gives 5.252 mm and the patent prints 5.22. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

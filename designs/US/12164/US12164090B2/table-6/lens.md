@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 8.187
-- f_number: not given
-- half_field_deg: 43.44
+- f_number: 1.853
+- half_field_deg: 43.437
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,8 +32,8 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 5.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 43.437 degrees.
 - Image plane at the printed distance, the last thickness.
 

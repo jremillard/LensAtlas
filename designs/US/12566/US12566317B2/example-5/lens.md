@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.12
-- f_number: not given
+- f_number: 1.52
 - half_field_deg: 45.75
 - wavelength_um: 0.5876
 - reading: program
@@ -33,7 +33,7 @@ surfaces. The focal length is 4.12 mm, with a half field of 45.75 degrees.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 45.75 degrees.
 - Image plane at the printed distance, the last thickness.
 

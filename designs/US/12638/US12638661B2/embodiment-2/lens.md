@@ -32,7 +32,7 @@ field of 38.22 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.767 behind surface 1, as printed in the patent.
 - Entrance pupil diameter 3.641.
 - Half field: 38.22 degrees.
 - Image plane at the printed distance, the last thickness.

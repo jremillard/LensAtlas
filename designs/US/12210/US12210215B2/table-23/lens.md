@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 4.4
+- f_number: 1.808
+- half_field_deg: 36.276
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system
-including seven lenses of various refractive powers". It has 7 elements and 4 aspheric surfaces. The patent prints no focal length; the table gives 4.41 mm.
+including seven lenses of various refractive powers". It has 7 elements and 4 aspheric surfaces. The focal length is 4.4 mm.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ including seven lenses of various refractive powers". It has 7 elements and 4 as
 ## System
 
 - Object at infinity.
-- Stop: 0.05 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 36.276 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +41,7 @@ including seven lenses of various refractive powers". It has 7 elements and 4 as
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 1.7773 | 0.6238 | 1.544 / 56.114 | element 1, asphere |
-| 2 | 6.4566 | 0.1 | air | , asphere |
+| 2 | 6.4566 | 0.1 | air | stop, asphere |
 | 3 | 4.4103 | 0.2363 | 1.661 / 20.353 | element 2, asphere |
 | 4 | 2.6584 | 0.4138 | air | asphere |
 | 5 | 6.5879 | 0.464 | 1.544 / 56.114 | element 3 |
@@ -77,6 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 4.4 | mm | 0.0176 | printed | text of the example in text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.7007 | mm | 0.088 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -85,5 +86,4 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 4.41 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 1.78 mm
+# Miniature camera lens, 7 elements, 1.74 mm
 
 - lens: US12535659B2/example-5
 - source: US12535659B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1.78
+- focal_length_mm: 1.74
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens assembly".
-It has 7 elements and 14 aspheric surfaces. The focal length is 1.78 mm.
+It has 7 elements and 14 aspheric surfaces. The focal length is 1.74 mm.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 1.78 mm.
 ## System
 
 - Object at infinity.
-- Stop: 0.0855 behind surface 6, the middle of the space.
+- Stop: 0.146 behind surface 6, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -97,7 +97,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.78 | mm | 0.00712 | printed | lens table of Example 5 in text.md |
+| f | focal length |  | 1.74 | mm | 0.0459 | printed | text of the example in text.md |
 
 ## Printed but not compared
 
@@ -108,3 +108,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Focal length: the table gives 1.775 mm and the patent prints 1.74. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.22 mm
+# Miniature camera lens, 6 elements, 3.1 mm
 
 - lens: US12320958B2/table-7
 - source: US12320958B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.22
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 3.1
+- f_number: 2.22
+- half_field_deg: 47.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Camera lens group". It
-has 6 elements and 12 aspheric surfaces. The focal length is 3.22 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 3.1 mm.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.22 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 47.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -92,7 +92,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.22 | mm | 0.09 | printed | lens table of Table 7 in text.md |
+| f | focal length |  | 3.1 | mm | 0.0647 | printed | text of the example in text.md |
 
 ## Printed but not compared
 
@@ -102,6 +102,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- Focal length: the table gives 3.15 mm and the patent prints 3.22. The indices are printed with two
-  decimals only, which explains the difference; real rays focus sharply at the printed image plane.
-  The tolerance of the expected value is wide enough for this.
+- Focal length: the table gives 3.150 mm and the patent prints 3.1. The indices are printed with two
+  decimals only, which explains the difference. The tolerance of the expected value is wide enough
+  for this.

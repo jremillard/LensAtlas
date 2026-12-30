@@ -8,10 +8,10 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 3.34
-- f_number: not given
-- half_field_deg: 41.15
+- f_number: 1.91
+- half_field_deg: 40.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,10 +31,10 @@ field of 41.15 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 400 from surface 1.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 41.15 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.26
-- f_number: not given
+- f_number: 2.4
 - half_field_deg: 66.5
 - wavelength_um: 0.5876
 - reading: program
@@ -31,8 +31,8 @@ elements and 12 aspheric surfaces. The focal length is 2.26 mm, with a half fiel
 ## System
 
 - Object at infinity.
-- Stop: 0.3727 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.1155 behind surface 4, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 66.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
