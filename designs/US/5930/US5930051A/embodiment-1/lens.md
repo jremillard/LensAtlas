@@ -7,11 +7,12 @@
 - elements: 17
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
-- object: infinity
+- configurations: 9
+- object: finite
 - focal_length_mm: 29 to 102
 - f_number: 3.6
 - half_field_deg: 38.1 to 11.6
+- magnification: 0 to -0.1899
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,17 +33,23 @@ elements and 2 aspheric surfaces. The focal length is 29 to 102 mm at f/3.6, wit
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d12 | d18 | d30 |
-|---|---|---|---|---|---|---|---|
-| 1 | 29 | 3.6 | 38.1 | 1.15591 | 21.87071 | 11.97487 | 37.99217 |
-| 2 | 50 | 3.6 | not given | 21.97167 | 9.69582 | 3.334 | 61.34587 |
-| 3 | 102 | 3.6 | 11.6 | 52.3214 | 0.86248 | 4.98721 | 88.37687 |
+| position | focal length | object distance | F-number | half field (deg) | d5 | d12 | d18 | d30 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 29 | infinity | 3.6 | 38.1 | 1.15591 | 21.87071 | 11.97487 | 37.99217 |
+| 2 | 50 | infinity | 3.6 | not given | 21.97167 | 9.69582 | 3.334 | 61.34587 |
+| 3 | 102 | infinity | 3.6 | 11.6 | 52.3214 | 0.86248 | 4.98721 | 88.37687 |
+| 4 | 28.107 | 811.7554 | not given | not given | 1.15591 | 22.86712 | 10.97846 | 37.99796 |
+| 5 | 48.549 | 1405.3091 | not given | not given | 21.97167 | 10.36319 | 2.66663 | 61.35165 |
+| 6 | 98.235 | 2865.2578 | not given | not given | 52.3214 | 1.49373 | 4.35597 | 88.38261 |
+| 7 | 27.376 | 415.8415 | not given | not given | 1.15591 | 23.72175 | 10.12383 | 38.01177 |
+| 8 | 45.725 | 392.4877 | not given | not given | 21.97167 | 11.76692 | 1.2629 | 61.40104 |
+| 9 | 83.362 | 342.2873 | not given | not given | 52.3214 | 4.47978 | 1.36991 | 88.56586 |
 
 ## Prescription
 
@@ -96,6 +103,12 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface | position 2 | 61.34587 | mm | 0.3 | printed | Embodiment 1, TABLE 1 in text.md |
 | f_3 | focal length | position 3 | 102 | mm | 0.408 | printed | Embodiment 1, TABLE 1 in text.md |
 | bf_3 | paraxial focus from the last surface | position 3 | 88.37687 | mm | 0.612 | printed | Embodiment 1, TABLE 1 in text.md |
+| bf_4 | paraxial image distance from the last surface | position 4 | 37.99796 | mm | 0.174 | printed | Embodiment 1, TABLE 1 in text.md |
+| bf_5 | paraxial image distance from the last surface | position 5 | 61.35165 | mm | 0.3 | printed | Embodiment 1, TABLE 1 in text.md |
+| bf_6 | paraxial image distance from the last surface | position 6 | 88.38261 | mm | 0.612 | printed | Embodiment 1, TABLE 1 in text.md |
+| bf_7 | paraxial image distance from the last surface | position 7 | 38.01177 | mm | 0.174 | printed | Embodiment 1, TABLE 1 in text.md |
+| bf_8 | paraxial image distance from the last surface | position 8 | 61.40104 | mm | 0.3 | printed | Embodiment 1, TABLE 1 in text.md |
+| bf_9 | paraxial image distance from the last surface | position 9 | 88.56586 | mm | 0.612 | printed | Embodiment 1, TABLE 1 in text.md |
 
 ## Printed but not compared
 
@@ -103,4 +116,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The printed magnifications of positions 4 to 9 (-0.03333 three times, then -0.06115, -0.10262,
+  -0.18993) are up to 1.2 percent smaller than the table gives. The printed image distances agree
+  within 0.02 mm.
+- Positions 4 to 9 are focused on near objects by moving the third lens group. The object distances
+  and spaces are printed, the focal lengths are calculated.
 - The table was read by an AI from the text of the patent and traced before it was taken.

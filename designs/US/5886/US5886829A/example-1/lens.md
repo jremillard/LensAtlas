@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 30.9 to 72.82 mm, f/4.9 to 7.75
+# Zoom lens, 5 elements, 30.9 to 72.82 mm, f/4.9 to 7.75
 
 - lens: US5886829A/example-1
 - source: US5886829A
 - example: TABLES 1A to 1C in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 30.9 to 72.82
 - f_number: 4.9 to 7.75
+- half_field_deg: 27.2 to 12.8
 - wavelength_um: 0.5461
 - reading: AI
 
 ## Description
 
-A camera lens by Eastman Kodak Company from the patent "Compact zoom lens with a large zoom ratio".
-It has 5 elements and 2 aspheric surfaces. The focal length is 30.9 to 72.82 mm at f/4.9 to 7.75.
-The table gives 5 positions.
+A zoom lens by Eastman Kodak Company from the patent "Compact zoom lens with a large zoom ratio". It
+has 5 elements and 2 aspheric surfaces. The focal length is 30.9 to 72.82 mm at f/4.9 to 7.75, with
+a half field of 27.2 to 12.8 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -33,16 +34,16 @@ The table gives 5 positions.
 - Object at infinity.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d4 | d8 | d10 |
-|---|---|---|---|---|---|
-| 1 | 30.9 | 4.9 | 2.219 | 7.494 | 8.7 |
-| 2 | 38.29 | 5.5 | 4.221 | 5.502 | 13.74 |
-| 3 | 47.44 | 6.16 | 5.94 | 3.773 | 19.9 |
-| 4 | 58.78 | 6.91 | 7.432 | 2.281 | 27.44 |
-| 5 | 72.82 | 7.75 | 8.713 | 1 | 36.68 |
+| position | focal length | F-number | d4 | d8 | d10 | half field (deg) |
+|---|---|---|---|---|---|---|
+| 1 | 30.9 | 4.9 | 2.219 | 7.494 | 8.7 | 27.2 |
+| 2 | 38.29 | 5.5 | 4.221 | 5.502 | 13.74 | not given |
+| 3 | 47.44 | 6.16 | 5.94 | 3.773 | 19.9 | 19 |
+| 4 | 58.78 | 6.91 | 7.432 | 2.281 | 27.44 | not given |
+| 5 | 72.82 | 7.75 | 8.713 | 1 | 36.68 | 12.8 |
 
 ## Prescription
 
@@ -80,6 +81,9 @@ Materials are index / Abbe number.
 | bf_4 | paraxial focus from the last surface | position 4 | 27.44 | mm | 0.12 | printed | TABLES 1A to 1C in text.md |
 | f_5 | focal length | position 5 | 72.82 | mm | 0.15 | printed | TABLES 1A to 1C in text.md |
 | bf_5 | paraxial focus from the last surface | position 5 | 36.68 | mm | 0.12 | printed | TABLES 1A to 1C in text.md |
+| fg1 | focal length of lens unit 1, surfaces 1 to 3 |  | 50.3 | mm | 0.402 | printed | description in text.md |
+| fg2 | focal length of lens unit 2, surfaces 5 to 8 |  | 20.4 | mm | 0.163 | printed | description in text.md |
+| fg3 | focal length of lens unit 3, surfaces 9 to 10 |  | -16.6 | mm | 0.133 | printed | description in text.md |
 
 ## Printed but not compared
 
@@ -87,6 +91,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints these diameters of the stop for positions 1 to 5: 4.94, 5.46, 6.06, 6.71 and
+  7.44 mm. The F-numbers give the same within 2 percent.
+- Field: the half fields are in the list of the figures. The middle zoom position is taken as
+  position 3; it gives the same image height as the two ends, about 16 mm.
 - The indices are at the e line (546.1 nm). The Abbe numbers are the printed ones.
 - The stop has no surface number in the patent. It is an extra row here, so later surfaces have a
   number one higher than printed.

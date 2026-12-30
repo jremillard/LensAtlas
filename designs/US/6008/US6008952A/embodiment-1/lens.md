@@ -78,6 +78,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.002 | printed | TABLE I in text.md |
+| fg1 | focal length of lens group 1, surfaces 1 to 8 |  | -1.38 | mm | 0.011 | printed | ratios of the focal lengths to F, embodiment 1 in text.md |
+| fg3 | focal length of lens group 3, surfaces 14 to 16 |  | 2.93 | mm | 0.0234 | printed | ratios of the focal lengths to F, embodiment 1 in text.md |
+| fg5 | focal length of lens group 5, surfaces 19 to 27 |  | 1.32 | mm | 0.0106 | printed | ratios of the focal lengths to F, embodiment 1 in text.md |
 
 ## Printed but not compared
 

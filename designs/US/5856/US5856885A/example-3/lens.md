@@ -30,7 +30,7 @@ field of 31.3 to 2.5 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -94,6 +94,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts it between the third and the fourth lens group but does not print the
+  distance. The first surface of the fourth group is used.
 - The patent prints no focal lengths. They are calculated here; the lens is scaled to a shortest
   focal length of 1 mm.
 - D_22 is printed as 0.152, also in the claim. Used here: 1.152. As printed, the ratios of the focal

@@ -28,7 +28,7 @@ finder". It has 6 elements and 5 aspheric surfaces.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.33 behind surface 5, as printed in the patent.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 4 mm for drawings.
 - Field: not given in the text.

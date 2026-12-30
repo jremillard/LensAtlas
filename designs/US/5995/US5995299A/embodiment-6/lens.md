@@ -31,9 +31,9 @@ table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 9. No expected value depends on it.
+- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | d9 | d15 |
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36.68 | mm | 0.147 | printed | Sixth embodiment, TABLE 11 in text.md |
 | bf_1 | paraxial focus from the last surface | position 1 | 10.1195 | mm | 0.22008 | printed | Sixth embodiment, TABLE 11 in text.md |
 | f_2 | focal length | position 2 | 87.92 | mm | 0.352 | printed | Sixth embodiment, TABLE 11 in text.md |
+| fg1 | focal length of the first lens group, surfaces 1 to 8 |  | 20.41 | mm | 0.163 | printed | TABLE 13 in text.md: f1/fw = 0.5565 |
 
 ## Printed but not compared
 
@@ -83,6 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: calculated. The patent prints Ldw/fw and Ldw/LY in table 13; they give LY = 43.26 mm, the
+  diagonal of 35 mm film. (The text calls LY the maximum image height.)
 - The terms A4 and A6 of surface 1 are printed with minus signs. Used here with plus signs. With the
   printed signs the light does not come together at all; with plus signs the lens is as sharp as the
   other examples.

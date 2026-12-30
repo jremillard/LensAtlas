@@ -81,6 +81,7 @@ Materials are index / Abbe number.
 | angular_magnification_3 | angular magnification | paraxial, position 3 | 0.98 |  | 0.01 | printed | Fourth embodiment in text.md |
 | f_2 | focal length of surfaces 3 to 4 |  | 20.69 | mm | 0.083 | printed | text of the embodiment in text.md |
 | f_3 | focal length of surfaces 5 to 6 |  | 13.28 | mm | 0.053 | printed | text of the embodiment in text.md |
+| f_123W | focal length of the objective, surfaces 1 to 6, position 1 |  | 7.4 | mm | 0.0592 | printed | embodiment 4 in text.md |
 
 ## Printed but not compared
 

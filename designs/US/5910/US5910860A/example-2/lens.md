@@ -82,6 +82,9 @@ Materials are index / Abbe number.
 | fg1 | focal length of group 1, surfaces 1 to 8 |  | -15.069 | mm | 0.05 | printed | heading of TABLE 2 in text.md |
 | fg2 | focal length of group 2, surfaces 10 to 21 |  | 11.922 | mm | 0.05 | printed | heading of TABLE 2 in text.md |
 | fe1 | focal length of the first element, surfaces 1 and 2 |  | 36.221 | mm | 0.1 | printed | heading of TABLE 2 in text.md |
+| ex_1 | distance from the exit pupil to the image | position 1 | 103.32 | mm | 1.03 | printed | heading of TABLE 2 in text.md, EX |
+| ex_2 | distance from the exit pupil to the image | position 2 | 48.29 | mm | 0.483 | printed | heading of TABLE 2 in text.md, EX |
+| ex_3 | distance from the exit pupil to the image | position 3 | 32.46 | mm | 0.325 | printed | heading of TABLE 2 in text.md, EX |
 
 ## Printed but not compared
 

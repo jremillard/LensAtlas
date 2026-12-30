@@ -29,22 +29,22 @@ spherical surfaces only. The focal length is -49.025 mm.
 
 - Object at a distance of -39.15 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter 1.91.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
-| surface | radius | thickness | material | remarks |
-|---|---|---|---|---|
-| 1 | 16.189 | 3 | 1.487 / 84.5 | FK-51, element 1 |
-| 2 | -16.189 | 1.5 | air |  |
-| 3 | -13.672 | 2.33 | 1.558 / 54.2 | KZFSN-2, element 2 |
-| 4 | 70.462 | 8.254 | air |  |
-| 5 | -6.197 | 2 | 1.487 / 84.5 | FK-51, element 3 |
-| 6 | 6.197 | 3 | air |  |
-| 7 | 16.61 | 4 | 1.558 / 54.2 | KZFSN-2, element 4 |
-| 8 | -16.61 | 15.00196 | air | to the image |
+| surface | radius | thickness | material | semi-diameter | remarks |
+|---|---|---|---|---|---|
+| 1 | 16.189 | 3 | 1.487 / 84.5 | 0.955 | FK-51, element 1 |
+| 2 | -16.189 | 1.5 | air | 0.875 |  |
+| 3 | -13.672 | 2.33 | 1.558 / 54.2 | 0.775 | KZFSN-2, element 2 |
+| 4 | 70.462 | 8.254 | air | 0.72 |  |
+| 5 | -6.197 | 2 | 1.487 / 84.5 | 0.48 | FK-51, element 3 |
+| 6 | 6.197 | 3 | air | 0.495 |  |
+| 7 | 16.61 | 4 | 1.558 / 54.2 | 0.635 | KZFSN-2, element 4 |
+| 8 | -16.61 | 15.00196 | air | 0.7 | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,6 +60,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Aperture: 1.91 mm is the printed diameter of the axial beam at surface 1. By the text it is twice
+  the usual (1/e^2) diameter of the laser beam at 685 nm. The semi-diameters are half the printed
+  clear apertures.
 - A Bravais lens makes an image larger without moving it. The light already converges when it
   arrives: its waist would lie 39.15 mm behind surface 1, and the lens forms the new waist at nearly
   the same place, 1.46 times larger (Table 2: 0.01426 to 0.02086 mm at 532 nm).

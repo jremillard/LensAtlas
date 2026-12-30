@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 39 to 147 mm at f/4.08 to 9.1. The table 
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | d4 | d8 | d13 | d17 |
@@ -89,6 +89,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: calculated. The patent prints the back focal length at the wide end divided by half the
+  picture diagonal, 0.42; with the back focal length of the table this is the picture of 35 mm film.
 - The index of the last lens is printed as 1.84666 with the Abbe number 51.57. No such glass exists.
   Used here: 1.75450, the glass with 51.57 of the third lens. All three printed focal lengths then
   follow.

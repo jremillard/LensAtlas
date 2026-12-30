@@ -33,7 +33,7 @@ gives 2 positions.
 - Object at infinity.
 - Stop: not given. Use surface 9. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | d10 | d14 |
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 | bf_1 | paraxial focus from the last surface | position 1 | 7.5239 | mm | 0.2178 | printed | First embodiment, TABLE 1 in text.md |
 | f_2 | focal length | position 2 | 68.2 | mm | 0.273 | printed | First embodiment, TABLE 1 in text.md |
 | bf_2 | paraxial focus from the last surface | position 2 | 28.93 | mm | 0.4092 | printed | First embodiment, TABLE 1 in text.md |
+| fg1 | focal length of the first lens group, surfaces 1 to 8 |  | 24.54 | mm | 0.196 | printed | TABLE 13 in text.md: f1/fw = 0.6760 |
 
 ## Printed but not compared
 
@@ -83,5 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: calculated. The patent prints Ldw/fw and Ldw/LY in table 13; they give LY = 43.26 mm, the
+  diagonal of 35 mm film. (The text calls LY the maximum image height.)
+- Stop: surfaces 9 and 10 are both plane and in air; the patent names neither.
 - The flat surface in front of the variable space has no lens; it is probably the diaphragm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
