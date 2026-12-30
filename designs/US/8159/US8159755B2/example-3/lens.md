@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.8 to 23.06
 - f_number: 3.4 to 6
-- half_field_deg: 87.77 to 8.99
+- half_field_deg: 43.885 to 8.99
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and image pickup apparatus using the
 same". It has 8 elements and 8 aspheric surfaces. The focal length is 4.8 to 23.06 mm at f/3.4 to 6,
-with a half field of 87.77 to 8.99 degrees. The table gives 3 positions.
+with a half field of 43.885 to 8.99 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ with a half field of 87.77 to 8.99 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d10 | d13 |
 |---|---|---|---|---|---|---|
-| 1 | 4.8 | 3.4 | 87.77 | 16.26 | 3.56 | 1.91 |
+| 1 | 4.8 | 3.4 | 43.885 | 16.26 | 3.56 | 1.91 |
 | 2 | 10.57 | 5.18 | 19.615 | 4.88 | 8.19 | 2.72 |
 | 3 | 23.06 | 6 | 8.99 | 0.15 | 20.43 | 2.81 |
 
@@ -73,12 +73,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | 0 | 3.70142E-04 | -5.24195E-06 | 1.62108E-08 | 3.32586E-07 | -1.90255E-10 |
+| 1 | 0 | 3.70142E-04 | -5.24195E-06 | 1.62108E-08 | 0 | 0 |
 | 2 | -2.323 | 5.0496E-04 | 3.38435E-05 | -8.47291E-07 | 1.13025E-08 | -1.90255E-10 |
-| 3 | -1.594 | 0 | 2.5139E-05 | -2.31343E-07 | 3.32586E-07 | 0 |
-| 4 | -1.903 | -5.19246E-04 | 1.32864E-05 | -1.75751E-07 | 3.32586E-07 | 0 |
-| 6 | 0 | -1.84377E-04 | 5.16691E-06 | 5.70849E-08 | 3.32586E-07 | 0 |
-| 9 | 0 | 1.82713E-03 | 7.76894E-05 | 1.4505E-05 | 3.32586E-07 | 0 |
+| 3 | -1.594 | -5.99201E-04 | 2.5139E-05 | -2.31343E-07 | 0 | 0 |
+| 4 | -1.903 | -5.19246E-04 | 1.32864E-05 | -1.75751E-07 | 0 | 0 |
+| 6 | 0 | -1.84377E-04 | 5.16691E-06 | 5.70849E-08 | 0 | 0 |
+| 9 | 0 | 1.82713E-03 | 7.76894E-05 | 1.4505E-05 | 0 | 0 |
 | 14 | 0 | -1.75207E-03 | 6.55286E-05 | -6.75366E-06 | 3.32586E-07 | 0 |
 | 15 | 0 | 1.00598E-03 | -1.95585E-04 | 6.91879E-06 | -7.38228E-09 | 0 |
 
@@ -102,3 +102,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 1.62049). The
   patent means something else, or the number was misread.
+- **Doubtful: A4 of surface 3.** The patent prints "-5.99201E" without the exponent. This file has
+  E-04: with it the rays meet, with E-03 and E-05 they do not.

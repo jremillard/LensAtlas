@@ -79,6 +79,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 28 | infinity | 0.5 | 1.4983 / 65.1 |  |
 | 29 | infinity | d29 | air | to the image |
 
+Materials are index / Abbe number.
+
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 15 | -0.41923 | -6.0718E-05 | 7.5575E-08 | -2.3825E-08 | 4.7278E-10 |
@@ -100,3 +102,6 @@ The spaces d change between the positions. Their numbers are those of the surfac
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful: d24 at position 3.** With the printed 6.87 the image lies 0.80 mm in front of surface
+  29, inside the cover plates. At the other positions it lies 0.78 and 0.65 behind them. A space at
+  position 3 is probably misprinted.

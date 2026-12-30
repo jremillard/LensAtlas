@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 8.14 to 23.37
 - f_number: 1.85 to 3.85
-- half_field_deg: not given
+- half_field_deg: 30.415 to 10.735
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens system". It has 7 elements and 9
-aspheric surfaces. The focal length is 8.14 to 23.37 mm at f/1.85 to 3.85. The table gives 3
-positions.
+aspheric surfaces. The focal length is 8.14 to 23.37 mm at f/1.85 to 3.85, with a half field of
+30.415 to 10.735 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d2 | d8 | d12 | d14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8.14 | 1.85 | not given | 20.7 | 3.54 | 1.23 | 3.18 |
-| 2 | 13.81 | 2.47 | not given | 9.76 | 6.2 | 5.56 | 1.24 |
-| 3 | 23.37 | 3.85 | not given | 6.47 | 17.38 | 4.71 | 0.03 |
+| 1 | 8.14 | 1.85 | 30.415 | 20.7 | 3.54 | 1.23 | 3.18 |
+| 2 | 13.81 | 2.47 | 17.875 | 9.76 | 6.2 | 5.56 | 1.24 |
+| 3 | 23.37 | 3.85 | 10.735 | 6.47 | 17.38 | 4.71 | 0.03 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,11 +72,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | -0.519 | 3.69695E-05 | 5.65774E-08 | 0 | 0 |
+| 1 | -0.519 | 3.69695E-05 | 5.65774E-08 | 0 | 3.73887E-12 |
 | 2 | -2.161 | 4.21993E-05 | -1.75597E-07 | 8.9731E-09 | 0 |
-| 3 | -0.175 | -9.06679E-06 | -3.5311E-07 | -2.44657E-08 | 0 |
-| 4 | -17.775 | -2.80828E-05 | -1.49749E-07 | -1.08247E-08 | 0 |
-| 5 | 0.037 | -3.97693E-05 | -1.02246E-06 | -1.04292E-09 | 0 |
+| 3 | -0.175 | -9.06679E-06 | -3.5311E-07 | -2.44657E-08 | 2.47234E-10 |
+| 4 | -17.775 | -2.80828E-05 | -1.49749E-07 | -1.08247E-08 | 1.49523E-10 |
+| 5 | 0.037 | -3.97693E-05 | -1.02246E-06 | -1.04292E-09 | -2.3554E-13 |
 | 11 | -11.838 | -1.64575E-04 | -3.82233E-06 | -2.40636E-07 | 0 |
 | 12 | -0.837 | -6.41167E-05 | -6.74867E-06 | -4.23546E-08 | -2.74519E-09 |
 | 13 | -2.908 | -1.08544E-03 | 4.99868E-05 | 0 | 0 |

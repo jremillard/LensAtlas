@@ -1,9 +1,9 @@
-# Wide-angle lens, 12 elements, 8.6 mm, f/4.05
+# Fisheye lens, 12 elements, 8.6 mm, f/4.05
 
 - lens: US8223439B2/example-3
 - source: US8223439B2
 - example: Example 3, in text.md
-- type: wide-angle lens
+- type: fisheye lens
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A wide-angle lens by Canon Kabushiki Kaisha from the patent "Optical system and image pickup
-apparatus having the optical system". It has 12 elements and one aspheric surface. The focal length
-is 8.6 mm at f/4.05, with a half field of 89.2 degrees.
+A fisheye lens by Canon Kabushiki Kaisha from the patent "Optical system and image pickup apparatus
+having the optical system". It has 12 elements and one aspheric surface. The focal length is 8.6 mm
+at f/4.05, with a half field of 89.2 degrees.
 
 ## Conventions
 

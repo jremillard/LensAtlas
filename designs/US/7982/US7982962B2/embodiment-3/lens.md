@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: 4
-- half_field_deg: 40
+- half_field_deg: 43.96
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Asia Optical Co., Inc. from the patent "Lens module of scanner". It has 4 elements
-with spherical surfaces only. The focal length is 1 mm at f/4, with a half field of 40 degrees.
+with spherical surfaces only. The focal length is 1 mm at f/4, with a half field of 43.96 degrees.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ with spherical surfaces only. The focal length is 1 mm at f/4, with a half field
 ## System
 
 - Object at infinity.
-- Stop: 0.006 behind surface 4, the middle of the space.
+- Stop: 0.012 behind surface 4, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 40.0 degrees.
+- Half field: 43.96 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

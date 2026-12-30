@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 4.88
 - half_field_deg: 81.06
@@ -29,11 +29,11 @@ with a half field of 81.06 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 8.0115 from surface 1.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 81.0595 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -42,7 +42,7 @@ with a half field of 81.06 degrees.
 | 1 | 8.2528 | 0.4798 | 1.88815 / 40.76 | element 1 |
 | 2 | 0.8636 | 0.943 | air |  |
 | 3 | 11.6095 | 0.9842 | 1.81078 / 40.88 | element 2 |
-| 4 | infinity | 0.0343 | air |  |
+| 4 | infinity | 0.0343 | air | stop |
 | 5 | infinity | 1.6667 | 1.81078 / 40.88 | element 3 |
 | 6 | -1.8605 | 0.123 | air |  |
 | 7 | 4.3282 | 1.2672 | 1.73234 / 54.68 | element 4 |
@@ -51,8 +51,7 @@ with a half field of 81.06 degrees.
 | 10 | infinity | 0.3814 | 1.51965 / 75 |  |
 | 11 | infinity | 0.5905 | air |  |
 | 12 | infinity | 1.6874 | 1.51825 / 64.14 |  |
-| 13 | infinity | 0 | air |  |
-| 14 | infinity | -0.110263 | air | to the image |
+| 13 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,7 +60,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 1.7056 | mm | 0.00682 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -71,5 +69,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 2.01483). The
-  patent means something else, or the number was misread.
+- The printed back focus 1.7056 (plates counted as thickness / index) is that of the object at
+  8.0115. It agrees with the table: the image falls on the last surface to 0.02 mm. For an object at
+  infinity it lies about 0.11 mm in front of it.

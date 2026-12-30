@@ -1,8 +1,8 @@
 # Camera lens, 7 elements, 51.55 mm, f/1.4
 
-- lens: US7808723B2/embodiment-3-lens-table-4
+- lens: US7808723B2/comparative-example
 - source: US7808723B2
-- example: Embodiment 3 lens table 4, in text.md
+- example: Comparative Example, in text.md
 - type: camera lens
 - elements: 7
 - surfaces: sphere
@@ -59,8 +59,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 51.55 | mm | 0.206 | printed | lens table of Embodiment 3 lens table 4 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 38.5 | mm | 0.154 | printed | lens table of Embodiment 3 lens table 4 in text.md |
+| f | focal length |  | 51.55 | mm | 0.206 | printed | lens table of Comparative Example in text.md |
+| bf | paraxial focus from the last surface of the table |  | 38.5 | mm | 0.154 | printed | lens table of Comparative Example in text.md |
 
 ## Printed but not compared
 

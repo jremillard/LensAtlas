@@ -1,25 +1,26 @@
-# Telephoto lens, 14 elements, 59.83 mm, f/4.08
+# Camera lens, 14 elements, 59.83 mm, f/4.08
 
 - lens: US7880797B2/embodiment-3
 - source: US7880797B2
 - example: Embodiment 3, in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 14
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
 - focal_length_mm: 59.83
 - f_number: 4.08
-- half_field_deg: 3
+- half_field_deg: 13.45
 - wavelength_um: 0.5876
 - reading: program
+- magnification: 0 to -0.5
 
 ## Description
 
-A telephoto lens by Sony Corporation from the patent "Tilt lens system and image pickup apparatus".
-It has 14 elements with spherical surfaces only. The focal length is 59.83 mm at f/4.08, with a half
-field of 3 degrees.
+A camera lens by Sony Corporation from the patent "Tilt lens system and image pickup apparatus". It
+has 14 elements with spherical surfaces only. The focal length is 59.83 mm at f/4.08, with a half
+field of 13.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,11 +30,19 @@ field of 3 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: 0.844 behind surface 20, the middle of the space.
+- The object distance from surface 1 changes: see the table.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 3.0 degrees.
+- Field: not given in the lens table for every position.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d10 |
+|---|---|---|---|---|---|---|
+| 1 | 59.83 | 4.08 | 13.45 | infinity | 0 | 1.7 |
+| 2 | not given | not given | not given | 603.2 | -0.1 | 7.512 |
+| 3 | not given | not given | not given | 125.0 | -0.5 | 30.764 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -48,7 +57,7 @@ field of 3 degrees.
 | 7 | 63.853 | 11 | 1.48749 / 70.4 | element 4 |
 | 8 | -29.534 | 0.2 | air |  |
 | 9 | 378.417 | 3.492 | 1.90366 / 31.3 | element 5 |
-| 10 | -50.4 | 1.7 | air |  |
+| 10 | -50.4 | d10 | air |  |
 | 11 | 28.217 | 4.053 | 1.90366 / 31.3 | element 6 |
 | 12 | -895.027 | 0.9 | 1.78472 / 25.7 | element 7 |
 | 13 | 25.475 | 5.3 | air |  |
@@ -70,7 +79,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 59.83 | mm | 0.239 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 59.83 | mm | 0.239 | printed | lens table of Embodiment 3 in text.md |
+| m_2 | magnification | position 2 | -0.1 |  | 0.0008 | printed | lens table of Embodiment 3 in text.md |
+| m_3 | magnification | position 3 | -0.5 |  | 0.002 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -81,5 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 10 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The lens is a tilt lens. This file has it with all groups on one axis.
+- Image height: the patent prints a maximum of 14.2.
+- F-number and field are printed for infinity only.

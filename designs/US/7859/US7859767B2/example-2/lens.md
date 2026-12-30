@@ -7,7 +7,7 @@
 - elements: 18
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 5
+- configurations: 3
 - object: infinity
 - focal_length_mm: 35.07 to 69.54
 - f_number: 2.88
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and imaging device having the
 same". It has 18 elements and 3 aspheric surfaces. The focal length is 35.07 to 69.54 mm at f/2.88,
-with a half field of 31.65 to 17.3 degrees. The table gives 5 positions.
+with a half field of 31.65 to 17.3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,10 +40,8 @@ with a half field of 31.65 to 17.3 degrees. The table gives 5 positions.
 | position | focal length | F-number | half field (deg) | d5 | d14 | d20 | d23 | d26 | d31 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 35.07 | 2.88 | 31.65 | 6.42 | 20.65 | 2 | 3.65 | 9.44 | 37.998204 |
-| 2 | not given | 2.88 | not given | 2.31 | 24.76094 | 2 | 8.65 | 4.44 | 35.262124 |
-| 3 | not given | 2.88 | not given | 26.11 | 9.45 | 9.44 | 3.65 | 6.99 | 29.366136 |
-| 4 | not given | 2.88 | not given | 20.87 | 14.68 | 9.44 | 8.65 | 1.99 | 24.702588 |
-| 5 | 69.54 | 2.88 | 17.3 | 42.66 | 2.88 | 5.4 | 3.65 | 6.04 | 46.390755 |
+| 2 | 51.16 | 2.88 | not given | 26.11 | 9.45 | 4.45 | 3.65 | 6.99 | 41.590167 |
+| 3 | 69.54 | 2.88 | 17.3 | 42.66 | 2.88 | 5.4 | 3.65 | 6.04 | 46.390755 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,7 +86,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 6 | 0 | 3.01143E-06 | 2.1033E-09 | -5.60268E-12 | 1.20587E-14 |
-| 18 | 0 | -5.67052E-06 | -6.41421E-09 | -2.40698E-12 | 0 |
+| 18 | 0 | -5.67052E-06 | -6.41421E-09 | -2.40698E-12 | -6.70496E-15 |
 | 27 | 0 | -4.96342E-06 | 7.47689E-09 | -4.0246E-11 | 9.54123E-14 |
 
 ## Expected results
@@ -96,7 +94,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 35.07 | mm | 0.14 | printed | lens table of Example 2 in text.md |
-| f_5 | focal length | position 5 | 69.54 | mm | 0.278 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 51.16 | mm | 0.205 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 69.54 | mm | 0.278 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -107,4 +106,10 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2 and 3 and 4.
+- **Corrected: d20 at position 2.** The patent prints 9.44, a copy of d26 at position 1. This file
+  has 4.45: d20 + d23 + d26 is 15.09 at the other positions, and only 4.45 gives the printed focal
+  length 51.16.
+- The patent prints the spaces also for an object at 0.5 m: d5 = 2.31, 20.87, 36.03; d14 = 24.76094,
+  14.68, 9.51; d23 = 8.65; d26 = 4.44, 1.99, 1.04. The reference point of the 0.5 m is not said.
+  This file has the values for infinity.
+- The field of position 2 is not printed.

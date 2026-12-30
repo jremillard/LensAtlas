@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 9.18 to 17.64
 - f_number: 4.08 to 5.77
-- half_field_deg: not given
+- half_field_deg: 52.85 to 31.75
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Two-unit zoom lens system and image pickup
 apparatus using the same". It has 11 elements and 6 aspheric surfaces. The focal length is 9.18 to
-17.64 mm at f/4.08 to 5.77. The table gives 2 positions.
+17.64 mm at f/4.08 to 5.77, with a half field of 52.85 to 31.75 degrees. The table gives 2
+positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ apparatus using the same". It has 11 elements and 6 aspheric surfaces. The focal
 ## System
 
 - Object at infinity.
-- Stop: 3.934 behind surface 2, the middle of the space.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d20 |
 |---|---|---|---|---|---|
-| 1 | 9.18 | 4.08 | not given | 22.709 | 18.281388 |
-| 2 | 17.64 | 5.77 | not given | 1.5 | 31.042082 |
+| 1 | 9.18 | 4.08 | 52.85 | 22.709 | 18.281388 |
+| 2 | 17.64 | 5.77 | 31.75 | 1.5 | 31.042082 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,11 +74,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | 207.6 | 2.493E-05 | -1.316E-07 | 4.345E-10 | -5.985E-13 | -7.197E-14 |
+| 1 | 207.6 | 2.493E-05 | -1.316E-07 | 4.345E-10 | -5.985E-13 | 0 |
 | 2 | -0.859 | -4.46E-05 | 1.766E-07 | -5.948E-09 | 3.483E-11 | -7.197E-14 |
 | 3 | -0.1445 | -3.773E-06 | 1.829E-07 | 2.361E-10 | -1.848E-12 | 0 |
-| 4 | -1.277 | 8.459E-05 | 4.913E-07 | 6.382E-10 | -3.051E-12 | 0 |
-| 19 | -1.277 | 0 | 0 | 0 | 1.094E-11 | 0 |
+| 4 | 0 | 8.459E-05 | 4.913E-07 | 6.382E-10 | -3.051E-12 | 0 |
+| 19 | 0 | -5.724E-05 | 3.097E-07 | -1.306E-09 | 1.094E-11 | 0 |
 | 20 | -1.277 | 4.148E-06 | 4.384E-08 | 2.274E-09 | 2.946E-12 | 0 |
 
 ## Expected results
