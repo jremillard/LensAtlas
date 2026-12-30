@@ -29,7 +29,7 @@ mirror to the drum.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 115.584 in front of surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 19.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -57,4 +57,9 @@ Materials are given by their refractive index.
 
 ## Notes
 
+- The stop is the turning mirror (polygon), at the printed distance in front of the first lens.
+  The light goes straight on here, without the fold, and the scan angle is the field angle. The
+  text prints this distance as "do" instead of "d0".
+- Check of the scan: at 6.37, 12.73 and 19.1 degrees the beam lands at 33.4, 66.8 and 100.0 mm;
+  the focal length times the angle gives 33.4, 66.7 and 100.0 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

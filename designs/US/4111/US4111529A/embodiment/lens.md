@@ -28,7 +28,7 @@ bundle, so that the picture shows the spot where the forceps work.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 3.245 behind surface 2, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -59,7 +59,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The stop lies in the space between the first and the second lens. The text does not print where.
+- Stop: it lies in the space between the first and the second lens. The text does not print where,
+  so the middle of the space is taken.
 - The table gives a focal length of 2.57 mm; the patent prints 2.5. The light on the axis comes
   together sharply, so the table is kept as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
