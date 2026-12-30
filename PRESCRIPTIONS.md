@@ -43,8 +43,8 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 10,701 | 27% | 3,083 | 1894 to 2026 |
-| Conic constant, on any surface | 19,066 | 48% | 4,723 | 1974 to 2026 |
+| Spheres and planes, nothing else | 10,702 | 27% | 3,083 | 1894 to 2026 |
+| Conic constant, on any surface | 19,067 | 48% | 4,723 | 1974 to 2026 |
 | Even powers of r | 26,671 | 67% | 6,185 | 1975 to 2026 |
 | Odd powers of r | 1,940 | 5% | 514 | 1983 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
@@ -63,7 +63,7 @@ of curvature and c = 1/R.
 | Gradient index | 805 | 2% | 86 | 1978 to 2003 |
 | Ideal lens (stands for unknown optics) | 27 | under 1% | 16 | 1936 to 2005 |
 
-A lens counts in every form it has, so the shares add up to more than 100%. 36,314 of 39,765 lenses need nothing but spheres, conics, even powers and odd powers.
+A lens counts in every form it has, so the shares add up to more than 100%. 36,315 of 39,766 lenses need nothing but spheres, conics, even powers and odd powers.
 
 <!-- end of forms -->
 
@@ -88,7 +88,7 @@ polynomials, Zernike terms and off-axis conics.
 | 2005 to 2009 | 599 | 19 | 2,423 | 165 | 151 | 0 | 137 | 3,494 |
 | 2010 to 2014 | 647 | 6 | 3,437 | 397 | 11 | 0 | 10 | 4,508 |
 | 2015 to 2019 | 788 | 16 | 4,501 | 738 | 31 | 0 | 68 | 6,142 |
-| 2020 to 2024 | 552 | 28 | 4,044 | 264 | 25 | 3 | 114 | 5,030 |
+| 2020 to 2024 | 553 | 28 | 4,044 | 264 | 25 | 3 | 114 | 5,031 |
 | since 2025 | 288 | 7 | 1,464 | 150 | 2 | 24 | 35 | 1,970 |
 
 <!-- end of kinds -->
@@ -196,7 +196,7 @@ Round aspheres that packages handle wrong more often than others:
 | Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,705 | [US11635588B2 table-26](designs/US/11635/US11635588B2/table-26/lens.md) |
 | Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,863 | [US7420746B2 example-1](designs/US/7420/US7420746B2/example-1/lens.md) |
 | A conic constant above 50 or below -50 | 6,144 | [US10302906B2 embodiment-2](designs/US/10302/US10302906B2/embodiment-2/lens.md) |
-| Aspheric terms, but no conic constant other than 0 | 8,745 | [US4265529A example-2](designs/US/4265/US4265529A/example-2/lens.md) |
+| Aspheric terms, but no conic constant other than 0 | 8,744 | [US4265529A example-2](designs/US/4265/US4265529A/example-2/lens.md) |
 
 | record | value | lens |
 |---|---:|---:|
