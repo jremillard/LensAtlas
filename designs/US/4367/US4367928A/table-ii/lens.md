@@ -14,8 +14,8 @@
 
 ## Description
 
-A afocal attachment by Vivitar Corporation from the patent "Wide angle lens attachment". It has 4
-elements with spherical surfaces only. The focal length is -4507.6 mm.
+An afocal attachment by Vivitar Corporation from the patent "Wide angle lens attachment". It has 4
+elements with spherical surfaces only. It is afocal: parallel light leaves it parallel.
 
 ## Conventions
 
