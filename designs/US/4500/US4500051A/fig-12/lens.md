@@ -33,7 +33,7 @@ detector with four quadrants; the spot is blurred on purpose so that all quadran
 - Stop: not given. Use surface 3. No expected value depends on it.
 - Aperture: not given in the text. Use an entrance pupil of 24 mm for drawings.
 - Half field: 12 degrees.
-- Image plane at the printed distance, the last thickness: the detector.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
