@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 | 1 | -15.5795 | 1.8632E-01 | -2.9331E-01 | 3.5974E-01 | -3.7705E-01 | 2.5799E-01 | -1.0672E-01 | 2.5924E-02 | -3.4155E-03 | 1.8884E-04 |
 | 2 | -17.6658 | 7.7461E-02 | -2.5711E-01 | 2.1707E-01 | -1.8666E-01 | 2.0177E-01 | -1.3537E-01 | 4.828E-02 | -8.6585E-03 | 6.1861E-04 |
 | 3 | -15.8172 | -6.9115E-04 | 1.0838E-01 | -6.012E-01 | 8.9231E-01 | -6.0126E-01 | 2.0728E-01 | -3.724E-02 | 3.7386E-03 | -2.6584E-04 |
-| 4 | 89.2223 | -4.0539E-02 | 4.1006E-02 | -2.5235E-01 | 0 | 0 | 2.5221E-01 | -7.5903E-02 | 1.2046E-02 | -7.8492E-04 |
+| 4 | 89.2223 | -4.0539E-02 | 4.1006E-02 | -2.5235E-01 | 4.9095E-01 | -4.7214E-01 | 2.5221E-01 | -7.5903E-02 | 1.2046E-02 | -7.8492E-04 |
 | 5 | 43.7944 | -6.0029E-02 | 2.4474E-01 | -8.5382E-01 | 1.5508E+00 | -1.6673E+00 | 1.0639E+00 | -3.793E-01 | 6.5726E-02 | -3.7132E-03 |
 | 6 | -15.5574 | 8.3281E-02 | -1.7535E-01 | 6.1009E-01 | -1.4548E+00 | 2.0782E+00 | -1.8079E+00 | 9.3857E-01 | -2.6425E-01 | 3.0831E-02 |
 | 7 | -99 | -7.8682E-02 | 1.561E-01 | -3.8162E-01 | 6.4906E-01 | -6.7369E-01 | 4.208E-01 | -1.5437E-01 | 3.0577E-02 | -2.5201E-03 |
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Two terms of surface 4 are printed run together (4.909513-4.7214E-01). They are read as 4.9095E-01
+  and -4.7214E-01, as in Table 20 for the same surface.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.546 for 1.55 / 56.1,

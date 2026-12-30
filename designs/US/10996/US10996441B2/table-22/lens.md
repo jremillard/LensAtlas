@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.22 mm
+# Miniature camera lens, 7 elements, 4.26 mm, f/1.9
 
 - lens: US10996441B2/table-22
 - source: US10996441B2
@@ -9,14 +9,15 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.22
+- focal_length_mm: 4.26
+- f_number: 1.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.22 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.26 mm at f/1.9.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.22 
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 3.01.
+- F-number 1.9 (focal length divided by entrance pupil diameter).
+- Field: image heights up to 3.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,7 +79,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.22 | mm | 0.0169 | printed | TABLE-US-00022 or the text next to it |
+| f | focal length |  | 4.26 | mm | 0.0566 | printed | TABLE-US-00015 |
 
 ## Printed but not compared
 
@@ -86,7 +87,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent has exchanged the tables of focal lengths of embodiments 5 to 8. The focal lengths of
+  the single lenses show that TABLE-US-00015 belongs to this lens.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals, so the focal length that follows from the table
-  (4.211 mm) can differ a little from the printed one.
+- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.535 for 1.54 / 55.7,
+  1.546 for 1.55 / 56.1, 1.666 for 1.67 / 20.4 the focal length is 4.263 mm and the rays meet; with
+  the printed ones it is 4.211 mm. These finer indices are those of common plastics and glasses with
+  the same Abbe number, our choice.

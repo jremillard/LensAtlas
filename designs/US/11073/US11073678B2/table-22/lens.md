@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.96
+- half_field_deg: 50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system".
-It has 4 elements and 8 aspheric surfaces. The focal length is 1.96 mm.
+It has 4 elements and 8 aspheric surfaces. The focal length is 1.96 mm, with a half field of 50
+degrees.
 
 ## Conventions
 
@@ -31,7 +33,7 @@ It has 4 elements and 8 aspheric surfaces. The focal length is 1.96 mm.
 - Object at infinity.
 - Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 2.26.
+- Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -54,7 +56,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | -18.929 | 0 | 6.1807E-02 | -1.9653E-02 | 3.6433E-03 | -2.8286E-04 | 2.2128E-06 |
+| 1 | -18.929 | 6.1807E-02 | -1.9653E-02 | 3.6433E-03 | -2.8286E-04 | 2.2128E-06 | 0 |
 | 2 | -12.0008 | 1.0665E-01 | -6.3678E-02 | 2.2928E-02 | -4.5698E-03 | 4.4866E-04 | -1.6718E-05 |
 | 4 | 20.3667 | -2.5094E-01 | 9.3575E-01 | -6.1312E+00 | 1.9527E+01 | -3.2107E+01 | 2.1523E+01 |
 | 5 | 7.9284 | -2.544E-01 | 1.3784E-01 | -1.1005E+00 | 2.165E+00 | -1.9472E+00 | 6.5683E-01 |
@@ -68,6 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.96 | mm | 0.0249 | printed | TABLE-US-00022 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50 deg | 2.26 | mm | 0.0452 | printed | TABLE-US-00022 or the text next to it |
 
 ## Printed but not compared
 
@@ -75,6 +78,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The terms of surface 1 are printed one column too far to the right (r^4 is 0.0000E+00). They are
+  moved back here. Only so do the rays of the whole field meet and does the printed image height
+  follow, and the other examples have it so.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.546 for 1.55 / 56.1,

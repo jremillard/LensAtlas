@@ -32,7 +32,7 @@ half field of 26.45 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.07265 behind surface 2, the middle of the space.
 - F-number 2.46 (focal length divided by entrance pupil diameter).
 - Half field: 26.45 degrees.
 - Image plane at the printed distance, the last thickness.

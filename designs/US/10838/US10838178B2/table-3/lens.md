@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 1.042 mm
+# Wide-angle lens, 6 elements, 1.042 mm, f/2.05
 
 - lens: US10838178B2/table-3
 - source: US10838178B2
@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.042
+- f_number: 2.05
 - half_field_deg: 88
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Sony Corporation from the patent "Imaging lens". It has 6 elements and 10
-aspheric surfaces. The focal length is 1.042 mm, with a half field of 88 degrees.
+aspheric surfaces. The focal length is 1.042 mm at f/2.05, with a half field of 88 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ aspheric surfaces. The focal length is 1.042 mm, with a half field of 88 degrees
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 2.05 (focal length divided by entrance pupil diameter).
 - Half field: 88 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -67,7 +68,7 @@ Materials are index / Abbe number.
 | 9 | 0 | 4.371E-02 | -3.6855E-03 | 5.495E-04 | 1.3683E-04 |
 | 10 | 0 | -1.7896E-02 | 2.0908E-02 | -2.7144E-02 | 1.0597E-02 |
 | 11 | 0 | -1.9367E-02 | -2.3874E-03 | 6.6277E-04 | -3.2447E-04 |
-| 12 | 0 | -6.5217E-03 | 1.4105E-05 | 8.7606E-05 | 1.6648E-04 |
+| 12 | 0 | -6.5217E-03 | 1.4105E-03 | 8.7606E-05 | 1.6648E-04 |
 | 13 | 0 | 4.8694E-02 | 1.3798E-02 | -3.2418E-03 | 1.197E-03 |
 
 ## Expected results
@@ -82,5 +83,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A6 of surface 12 is 1.4105E-03, the patent text has 1.4105E-05. Only so do the
+  rays of the whole field meet; example 1 has 2.3169E-03 there.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.

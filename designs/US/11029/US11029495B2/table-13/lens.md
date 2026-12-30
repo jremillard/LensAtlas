@@ -31,7 +31,7 @@ assembly". It has 5 elements and 10 aspheric surfaces. The focal length is 5.56 
 - Object at infinity.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 2.45.
+- Field: image heights up to 2.16.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

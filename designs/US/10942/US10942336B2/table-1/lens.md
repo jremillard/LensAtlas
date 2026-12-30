@@ -32,7 +32,7 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 4.2 mm at f/1.79
 - Object at infinity.
 - Stop: 0.295 behind surface 1, as printed in the patent.
 - F-number 1.79 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Field: image heights up to 3.46.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

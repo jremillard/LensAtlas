@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1.377 mm
+# Miniature camera lens, 6 elements, 1.377 mm, f/1.47
 
 - lens: US10838178B2/table-21
 - source: US10838178B2
@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.377
+- f_number: 1.47
+- half_field_deg: 103
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Imaging lens". It has 6 elements and 10
-aspheric surfaces. The focal length is 1.377 mm.
+aspheric surfaces. The focal length is 1.377 mm at f/1.47, with a half field of 103 degrees.
 
 ## Conventions
 
@@ -30,8 +32,8 @@ aspheric surfaces. The focal length is 1.377 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 1.47 (focal length divided by entrance pupil diameter).
+- Half field: 103 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

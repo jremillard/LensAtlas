@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 1.046 mm
+# Miniature camera lens, 6 elements, 1.046 mm, f/2.02
 
 - lens: US10838178B2/table-7
 - source: US10838178B2
@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.046
+- f_number: 2.02
+- half_field_deg: 105
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Imaging lens". It has 6 elements and 10
-aspheric surfaces. The focal length is 1.046 mm.
+aspheric surfaces. The focal length is 1.046 mm at f/2.02, with a half field of 105 degrees.
 
 ## Conventions
 
@@ -30,8 +32,8 @@ aspheric surfaces. The focal length is 1.046 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.02 (focal length divided by entrance pupil diameter).
+- Half field: 105 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -58,16 +60,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 3 | -1 | 3.4492E-03 | -4.9967E-04 | 5.9441E-05 |
-| 4 | -1.15016 | -2.4309E-02 | 2.1443E-02 | -1.3395E-02 |
-| 5 | -1 | -4.3367E-02 | -2.3174E-02 | 1.1021E-02 |
-| 6 | -1 | 2.1075E-02 | 1.8801E-04 | 2.4021E-03 |
-| 8 | -1 | 2.2758E-02 | 3.5892E-02 | -5.7876E-02 |
-| 9 | -1 | 6.5E-02 | -8.375E-02 | 2.9893E-02 |
-| 10 | -1 | -1.1017E-01 | -9.5259E-02 | 5.8441E-02 |
-| 11 | -1 | -1.6209E-01 | 2.4568E-02 | -1.6469E-02 |
-| 12 | -1 | -2.9273E-02 | -1.7963E-02 | 6.0867E-03 |
-| 13 | -1 | 5.042E-02 | -1.285E-02 | 2.0452E-02 |
+| 3 | 0 | 3.4492E-03 | -4.9967E-04 | 5.9441E-05 |
+| 4 | -0.15016 | -2.4309E-02 | 2.1443E-02 | -1.3395E-02 |
+| 5 | 0 | -4.3367E-02 | -2.3174E-02 | 1.1021E-02 |
+| 6 | 0 | 2.1075E-02 | 1.8801E-04 | 2.4021E-03 |
+| 8 | 0 | 2.2758E-02 | 3.5892E-02 | -5.7876E-02 |
+| 9 | 0 | 6.5E-02 | -8.375E-02 | 2.9893E-02 |
+| 10 | 0 | -1.1017E-01 | -9.5259E-02 | 5.8441E-02 |
+| 11 | 0 | -1.6209E-01 | 2.4568E-02 | -1.6469E-02 |
+| 12 | 0 | -2.9273E-02 | -1.7963E-02 | 6.0867E-03 |
+| 13 | 0 | 5.042E-02 | -1.285E-02 | 2.0452E-02 |
 
 ## Expected results
 
@@ -83,5 +85,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

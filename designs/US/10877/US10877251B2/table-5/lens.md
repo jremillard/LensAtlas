@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 1.059 mm
+# Wide-angle lens, 6 elements, 1.059 mm, f/2.03
 
 - lens: US10877251B2/table-5
 - source: US10877251B2
@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.059
+- f_number: 2.03
 - half_field_deg: 88
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Sony Corporation from the patent "Imaging lens". It has 6 elements and 10
-aspheric surfaces. The focal length is 1.059 mm, with a half field of 88 degrees.
+aspheric surfaces. The focal length is 1.059 mm at f/2.03, with a half field of 88 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ aspheric surfaces. The focal length is 1.059 mm, with a half field of 88 degrees
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 2.03 (focal length divided by entrance pupil diameter).
 - Half field: 88 degrees.
 - Image plane at the printed distance, the last thickness.
 

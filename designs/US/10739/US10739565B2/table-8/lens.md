@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.821 mm
+# Miniature camera lens, 5 elements, 3.821 mm, f/2
 
 - lens: US10739565B2/table-8
 - source: US10739565B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.821
+- f_number: 2
+- half_field_deg: 39.73
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Communication Technologies (Changzhou) Co., Ltd. from the patent
-"Camera optical lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.821 mm.
+"Camera optical lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.821 mm at
+f/2, with a half field of 39.73 degrees.
 
 ## Conventions
 
@@ -29,9 +32,9 @@ A miniature camera lens by AAC Communication Technologies (Changzhou) Co., Ltd. 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 3.261.
+- Stop: 0.354 behind surface 1, as printed in the patent.
+- F-number 2 (focal length divided by the printed entrance pupil diameter of 1.91 mm).
+- Half field: 39.73 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,6 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.821 | mm | 0.0155 | printed | TABLE-US-00008 or the text next to it |
+| ih | image height of the chief ray, magnitude | 39.73 deg | 3.261 | mm | 0.0652 | printed | TABLE-US-00008 or the text next to it |
 
 ## Printed but not compared
 

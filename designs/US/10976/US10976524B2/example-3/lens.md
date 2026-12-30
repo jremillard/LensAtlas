@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1.97
 - f_number: 2.4
-- half_field_deg: 35
+- half_field_deg: 62.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Five-piece optical lens
 system with a wide field of view". It has 5 elements and 10 aspheric surfaces. The focal length is
-1.97 mm at f/2.4, with a half field of 35 degrees.
+1.97 mm at f/2.4, with a half field of 62.5 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ system with a wide field of view". It has 5 elements and 10 aspheric surfaces. T
 - Object at infinity.
 - Stop: surface 4.
 - F-number 2.4 (focal length divided by entrance pupil diameter).
-- Half field: 35 degrees.
+- Half field: 62.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

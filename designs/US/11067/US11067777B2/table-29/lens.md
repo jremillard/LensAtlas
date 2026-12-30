@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 0.97 mm
+# Miniature camera lens, 7 elements, 0.97 mm, f/1.85
 
 - lens: US11067777B2/table-29
 - source: US11067777B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 0.97
+- f_number: 1.85
+- half_field_deg: 87.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system".
-It has 7 elements and 14 aspheric surfaces. The focal length is 0.97 mm.
+It has 7 elements and 14 aspheric surfaces. The focal length is 0.97 mm at f/1.85, with a half field
+of 87.1 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 0.97 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 1.43.
+- F-number 1.85 (focal length divided by entrance pupil diameter).
+- Half field: 87.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,6 +88,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent gives 1.43 mm as image height at the edge of the field.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.535 for 1.54 / 55.7, 1.667 for 1.67 / 20.4

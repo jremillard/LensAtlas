@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.2
 - f_number: 2.07
+- half_field_deg: 94
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 10 aspheric surfaces. The focal length is 2.2 mm at f/2.07.
+system". It has 7 elements and 10 aspheric surfaces. The focal length is 2.2 mm at f/2.07, with a
+half field of 94 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ system". It has 7 elements and 10 aspheric surfaces. The focal length is 2.2 mm 
 - Object at infinity.
 - Stop: surface 9.
 - F-number 2.07 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.3.
+- Half field: 94 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

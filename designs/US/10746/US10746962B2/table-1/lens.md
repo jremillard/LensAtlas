@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 4.8
 - f_number: 1.8
-- half_field_deg: 37
+- half_field_deg: 29
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Ningbo Sunny Automotive Optech Co., Ltd from the patent "Optical lens". It has 5
-elements and 2 aspheric surfaces. The focal length is 4.8 mm at f/1.8, with a half field of 37
+elements and 2 aspheric surfaces. The focal length is 4.8 mm at f/1.8, with a half field of 29
 degrees.
 
 ## Conventions
@@ -32,9 +32,9 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - F-number 1.8 (focal length divided by entrance pupil diameter).
-- Half field: 37 degrees.
+- Half field: 29 degrees.
 - Image: surface 13, plane.
 
 ## Prescription
@@ -45,7 +45,7 @@ degrees.
 | 2 | 4.08 | 2.91207 | air |  |
 | 3 | 8.68 | 4.53 | 1.8040 / 46.57 | element 2 |
 | 4 | -8.99 | 0.3 | air |  |
-| 5 | infinity | -0.25 | air |  |
+| 5 | infinity | -0.25 | air | stop |
 | 6 | 6.94 | 2.9 | 1.8040 / 46.57 | element 3 |
 | 7 | -4.2 | 0.6 | 1.8466 / 23.83 | element 4 |
 | 8 | 7.95 | 1.142021 | air |  |

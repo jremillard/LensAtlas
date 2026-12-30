@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.98
+- half_field_deg: 45.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 5 elements and 10 aspheric surfaces. The focal length is 2.98 mm.
+assembly". It has 5 elements and 10 aspheric surfaces. The focal length is 2.98 mm, with a half
+field of 45.4 degrees.
 
 ## Conventions
 
@@ -31,7 +33,7 @@ assembly". It has 5 elements and 10 aspheric surfaces. The focal length is 2.98 
 - Object at infinity.
 - Stop: 0.1713 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 3.01.
+- Half field: 45.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -57,8 +59,8 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 0.489 | -3.6729E-02 | 6.3341E-01 | -5.7592E+00 | 3.1842E+01 | -1.1053E+02 | 2.4248E+02 | -3.2672E+02 | 2.4697E+02 | -8.048E+01 |
 | 2 | -64.745 | 1.9468E-01 | -5.489E-01 | 1.866E+00 | -5.9632E+00 | 1.1579E+01 | -1.1589E+01 | 9.7014E-01 | 5.3507E+00 | -2.2065E+00 |
-| 3 | 35.2665 | -2.4465E-01 | 4.9088E-01 | -6.7769E+00 | 4.9422E+01 | -2.2272E-02 | 6.0894E+02 | -9.9405E+02 | 8.8818E+02 | -3.3572E+02 |
-| 4 | -99 | 2.1837E-02 | -1.9427E+00 | 9.7097E+00 | -2.8065E+01 | 5.0398E-01 | -5.4872E+01 | 3.4033E+01 | -1.0373E+01 | 1.0164E+00 |
+| 3 | 35.2665 | -2.4465E-01 | 4.9088E-01 | -6.7769E+00 | 4.9422E+01 | -2.2272E+02 | 6.0894E+02 | -9.9405E+02 | 8.8818E+02 | -3.3572E+02 |
+| 4 | -99 | 2.1837E-02 | -1.9427E+00 | 9.7097E+00 | -2.8065E+01 | 5.0398E+01 | -5.4872E+01 | 3.4033E+01 | -1.0373E+01 | 1.0164E+00 |
 | 5 | 30.8855 | 1.8383E-01 | -2.5236E+00 | 1.1372E+01 | -3.1307E+01 | 5.5384E+01 | -6.207E+01 | 4.2503E+01 | -1.6233E+01 | 2.6526E+00 |
 | 6 | 0.5694 | 6.0199E-02 | -5.4389E-01 | 1.9434E-01 | 9.9185E-01 | -1.6566E+00 | 1.0544E+00 | -2.3972E-01 | 0 | 0 |
 | 7 | 9.4085 | 1.7648E-01 | -3.2546E-01 | -8.113E-01 | 2.5727E+00 | -2.7849E+00 | 1.5312E+00 | -4.2391E-01 | 4.0605E-02 | 2.578E-03 |
@@ -71,6 +73,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.98 | mm | 0.039 | printed | TABLE-US-00004 or the text next to it |
+| ih | image height of the chief ray, magnitude | 45.4 deg | 3.01 | mm | 0.0602 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -78,6 +81,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A12 of surface 4 is 5.0398E+01, the patent text has 5.0398E-01. Only so do the
+  rays of the whole field meet; a sign was lost in the power of ten. The other examples of the
+  patent have it so too.
+- Misprint corrected: A12 of surface 3 is -2.2272E+02, the patent text has -2.2272E-02. Only so do
+  the rays of the whole field meet; a sign was lost in the power of ten. The other examples of the
+  patent have it so too.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.546 for 1.55 / 56.1,

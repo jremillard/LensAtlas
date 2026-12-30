@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.2
 - f_number: 2.1
+- half_field_deg: 89.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging
-system". It has 6 elements and 10 aspheric surfaces. The focal length is 1.2 mm at f/2.1.
+system". It has 6 elements and 10 aspheric surfaces. The focal length is 1.2 mm at f/2.1, with a
+half field of 89.4 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ system". It has 6 elements and 10 aspheric surfaces. The focal length is 1.2 mm 
 - Object at infinity.
 - Stop: surface 5.
 - F-number 2.1 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 89.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

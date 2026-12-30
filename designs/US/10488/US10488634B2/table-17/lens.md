@@ -11,7 +11,7 @@
 - object: finite
 - focal_length_mm: 1
 - f_number: 3.5
-- half_field_deg: 41.1
+- half_field_deg: 82.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by OLYMPUS CORPORATION from the patent "Image pickup apparatus and optical
 apparatus using the same". It has 3 elements and 5 aspheric surfaces. The focal length is 1 mm at
-f/3.5, with a half field of 41.1 degrees.
+f/3.5, with a half field of 82.2 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ f/3.5, with a half field of 41.1 degrees.
 - Object at a distance of 14.2 from surface 1.
 - Stop: surface 3.
 - F-number 3.5 (focal length divided by entrance pupil diameter).
-- Half field: 41.1 degrees.
+- Half field: 82.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -54,11 +54,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 2 | -1.303 | 3.88451E-01 | -3.70357E-01 | -3.97592E+00 |
-| 5 | -1 | 2.4781E-01 | -1.75185E-01 | -2.72788E+00 |
-| 6 | -1 | 5.41975E-02 | -3.21763E-02 | -9.95886E-03 |
-| 7 | -1 | 2.1797E-02 | -1.62655E-02 | -1.4736E-02 |
-| 8 | -1 | 1.09898E-01 | 3.33263E-02 | -3.23571E-03 |
+| 2 | -0.303 | 3.88451E-01 | -3.70357E-01 | -3.97592E+00 |
+| 5 | 0 | 2.4781E-01 | -1.75185E-01 | -2.72788E+00 |
+| 6 | 0 | 5.41975E-02 | -3.21763E-02 | -9.95886E-03 |
+| 7 | 0 | 2.1797E-02 | -1.62655E-02 | -1.4736E-02 |
+| 8 | 0 | 1.09898E-01 | 3.33263E-02 | -3.23571E-03 |
 
 ## Expected results
 
@@ -72,8 +72,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent gives 1.08 mm as image height at the edge of the field.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.
 - The printed angle is the full field; half of it is given here.

@@ -54,17 +54,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 2 | -1.923 | -8.19834E-03 | -3.28514E-03 | -4.23689E-05 |
-| 5 | -1 | 9.79696E-03 | 1.72624E-02 | -8.48186E-01 |
-| 6 | -1 | 3.2206E-02 | 6.42515E-06 | -2.41793E-03 |
-| 7 | -1 | 4.48063E-03 | 1.83041E-04 | 2.0203E-04 |
-| 8 | -1 | 6.04075E-02 | 1.29127E-02 | 4.25864E-04 |
+| 2 | -0.923 | -8.19834E-03 | -3.28514E-03 | -4.23689E-05 |
+| 5 | 0 | 9.79696E-03 | 1.72624E-02 | -8.48186E-01 |
+| 6 | 0 | 3.2206E-02 | 6.42515E-06 | -2.41793E-03 |
+| 7 | 0 | 4.48063E-03 | 1.83041E-04 | 2.0203E-04 |
+| 8 | 0 | 6.04075E-02 | 1.29127E-02 | 4.25864E-04 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.00746 | printed | TABLE-US-00020 or the text next to it |
+| ih | image height of the chief ray, magnitude | 82.25 deg | 1.34 | mm | 0.0345 | printed | TABLE-US-00020 or the text next to it |
 
 ## Printed but not compared
 
@@ -74,5 +75,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

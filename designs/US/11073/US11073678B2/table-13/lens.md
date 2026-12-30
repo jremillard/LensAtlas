@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.1
+- half_field_deg: 49.63
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system".
-It has 4 elements and 8 aspheric surfaces. The focal length is 2.1 mm.
+It has 4 elements and 8 aspheric surfaces. The focal length is 2.1 mm, with a half field of 49.63
+degrees.
 
 ## Conventions
 
@@ -31,7 +33,7 @@ It has 4 elements and 8 aspheric surfaces. The focal length is 2.1 mm.
 - Object at infinity.
 - Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 4.9.
+- Half field: 49.63 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,6 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.1 | mm | 0.0255 | printed | TABLE-US-00013 or the text next to it |
+| ih | image height of the chief ray, magnitude | 49.63 deg | 2.4 | mm | 0.048 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 

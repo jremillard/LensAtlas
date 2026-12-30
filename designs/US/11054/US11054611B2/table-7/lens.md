@@ -63,7 +63,7 @@ Materials are index / Abbe number.
 | 2 | 97.1154 | 3.6965E-12 | -2.976E-20 | 1.4076E-29 | -5.7005E-37 | 1.1789E-44 | -1.3702E-52 | 9.0613E-61 | -3.1859E-69 | 4.6258E-78 |
 | 4 | 1.1869 | -3.9899E-02 | -2.3684E-02 | 2.2004E-01 | -5.1184E-01 | 6.6567E-01 | -4.8261E-01 | 1.927E-01 | -3.9716E-02 | 3.3058E-03 |
 | 5 | -1.7257 | -2.1674E-02 | -3.6403E-02 | 5.2145E-01 | -2.747E+00 | 8.9676E+00 | -1.8378E+01 | 2.2842E+01 | -1.5684E+01 | 4.536E+00 |
-| 6 | 99 | -4.6849E-02 | -1.6596E-01 | 1.0844E+00 | -5.4492E+00 | 1.5454E+01 | -2.6852E+01 | 2.8043E+00 | -1.6179E+01 | 3.9405E+00 |
+| 6 | 99 | -4.6849E-02 | -1.6596E-01 | 1.0844E+00 | -5.4492E+00 | 1.5454E+01 | -2.6852E+01 | 2.8043E+01 | -1.6179E+01 | 3.9405E+00 |
 | 7 | -94.798 | -1.3769E-01 | 1.326E-01 | -7.9077E-02 | -1.099E+00 | 3.7335E+00 | -6.8124E+00 | 7.4405E+00 | -4.4254E+00 | 1.097E+00 |
 | 8 | 99 | -2.8361E-01 | 3.4021E-01 | -4.8603E-01 | 3.2904E-01 | 3.3357E-01 | -1.8775E+00 | 2.9932E+00 | -2.038E+00 | 5.0435E-01 |
 | 9 | 98.9889 | -2.7583E-01 | 3.5454E-01 | -7.7535E-01 | 1.6278E+00 | -2.421E+00 | 2.2521E+00 | -1.2242E+00 | 3.5562E-01 | -4.2738E-02 |
@@ -84,6 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A16 of surface 6 is 2.8043E+01, the patent text has 2.8043E+00. Only so do the
+  rays of the whole field meet. The other examples of the patent have it so too.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.535 for 1.54 / 55.7,

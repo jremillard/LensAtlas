@@ -54,9 +54,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 2 | -1.6 | 0 | 0 |
-| 3 | -1 | -1.22357E-01 | 2.87081E-02 |
-| 8 | -1 | -2.20326E-01 | 9.82464E-01 |
+| 2 | -0.6 | 0 | 0 |
+| 3 | 0 | -1.22357E-01 | 2.87081E-02 |
+| 8 | 0 | -2.20326E-01 | 9.82464E-01 |
 
 ## Expected results
 
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent gives 1.22 mm as image height at the edge of the field. The chief ray at the half field
+  lands at 1.141 mm.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

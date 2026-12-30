@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 1.64
 - f_number: 2.2
-- half_field_deg: 61
+- half_field_deg: 62.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Five-piece optical lens system
 with a wide field of view". It has 5 elements and 10 aspheric surfaces. The focal length is 1.64 mm
-at f/2.2, with a half field of 61 degrees.
+at f/2.2, with a half field of 62.3 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ at f/2.2, with a half field of 61 degrees.
 - Object at infinity.
 - Stop: surface 4.
 - F-number 2.2 (focal length divided by entrance pupil diameter).
-- Half field: 61 degrees.
+- Half field: 62.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

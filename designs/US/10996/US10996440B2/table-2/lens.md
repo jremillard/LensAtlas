@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.97
 - f_number: 2.67
-- half_field_deg: 40
+- half_field_deg: 25
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Camera lens assembly".
 It has 5 elements and 10 aspheric surfaces. The focal length is 5.97 mm at f/2.67, with a half field
-of 40 degrees.
+of 25 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ of 40 degrees.
 - Object at infinity.
 - Stop: 0.5198 behind surface 1, as printed in the patent.
 - F-number 2.67 (focal length divided by entrance pupil diameter).
-- Half field: 40 degrees.
+- Half field: 25 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 6 | 46.4141 | -9.7256E-02 | 9.9548E-02 | 8.2801E-03 | 1.186E-02 | -1.7289E-02 | 0 |
 | 7 | 29.7752 | -1.5951E-01 | -3.7932E-02 | 4.9498E-02 | -1.822E-02 | 6.8606E-03 | -1.2788E-03 |
 | 8 | -7.3607 | -5.2E-02 | -3.9011E-02 | 3.8016E-02 | -1.6851E-02 | 3.5869E-03 | -2.8651E-04 |
-| 9 | 9.5781 | 3.1443E-02 | -8.3641E-03 | 0 | -7.5065E-05 | 5.3379E-05 | -6.9098E-06 |
+| 9 | 9.5781 | 3.1443E-02 | -8.3641E-03 | 7.2344E-04 | -7.5065E-05 | 5.3379E-05 | -6.9098E-06 |
 | 10 | 40.0185 | -5.5759E-02 | -9.6986E-04 | 1.0286E-02 | -3.5946E-03 | 5.2707E-04 | -2.9377E-05 |
 
 ## Expected results
@@ -81,6 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The r^8 term of surface 9 is printed as 7.2344E-704. It is read as 7.2344E-04: only so do the rays
+  of the whole field meet.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.2, 1.546 for 1.55 / 56.1,
