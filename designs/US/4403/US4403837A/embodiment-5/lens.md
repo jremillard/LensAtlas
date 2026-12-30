@@ -1,0 +1,75 @@
+# Endoscope objective, 120 degrees
+
+- lens: US4403837A/embodiment-5
+- source: US4403837A
+- example: Embodiment 5, in text.md
+- type: endoscope objective
+- elements: 6
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 1
+- half_field_deg: 60.2
+- numerical_aperture: 0.015
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A wide-angle objective for the tip of an endoscope, by Olympus. Six lenses, the first strongly
+negative, make a small picture on the end of a bundle of glass fibers. From the patent "Objective
+for endoscopes". All lengths are for a focal length of 1 and have to be scaled.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+
+## System
+
+- Object at a distance of 15 from surface 1.
+- Stop: surface 3.
+- Numerical aperture at the object 0.015.
+- Field: image heights up to 0.95.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 3.3837 | 0.405 | 1.58913 / 60.97 |  |
+| 2 | 0.5716 | 0.702 | air |  |
+| 3 | infinity | 0.219 | air | stop |
+| 4 | -3.1061 | 0.795 | 1.6968 / 55.52 |  |
+| 5 | -1.254 | 0.093 | air |  |
+| 6 | 10.5322 | 0.748 | 1.6968 / 55.52 |  |
+| 7 | -2.9197 | 0.093 | air |  |
+| 8 | 3.1383 | 1.404 | 1.618 / 63.38 |  |
+| 9 | -1.6064 | 0.351 | 1.84666 / 23.90 |  |
+| 10 | 4.009 | 0.32 | air |  |
+| 11 | 1.6384 | 1.06 | 1.51633 / 64.15 |  |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 1 | mm | 0.005 | printed | head of the table |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The lens is cemented to a bundle of glass fibers, so the picture lies on its last, plane surface
+  (surface r11 of the patent), in glass.
+- Aperture: the table prints NA = 0.015, in example 1 with the words "image side". It is the value
+  on the side of the object: it gives F/2.1, as usual for a lens in front of a fiber bundle. On the
+  image side it would be F/33, far too dark.
+- The sharpest picture near the axis lies 0.04 behind the printed end of the glass, the place of the
+  picture for the whole curved field.
+- The table was read by an AI from the text of the patent and traced before it was taken.
