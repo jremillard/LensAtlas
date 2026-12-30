@@ -30,3 +30,5 @@
 - [example-5-lens-table-10](example-5-lens-table-10/lens.md)
 - [example-6](example-6/lens.md)
 - [example-6-lens-table-13](example-6-lens-table-13/lens.md)
+- [example-8](example-8/lens.md)
+- [example-8-lens-table-17](example-8-lens-table-17/lens.md)

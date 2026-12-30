@@ -29,3 +29,5 @@
 - [example-14](example-14/lens.md)
 - [prior-art-1](prior-art-1/lens.md)
 - [prior-art-2](prior-art-2/lens.md)
+- [example-4](example-4/lens.md)
+- [example-8](example-8/lens.md)

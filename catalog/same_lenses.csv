@@ -113,6 +113,7 @@ US/4890/US4890904A/example-6,US/4952/US4952039A/master-lens,,left out
 US/4948/US4948237A/table-1,US/5200/US5200814A/table-2a,none,left out
 US/5050/US5050974A/embodiment-14,US/5050/US5050974A/embodiment-1,the size differs,kept
 US/5126/US5126884A/embodiment-1,US/5082/US5082360A/embodiment-4,,left out
+US/5126/US5126884A/embodiment-2,US/5436/US5436683A/embodiment-1,air spaces differ,kept
 US/5153/US5153898A/example-1-12,US/5153/US5153898A/example-1-11,size differ,kept
 US/5153/US5153898A/example-1-13,US/5153/US5153898A/example-1-12,size differ,kept
 US/5153/US5153898A/example-1-9,US/5153/US5153898A/example-1-8,size differ,kept
@@ -125,6 +126,8 @@ US/5212/US5212588A/design-10,US/5212/US5212588A/design-2,"aspheric terms, radii 
 US/5212/US5212588A/design-10,US/5212/US5212588A/design-9,"aspheric terms, radii and distances differ a little: separate designs of the patent for other fields and apertures",kept
 US/5212/US5212588A/design-2,US/5212/US5212588A/design-9,"aspheric terms, radii and distances differ a little: separate designs of the patent for other fields and apertures",kept
 US/5212/US5212588A/design-3,US/5212/US5212588A/design-6,"aspheric terms, radii and distances differ a little: separate designs of the patent for other fields and apertures",kept
+US/5218/US5218477A/table-1,US/4726/US4726665A/example-1,rounded,left out
+US/5283/US5283693A/embodiment-28,US/5446/US5446592A/embodiment-28,,left out
 US/5296/US5296968A/embodiment-3,US/4984/US4984876A/embodiment-3,air spaces differ,kept
 US/5384/US5384659A/table-1,US/5662/US5662400A/table-1,,left out
 US/5384/US5384659A/table-10,US/5662/US5662400A/table-10,,left out
@@ -157,6 +160,7 @@ US/5781/US5781340A/embodiment-2,US/5640/US5640277A/embodiment-1,,left out
 US/5820/US5820240A/table-5,US/5820/US5820240A/table-1,rear group straight instead of turned,kept
 US/5822/US5822132A/embodiment-1,US/5233/US5233474A/example-1,aspheric terms differ,left out
 US/5847/US5847882A/example-27,US/6094/US6094312A/lens-table-4,a printed number differs,kept
+US/5847/US5847882A/example-4,US/6094/US6094312A/lens-table-4,,left out
 US/5917/US5917663A/embodiment-1,US/5557/US5557473A/embodiment-3,,left out
 US/5946/US5946136A/embodiment-1,US/5751/US5751485A/embodiment-1,,left out
 US/5963/US5963378A/example-8,US/5963/US5963378A/example-2,,left out
@@ -173,8 +177,11 @@ US/6016/US6016226A/embodiment-1,US/6016/US6016226A/library-1,,left out
 US/6055/US6055114A/example-2,US/6166/US6166863A/example-2,a printed number differs,kept
 US/6069/US6069743A/example-8,US/6185/US6185048B1/example-9,nearly all numbers are the same,kept
 US/6094/US6094312A/example-12,US/5847/US5847882A/example-12,one radius printed differently,left out
+US/6094/US6094312A/lens-table-12,US/5847/US5847882A/example-12,one misprinted digit,left out
+US/6094/US6094312A/lens-table-21,US/6094/US6094312A/example-19,aspheric terms differ,kept
 US/6094/US6094312A/lens-table-3,US/5847/US5847882A/example-3,,left out
 US/6094/US6094312A/lens-table-7,US/5847/US5847882A/example-7,,left out
+US/6094/US6094312A/lens-table-8,US/5847/US5847882A/example-8,one digit and one space,left out
 US/6118/US6118593A/example-1,US/6388/US6388818B1/example-1,air spaces differ,kept
 US/6128/US6128136A/example-1,US/5768/US5768025A/example-1,,left out
 US/6128/US6128136A/example-12,US/5768/US5768025A/example-12,,left out
@@ -203,6 +210,7 @@ US/6226/US6226122B1/example-7,US/6226/US6226122B1/example-1,,left out
 US/6266/US6266189B1/embodiment-8,US/6285/US6285502B1/embodiment-18,a printed number differs,kept
 US/6285/US6285502B1/embodiment-3,US/6266/US6266189B1/embodiment-3,,left out
 US/6331/US6331917B1/example-3,US/6185/US6185048B1/example-9,aspheric terms differ,left out
+US/6476/US6476851B1/embodiment-1,US/4674/US4674844A/embodiment-1,the stop row slipped,left out
 US/6512/US6512636B2/example-2,US/6512/US6512636B2/example-1,other cylinder attachment in front,kept
 US/6552/US6552857B2/embodiment-15-lens-table-17,US/6552/US6552857B2/embodiment-17,,left out
 US/6552/US6552857B2/embodiment-15-lens-table-18,US/6552/US6552857B2/embodiment-18,,left out

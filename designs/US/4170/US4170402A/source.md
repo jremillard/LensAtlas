@@ -1,0 +1,20 @@
+# Very compact wide-angle zoom lens system
+
+- source: US4170402A
+- kind: patent
+- country: US
+- number: 4170402
+- inventor: Jihei Nakagawa
+- owner: Olympus Optical Co., Ltd.
+- published: 1979-10-09
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4170402)
+
+## Lenses in this file
+
+- [embodiment-3](embodiment-3/lens.md)
