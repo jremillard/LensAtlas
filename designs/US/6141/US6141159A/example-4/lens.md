@@ -33,8 +33,7 @@ elements and 4 aspheric surfaces.
 
 - Object at infinity.
 - Stop: surface 3.
-- Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
-  of 4 mm for drawings.
+- Entrance pupil diameter 2.93.
 - Half field: 27.8 degrees.
 - Image plane: none, the light leaves the finder for the eye. The last thickness is the eye relief,
   and the pupil of the eye lies there.
@@ -82,6 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Entrance pupil: the patent prints the exit pupil, 8.0 mm in diameter. Multiplied by the calculated
+  magnification 0.366 this gives 2.93 mm.
 - Calculated for an object at infinity: magnification 0.366; the light reaches the eye with 0.00
   diopters. The picture is upside down in the calculation; the mirrors or prisms of the real finder
   turn it upright.
