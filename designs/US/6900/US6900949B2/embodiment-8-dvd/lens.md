@@ -62,6 +62,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| magnification | magnification |  | -0.1462 |  | 0.001 | printed | table |
 
 ## Printed but not compared
 
@@ -77,7 +78,7 @@ Materials are index / Abbe number.
   materials: plastic 1.54082, polycarbonate 1.5803, BK7 1.51452.
 - The aperture here is 0.53 at the disc, what the inner zone gives. The whole lens has 0.65.
 - The patent prints the magnification -0.1462 and the collimator focal length 15.94 mm, the same as
-  in embodiment 6. The table gives -0.1456, so the printed magnification is left out.
+  in embodiment 6. The table gives -0.1456.
 - Aperture: the numerical aperture at the object is the printed one at the disc, 0.53, times the
   magnification.
 - Check: with the paraxial focus behind the cover layer, the wave error on the axis is 0.001 waves

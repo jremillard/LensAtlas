@@ -36,7 +36,8 @@ layer 1.2 mm, light of 785 nm.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Numerical aperture at the object 0.06202.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the rear face of the cover layer. The last thickness is the distance to the paraxial
+  focus.
 
 ## Prescription
 
@@ -64,6 +65,7 @@ Diffractive terms, in mm of light path at 0.785 µm:
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| working_distance | air space before the cover layer that puts the paraxial focus on its rear face |  | 1.64941 | mm | 0.005 | printed | table |
 
 ## Printed but not compared
 

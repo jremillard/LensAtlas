@@ -51,6 +51,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 5.16 | mm | 0.03 | printed | table |
 
 ## Printed but not compared
 
@@ -62,5 +63,5 @@ Materials are index / Abbe number.
   beside the axis). The image is about the same size.
 - The printed focal length (5.16 mm) is 0.5 percent shorter than that of the table (5.186 mm) and
   the printed image distance (10.77 mm) 0.9 percent shorter. The patent prints both radii twice, so
-  they are kept, and these two numbers are not compared.
+  they are kept, and the image distance is not compared.
 - The table was read by an AI from the text of the patent and traced before it was taken.

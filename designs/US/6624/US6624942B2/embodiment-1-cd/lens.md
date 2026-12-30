@@ -1,4 +1,4 @@
-# Objective with diffractive rings for DVD and CD, CD, NA 0.5
+# Objective with diffractive rings for DVD and CD, CD, inner zone
 
 - lens: US6624942B2/embodiment-1-cd
 - source: US6624942B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.38
-- numerical_aperture: 0.5
+- numerical_aperture: 0.457
 - wavelength_um: 0.788
 - reading: AI
 
@@ -36,7 +36,8 @@ the cover layers. Here with the CD: cover layer 1.2 mm, light of 788 nm.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter 3.076.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the rear face of the cover layer. The last thickness is the distance to the paraxial
+  focus.
 
 ## Prescription
 
@@ -64,6 +65,7 @@ Diffractive terms, in mm of light path at 0.788 µm:
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| working_distance | air space before the cover layer that puts the paraxial focus on its rear face |  | 1.387 | mm | 0.005 | printed | table |
 
 ## Printed but not compared
 
@@ -75,6 +77,7 @@ Diffractive terms, in mm of light path at 0.788 µm:
   one has the radius 2.148, K -0.5, A4 -0.0009839, A6 8.702e-05, A8 -2.022e-05, A10 6.6044e-05, A12
   -1.1664e-05, P2 -3.03517, P4 -0.743, P6 -0.141 (P are the terms of the path of the rings in
   waves).
+- The aperture here is that of the inner zone, 0.457 at the disc. The outer zone goes on to 2.023 mm.
 - The index of the cover layer is not printed. Here it is that of polycarbonate, 1.57315, as printed
   in other patents of this company.
 - Check: with the paraxial focus behind the cover layer, the wave error on the axis is 0.009 waves
