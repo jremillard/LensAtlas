@@ -5,20 +5,21 @@
 - example: Table 9, in text.md
 - type: camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.4
 - f_number: 1.8
-- half_field_deg: 35.0
+- half_field_deg: 35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Lens module". It has 6
-elements with aspheric surfaces. The focal length is 4.4 mm at f/1.8.
+elements with 12 aspheric surfaces. The focal length is 4.4 mm at f/1.8, with a half field of 35
+degrees.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ elements with aspheric surfaces. The focal length is 4.4 mm at f/1.8.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35.0 degrees.
+- Half field: 35 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 2.8637138 | 0.23 | 1.5441 / 56.092784 | element 1, stop, asphere |
+| 1 | 2.8637138 | 0.23 | 1.5441 / 56.092784 | element 1, asphere |
 | 2 | 2.877446 | 0.1694916 | air | asphere |
 | 3 | 2.215542 | 0.7797962 | 1.5441 / 56.092784 | element 2, asphere |
 | 4 | -5.170679 | 0.06 | air | asphere |
@@ -52,7 +53,7 @@ elements with aspheric surfaces. The focal length is 4.4 mm at f/1.8.
 | 10 | -1.76099 | 0.1504279 | air | asphere |
 | 11 | 4.5897101 | 0.4257628 | 1.5441 / 56.092784 | element 6, asphere |
 | 12 | 1.0176819 | 0.3859835 | air | asphere |
-| 13 | infinity | 0.21 | 1.516798 / 64.1983 |  |
+| 13 | infinity | 0.21 | 1.516798 / 64.1983 | filter |
 | 14 | infinity | 0.5992088 | air |  |
 | 15 | infinity | 0.0007647 | air | to the image |
 
@@ -60,12 +61,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -1.103261 | -5.5873E-02 | -4.575E-03 | 0 | 0 | 1.2599E-03 | 0 | 0 |
+| 1 | -1.103261 | -5.5873E-02 | -4.575E-03 | 0 | 0 | 0 | 0 | 0 |
 | 2 | -1.581197 | -7.6873E-02 | 6.8724E-03 | 0 | 0 | 0 | 0 | 0 |
-| 3 | -2.005219055 | 8.428997E-03 | 8.076355E-03 | -1.555702E-03 | -7.84321E-04 | -1.707E-03 | 0 | 0 |
+| 3 | -2.005219055 | 8.428997E-03 | 8.076355E-03 | -1.555702E-03 | -7.84321E-04 | 0 | 0 | 0 |
 | 4 | 1.1174162 | -7.46E-04 | -2.0457E-02 | 1.37992E-02 | -2.94E-03 | 0 | 0 | 0 |
-| 5 | 3.8991602 | -4.4985E-02 | -1.2649E-02 | 1.85321E-02 | 4.963E-04 | 0 | 0 | 0 |
-| 6 | -4.653247 | -2.057E-02 | 3.6941E-03 | 3.1247E-03 | 2.5303E-03 | 0 | 0 | 0 |
+| 5 | 3.8991602 | -4.4985E-02 | -1.2649E-02 | 1.85321E-02 | 4.963E-04 | -1.707E-03 | 0 | 0 |
+| 6 | -4.653247 | -2.057E-02 | 3.6941E-03 | 3.1247E-03 | 2.5303E-03 | 1.2599E-03 | 0 | 0 |
 | 7 | 3.7945214 | -1.9625E-02 | -3.0528E-02 | 5.06201E-02 | -2.4504E-02 | 8.6137E-03 | 0 | 0 |
 | 8 | -13.43453 | 7.927E-03 | -2.19395E-01 | 3.553648E-01 | -2.91551E-01 | 1.558382E-01 | -5.1224E-02 | 7.8261E-03 |
 | 9 | -3 | 7.491303E-02 | -2.2439908E-01 | 2.9035207E-01 | -2.1758726E-01 | 9.828589E-02 | -2.507027E-02 | 2.67779E-03 |
@@ -91,8 +92,9 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The front surface of the first lens stands in the line "Iris" of table 9. In the column of surface
-  1 of table 10 the radius is repeated as the conic constant and the numbers stand one line too low;
-  read this way, real rays focus. The text does not show to which surfaces the four terms of A8 and
-  A10 and the first two of A12 belong. Ray tracing gives A8 and A10 for surfaces 3 to 6 and A12 for
-  surfaces 3 and 1.
+- The first column of the table of aspheric terms (Table 10) is printed one line too low: its first
+  number, 2.8637138, repeats the radius of surface 1. The numbers after it are taken as K, A4 and
+  A6; with them the lens is sharp on the axis within 1.2 um per mm of focal length, and with the
+  printed lines it is not.
+- The empty cells of A12 in Table 10 are not marked. The three numbers of the first block belong to
+  surfaces 5, 6 and 7: only this choice is sharp.

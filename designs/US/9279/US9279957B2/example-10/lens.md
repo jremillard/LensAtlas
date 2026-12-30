@@ -86,3 +86,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** real rays do not meet with the printed terms; without A14 of surface 4
+  (printed 3.3513814E-01) they do, so that number is probably a misprint. The printed number is
+  kept.

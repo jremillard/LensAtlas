@@ -66,9 +66,9 @@ Materials are index / Abbe number.
 | 2 | 0.403 | 6.8248E-04 | -2.3167E-04 | 2.228E-05 | -2.1171E-06 | 9.1365E-08 | -2.8794E-09 | -2.4869E-10 |
 | 3 | -0.68451 | -6.1203E-03 | 1.2617E-03 | -1.5438E-04 | 1.119E-05 | 0 | 0 | 0 |
 | 4 | -0.90903 | 4.406E-03 | 2.8437E-03 | 8.5461E-04 | -6.0812E-05 | 0 | 0 | 0 |
-| 5 | 18.694 | -9.8044E-03 | 2.6331E-02 | 2.2363E-03 | -1.1652E-02 | 3.4065E-03 | 0 | 0 |
-| 6 | -10.19 | 1.9516E-02 | 4.5943E-02 | -1.8903E-02 | -6.1007E-03 | 3.2519E-03 | 0 | 0 |
-| 7 | 89.784 | 4.8235E-02 | -8.0865E-03 | -1.7307E-02 | 7.9245E-03 | 0 | 0 | 0 |
+| 5 | 18.694 | -9.8044E-03 | 2.6331E-02 | 2.2363E-03 | -1.1652E-02 | 0 | 0 | 0 |
+| 6 | -10.19 | 1.9516E-02 | 4.5943E-02 | -1.8903E-02 | -6.1007E-03 | 3.4065E-03 | 0 | 0 |
+| 7 | 89.784 | 4.8235E-02 | -8.0865E-03 | -1.7307E-02 | 7.9245E-03 | 3.2519E-03 | 0 | 0 |
 | 8 | 39.76 | -1.3338E-01 | 7.3214E-02 | -3.6081E-02 | 8.5136E-03 | 0 | 0 | 0 |
 | 10 | -3.0612 | -4.8184E-02 | 1.7425E-02 | -8.777E-03 | 2.8522E-03 | 0 | 0 | 0 |
 | 11 | -0.14302 | 2.0466E-01 | -3.2922E-01 | 2.7315E-01 | -1.1257E-01 | 1.9077E-02 | 0 | 0 |
@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 2.972 mm follows from the table.
+- The empty cells of A12 in the table of aspheric terms are not marked. The numbers are placed on
+  the surfaces where the lens is sharpest; other places are nearly as sharp.

@@ -105,3 +105,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 20.0775). The
   patent means something else, or the number was misread.
+- **Doubtful values:** the patent prints A4 and A6 of surface 4 with the same digits (-7.19631E-07
+  and -7.19631E-09), so one of them is probably a copy. With the printed numbers the image of a
+  point is 10 um wide per mm of focal length. The printed numbers are kept.
