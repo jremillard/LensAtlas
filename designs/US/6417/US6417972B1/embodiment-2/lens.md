@@ -71,6 +71,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 52.12 | mm | 0.15 | printed | Second embodiment, Table 2, in text.md |
+| bf | paraxial image behind the last surface |  | 8 | mm | 0.13 | printed | Second embodiment, Table 2, in text.md |
 | f1 | focal length of the first group |  | -143.83 | mm | 0.7 | printed | text.md: f1 |
 | f2 | focal length of the second group |  | -319.94 | mm | 1.5 | printed | text.md: f2 |
 | f3 | focal length of the third group |  | 86.05 | mm | 0.35 | printed | text.md: f3 |
@@ -86,6 +87,4 @@ Materials are index / Abbe number.
 - The spaces for the long end (72.97 mm) are not printed.
 - Surfaces 8 and 9 of the table are cemented (distance 0) and are one surface here. So all later
   numbers are one lower than in the patent.
-- The drum stands 0.0 mm in front of the paraxial focus along the scan line. That evens out the
-  field curvature over the scan.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -1,0 +1,72 @@
+# Light, compact lens for a digital camera, 35.2 mm
+
+- lens: US7075736B1/table-4
+- source: US7075736B1
+- example: Table 4, FIG. 6, in text.md
+- type: camera lens
+- elements: 5
+- surfaces: sphere, conic
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 35.18
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A short, light and very fast camera lens by Boeing for small aircraft and spacecraft. All front
+lenses bend the same way. It leaves 10 mm in front of the chip.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 5.
+- Aperture: not given in the text. No expected value depends on it.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 13.46652 | 7 | 1.55232/63.46 | PSK3, asphere |
+| 2 | 35.18615 | 3 | air |  |
+| 3 | 21.67603 | 2 | 1.71736/29.51 | SF1 |
+| 4 | 9.140547 | 6.190861 | air |  |
+| 5 | infinity | 6.843253 | air | stop |
+| 6 | 17.72794 | 2 | 1.71736/29.51 | SF1, asphere |
+| 7 | 14.60109 | 3.971766 | 1.5168/64.17 | BK7 |
+| 8 | -17.8388 | 6.91552 | air |  |
+| 9 | 13.65838 | 2 | 1.744/44.72 | LAF2 |
+| 10 | 8.195292 | 10 | air |  |
+
+Materials are index / Abbe number.
+
+| surface | K |
+|---|---|
+| 1 | -0.3030542 |
+| 6 | -1.695101 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| bf | paraxial image behind the last surface |  | 10 | mm | 0.12 | printed | Table 4, in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The focal length was calculated.
+- The table was read by an AI from the text of the patent and traced before it was taken.

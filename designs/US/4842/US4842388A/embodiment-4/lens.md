@@ -56,6 +56,7 @@ Materials are given by their refractive index.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4 | mm | 0.016 | printed | Preferred Embodiment No. 4, in text.md |
+| bf | paraxial image behind the last surface |  | 1.2 | mm | 0.02 | printed | text.md: thickness of the disc |
 
 ## Printed but not compared
 
@@ -68,6 +69,4 @@ Materials are given by their refractive index.
   here.
 - Ray trace: the light on the axis comes together with a path difference of 0.02 wavelengths up to a
   numerical aperture of 0.45, so the whole table is right.
-- The drum stands 0.0 mm behind the paraxial focus along the scan line. That evens out the field
-  curvature over the scan.
 - The table was read by an AI from the text of the patent and traced before it was taken.

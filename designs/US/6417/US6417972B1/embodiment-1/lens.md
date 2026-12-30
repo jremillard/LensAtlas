@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 49.77 | mm | 0.15 | printed | First embodiment, Table 1, in text.md |
+| bf | paraxial image behind the last surface |  | 8 | mm | 0.13 | printed | First embodiment, Table 1, in text.md |
 | f1 | focal length of the first group |  | -117.48 | mm | 0.7 | printed | text.md: f1 |
 | f2 | focal length of the second group |  | -364.75 | mm | 1.5 | printed | text.md: f2 |
 | f3 | focal length of the third group |  | 83.67 | mm | 0.35 | printed | text.md: f3 |
@@ -85,6 +86,4 @@ Materials are index / Abbe number.
 - The table is for the short end of the zoom and a screen at 4.3 m, as the drawings of the
   aberrations say.
 - The spaces for the long end (69.68 mm) are not printed.
-- The drum stands 0.1 mm in front of the paraxial focus along the scan line. That evens out the
-  field curvature over the scan.
 - The table was read by an AI from the text of the patent and traced before it was taken.

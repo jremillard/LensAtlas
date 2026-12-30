@@ -68,7 +68,7 @@ Materials are given by their refractive index.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf_1 | distance from the last window to the detector |  | 10.414 | mm | 0.1 | printed | Table 1, last space |
+| bf | paraxial image behind the last surface |  | 10.414 | mm | 0.1 | printed | Table 1, in text.md |
 
 ## Printed but not compared
 
@@ -81,6 +81,4 @@ Materials are given by their refractive index.
   multiplied by 25.4.
 - The focal length was calculated: 8.0015 inches. The table has the mirrors with the radius signs of
   the light that goes straight on, as here.
-- The drum stands 0.1 mm in front of the paraxial focus along the scan line. That evens out the
-  field curvature over the scan.
 - The table was read by an AI from the text of the patent and traced before it was taken.
