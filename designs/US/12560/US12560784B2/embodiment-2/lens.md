@@ -30,7 +30,7 @@ Epson Corporation, from the patent "Projection system and projector".
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 15.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number 1.9 (focal length divided by entrance pupil diameter).
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 

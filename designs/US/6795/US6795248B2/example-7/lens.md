@@ -49,7 +49,7 @@ has 4 elements and 5 aspheric surfaces. The focal length is 1.7648 mm.
 | 5 | 0.892 | 1.1 | 1.52469 | element 3, asphere |
 | 6 | infinity | 0.201 | air |  |
 | 7 | infinity | 0.1 | 1.6195 | element 4 |
-| 8 | infinity | 0.09855557 | air | to the image |
+| 8 | infinity | 0.0001 | air | to the image |
 
 Materials are the refractive index. The patent prints no Abbe numbers.
 
@@ -91,3 +91,5 @@ Materials are the refractive index. The patent prints no Abbe numbers.
   1.52454; surface 5 the same; surface 7 1.61990, 1.61950, 1.61909.
 - US6865025B2 prints the same examples.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Corrected:** the calculated image distance was 0.09855557 here. The narrow beam on the axis meets at 0.0001;
+  two separate calculations agree on this.

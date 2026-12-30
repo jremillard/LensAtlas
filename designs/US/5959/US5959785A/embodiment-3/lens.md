@@ -54,7 +54,7 @@ in blue light, so that three colors focus in the same plane.
 | 10 | -47.135 | 4.04 | 1.71677 / 42.9 | element 6 |
 | 11 | -16.346 | 0.1 | air |  |
 | 12 | -258.843 | 3.01 | 1.73234 / 54.4 | element 7 |
-| 13 | -37.612 | 48.54184 | air | to the image |
+| 13 | -37.612 | 47.3579 | air | to the image |
 
 Materials are the refractive index / Abbe number, where printed.
 
@@ -84,3 +84,5 @@ Diffractive surface:
 - The table prints no Abbe number for the plastic plate (1.49379, acrylic).
 - The patent gives the pattern as P2 = -0.59 with a path of P2 h² wavelengths, at 546.07 nm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Corrected:** the calculated image distance was 48.54184 here. The narrow beam on the axis meets at 47.3579;
+  two separate calculations agree on this.

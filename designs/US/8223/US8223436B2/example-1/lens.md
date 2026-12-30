@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | m | magnification |  | 2 |  | 0.007 | printed | First Numerical Example in text.md |
-| bf | paraxial focus from the last surface of the table |  | 57.31 | mm | 0.05 | printed | First Numerical Example in text.md |
+| bf | paraxial image from the last surface of the table |  | 57.31 | mm | 0.05 | printed | First Numerical Example in text.md |
 
 ## Printed but not compared
 

@@ -43,16 +43,16 @@ lens of 60 mm in the patent.
 
 ## Prescription
 
-| surface | radius | thickness | material | remarks |
-|---|---|---|---|---|
-| 1 | infinity | 25 | air | focal length 60 |
-| 2 | 77.52 | 2.5 | 1.517 / 64.17 |  |
-| 3 | infinity | 1.5 | air |  |
-| 4 | infinity | 28.17 | 1.603 / 38.03 | color separating prism |
-| 5 | infinity | 2 | 1.785 / 25.76 | trim filter |
-| 6 | infinity | d6 | air |  |
-| 7 | infinity | 2 | 1.785 / 25.76 |  |
-| 8 | 43.776 | d8 | air |  |
+| surface | type | radius | thickness | material | remarks |
+|---|---|---|---|---|---|
+| 1 | ideal lens | infinity | 25 | air | focal length 60 |
+| 2 | sphere | 77.52 | 2.5 | 1.517 / 64.17 |  |
+| 3 | sphere | infinity | 1.5 | air |  |
+| 4 | sphere | infinity | 28.17 | 1.603 / 38.03 | color separating prism |
+| 5 | sphere | infinity | 2 | 1.785 / 25.76 | trim filter |
+| 6 | sphere | infinity | d6 | air |  |
+| 7 | sphere | infinity | 2 | 1.785 / 25.76 |  |
+| 8 | sphere | 43.776 | d8 | air |  |
 
 Materials are the refractive index at the d line and the Abbe number.
 

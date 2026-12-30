@@ -60,7 +60,7 @@ for manufacturing optical system". It has 10 elements and 3 aspheric surfaces. T
 | 16 | -5817.7134 | 1.8 | 1.49782 / 82.56 | element 9 |
 | 17 | -17.31 | 0.4 | air |  |
 | 18 | -13.7854 | 1.2 | 1.76802 / 49.23 | element 10 |
-| 19 | -21.3255 | 14.597902 | air | asphere, to the image |
+| 19 | -21.3255 | 14.6664 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: image height,
   thicknesses.
 - **Doubtful value** `ih` (calculated 7.29965): the printed height is that without distortion.
+- **Corrected:** the calculated image distance was 14.597902 here. The narrow beam on the axis meets at 14.6664;
+  two separate calculations agree on this.

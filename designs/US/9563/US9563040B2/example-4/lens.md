@@ -60,7 +60,7 @@ endoscope". It has 8 elements and 3 aspheric surfaces. The focal length is 0.702
 | 18 | -21.83998 | 0.52514 | air | asphere |
 | 19 | infinity | 0.636872 | 1.5163 / 64.1 |  |
 | 20 | infinity | 0.558659 | 1.5163 / 64.1 |  |
-| 21 | infinity | -0.071069 | air | to the image |
+| 21 | infinity | -0.0187 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -84,3 +84,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- **Corrected:** the calculated image distance was -0.071069 here. The narrow beam on the axis meets at -0.0187;
+  two separate calculations agree on this.

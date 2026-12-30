@@ -55,7 +55,7 @@ half field of 37 degrees.
 | 13 | -2.67331 | 0.09474 | 1.6935 / 53.3 | element 7 |
 | 14 | -0.59919 | 0.00702 | air |  |
 | 15 | 85.43513 | 0.09123 | 1.6935 / 53.3 | element 8 |
-| 16 | -1.33708 | 1.309594 | air | to the image |
+| 16 | -1.33708 | 1.4422 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -80,3 +80,5 @@ Materials are index / Abbe number.
 - Misprint corrected: the thickness of surface 8 is printed as 1.12219 and taken as 0.12219. This
   gives the printed length of the lens (2.0457). The focal length is then 0.995 and the back focus
   1.310, close to the printed 1 and 1.3133.
+- **Corrected:** the calculated image distance was 1.309594 here. The narrow beam on the axis meets at 1.4422;
+  two separate calculations agree on this.

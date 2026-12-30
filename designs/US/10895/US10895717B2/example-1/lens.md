@@ -99,8 +99,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 4.45 | mm | 0.0178 | printed | Table 1 |
-| f_2 | focal length | position 2 | 4.46 | mm | 0.0178 | printed | Table 1 |
+| f_1 | focal length (absolute value) | position 1 | 4.45 | mm | 0.0178 | printed | Table 1 |
+| f_2 | focal length (absolute value) | position 2 | 4.46 | mm | 0.0178 | printed | Table 1 |
 
 ## Printed but not compared
 
