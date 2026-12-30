@@ -1,0 +1,29 @@
+# Projection display apparatus and projection lens device for use therein
+
+- source: US6124979A
+- kind: patent
+- country: US
+- number: 6124979
+- inventor: Koji Hirata and others
+- owner: Hitachi, Ltd.
+- published: 2000-09-26
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6124979)
+
+## Lenses in this file
+
+- [table-2](table-2/lens.md)
+- [table-3](table-3/lens.md)
+- [table-4](table-4/lens.md)
+- [table-5](table-5/lens.md)
+- [table-6](table-6/lens.md)
+- [table-8](table-8/lens.md)
+- [table-10](table-10/lens.md)
+- [table-11](table-11/lens.md)
+- [table-12](table-12/lens.md)
+- [table-13](table-13/lens.md)
