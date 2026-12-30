@@ -1,4 +1,4 @@
-# Zoom lens, 19 elements, 36.043 to 333.04 mm, f/4 to 5.6
+# Zoom lens, 19 elements, 35 to 333.04 mm, f/4 to 5.6
 
 - lens: US4896950A/example-19
 - source: US4896950A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 36.043 to 333.04
+- focal_length_mm: 35 to 333.04
 - f_number: 4 to 5.6
 - half_field_deg: 31 to 3.7
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of high power varying ratio". It
-has 19 elements with spherical surfaces only. The focal length is 36.043 to 333.04 mm at f/4 to 5.6,
+has 19 elements with spherical surfaces only. The focal length is 35 to 333.04 mm at f/4 to 5.6,
 with a half field of 31 to 3.7 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -37,7 +37,7 @@ with a half field of 31 to 3.7 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d25 | d28 | d33 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 36.043 | 4 | 31 | 2.5 | 40.4 | 5.4 | 36.7 | 78.42338 |
+| 1 | 35 | 4 | 31 | 2.5 | 40.4 | 5.4 | 36.7 | 78.42338 |
 | 2 | 119.21 | not given | not given | 38.1 | 21.4 | 51.7 | 9.4 | 78.51174 |
 | 3 | 333.04 | 5.6 | 3.7 | 58.5 | 0.6 | 78.4 | 3.7 | 78.33096 |
 
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 35 | mm | 1.2 | printed | Example 19 in text.md |
 
 ## Printed but not compared
 
@@ -94,5 +95,5 @@ Materials are index / Abbe number.
 
 - The heading prints F = 35 for the shortest focal length; the numbers give 36.04, 119.2 and 333.0.
   The ratios of table 7 (f1/FT = 0.33, |f2/FT| = 0.065) fit 333, so the heading is taken for a
-  misprint.
+  misprint and the tolerance is wide.
 - The table was read by an AI from the text of the patent and traced before it was taken.

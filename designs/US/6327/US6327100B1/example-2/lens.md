@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | -3.9607E-11 | -7.3702E-08 | 1.4985E-09 | -1.4135E-11 |
+| 1 | 0 | -3.9607E-06 | -7.3702E-08 | 1.4985E-09 | -1.4135E-11 |
 | 5 | 0 | -2.0608E-05 | -5.5658E-07 | 1.098E-08 | -1.4641E-10 |
 | 10 | 0 | 4.3785E-05 | -2.2319E-06 | 2.7917E-08 | -2.5374E-10 |
 | 11 | 0 | 1.2373E-04 | -3.415E-06 | 1.2137E-07 | -1.2989E-09 |
@@ -96,3 +96,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Misprint corrected: the term A4 of surface 1 is -3.9607E-06, the text of the patent has
+  -3.9607E-11. With the printed number the light misses the common point on the axis by 3.4 mm at the
+  longest focal length, with the corrected one by less than 0.4 mm, as in the other examples.

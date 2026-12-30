@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 12.36 to 69.799 mm, f/1.2 to 1.8
+# Zoom lens, 12 elements, 12 to 72 mm, f/1.2 to 1.8
 
 - lens: US4818083A/embodiment-4
 - source: US4818083A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 12.36 to 69.799
+- focal_length_mm: 12 to 72
 - f_number: 1.2 to 1.8
 - wavelength_um: 0.5876
 - reading: AI
@@ -17,8 +17,8 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Vari-focal lens system". It has 12
-elements with spherical surfaces only. The focal length is 12.36 to 69.799 mm at f/1.2 to 1.8. The
-table gives 3 positions.
+elements with spherical surfaces only. The focal length is 12 to 72 mm at f/1.2 to 1.8. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -36,9 +36,9 @@ table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d18 | d23 | d27 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 12.36 | 1.2 | not given | 1 | 31.852 | 24.932 | 3 | 6.783475 |
-| 2 | 29.399 | not given | not given | 19.076 | 13.776 | 21.747 | 6.185 | 6.783769 |
-| 3 | 69.799 | 1.8 | not given | 31.852 | 1 | 25.234 | 2.698 | 6.783952 |
+| 1 | 12 | 1.2 | not given | 1 | 31.852 | 24.932 | 3 | 6.783475 |
+| 2 | 29 | not given | not given | 19.076 | 13.776 | 21.747 | 6.185 | 6.783769 |
+| 3 | 72 | 1.8 | not given | 31.852 | 1 | 25.234 | 2.698 | 6.783952 |
 
 ## Prescription
 
@@ -78,6 +78,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 12 | mm | 0.5 | printed | Embodiment 4 in text.md |
+| f_2 | focal length | position 2 | 29 | mm | 0.6 | printed | Embodiment 4 in text.md |
+| f_3 | focal length | position 3 | 72 | mm | 2.9 | printed | Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -87,8 +90,8 @@ Materials are index / Abbe number.
 
 - Focal length: the numbers give 12.36, 29.40 and 69.80 where the patent prints 12, 29 and 72 for
   all embodiments. The image stays in one place in all three positions with the numbers as printed,
-  so the printed focal lengths are nominal values and not a sign of a misprint. The table shows the
-  calculated ones.
+  so the printed focal lengths are nominal values and not a sign of a misprint. The tolerance is
+  wide for this reason.
 - Radius 20 is missing in the table of the embodiment. The same table is printed again in the
   claims, with -49.2961; it gives the focal lengths of the other embodiments.
 - The table was read by an AI from the text of the patent and traced before it was taken.

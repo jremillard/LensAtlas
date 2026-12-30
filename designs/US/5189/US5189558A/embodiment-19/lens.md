@@ -81,6 +81,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 6.5 | mm | 0.21 | printed | Embodiment 19 in text.md |
+| f_3 | focal length | position 3 | 52 | mm | 1.6 | printed | Embodiment 19 in text.md |
 
 ## Printed but not compared
 
@@ -89,5 +91,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - The head prints f = 6.5 to 52. The table gives 6.700, 18.38 and 50.44, the values of the other
-  examples; they are used here.
+  examples; they are used here. The tolerance is
+  wide for this reason.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -1,4 +1,4 @@
-# Zoom lens, 19 elements, 35.99 to 314.39 mm, f/4 to 5.6
+# Zoom lens, 19 elements, 36 to 314.39 mm, f/4 to 5.6
 
 - lens: US4896950A/example-18
 - source: US4896950A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 35.99 to 314.39
+- focal_length_mm: 36 to 314.39
 - f_number: 4 to 5.6
 - half_field_deg: 31 to 3.9
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of high power varying ratio". It
-has 19 elements with spherical surfaces only. The focal length is 35.99 to 314.39 mm at f/4 to 5.6,
+has 19 elements with spherical surfaces only. The focal length is 36 to 314.39 mm at f/4 to 5.6,
 with a half field of 31 to 3.9 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -37,7 +37,7 @@ with a half field of 31 to 3.9 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d25 | d28 | d33 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 35.99 | 4 | 31 | 2.1 | 40.3 | 3.2 | 30.6 | 80.67021 |
+| 1 | 36 | 4 | 31 | 2.1 | 40.3 | 3.2 | 30.6 | 80.67021 |
 | 2 | 116.71 | not given | not given | 39.2 | 22.9 | 44.3 | 7 | 80.54255 |
 | 3 | 314.39 | 5.6 | 3.9 | 60.9 | 3.1 | 68.3 | 2.8 | 80.30016 |
 
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | Example 18 in text.md |
 
 ## Printed but not compared
 
