@@ -70,9 +70,9 @@ Materials are index / Abbe number.
 | 8 | 6.068304 | 8.30208E-02 | -1.763536E-01 | 4.380733E-01 | -6.503338E-01 | 5.065726E-01 | -1.140486E-01 | -1.04505E-01 | 7.819471E-02 | -1.586302E-02 |
 | 9 | -2.169597 | -1.699599E-02 | 5.097816E-02 | -2.538521E-01 | 4.168812E-01 | -3.866123E-01 | 2.194066E-01 | -7.561782E-02 | 1.454651E-02 | -1.194801E-03 |
 | 10 | -1 | -1.15958E-01 | 2.104862E-01 | -3.485017E-01 | 3.764438E-01 | -3.027884E-01 | 1.689337E-01 | -5.893149E-02 | 1.13E-02 | -8.999264E-04 |
-| 11 | -1 | -2.334144E-01 | 3.798851E-01 | -3.582282E-01 | 2.028115E-01 | -7.030909E-02 | 1.493835E-02 | -1.901549E-03 | 1.347087E-04 | 4.177995E-06 |
+| 11 | -1 | -2.334144E-01 | 3.798851E-01 | -3.582282E-01 | 2.028115E-01 | -7.030909E-02 | 1.493835E-02 | -1.901549E-03 | 1.347087E-04 | -4.177995E-06 |
 | 12 | -1 | -1.490019E-01 | 9.101145E-02 | -1.077048E-02 | -1.526325E-02 | 1.012611E-02 | -3.071605E-03 | 5.104658E-04 | -4.445113E-05 | 1.5835E-06 |
-| 13 | -2.709576 | -1.738828E-01 | 1.105296E-01 | 4.546267E-02 | 1.225291E-02 | -2.181352E-03 | 2.532548E-04 | -1.840207E-05 | 7.573144E-07 | -1.339804E-08 |
+| 13 | -2.709576 | -1.738828E-01 | 1.105296E-01 | -4.546267E-02 | 1.225291E-02 | -2.181352E-03 | 2.532548E-04 | -1.840207E-05 | 7.573144E-07 | -1.339804E-08 |
 
 ## Expected results
 
@@ -88,3 +88,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent prints A8 of surface 13 as +4.546267E-02. This is a misprint, -4.546267E-02 is used
+  here: with the printed sign rays off the axis miss each other by up to 90 micrometers at a third
+  of the field, with the other one by 2, and all other examples have a negative value.
+- The patent prints A20 of surface 11 as +4.177995E-06. This is a misprint, -4.177995E-06 is used
+  here: with the printed sign no ray at 80 percent of the field gets through, with the other one
+  they meet within 7 micrometers up to 93 percent.
+- Field: the patent also prints the image height 3.71 mm.

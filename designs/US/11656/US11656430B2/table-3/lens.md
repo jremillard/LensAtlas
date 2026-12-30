@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 1.4 mm, f/3.9
+# Miniature camera lens, 4 elements, 1.4 mm
 
 - lens: US11656430B2/table-3
 - source: US11656430B2
@@ -10,7 +10,6 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.4
-- f_number: 3.9
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +30,7 @@ It has 4 elements and 8 aspheric surfaces. The focal length is 1.4 mm at f/3.9.
 
 - Object at a distance of 4 from surface 1.
 - Stop: surface 5.
-- F-number 3.9 (focal length divided by entrance pupil diameter).
+- Numerical aperture at the object 0.22.
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
 
@@ -81,3 +80,6 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10.
+- The printed F-number 3.9 is that of the light at the image, for the near object. The focal length
+  divided by the entrance pupil diameter is 0.58 in the patent, and N sin(theta) at the object is
+  0.22.

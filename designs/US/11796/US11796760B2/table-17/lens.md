@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 14.198 mm, f/3.26
+# Camera lens, 7 elements, 14.2 mm, f/2.93
 
 - lens: US11796760B2/table-17
 - source: US11796760B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 14.198
-- f_number: 3.26
+- focal_length_mm: 14.2
+- f_number: 2.93
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,8 +31,8 @@ has 7 elements and 10 aspheric surfaces. The focal length is 14.198 mm at f/3.26
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 3.26 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 4.2.
+- F-number 2.93 (focal length divided by entrance pupil diameter).
+- Field: image heights up to 2.82.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 14.198 | mm | 0.0568 | printed | TABLE-US-00017 or the text next to it |
+| f | focal length |  | 14.2 | mm | 0.0588 | printed | TABLE-US-00017 or the text next to it |
 
 ## Printed but not compared
 

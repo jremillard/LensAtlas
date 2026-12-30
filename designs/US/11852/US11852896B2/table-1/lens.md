@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 19.05 mm, f/3.16
+# Telephoto lens, 7 elements, 19.05 mm, f/3.16
 
 - lens: US11852896B2/table-1
 - source: US11852896B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 19.05
 - f_number: 3.16
+- half_field_deg: 11.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +34,7 @@ camera module including the same". It has 7 elements and 10 aspheric surfaces. T
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number 3.16 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 4.203.
+- Half field: 11.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -85,3 +86,4 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Field: the patent also prints the image height 4.203 mm.

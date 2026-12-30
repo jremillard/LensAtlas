@@ -1,15 +1,17 @@
-# Camera lens, 8 elements, 14 mm
+# Telephoto lens, 8 elements, 14 mm, f/2.955
 
 - lens: US11940599B2/table-3
 - source: US11940599B2
 - example: Table 3, TABLE-US-00003 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 14
+- f_number: 2.955
+- half_field_deg: 10.405
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,8 +32,8 @@ has 8 elements and 12 aspheric surfaces. The focal length is 14 mm.
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.955 (focal length divided by entrance pupil diameter).
+- Half field: 10.405 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,6 +80,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 14 | mm | 0.056 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 10.405 deg | 2.6 | mm | 0.026 | printed | text.md |
 
 ## Printed but not compared
 

@@ -1,4 +1,4 @@
-# Miniature camera lens, 3 elements, 1.38 mm
+# Miniature camera lens, 3 elements, 1.4 mm, f/2.73
 
 - lens: US11733485B2/table-3
 - source: US11733485B2
@@ -9,7 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: 1.38
+- focal_length_mm: 1.4
+- f_number: 2.73
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,7 +31,7 @@ assembly". It has 3 elements and 6 aspheric surfaces. The focal length is 1.38 m
 
 - Object at a distance of 2.0009 from surface 1.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 2.73 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image: surface 8, plane.
 
@@ -62,7 +63,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.38 | mm | 0.0159 | printed | TABLE-US-00003 or the text next to it |
+| f | focal length |  | 1.4 | mm | 0.0359 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -81,3 +82,6 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6.
+- The patent prints two F-numbers: 9 at the image for this near object, and 2.73 for an object at
+  infinity. The second one is the focal length divided by the entrance pupil diameter and is used
+  here.

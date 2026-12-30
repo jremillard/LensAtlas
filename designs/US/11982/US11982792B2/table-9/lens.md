@@ -91,3 +91,7 @@ Materials are index / Abbe number.
   1.667 for 1.67 / 20.4 the focal length is 2.722 mm and the rays meet; with the printed ones it is
   2.67 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- Rays off the axis meet only in a part of the aperture. The terms are copied right; the last
+  printed ones (A20) are still large for some surfaces, so higher terms may exist that the patent
+  does not print.
+- Field: the patent also prints the image height 3.35 mm.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.3329 mm
+# Miniature camera lens, 7 elements, 4.3329 mm, f/1.498
 
 - lens: US11789239B2/table-37
 - source: US11789239B2
@@ -10,6 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.3329
+- f_number: 1.498
+- half_field_deg: 40.15
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,8 +32,8 @@ system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.3329 
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 1.498 (focal length divided by entrance pupil diameter).
+- Half field: 40.15 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +90,4 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Field: the patent also prints the image height 3.752 mm.

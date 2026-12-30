@@ -87,3 +87,9 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Real rays do not meet well with this table: on the axis they miss each other by 20 micrometers at
+  a quarter of the aperture and by 300 at 80 percent. The terms are copied right. The patent lists
+  one inflection point of surface 6 at 1.375 and no point with zero slope; the printed terms give
+  inflection points at 0.27 and 1.31, so probably several terms of surface 6 are misprinted. They
+  could not be restored.
+- Field: the patent also prints the image height 4 mm.

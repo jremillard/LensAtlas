@@ -79,6 +79,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.12 | mm | 0.0125 | printed | TABLE-US-00002 or the text next to it |
+| ih | image height of the chief ray, magnitude | 53.9 deg | 3.69 | mm | 0.0369 | printed | text.md |
 
 ## Printed but not compared
 

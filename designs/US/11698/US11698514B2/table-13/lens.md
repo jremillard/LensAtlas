@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.98 mm, f/2.19
+# Miniature camera lens, 6 elements, 5.99 mm, f/2.19
 
 - lens: US11698514B2/table-13
 - source: US11698514B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.98
+- focal_length_mm: 5.99
 - f_number: 2.19
-- half_field_deg: 23.4
+- half_field_deg: 22.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ of 23.4 degrees.
 - Object at infinity.
 - Stop: 0.6412 behind surface 1, as printed in the patent.
 - F-number 2.19 (focal length divided by entrance pupil diameter).
-- Half field: 23.4 degrees.
+- Half field: 22.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.98 | mm | 0.232 | printed | TABLE-US-00013 or the text next to it |
+| f | focal length |  | 5.99 | mm | 0.242 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 

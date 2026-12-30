@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 1.49 mm, f/2.3
+# Wide-angle lens, 6 elements, 1.49 mm, f/2.3
 
 - lens: US11709341B2/table-9
 - source: US11709341B2
 - example: Table 9, TABLE-US-00009 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 1.49
 - f_number: 2.3
+- half_field_deg: 66.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,7 +33,7 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 1.49 
 - Object at infinity.
 - Stop: surface 5.
 - F-number 2.3 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.37.
+- Half field: 66.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,7 +60,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | -28.8419 | 2.6776E-01 | -2.7172E-01 | 2.0851E-01 | -1.1297E+00 | 4.2399E-02 | -1.0714E-02 | 1.7336E-03 | -1.6204E-04 | 6.665E-06 |
+| 1 | -28.8419 | 2.6776E-01 | -2.7172E-01 | 2.0851E-01 | -1.1297E-01 | 4.2399E-02 | -1.0714E-02 | 1.7336E-03 | -1.6204E-04 | 6.665E-06 |
 | 2 | 9.1469 | 5.2503E-01 | -3.4264E-01 | 7.5457E-02 | -3.8749E-01 | 2.2809E+00 | -4.1384E+00 | 3.6341E+00 | -1.5602E+00 | 2.5887E-01 |
 | 3 | -99 | 3.5466E-02 | -1.9718E-01 | 7.5275E-01 | -1.678E+00 | 2.0649E+00 | -1.4487E+00 | 5.2833E-01 | -5.8102E-02 | -1.0699E-02 |
 | 4 | 50.4661 | 7.4106E-02 | -2.6304E-01 | 1.7061E+00 | -6.671E+00 | 1.5623E+01 | -2.2894E+01 | 2.0801E+01 | -1.0749E+01 | 2.4278E+00 |
@@ -93,3 +94,7 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+- The patent prints A10 of surface 1 as -1.1297E+00. This is a misprint of the power of ten;
+  -1.1297E-01 is used here. With it rays at a third of the field meet within 1 micrometer (330 with
+  the printed one), and the other examples have values between -0.04 and -0.17.
+- Field: the patent also prints the image height 3.37 mm.

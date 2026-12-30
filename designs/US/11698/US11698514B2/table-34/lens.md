@@ -32,7 +32,7 @@ of 22.4 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.7412 behind surface 1, as printed in the patent.
 - F-number 2.19 (focal length divided by entrance pupil diameter).
 - Half field: 22.4 degrees.
 - Image plane at the printed distance, the last thickness.

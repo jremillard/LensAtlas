@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.18
-- half_field_deg: 17.7
+- half_field_deg: 18
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: 0.1 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 17.7 degrees.
+- Half field: 18 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

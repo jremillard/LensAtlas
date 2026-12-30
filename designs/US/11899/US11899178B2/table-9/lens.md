@@ -90,3 +90,6 @@ Materials are index / Abbe number.
   20.4, 1.6778 for 1.68 / 19.2 the focal length is 8.925 mm and the rays meet; with the printed ones
   it is 9.204 mm. These finer indices are calculated from the printed focal lengths of the single
   lenses.
+- Rays meet only in the inner 40 percent of the aperture (up to about f/2.8). The terms are copied
+  right, but the last printed ones (A20) are still large, so the lens seems to have higher terms
+  that the patent does not print.

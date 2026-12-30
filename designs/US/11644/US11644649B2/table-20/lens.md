@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.99
+- half_field_deg: 23.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,7 +32,7 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.99 
 - Object at infinity.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 2.62.
+- Half field: 23.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -92,3 +93,4 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+- Field: the patent also prints the image height 2.62 mm.

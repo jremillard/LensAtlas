@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 2.82 mm, f/1.12
+# Wide-angle lens, 6 elements, 2.82 mm, f/2.53
 
 - lens: US11719912B2/table-5
 - source: US11719912B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.82
-- f_number: 1.12
+- f_number: 2.53
 - half_field_deg: 65
 - wavelength_um: 0.5876
 - reading: program
@@ -33,7 +33,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 2.82 mm at f/1.12, 
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number 1.12 (focal length divided by entrance pupil diameter).
+- F-number 2.53 (focal length divided by entrance pupil diameter).
 - Half field: 65 degrees.
 - Image plane at the printed distance, the last thickness.
 

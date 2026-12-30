@@ -8,9 +8,10 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 3.698
 - f_number: 2.45
+- half_field_deg: 41.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,10 +31,10 @@ at f/2.45.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 350 from surface 1.
+- Stop: 0.04 behind surface 1, as printed in the patent.
 - F-number 2.45 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 41.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -1,15 +1,17 @@
-# Miniature camera lens, 5 elements, 3 mm
+# Wide-angle lens, 5 elements, 2.76 mm, f/2.2
 
 - lens: US11852788B2/example-11
 - source: US11852788B2
 - example: Example 11, TABLE-US-00011 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3
+- focal_length_mm: 2.76
+- f_number: 2.2
+- half_field_deg: 55.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,8 +32,8 @@ elements and 12 aspheric surfaces. The focal length is 3 mm.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.2 (focal length divided by entrance pupil diameter).
+- Half field: 55.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,7 +69,7 @@ Materials are index / Abbe number.
 | 8 | 0 | 4.6212E-02 | -2.226054E-04 | -6.073701E-02 | 2.188052E-01 | -3.082898E-01 | 2.753918E-01 | -1.547867E-01 | 3.912548E-02 | 0 |
 | 9 | -4.055519 | -1.212919E-01 | 1.568926E-02 | 4.924524E-02 | -1.09127E-01 | 1.72238E-01 | -1.423685E-01 | 7.039602E-02 | -1.764497E-02 | 2.097785E-03 |
 | 10 | 0 | 4.448397E-02 | -2.742867E-01 | 1.891211E-01 | 9.090069E-03 | -1.701494E-01 | 1.711143E-01 | -8.6988E-02 | 2.222307E-02 | -2.32419E-03 |
-| 11 | 0 | 1.232337E-01 | -4.408271E-01 | 4.280397E-01 | -2.470409E-01 | 8.569488E-02 | -1.808036E-02 | 2.417715E-03 | 4.891354E-04 | 0 |
+| 11 | 0 | 1.232337E-01 | -4.408271E-01 | 4.280397E-01 | -2.470409E-01 | 8.569488E-02 | -1.808036E-02 | 2.417715E-03 | -1.891354E-04 | 0 |
 | 12 | 0 | -1.731471E-01 | -1.43928E-01 | 1.605532E-01 | -8.47261E-02 | 2.41846E-02 | -3.821598E-03 | 5.230131E-04 | -8.137837E-05 | 0 |
 | 13 | -2.03238 | -1.707827E-01 | 7.951514E-02 | -2.560541E-02 | 5.065216E-03 | -5.268945E-04 | 7.101163E-06 | 4.548558E-06 | -4.610907E-07 | 1.41583E-08 |
 
@@ -75,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3 | mm | 0.777 | printed | TABLE-US-00011 or the text next to it |
+| f | focal length |  | 2.76 | mm | 0.0301 | printed | TABLE-US-00011 or the text next to it |
 
 ## Printed but not compared
 
@@ -85,3 +87,7 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent prints A18 of surface 11 as +4.891354E-04. This is a misprint, -1.891354E-04 is used
+  here: example 10 has nearly the same table with -1.886686E-04, and with this value rays at 80
+  percent of the field meet within 8 micrometers, while with the printed one none gets through.
+- Field: the patent also prints the image height 3.71 mm.

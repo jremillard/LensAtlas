@@ -68,8 +68,8 @@ Materials are index / Abbe number.
 | 6 | 0 | -4.321598E-02 | -2.004599E-01 | 1.245619E+00 | -3.816831E+00 | 6.71057E+00 | -6.85922E+00 | 3.217351E+00 | 1.353103E-01 | -4.431477E-01 |
 | 7 | 0 | -2.631253E-02 | -8.695072E-02 | 6.359088E-01 | -2.271959E+00 | 5.339424E+00 | -7.868807E+00 | 6.957355E+00 | -3.388052E+00 | 7.048022E-01 |
 | 8 | 6.459315 | 2.191976E-02 | 1.846987E-01 | -1.126066E+00 | 3.548046E+00 | -7.049203E+00 | 8.88011E+00 | -6.803972E+00 | 2.896992E+00 | -5.284937E-01 |
-| 9 | -2.161948 | 8.631297E-02 | -3.566491E-01 | 5.894754E-01 | -6.434634E-01 | 4.439033E-01 | -1.856635E-01 | 4.262029E-02 | -3.966757E-03 | 4E-05 |
-| 10 | -1 | 1.072455E-01 | -2.393029E-01 | 3.34921E-01 | -3.791901E-01 | 2.717923E-01 | -1.224967E-01 | 3.333358E-02 | 4.907366E-03 | 2.958057E-04 |
+| 9 | -2.161948 | 8.631297E-02 | -3.566491E-01 | 5.894754E-01 | -6.434634E-01 | 4.439033E-01 | -1.856635E-01 | 4.262029E-02 | -3.966757E-03 | -4.000000E-05 |
+| 10 | -1 | 1.072455E-01 | -2.393029E-01 | 3.34921E-01 | -3.791901E-01 | 2.717923E-01 | -1.224967E-01 | 3.333358E-02 | -4.907366E-03 | 2.958057E-04 |
 | 11 | -1 | 1.014908E-01 | -8.507572E-02 | 5.88016E-03 | 1.703467E-02 | -9.021905E-03 | 2.218628E-03 | -3.00969E-04 | 2.179721E-05 | -6.629573E-07 |
 | 12 | 0 | 1.60662E-03 | -1.709663E-01 | 1.657906E-01 | -7.560831E-02 | 2.019699E-02 | -3.35231E-03 | 3.422422E-04 | -1.976054E-05 | 4.950699E-07 |
 | 13 | -1.999515 | -1.933624E-01 | 9.178584E-02 | -2.856878E-02 | 6.206038E-03 | -9.575844E-04 | 1.029937E-04 | -7.342835E-06 | 3.104657E-07 | -5.819162E-09 |
@@ -88,3 +88,11 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent prints A18 of surface 10 as +4.907366E-03. This is a misprint, -4.907366E-03 is used
+  here: with the printed sign rays at half of the field miss each other by 900 micrometers, with the
+  other one they meet within 5, and in the other examples this sign is always opposite to that of
+  A16.
+- The patent prints A20 of surface 9 as +4.000000E-05. This is a misprint, -4.000000E-05 is used
+  here: with the printed sign rays at 80 percent of the field miss each other by 60 to 300
+  micrometers, with the other one by less than 5.
+- Field: the patent also prints the image height 3.69 mm.

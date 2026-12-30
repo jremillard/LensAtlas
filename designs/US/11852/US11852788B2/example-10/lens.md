@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 | 10 | 0 | 8.723967E-02 | -2.629688E-01 | 1.818238E-01 | 9.752575E-03 | -1.702128E-01 | 1.716893E-01 | -8.698844E-02 | 2.222286E-02 | -2.324314E-03 |
 | 11 | 0 | 1.31321E-01 | -4.401547E-01 | 4.261467E-01 | -2.472234E-01 | 8.565372E-02 | -1.808581E-02 | 2.418369E-03 | -1.886686E-04 | 0 |
 | 12 | 0 | -1.888548E-01 | -1.579355E-01 | 1.617216E-01 | -8.411183E-02 | 2.434023E-02 | -3.810019E-03 | 5.227712E-04 | -8.456335E-05 | 0 |
-| 13 | -2.542248 | -1.585787E-01 | 7.628326E-02 | -2.508817E-02 | 5.047677E-03 | -5.28119E-04 | 6.847121E-06 | 4.56515E-06 | 4.582229E-07 | 1.441375E-08 |
+| 13 | -2.542248 | -1.585787E-01 | 7.628326E-02 | -2.508817E-02 | 5.047677E-03 | -5.28119E-04 | 6.847121E-06 | 4.56515E-06 | -4.582229E-07 | 1.441375E-08 |
 
 ## Expected results
 
@@ -88,3 +88,7 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent prints A18 of surface 13 as a positive number. This is a misprint, the negative one is
+  used here: with the printed sign rays at 70 percent of the field miss each other by 100
+  micrometers, with the other one by 7, and example 11 has nearly the same table with -4.6109E-07.
+- Field: the patent also prints the image height 3.71 mm.

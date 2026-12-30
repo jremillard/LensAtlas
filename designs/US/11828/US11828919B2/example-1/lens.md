@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | 8 | 0 | -1.01895E-01 | 2.41932E-02 | 4.829894E-01 | -1.911373E+00 | 4.387173E+00 | -6.190039E+00 | 5.291223E+00 | -2.525306E+00 | 5.144859E-01 |
 | 9 | 0 | -5.675767E-02 | 3.165572E-01 | -1.455462E+00 | 5.095359E+00 | -1.122063E+01 | 1.559049E+01 | -1.319658E+01 | 6.187461E+00 | -1.225051E+00 |
 | 10 | 0 | 6.866677E-03 | -7.275504E-02 | 1.018317E-01 | -7.943904E-02 | 4.074116E-02 | -1.307089E-02 | 2.484084E-03 | -2.550127E-04 | 1.089299E-05 |
-| 11 | -1 | -4.391606E-02 | 2.730147E-02 | -5.332272E-02 | 5.496099E-02 | -3.09084E-02 | 9.907116E-03 | -1.753985E-03 | 1.529955E-04 | 4.692569E-06 |
+| 11 | -1 | -4.391606E-02 | 2.730147E-02 | -5.332272E-02 | 5.496099E-02 | -3.09084E-02 | 9.907116E-03 | -1.753985E-03 | 1.529955E-04 | -4.692569E-06 |
 | 12 | -1 | -8.39237E-02 | 1.059527E-01 | -1.166082E-01 | 7.92854E-02 | -3.273086E-02 | 7.874456E-03 | -9.96751E-04 | 4.912315E-05 | 3.204726E-07 |
 | 13 | 0 | -7.172579E-02 | 6.227615E-02 | -4.51742E-02 | 2.214168E-02 | -7.312253E-03 | 1.62668E-03 | -2.427388E-04 | 2.276763E-05 | -1.008769E-06 |
 
@@ -79,6 +79,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8.51 | mm | 0.034 | printed | TABLE-US-00001 or the text next to it |
+| ih | image height of the chief ray, magnitude | 16.6 deg | 2.56 | mm | 0.0256 | printed | text.md |
 
 ## Printed but not compared
 
@@ -88,6 +89,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 85 percent of the aperture meet within 2.3 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
+- The patent prints A20 of surface 11 as +4.692569E-06. This is a misprint, -4.692569E-06 is used
+  here: with the printed sign rays at 80 percent of the field miss each other by 60 to 200
+  micrometers, with the other one by 1 or 2.

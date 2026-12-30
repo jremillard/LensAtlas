@@ -1,4 +1,4 @@
-# Wide-angle lens, 9 elements, 5.1 mm
+# Wide-angle lens, 9 elements, 5.04 mm
 
 - lens: US12019219B2/table-13
 - source: US12019219B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.1
-- half_field_deg: 49.4
+- focal_length_mm: 5.04
+- half_field_deg: 48.55
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,7 +33,7 @@ of 49.4 degrees.
 - Object at infinity.
 - Stop: 0.22 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 49.4 degrees.
+- Half field: 48.55 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,7 +88,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.1 | mm | 0.0826 | printed | TABLE-US-00013 or the text next to it |
+| f | focal length |  | 5.04 | mm | 0.143 | printed | TABLE-US-00013 or the text next to it |
 
 ## Printed but not compared
 
@@ -102,3 +102,4 @@ Materials are index / Abbe number.
   1.544 for 1.54 / 56.1 the focal length is 5.087 mm and the rays meet; with the printed ones it is
   5.174 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- Field: the patent also prints the image height 6 mm.
