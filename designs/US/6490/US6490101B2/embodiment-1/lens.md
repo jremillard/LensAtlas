@@ -1,25 +1,27 @@
-# Zoom lens, 11 elements, 36 to 36.7 mm, f/3.6 to 4
+# Lens with several focus positions, 11 elements, 36 to 36.7 mm, f/3.6 to 4
 
 - lens: US6490101B2/embodiment-1
 - source: US6490101B2
 - example: Embodiment 1 (table 1) in text.md
-- type: zoom lens
+- type: lens with several focus positions
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 36 to 36.7
 - f_number: 3.6 to 4
-- half_field_deg: 22.4
+- half_field_deg: 44.8
+- magnification: 0 to -0.2
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
-A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Wide-angle lens system". It has
-11 elements and 2 aspheric surfaces. The focal length is 36 to 36.7 mm at f/3.6 to 4, with a half
-field of 22.4 degrees. The table gives 3 positions.
+A lens with several focus positions by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent
+"Wide-angle lens system". It has 11 elements and 2 aspheric surfaces. The focal length is 36 to 36.7
+mm at f/3.6 to 4, with a half field of 44.8 degrees. It is used at a magnification of 0 to -0.2. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -31,17 +33,17 @@ field of 22.4 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d12 | d20 |
-|---|---|---|---|---|---|
-| 1 | 36 | 3.6 | 22.4 | 10.11 | 57.8 |
-| 2 | 36.08 | 3.65 | not given | 9.178 | 57.82942 |
-| 3 | 36.7 | 4 | not given | 2.522 | 58.04821 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d12 | d20 |
+|---|---|---|---|---|---|---|---|
+| 1 | 36 | 3.6 | 44.8 | infinity | 0 | 10.11 | 57.79937 |
+| 2 | 36.08 | 3.65 | 44.8 | 1433.311 | -0.025 | 9.178 | 58.73153 |
+| 3 | 36.7 | 4 | 44.8 | 175.1536 | -0.2 | 2.522 | 65.38792 |
 
 ## Prescription
 
@@ -82,7 +84,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | Embodiment 1 (table 1) in text.md |
 | bf_1 | paraxial focus from the last surface | position 1 | 57.8 | mm | 0.216 | printed | Embodiment 1 (table 1) in text.md |
 | f_2 | focal length | position 2 | 36.08 | mm | 0.144 | printed | Embodiment 1 (table 1) in text.md |
+| bf_2 | paraxial image from the last surface | position 2 | 58.73 | mm | 0.23 | printed | Embodiment 1 (table 1) in text.md |
 | f_3 | focal length | position 3 | 36.7 | mm | 0.147 | printed | Embodiment 1 (table 1) in text.md |
+| bf_3 | paraxial image from the last surface | position 3 | 65.39 | mm | 0.23 | printed | Embodiment 1 (table 1) in text.md |
 
 ## Printed but not compared
 
@@ -90,10 +94,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the second and third position are the settings for a close object, at the magnifications
-  -0.025 and -0.2. The file gives them with the object at infinity, as the printed focal lengths
-  are. The printed back focus, 58.73 and 65.39, belongs to the close object: it is the calculated
-  one plus 0.025 and 0.2 times the focal length.
+- The patent prints "W = 44.8" without explaining it. It is the half field: the text names a half
+  angle of view of about 44 degrees.
+- The patent prints the magnification 0, -0.025, -0.2 but no object distance. The object distance
+  and the last thickness are calculated from it. The printed focal lengths are those for an object
+  at infinity.
 - The patent prints A6 as -0.2134 x 10^-5 (surface 5) and 0.8322 x 10^-5 (surface 19 of the patent).
   The powers are taken as 10^-8: so it is in embodiments 2 to 4, with numbers of the same size, and
   the rays are then sharp over the whole field. As printed no picture is formed. The diaphragm is

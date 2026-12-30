@@ -31,7 +31,7 @@ back onto the retina.
 - Stop: surface 5.
 - F-number: not given in the text. No expected value depends on it. Use F/6 for drawings.
 - Field: not given in the text.
-- Image plane at the printed distance, the last thickness.
+- Image: surface 10, sphere with the radius -13.77135.
 
 ## Prescription
 
@@ -46,6 +46,7 @@ back onto the retina.
 | 7 | 7.911 | 2.419 | 1.406 | lens of the eye, core |
 | 8 | -5.76 | 0.635 | 1.386 | lens of the eye, outer layer |
 | 9 | -6 | 19.57135 | 1.336 | vitreous humor |
+| 10 | -13.77135 |  |  | retina, image |
 
 Materials are index / Abbe number.
 
@@ -61,7 +62,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The retina is a sphere with a radius of -13.77135 in the patent. The file has a flat plane there.
 - The patent gives no Abbe numbers for the media of the eye.
 - The subtotals of table 2 are 0.3 short behind the eyeglass lens (13.000 for 1.3 + 12.0). The line
   S5 of the table names the index 1.386 and the thickness 0.546, those of the next line. The table

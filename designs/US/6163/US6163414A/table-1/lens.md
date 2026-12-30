@@ -11,6 +11,7 @@
 - object: finite
 - focal_length_mm: 79.326
 - f_number: 4
+- half_field_deg: 19.07
 - magnification: -0.2204
 - wavelength_um: 0.5876
 - reading: AI
@@ -18,7 +19,8 @@
 ## Description
 
 A scanner lens by Fuji Xerox Co., Ltd. from the patent "Image reading apparatus". It has 6 elements
-with spherical surfaces only. The focal length is 79.326 mm at f/4.
+with spherical surfaces only. The focal length is 79.326 mm at f/4, with a half field of 19.07
+degrees.
 
 ## Conventions
 
@@ -31,7 +33,7 @@ with spherical surfaces only. The focal length is 79.326 mm at f/4.
 - Object at a distance of 402.1 from surface 1.
 - Stop: 11.18 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 19.07 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
   the object.
 
@@ -64,6 +66,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Half field: the patent names 19.07 degrees as the field angle near the end of the original.
 - The patent prints neither the focal length (79.3 here) nor the object distance. The magnification
   comes from two printed numbers: 600 pixels per inch on the original and pixels of 9.33 micrometres
   (the text has "0.933 mm", a misprint). The object distance was chosen to give it, so this number

@@ -31,7 +31,7 @@ at f/1.43.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 0.625.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,6 +71,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: half of the diagonal of the screen in table 5.
 - All lengths are given for a focal length of 1.
 - Surface 15 and the glass plate behind it touch (space 0.00).
 - Surface 7 is a plane in air of which the table does not say what it is.
