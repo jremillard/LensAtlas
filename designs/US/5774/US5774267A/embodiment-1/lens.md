@@ -32,7 +32,7 @@ The table gives 6 positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given. Use surface 14. No expected value depends on it.
+- Stop: surface 15, the front of the fourth group.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -105,4 +105,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text only says that the stop is between the third and the fourth lens group. The front of the
+  fourth group is used; in embodiments 3 and 5 the stop is 2.8 mm in front of the group behind it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

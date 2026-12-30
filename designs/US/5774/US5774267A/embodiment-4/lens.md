@@ -32,7 +32,7 @@ The table gives 6 positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given. Use surface 13. No expected value depends on it.
+- Stop: surface 14, the front of the third group.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -103,6 +103,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text only says that the stop is between the second and the third lens group. The front of the
+  third group is used; in embodiments 3 and 5 the stop is 2.8 mm in front of the group behind it.
 - The radius of surface 9 is printed as -242.748. Used here: -272.748. With this one digit all three
   focal lengths, the image distances and the near positions come out as printed (before: 28.74,
   44.65 and 54.49 mm).

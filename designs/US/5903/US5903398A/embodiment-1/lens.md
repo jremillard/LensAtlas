@@ -1,4 +1,4 @@
-# Zoom lens, embodiment 1
+# Zoom lens, embodiment 1, f/4 to 5.8
 
 - lens: US5903398A/embodiment-1
 - source: US5903398A
@@ -29,7 +29,7 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -86,4 +86,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table has two plane surfaces, 16 and 17, without saying what they are. One of them is probably
+  the stop.
 - The table was read by an AI from the text of the patent and traced before it was taken.
