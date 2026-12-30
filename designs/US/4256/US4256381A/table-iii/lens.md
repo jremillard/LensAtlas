@@ -94,4 +94,7 @@ Materials are index / Abbe number.
   have 40.0 there, so it is a misprint and 40.0 is used.
 - The surface numbers of the file are one higher behind the diaphragm, which has a row of its own
   here.
+- The printed image distances belong to a near object. The patent says that the lenses of tables I
+  to III are focused at a magnification of 1:50 there. That makes the image distance longer by about
+  f/50, which explains most of the difference: 42.1, 47.5, 52.5 and 59.2 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

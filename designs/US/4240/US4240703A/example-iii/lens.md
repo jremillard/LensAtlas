@@ -80,4 +80,5 @@ Materials are index / Abbe number.
   surface, 0.7633, gives exactly this radius, and with it the focal length fits.
 - The space behind surface 11 at the near setting is printed as 0.870. Used here: 0.0870; the two
   spaces have the same sum at both settings.
+- The text places the diaphragm between surfaces 8 and 9, close to surface 8, without a distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.

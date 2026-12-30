@@ -101,4 +101,5 @@ Materials are index / Abbe number.
   misprint, if there is one, lies behind surface 16. No single change solves it, so everything is
   kept as printed.
 - All lengths are for a shortest focal length of 1.
+- The text places the diaphragm between surfaces 15 and 16, without a distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.

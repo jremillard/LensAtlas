@@ -30,7 +30,7 @@ A camera lens by Ponder & Best, Inc. from the patent "Wide aperture long focal l
 - Object at infinity.
 - Stop: 13.2455 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,6 +68,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the lens is made for the picture of 24 x 36 mm. Half of its diagonal is 21.6 mm.
 - Stop: the text says that it is behind the second lens group, that is in this space.
 - The space after surface 10 is not in the table; the text gives 1.16 mm for infinity and 15.82 mm
   for an object at 1688 mm.

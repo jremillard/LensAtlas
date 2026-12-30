@@ -75,7 +75,7 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 ## Notes
 
 - Radius R4a' (surface 10) is missing in the text; the surface is cemented, so it is that of R4b.
-- Radius R5 (surface 14) is printed as -0.416. Used: -0.8416, one digit lost; example 8, nearly the
+- Radius R5 (surface 14) is printed as -0.416. Used: -0.8416, as in claim 12; example 8, nearly the
   same lens, has -0.83832. Radius R7' (surface 19) is printed as plane. -1.16581 is calculated from
   the focal length, and example 8 has -1.163478. With both the image distance is the printed one,
   1.2591.

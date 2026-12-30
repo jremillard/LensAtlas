@@ -30,7 +30,7 @@ field of 41.45 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 4.08 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 41.45 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -75,6 +75,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between the fifth and the sixth lens; its exact place in this space is
+  not printed.
 - Radius 17 is printed as -47.604. Used: -447.604. The Petzval column of the table of coefficients
   (-0.091745 at surface 17) gives -447.6; the focal length becomes 99.99 and the image distance
   151.46.

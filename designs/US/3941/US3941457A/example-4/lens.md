@@ -32,7 +32,7 @@ The focal length is 100 mm at f/5.6.
 ## System
 
 - Object at a distance of 270.2537 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 2.4725 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -68,6 +68,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: it lies between the second and the third component; its exact place in this space is not
+  printed.
 - The patent prints the magnification but not the object distance. It is calculated here from the
   table and the magnification, and so is the image distance.
 - The patent also prints the indices at 435.8 and 656.3 nm.

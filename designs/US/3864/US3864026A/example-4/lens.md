@@ -5,7 +5,7 @@
 - example: Example 4 in text.md
 - type: camera lens
 - elements: 13
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Carl-Zeiss-Stiftung from the patent "Wide angle photographic lens". It has 13
-elements with spherical surfaces only. The focal length is 1 mm at f/3.5, with a half field of 55
+elements and one aspheric surface. The focal length is 1 mm at f/3.5, with a half field of 55
 degrees.
 
 ## Conventions
@@ -26,6 +26,8 @@ degrees.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -60,13 +62,17 @@ degrees.
 | 19 | -0.706 | 0.115 | air |  |
 | 20 | -1.339 | 0.469 | 1.785 / 26.1 | element 10 |
 | 21 | 2.469 | 0.001 | 1.51 / 59 | element 11 |
-| 22 | 2.701 | 0.068 | air |  |
+| 22 | 2.701 | 0.068 | air | asphere |
 | 23 | -3.487 | 0.142 | 1.465 / 65.7 | element 12 |
 | 24 | -0.87 | 0.003 | air |  |
 | 25 | -4.205 | 0.165 | 1.465 / 65.7 | element 13 |
 | 26 | -1.049 | 2.334 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 22 | -1 | 1.045481E-01 | -3.482251E-03 |
 
 ## Expected results
 
@@ -81,5 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Asphere: surface 22; the text gives the coefficients behind the lens tables. The sagitta is c_1 H²
+  + c_2 H⁴ + c_3 H⁶ and so on, where c_1 is the reciprocal of twice the vertex radius. That is a
+  parabola with added terms, so K is -1 and A4, A6 and so on are the printed c_2, c_3 and so on.
 - Stop: the patent names this space as the place of the diaphragm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -83,4 +83,6 @@ Materials are index / Abbe number.
 
 - The calculated focal lengths are 1 to 3 % longer than printed. The two groups have their printed
   focal lengths within 0.3 %.
+- The text names two diaphragms, one just before surface 5 and one between surfaces 14 and 15. At
+  the longer focal lengths the second one limits the aperture. Their distances are not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

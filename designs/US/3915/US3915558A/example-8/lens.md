@@ -5,7 +5,7 @@
 - example: Example 8 in text.md
 - type: camera lens
 - elements: 9
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -17,13 +17,15 @@
 ## Description
 
 A camera lens by Carl-Zeiss-Stiftung from the patent "High power wide-angle lens". It has 9 elements
-with spherical surfaces only. The focal length is 1 mm at f/1.4.
+and one aspheric surface. The focal length is 1 mm at f/1.4.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -47,7 +49,7 @@ with spherical surfaces only. The focal length is 1 mm at f/1.4.
 | 8 | -2.0928 | 0.00138 | air |  |
 | 9 | 0.7809 | 0.18377 | 1.713 / 53.9 | element 5 |
 | 10 | 0.8332 | 0.23576 | air |  |
-| 11 | -6.91 | 0.06768 | 1.5481 / 45.8 | element 6 |
+| 11 | -6.91 | 0.06768 | 1.5481 / 45.8 | element 6, asphere |
 | 12 | 1.1271 | 0.12765 | air |  |
 | 13 | -1.1854 | 0.04429 | 1.8467 / 23.8 | element 7 |
 | 14 | 1.3987 | 0.19917 | 1.7883 / 47.4 | element 8 |
@@ -56,6 +58,10 @@ with spherical surfaces only. The focal length is 1 mm at f/1.4.
 | 17 | -1.50293 | 0.98567 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 |
+|---|---|---|
+| 11 | -1 | -7.934085E-01 |
 
 ## Expected results
 
@@ -70,5 +76,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Asphere: surface 11; the text gives the coefficients of the front surface of the fifth component
+  behind the lens table. The sagitta is c_1 H² + c_2 H⁴ + c_3 H⁶ and so on, where c_1 is the
+  reciprocal of twice the vertex radius. That is a parabola with added terms, so K is -1 and A4, A6
+  and so on are the printed c_2, c_3 and so on.
 - Stop: the patent names this space as the place of the diaphragm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

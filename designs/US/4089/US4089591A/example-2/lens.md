@@ -45,7 +45,7 @@ degrees.
 | 2 | 12.616 | 0.02489 | air |  |
 | 3 | 14.218 | 0.0703 | 1.6177 | element 2 |
 | 4 | 1.04932 | 0.63893 | air |  |
-| 5 | 1.51031 | 0.1775 | 1.775 | element 3 |
+| 5 | 1.51081 | 0.1775 | 1.775 | element 3 |
 | 6 | 5.9144 | 0.04 | air |  |
 | 7 | 6.06707 | 0.16525 | 1.795 | element 4 |
 | 8 | -4.21976 | 0.002756 | air |  |
@@ -79,6 +79,8 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- A radius (surface 5) is printed as 1.51031 in the description and 1.51081 in the claim. With
+  1.51081 the image distance is 0.71784, with 1.51031 it is 0.71755 (printed 0.71796).
 - Stop: the text says that the diaphragm belongs in the central space s34.
 - Asphere: the table of the lens gives surface 11 as a sphere; the text then gives it an aspheric
   shape P = H²/(2 R4) + c2 H⁴ + c3 H⁶, which is a parabola (K = -1) with higher terms. It is used

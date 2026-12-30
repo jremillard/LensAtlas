@@ -42,7 +42,7 @@ valve to another in a projector. By Nikon and Victor Company of Japan (JVC).
 | 4 | 69.81578 | 12.8 | air |  |
 | 5 | -173.60419 | 11 | 1.745850 | index 1.748013 at 680 nm, 1.743937 at 740 nm |
 | 6 | -87.04525 | 44.5 | air |  |
-| 7 | 1934.1848 | 19 | 1.690665 | index 1.691901 at 680 nm, 1.689552 at 740 nm |
+| 7 | -1934.1848 | 19 | 1.690665 | index 1.691901 at 680 nm, 1.689552 at 740 nm |
 | 8 | -88.92216 | 0.2 | air |  |
 | 9 | 100.55292 | 18 | 1.690665 | index 1.691901 at 680 nm, 1.689552 at 740 nm |
 | 10 | -329.89164 | 0.2 | air |  |
@@ -58,7 +58,7 @@ valve to another in a projector. By Nikon and Victor Company of Japan (JVC).
 | 20 | 329.89164 | 18 | 1.690665 | index 1.691901 at 680 nm, 1.689552 at 740 nm |
 | 21 | -100.55292 | 0.2 | air |  |
 | 22 | 88.92216 | 19 | 1.690665 | index 1.691901 at 680 nm, 1.689552 at 740 nm |
-| 23 | -1934.1848 | 44.5 | air |  |
+| 23 | 1934.1848 | 44.5 | air |  |
 | 24 | 87.04525 | 11 | 1.745850 | index 1.748013 at 680 nm, 1.743937 at 740 nm |
 | 25 | 173.60419 | 12.8 | air |  |
 | 26 | -69.81578 | 5 | 1.790843 | index 1.793622 at 680 nm, 1.788390 at 740 nm |
@@ -87,6 +87,7 @@ Materials are index / Abbe number.
   at three wavelengths.
 - The text prints 136.00 for the thickness of surface 76 of the patent (18 here). The mirrored
   half has 16.00.
-- The text lost the minus sign of the radius -1934.18480 (surface 81 of the patent, 23 here); the
-  mirrored half shows it.
+- The table prints the radius of surface 7 here (66 in the patent) as 1934.18480, without its minus
+  sign. The claims print -1934.18480, and the mirrored surface 23 (81 in the patent) is 1934.18480.
+  With this the focal length, the magnification and the image distance come out as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

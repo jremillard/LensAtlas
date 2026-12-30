@@ -28,7 +28,7 @@ is 100 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 4.525 behind surface 8, the middle of the space.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,5 +69,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between the fourth and the fifth lens; its exact place in this space is
+  not printed.
 - Field: the text names an angle of view of 55 to 60 degrees for the lenses of the patent.
 - The table was read by an AI from the text of the patent and traced before it was taken.

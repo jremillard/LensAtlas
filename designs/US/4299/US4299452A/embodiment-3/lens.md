@@ -30,7 +30,7 @@ half field of 31 to 17.4 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 11. No expected value depends on it.
+- Stop: 3.61 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -83,4 +83,5 @@ Materials are index / Abbe number.
   lengths are 100.02 and 191.72 as printed; without it 144 and 334. R8 of the other two embodiments
   is negative too.
 - The focal length of the middle position is not printed; 150 is calculated from the middle space.
+- The text only says that the diaphragm lies between R10 and R11.
 - The table was read by an AI from the text of the patent and traced before it was taken.

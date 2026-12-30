@@ -30,7 +30,7 @@ It has 9 elements with spherical surfaces only. The focal length is 28.7 mm at f
 - Object at infinity.
 - Stop: 4.6845 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,6 +69,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the lens is made for the picture of 24 x 36 mm. Half of its diagonal is 21.6 mm.
 - Stop: the text says that it is between elements L3 and L4.
 - For near objects the space between L2 and L3 changes. The text names 0.20 to 4.72 mm for infinity
   to 178.4 mm; the table has 4.00 mm.
