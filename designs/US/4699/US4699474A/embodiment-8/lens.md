@@ -2,7 +2,7 @@
 
 - lens: US4699474A/embodiment-8
 - source: US4699474A
-- example: Embodiment 8 in text.md
+- example: Embodiment 8, in text.md
 - type: zoom lens
 - elements: 15
 - surfaces: sphere
@@ -11,8 +11,9 @@
 - object: infinity
 - focal_length_mm: 11.7 to 70
 - f_number: 1.4
+- half_field_deg: not given
 - wavelength_um: 0.5876
-- reading: AI
+- reading: program
 
 ## Description
 
@@ -23,7 +24,7 @@ spherical surfaces only. The focal length is 11.7 to 70 mm at f/1.4. The table g
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Index and Abbe number are at the d line (587.6 nm).
 
 ## System
 
@@ -33,11 +34,13 @@ spherical surfaces only. The focal length is 11.7 to 70 mm at f/1.4. The table g
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d5 | d10 | d12 | d28 |
-|---|---|---|---|---|---|
-| 1 | 11.7 | 1.192 | 26.433 | 5.078 | 17.09527 |
-| 2 | 27.97 | 16.901 | 7.757 | 8.044 | 17.09613 |
-| 3 | 70 | 26.686 | 4.842 | 1.174 | 17.09664 |
+| position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d28 |
+|---|---|---|---|---|---|---|---|
+| 1 | 11.7 | 1.4 | not given | 1.192 | 26.433 | 5.078 | 17.095275 |
+| 2 | 27.97 | 1.4 | not given | 16.901 | 7.757 | 8.044 | 17.096127 |
+| 3 | 70 | 1.4 | not given | 26.686 | 4.842 | 1.174 | 17.096638 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -78,18 +81,18 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 11.7 | mm | 0.0468 | printed | Embodiment 8 in text.md |
-| f_2 | focal length | position 2 | 27.97 | mm | 0.112 | printed | Embodiment 8 in text.md |
-| f_3 | focal length | position 3 | 70 | mm | 0.28 | printed | Embodiment 8 in text.md |
+| f_1 | focal length | position 1 | 11.7 | mm | 0.051 | printed | lens table of Embodiment 8 in text.md |
+| f_2 | focal length | position 2 | 27.97 | mm | 0.112 | printed | lens table of Embodiment 8 in text.md |
+| f_3 | focal length | position 3 | 70 | mm | 0.28 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.
 - Stop: the text says that it is between the fourth and the fifth lens unit, which is between
   surfaces 16 and 17, without a distance. The middle of the space is taken.
-- The patent draws its curves with a glass plate of 6 mm (index 1.51680) in front of the image. It
-  is not in the table and is left out.
-- The table was read by an AI from the text of the patent and traced before it was taken.
