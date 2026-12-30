@@ -73,8 +73,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| image_1 | distance of the filament image behind surface 17 | position 1 (4x objective) | 65 | mm | 3 | printed | table, S8 |
-| image_2 | distance of the filament image behind surface 17 | position 2 (10x objective) | 65 | mm | 3 | printed | table, S8 |
+| image_1 | distance of the filament image behind surface 16 | position 1 (4x objective) | 65 | mm | 3 | printed | table, S8 |
+| image_2 | distance of the filament image behind surface 16 | position 2 (10x objective) | 65 | mm | 3 | printed | table, S8 |
 | magnification_collector | magnification of the collector, surfaces 1 to 6 | filament 5 mm in front of surface 1 | 3 |  | 0.03 | printed | text |
 
 ## Printed but not compared
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 - Position 1 is for 4x, 2 for 10x and 3 for 100x objectives. In position 3 the filament is not
   imaged at the condenser: the paraxial image is 230 mm in front of the last surface. The patent
   says nothing about this.
-- This is the version with the second collector (FIG. 3, Table IV). The first collector (Table II,
-  surface R4 aspheric) is left out: with it the filament image is 4 mm off in the 4x position and 28
-  mm off in the 10x position, and the collector magnifies 2.4 times instead of the printed 3 times.
+- This is the version with the second collector (FIG. 3, Table IV). The one with the first collector
+  (FIG. 2, Table II) is
+  [transmitted-light-first-collector](../transmitted-light-first-collector/lens.md).
 - The table was read by an AI from the text of the patent and traced before it was taken.

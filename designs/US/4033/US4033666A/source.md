@@ -18,4 +18,5 @@
 ## Lenses in this file
 
 - [transmitted-light](transmitted-light/lens.md)
+- [transmitted-light-first-collector](transmitted-light-first-collector/lens.md)
 - [vertical-light](vertical-light/lens.md)

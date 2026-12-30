@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
+- half_field_deg: 0.688
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,7 +31,7 @@ parallel beam goes in and a parallel beam 2.62 times narrower comes out.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter 25.
-- Field: not given in the text.
+- Half field: 0.688 degrees.
 - Image: surface 8, plane.
 
 ## Prescription
@@ -66,4 +67,6 @@ Materials are index / Abbe number.
   telescope is not parallel. With 1.51680, the index of the common glass BK7 with nearly the same
   Abbe number, it is parallel, and the ray heights and slopes printed in Table IV follow.
 - There is no image. The last thickness, 100 mm, only gives the drawing an end.
+- Field: Table IV prints the slope of the chief ray in the entrance pupil, 0.0120. This is an angle
+  of 0.688 degrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.

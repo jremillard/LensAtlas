@@ -72,11 +72,22 @@ out: the light runs back and forth along one axis.
 
 Materials are the index at the main wavelength. The remarks name the material.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| material | 4.3 um | 3.6 um | 5.1 um |
+|---|---|---|---|
+| 1.406725 | 1.406725 | 1.413222 | 1.397784 |
+| 2.409960 | 2.409960 | 2.412932 | 2.406851 |
+| 2.432024 | 2.432024 | 2.434727 | 2.429151 |
+| 2.512965 | 2.512965 | 2.515686 | 2.510511 |
+| 1.661534 | 1.661534 | 1.691581 | 1.617929 |
+| 3.424290 | 3.424290 | 3.427537 | 3.421964 |
+
+Refractive index at each wavelength, printed in the patent.
+
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0 | 3.77226817E-07 | -4.42693628E-08 | 2.73799076E-09 | -8.63687235E-11 |
-| 11 | 0 | -3.59703239E-06 | -9.72684846E-07 | -5.18649802E-09 | -2.80328289E-11 |
-| 14 | 0 | 1.58283387E-05 | 1.63495103E-07 | -6.39298349E-08 | 5.08017799E-09 |
+| 2 | 0 | 3.77226817E-07 | -1.7428883E-09 | 4.24389417E-12 | -5.27054288E-15 |
+| 11 | 0 | -3.59703239E-06 | -3.8294679E-08 | -8.03908801E-12 | -1.71066818E-15 |
+| 14 | 0 | 1.58283387E-05 | 6.43681508E-09 | -9.90914423E-11 | 3.10011482E-13 |
 
 ## Expected results
 
@@ -86,6 +97,8 @@ Materials are the index at the main wavelength. The remarks name the material.
 
 ## Printed but not compared
 
+- The column GIH of the table, 0.4471 inch (11.36 mm). It seems to be the height of the image; the
+  patent does not explain it.
 - Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -98,4 +111,7 @@ Materials are the index at the main wavelength. The remarks name the material.
   the light in a real build.
 - The patent gives inches. All lengths were multiplied by 25.4 and the aspheric terms turned into
   mm.
+- The patent calls the aspheric terms a_4, a_5, a_6 and a_7, and its formula is missing in the text.
+  They belong to the powers 4, 6, 8 and 10: so the light of the full opening meets on the axis
+  within 0.002 mm. With the powers 4, 5, 6 and 7 it would be 0.07 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

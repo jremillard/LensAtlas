@@ -69,12 +69,22 @@ serve the visible-spot camera and the range finder.
 
 Materials are the index at the main wavelength. The remarks name the material.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| material | 4.3 um | 3.6 um | 5.1 um |
+|---|---|---|---|
+| 1.406725 | 1.406725 | 1.413222 | 1.397784 |
+| 2.432024 | 2.432024 | 2.434727 | 2.429151 |
+| 2.512965 | 2.512965 | 2.515686 | 2.510511 |
+| 1.661534 | 1.661534 | 1.691581 | 1.617929 |
+| 3.424290 | 3.424290 | 3.427537 | 3.421964 |
+
+Refractive index at each wavelength, printed in the patent.
+
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -1.71138 | 7.81079515E-09 | -2.20302203E-10 | 4.95956491E-12 | -3.41807972E-14 |
-| 3 | 0 | 3.08940027E-07 | 1.20705446E-08 | -1.86223817E-09 | 1.12096013E-10 |
-| 9 | 0 | 2.3387594E-06 | 4.02372309E-06 | -2.75040057E-08 | -9.50558312E-11 |
-| 11 | 0 | 1.58283387E-05 | 1.63495103E-07 | -6.39298349E-08 | 5.08017799E-09 |
+| 2 | -1.71138 | 7.81079515E-09 | -8.67331508E-12 | 7.68734099E-15 | -2.08584022E-18 |
+| 3 | 0 | 3.08940027E-07 | 4.75218291E-10 | -2.88647494E-12 | 6.84051841E-15 |
+| 9 | 0 | 2.3387594E-06 | 1.58414295E-07 | -4.26312941E-11 | -5.80066272E-15 |
+| 11 | 0 | 1.58283387E-05 | 6.43681508E-09 | -9.90914423E-11 | 3.10011482E-13 |
 
 ## Expected results
 
@@ -84,6 +94,8 @@ Materials are the index at the main wavelength. The remarks name the material.
 
 ## Printed but not compared
 
+- The column GIH of the table, 0.4529 inch (11.5 mm). It seems to be the height of the image; the
+  patent does not explain it.
 - Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
@@ -96,4 +108,7 @@ Materials are the index at the main wavelength. The remarks name the material.
 - The patent gives inches. All lengths were multiplied by 25.4 and the aspheric terms turned into
   mm.
 - The middle of the beam is blocked: a disc of 1.2 inch (30.5 mm) diameter in front of surface 1.
+- The patent calls the aspheric terms a_4, a_5, a_6 and a_7, and its formula is missing in the text.
+  They belong to the powers 4, 6, 8 and 10: so the light of the full opening meets on the axis
+  within 0.004 mm. With the powers 4, 5, 6 and 7 it would be 0.4 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

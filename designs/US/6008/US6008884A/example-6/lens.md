@@ -3,7 +3,7 @@
 - lens: US6008884A/example-6
 - source: US6008884A
 - example: Working example 6, in text.md
-- type: lithography lens
+- type: lithography, lenses
 - elements: 28
 - surfaces: sphere, even asphere
 - materials: index
