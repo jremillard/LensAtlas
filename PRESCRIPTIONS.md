@@ -44,7 +44,7 @@ of curvature and c = 1/R.
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
 | Spheres and planes, nothing else | 11,036 | 26% | 3,160 | 1894 to 2026 |
-| Conic constant, on any surface | 20,746 | 49% | 5,056 | 1974 to 2026 |
+| Conic constant, on any surface | 20,744 | 49% | 5,055 | 1974 to 2026 |
 | Even powers of r | 28,620 | 68% | 6,572 | 1975 to 2026 |
 | Odd powers of r | 2,121 | 5% | 553 | 1983 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
@@ -112,7 +112,7 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | 2005 to 2009 | 560 | 1,524 | 611 | 131 | 74 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 468 | 1,569 | 1,096 | 747 | 158 | 2 | r<sup>10</sup> | r<sup>40</sup> | 6 |
 | 2015 to 2019 | 707 | 1,215 | 1,424 | 1,983 | 447 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
-| 2020 to 2024 | 347 | 575 | 634 | 1,467 | 2,283 | 137 | r<sup>16</sup> | r<sup>32</sup> | 11 |
+| 2020 to 2024 | 346 | 577 | 633 | 1,467 | 2,283 | 137 | r<sup>16</sup> | r<sup>32</sup> | 11 |
 | since 2025 | 80 | 264 | 368 | 268 | 534 | 414 | r<sup>16</sup> | r<sup>32</sup> | 8 |
 
 <!-- end of orders -->
@@ -197,7 +197,7 @@ Round aspheres that packages handle wrong more often than others:
 | Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 3,386 | [US11726301B2 table-13](designs/US/11726/US11726301B2/table-13/lens.md) |
 | Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 2,037 | [US7420746B2 example-1](designs/US/7420/US7420746B2/example-1/lens.md) |
 | A conic constant above 50 or below -50 | 6,971 | [US10302906B2 embodiment-2](designs/US/10302/US10302906B2/embodiment-2/lens.md) |
-| Aspheric terms, but no conic constant other than 0 | 9,002 | [US4265529A example-2](designs/US/4265/US4265529A/example-2/lens.md) |
+| Aspheric terms, but no conic constant other than 0 | 9,004 | [US4265529A example-2](designs/US/4265/US4265529A/example-2/lens.md) |
 
 | record | value | lens |
 |---|---:|---:|

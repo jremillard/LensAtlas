@@ -37,8 +37,8 @@ There are **42,041 lenses** from 9,607 sources.
 | &emsp;f/2 to f/4 | 2,503 | 1,082 | 1,421 | 1 to 37 | 0.19 to 400 |
 | &emsp;slower than f/4 | 620 | 361 | 259 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,934 | 340 | 2,594 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field 90 to 120 degrees | 1,668 | 128 | 1,540 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field over 120 degrees | 1,266 | 212 | 1,054 | 2 to 23 | 0.23 to 103 |
+| &emsp;full field 90 to 120 degrees | 1,671 | 128 | 1,543 | 2 to 30 | 0.19 to 194 |
+| &emsp;full field over 120 degrees | 1,263 | 212 | 1,051 | 2 to 23 | 0.23 to 103 |
 | **Telephoto and other narrow fields** | 982 | 711 | 271 | 2 to 27 | 0.6 to 4,100 |
 | &emsp;F-number not given | 29 | 15 | 14 | 3 to 14 | 3.3 to 4,100 |
 | &emsp;f/2 or faster | 101 | 87 | 14 | 3 to 17 | 1 to 1,000 |
@@ -82,7 +82,7 @@ There are **42,041 lenses** from 9,607 sources.
 | mirrors | 1,917 |
 | tilted or decentered parts | 1,157 |
 | several zoom or focus positions | 16,156 |
-| object at a finite distance | 7,692 |
+| object at a finite distance | 7,713 |
 | infrared, beyond 2 um | 182 |
 | extreme ultraviolet | 121 |
 

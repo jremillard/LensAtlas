@@ -40028,3 +40028,427 @@ US/8922/US8922916B2/example-2,ok,,
 US/8922/US8922916B2/example-3,ok,,
 US/8922/US8922916B2/example-4,ok,,
 US/8947/US8947785B2/example-3,corrected,"stop not printed for this example: surface 10 instead of surface 1, shown by oblique rays",
+US/10488/US10488622B2/table-1,corrected,"field, image height",
+US/10488/US10488622B2/table-5,corrected,"field, image height",
+US/10488/US10488623B2/table-5,corrected,"A10 of surface 14, field, image height",
+US/10488/US10488634B2/table-10,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10488/US10488634B2/table-11,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10488/US10488634B2/table-12,corrected,image height,
+US/10488/US10488634B2/table-13,corrected,image height,
+US/10488/US10488634B2/table-14,corrected,object,object distance is printed
+US/10488/US10488634B2/table-15,corrected,object,object distance is printed
+US/10488/US10488634B2/table-16,corrected,object,object distance is printed
+US/10488/US10488634B2/table-17,corrected,"conic constants, field",conic constants as printed: the program had taken 1 off
+US/10488/US10488634B2/table-18,ok,,
+US/10488/US10488634B2/table-19,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10488/US10488634B2/table-2,corrected,object,object distance is printed
+US/10488/US10488634B2/table-20,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10488/US10488634B2/table-3,corrected,image height,
+US/10488/US10488634B2/table-4,corrected,object,object distance is printed
+US/10488/US10488634B2/table-5,corrected,object,object distance is printed
+US/10488/US10488634B2/table-6,corrected,object,object distance is printed
+US/10488/US10488634B2/table-7,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10488/US10488634B2/table-8,corrected,object,object distance is printed
+US/10488/US10488634B2/table-9,ok,,
+US/10509/US10509205B2/table-1,corrected,"field, image height",
+US/10539/US10539761B2/table-1,corrected,"field, image height",
+US/10539/US10539761B2/table-5,corrected,"field, image height",
+US/10539/US10539761B2/table-9,corrected,"field, image height",
+US/10564/US10564404B2/table-17,corrected,field,
+US/10564/US10564404B2/table-3,corrected,field,
+US/10564/US10564404B2/table-9,corrected,"K of surface 4, field",
+US/10606/US10606029B2/table-1,corrected,"field, image height",
+US/10606/US10606029B2/table-5,corrected,"field, image height",
+US/10606/US10606029B2/table-9,corrected,"field, image height",
+US/10634/US10634883B2/table-1,corrected,object,object distance is printed
+US/10634/US10634883B2/table-10,corrected,object,object distance is printed
+US/10634/US10634883B2/table-11,corrected,image height,
+US/10634/US10634883B2/table-12,corrected,object,object distance is printed
+US/10634/US10634883B2/table-13,corrected,"conic constants, object, field, image height",conic constants as printed: the program had taken 1 off; object distance is printed
+US/10634/US10634883B2/table-14,corrected,object,object distance is printed
+US/10634/US10634883B2/table-15,corrected,object,object distance is printed
+US/10634/US10634883B2/table-16,corrected,object,object distance is printed
+US/10634/US10634883B2/table-2,corrected,object,object distance is printed
+US/10634/US10634883B2/table-3,corrected,object,object distance is printed
+US/10634/US10634883B2/table-4,corrected,"conic constants, object, field, image height",conic constants as printed: the program had taken 1 off; object distance is printed
+US/10634/US10634883B2/table-5,corrected,"conic constants, object, field, image height",conic constants as printed: the program had taken 1 off; object distance is printed
+US/10634/US10634883B2/table-6,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10634/US10634883B2/table-7,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10634/US10634883B2/table-8,corrected,object,object distance is printed
+US/10634/US10634883B2/table-9,corrected,object,object distance is printed
+US/10634/US10634884B2/table-10,corrected,image height,
+US/10634/US10634884B2/table-12,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10634/US10634884B2/table-2,corrected,conic constants,conic constants as printed: the program had taken 1 off
+US/10634/US10634884B2/table-4,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10634/US10634884B2/table-6,corrected,image height,
+US/10634/US10634884B2/table-8,corrected,conic constants,conic constants as printed: the program had taken 1 off
+US/10634/US10634884B2/table-9,corrected,"conic constants, image height",conic constants as printed: the program had taken 1 off
+US/10641/US10641992B2/table-1,corrected,"field, image height",
+US/10642/US10642002B2/table-2,corrected,"aperture, field, stop, image height",
+US/10642/US10642002B2/table-8,corrected,"aperture, field, stop, image height",
+US/10739/US10739565B2/table-2,corrected,"aperture, field, stop, image height",
+US/10739/US10739565B2/table-8,corrected,"aperture, field, stop, image height",
+US/10746/US10746962B2/table-1,corrected,"field, stop",
+US/10782/US10782504B2/example-3,ok,,
+US/10795/US10795131B2/table-8,corrected,"aperture, field, stop, image height",
+US/10802/US10802252B2/table-1,corrected,"field, image height",
+US/10802/US10802252B2/table-5,corrected,"field, image height",
+US/10802/US10802252B2/table-9,corrected,"field, image height",
+US/10802/US10802253B2/example-1,ok,,
+US/10802/US10802253B2/example-3,ok,,
+US/10838/US10838172B2/table-1,ok,,
+US/10838/US10838172B2/table-5,ok,,
+US/10838/US10838172B2/table-7,corrected,aperture,F-number belongs to the next examples
+US/10838/US10838178B2/table-1,corrected,"A6 of surface 8, aperture, field",
+US/10838/US10838178B2/table-13,corrected,"A6 of surface 13, aperture, field",
+US/10838/US10838178B2/table-15,unclear,"conic constants, A4 of surface 8, aperture, field","conic constants as printed: the program had taken 1 off; one more term is misprinted, perhaps A8 of surface 4"
+US/10838/US10838178B2/table-17,corrected,"A8 of surface 8, A8 of surface 6, aperture",
+US/10838/US10838178B2/table-19,corrected,"aperture, field",
+US/10838/US10838178B2/table-21,corrected,"aperture, field",
+US/10838/US10838178B2/table-23,corrected,"A6 of surface 5, aperture, field",
+US/10838/US10838178B2/table-3,corrected,"A6 of surface 12, aperture",
+US/10838/US10838178B2/table-5,corrected,aperture,
+US/10838/US10838178B2/table-7,corrected,"conic constants, aperture, field",conic constants as printed: the program had taken 1 off
+US/10838/US10838178B2/table-9,corrected,"aperture, field",
+US/10845/US10845575B2/table-1,corrected,field,
+US/10877/US10877251B2/table-1,corrected,"A8 of surface 9, aperture, field",
+US/10877/US10877251B2/table-11,corrected,aperture,
+US/10877/US10877251B2/table-3,corrected,"A10 of surface 4, aperture",
+US/10877/US10877251B2/table-5,corrected,aperture,
+US/10877/US10877251B2/table-7,corrected,aperture,
+US/10877/US10877251B2/table-9,corrected,"aperture, field",
+US/10901/US10901184B2/example-1,corrected,stop,
+US/10901/US10901184B2/example-2,corrected,stop,
+US/10901/US10901184B2/example-3,corrected,stop,
+US/10901/US10901185B2/table-1,corrected,field,
+US/10901/US10901185B2/table-10,corrected,field,
+US/10901/US10901185B2/table-19,corrected,field,
+US/10901/US10901185B2/table-22,corrected,field,
+US/10901/US10901185B2/table-4,corrected,field,
+US/10901/US10901185B2/table-7,corrected,field,
+US/10921/US10921557B2/table-11,corrected,"focal length, aperture, field, image height",
+US/10921/US10921559B2/table-4,ok,,
+US/10921/US10921560B2/table-10,ok,,
+US/10921/US10921560B2/table-16,ok,,
+US/10921/US10921560B2/table-19,corrected,image height,
+US/10921/US10921560B2/table-22,ok,,
+US/10921/US10921560B2/table-4,corrected,"A12 of surface 3, A12 of surface 4, field, image height",
+US/10921/US10921570B2/table-11,ok,,
+US/10921/US10921570B2/table-14,ok,,
+US/10921/US10921570B2/table-2,ok,,
+US/10921/US10921570B2/table-5,ok,,
+US/10921/US10921570B2/table-8,ok,,
+US/10935/US10935759B2/table-7,corrected,stop,
+US/10942/US10942336B2/table-1,corrected,field,
+US/10942/US10942336B2/table-19,ok,,
+US/10942/US10942336B2/table-4,unclear,"field, focal length",Table 4 repeats the lens of embodiment 3; terms are of another lens
+US/10976/US10976519B2/table-1,ok,,
+US/10976/US10976519B2/table-10,corrected,A10 and A12 of surface 4,
+US/10976/US10976519B2/table-19,ok,,
+US/10976/US10976519B2/table-4,ok,,
+US/10976/US10976523B2/table-10,corrected,A14 of surface 1,
+US/10976/US10976523B2/table-13,corrected,"A10 of surface 15, A18 of surface 6, field",blur at the edge comes from the few printed digits
+US/10976/US10976523B2/table-16,corrected,"A14 of surface 2, A4 of surface 1, image height",
+US/10976/US10976523B2/table-19,corrected,"A18 of surface 13, field",
+US/10976/US10976524B2/example-1,ok,,
+US/10976/US10976524B2/example-2,corrected,field,
+US/10976/US10976524B2/example-3,corrected,field,
+US/10976/US10976524B2/example-4,corrected,field,
+US/10976/US10976524B2/example-5,corrected,field,
+US/10976/US10976524B2/example-7,corrected,field,
+US/10983/US10983311B2/table-1,ok,,
+US/10983/US10983311B2/table-10,ok,,
+US/10983/US10983311B2/table-7,ok,,
+US/10989/US10989901B2/example-1,corrected,stop,
+US/10989/US10989901B2/example-2,corrected,stop,
+US/10996/US10996440B2/table-11,corrected,field,
+US/10996/US10996440B2/table-14,ok,,
+US/10996/US10996440B2/table-17,ok,,
+US/10996/US10996440B2/table-2,corrected,"A8 of surface 9, field",
+US/10996/US10996440B2/table-20,ok,,
+US/10996/US10996441B2/table-1,ok,,
+US/10996/US10996441B2/table-10,corrected,"aspheric terms, focal length, aperture, field",had the aspheric terms of Table 14; blur at the edge comes from the few printed digits
+US/10996/US10996441B2/table-16,corrected,"focal length, aperture",focal length table exchanged in the patent; blur at the edge comes from the few printed digits
+US/10996/US10996441B2/table-22,corrected,"focal length, aperture, field",focal length table exchanged in the patent; blur at the edge comes from the few printed digits
+US/10996/US10996441B2/table-25,corrected,aperture,blur at the edge comes from the few printed digits
+US/10996/US10996441B2/table-28,corrected,"focal length, aperture",blur at the edge comes from the few printed digits
+US/10996/US10996441B2/table-34,corrected,aperture,blur at the edge comes from the few printed digits
+US/10996/US10996441B2/table-37,corrected,"aperture, field",blur at the edge comes from the few printed digits
+US/10996/US10996441B2/table-40,corrected,aperture,blur at the edge comes from the few printed digits
+US/11009/US11009681B2/table-1,ok,,
+US/11009/US11009681B2/table-11,ok,,
+US/11009/US11009681B2/table-3,ok,,
+US/11009/US11009681B2/table-5,ok,,
+US/11009/US11009681B2/table-7,ok,,
+US/11009/US11009681B2/table-9,ok,,
+US/11029/US11029494B2/table-10,corrected,focal length,
+US/11029/US11029494B2/table-7,corrected,focal length,
+US/11029/US11029495B2/table-1,ok,,
+US/11029/US11029495B2/table-10,corrected,field,
+US/11029/US11029495B2/table-13,corrected,field,
+US/11029/US11029495B2/table-16,ok,,
+US/11029/US11029495B2/table-19,ok,,
+US/11029/US11029495B2/table-22,corrected,field,
+US/11029/US11029495B2/table-7,ok,,
+US/11029/US11029501B2/table-10,ok,,
+US/11029/US11029501B2/table-16,ok,,
+US/11029/US11029501B2/table-19,ok,,
+US/11029/US11029501B2/table-7,ok,,
+US/11054/US11054611B2/table-1,ok,,
+US/11054/US11054611B2/table-10,ok,,
+US/11054/US11054611B2/table-13,ok,,
+US/11054/US11054611B2/table-16,corrected,focal length,
+US/11054/US11054611B2/table-19,ok,,
+US/11054/US11054611B2/table-22,ok,,
+US/11054/US11054611B2/table-25,ok,,
+US/11054/US11054611B2/table-7,corrected,A16 of surface 6,
+US/11054/US11054615B2/table-13,corrected,field,
+US/11067/US11067777B2/table-11,corrected,"aperture, field, image height",
+US/11067/US11067777B2/table-14,corrected,"aperture, field, image height",
+US/11067/US11067777B2/table-17,corrected,"aperture, field, image height",
+US/11067/US11067777B2/table-2,corrected,"aperture, field",
+US/11067/US11067777B2/table-20,corrected,"aperture, field, image height",
+US/11067/US11067777B2/table-23,corrected,"A8 of surface 1, A8 of surface 3, A8 of surface 5, A8 of surface 10, A8 of surface 12, aperture, field, image height",
+US/11067/US11067777B2/table-29,corrected,"aperture, field",
+US/11067/US11067777B2/table-32,corrected,"aperture, field",
+US/11067/US11067777B2/table-35,corrected,"aperture, field",
+US/11067/US11067777B2/table-38,corrected,"aperture, field",
+US/11067/US11067777B2/table-41,corrected,"focal length, aperture, field",
+US/11067/US11067777B2/table-44,corrected,"aperture, field, image height",
+US/11067/US11067777B2/table-5,corrected,"aperture, field, image height",
+US/11067/US11067777B2/table-8,corrected,"aperture, field, image height",
+US/11073/US11073678B2/table-10,corrected,"field, image height",
+US/11073/US11073678B2/table-13,corrected,"field, image height",
+US/11073/US11073678B2/table-16,ok,,
+US/11073/US11073678B2/table-19,ok,,
+US/11073/US11073678B2/table-22,corrected,"A4 of surface 1, A6 of surface 1, A8 of surface 1, A10 of surface 1, A12 of surface 1, A14 of surface 1, field, image height",
+US/11073/US11073678B2/table-25,ok,,
+US/11073/US11073678B2/table-4,corrected,"focal length, field, image height",
+US/11073/US11073678B2/table-7,corrected,"field, image height",
+US/11092/US11092781B2/example-1,unclear,,rays meet on the axis only roughly; the meaning of the row A (conic constant) is a guess
+US/11092/US11092781B2/example-3,unclear,,rays meet on the axis only roughly; the meaning of the row A (conic constant) is a guess
+US/11092/US11092783B2/table-10,ok,,
+US/11092/US11092783B2/table-13,ok,,
+US/11092/US11092783B2/table-7,ok,,
+US/11092/US11092787B2/table-10,corrected,field,
+US/11092/US11092787B2/table-3,corrected,"conic constants, aperture, field",conic constants as printed: the program had taken 1 off
+US/11092/US11092787B2/table-4,corrected,"aperture, field",
+US/11092/US11092787B2/table-5,corrected,field,
+US/11092/US11092787B2/table-7,corrected,field,
+US/11092/US11092787B2/table-8,corrected,field,
+US/11092/US11092787B2/table-9,corrected,field,
+US/11112/US11112584B2/table-1,ok,,
+US/11112/US11112584B2/table-10,corrected,yes,focal length 7.48 -> 7.50
+US/11112/US11112584B2/table-13,ok,,
+US/11112/US11112584B2/table-16,corrected,yes,"surface 2: four broken numbers (""-2.1910+00"") had been lost"
+US/11112/US11112584B2/table-19,ok,,
+US/11112/US11112584B2/table-22,ok,,
+US/11112/US11112584B2/table-7,corrected,yes,terms A8 to A12 of surfaces 5 and 11 had been lost (broken exponents)
+US/11112/US11112585B2/table-1,corrected,yes,image height image height 4.95 -> 3.33
+US/11112/US11112586B2/table-1,ok,,
+US/11112/US11112586B2/table-19,corrected,yes,focal length 4.66 -> 4.70
+US/11112/US11112586B2/table-22,ok,,
+US/11112/US11112586B2/table-28,corrected,yes,focal length 4.44 -> 4.50
+US/11112/US11112586B2/table-31,ok,,
+US/11112/US11112586B2/table-4,ok,,
+US/11112/US11112586B2/table-7,corrected,yes,"heading ""Al 8"" for A18: A18 stood in the column A20, A18 was missing"
+US/11112/US11112589B2/table-1,ok,,
+US/11112/US11112589B2/table-10,ok,,
+US/11112/US11112589B2/table-13,corrected,yes,focal length 2.77 -> 2.79; image height image height 2.27 -> 2.40
+US/11112/US11112589B2/table-4,ok,,
+US/11112/US11112589B2/table-7,ok,,
+US/11131/US11131835B2/example-2,ok,,
+US/11131/US11131835B2/example-3,ok,,
+US/11131/US11131835B2/example-4,corrected,yes,"surface 10: A12 244.0675 -> 0.02440675, A18 -504618 -> -5.04618E-05"
+US/11131/US11131835B2/example-5,corrected,yes,surfaces 7 to 11 had the terms of another example; now its own Table 5
+US/11131/US11131835B2/example-7,ok,,
+US/11131/US11131835B2/example-8,ok,,
+US/11169/US11169360B2/table-1,corrected,yes,half field image height 0.63 -> 41.2
+US/11169/US11169360B2/table-10,ok,,
+US/11169/US11169360B2/table-13,ok,,
+US/11169/US11169360B2/table-16,ok,,
+US/11169/US11169360B2/table-22,ok,,
+US/11169/US11169360B2/table-4,corrected,yes,half field image height 0.63 -> 41.3
+US/11169/US11169360B2/table-7,ok,,
+US/11169/US11169362B2/table-1,ok,,
+US/11169/US11169362B2/table-15,corrected,yes,minus sign lost in the patent text: A20 of surface 7
+US/11169/US11169362B2/table-17,ok,,
+US/11169/US11169362B2/table-3,ok,,
+US/11169/US11169362B2/table-5,ok,,
+US/11169/US11169362B2/table-7,unclear,yes,"rays do not meet well (0.03 mm at half aperture), numbers agree with the text"
+US/11187/US11187875B2/example-1,corrected,yes,stop between lenses first and second was missing
+US/11187/US11187875B2/example-2,corrected,yes,stop between lenses first and second was missing
+US/11226/US11226473B2/table-7,corrected,yes,focal length 5.9 -> 5.86; F-number 1.88 -> 1.82; edge rays cannot be traced: terms printed with five decimals only
+US/11262/US11262548B2/table-9,corrected,yes,half field 19.375 -> 38.75
+US/11269/US11269161B2/table-1,ok,,
+US/11269/US11269161B2/table-3,ok,,
+US/11269/US11269161B2/table-5,ok,,
+US/11269/US11269161B2/table-7,ok,,
+US/11307/US11307386B2/example-10,ok,,
+US/11307/US11307386B2/example-7,ok,,
+US/11307/US11307387B2/table-10,corrected,yes,focal length 4.23 -> 4.26; F-number 1.27 added; all aspheric terms were those of embodiment 5 (Table 14); now those of its own Table 11
+US/11307/US11307387B2/table-16,corrected,yes,focal length 4.23 -> 4.25; F-number 1.27 added; surface 9: A8 had been lost
+US/11307/US11307387B2/table-19,corrected,yes,F-number 1.46 -> 1.48; surface 13: A16 to A20 had been lost
+US/11307/US11307387B2/table-4,corrected,yes,"F-number 1.27 added; minus sign lost in the patent text: A6 of surface 12, A6 of surface 13"
+US/11307/US11307387B2/table-7,corrected,yes,focal length 4.24 -> 4.26; F-number 1.28 added
+US/11333/US11333843B2/example-2,ok,,
+US/11333/US11333848B2/example-1,corrected,yes,F-number 3.64 -> 2.27
+US/11333/US11333848B2/example-2,ok,,
+US/11333/US11333848B2/example-3,ok,,
+US/11333/US11333848B2/example-5,ok,,
+US/11333/US11333848B2/example-6,ok,,
+US/11340/US11340424B2/table-11,corrected,yes,F-number 1.679 added; half field 39.366 added
+US/11340/US11340424B2/table-15,corrected,yes,F-number 1.553 added; half field 38.86 added
+US/11340/US11340424B2/table-17,corrected,yes,F-number 1.546 added; half field 38.86 added
+US/11340/US11340424B2/table-19,corrected,yes,F-number 2 -> 1.490; half field 71.5 -> 38.96
+US/11340/US11340424B2/table-3,corrected,yes,F-number 1.967 added; half field 38.99 added
+US/11340/US11340424B2/table-5,corrected,yes,F-number 1.894 added; half field 38.995 added
+US/11340/US11340424B2/table-7,corrected,yes,F-number 1.786 added; half field 39.19 added
+US/11340/US11340424B2/table-9,corrected,yes,F-number 1.769 added; half field 38.99 added
+US/11340/US11340429B2/table-3,ok,,
+US/11347/US11347028B2/example-2,corrected,yes,stop between lenses second and third was missing
+US/11347/US11347028B2/example-3,corrected,yes,stop between lenses second and third was missing
+US/11353/US11353683B2/table-1,corrected,yes,half field 20 -> 40; false image height row removed
+US/11360/US11360285B2/table-1,unclear,yes,"column A is r^4 and K is 0, as in the six other examples; A had been taken as the conic constant"
+US/11366/US11366289B2/table-1,ok,,
+US/11366/US11366289B2/table-15,corrected,yes,surface 12: A4 0.077804 -> 0.0077804
+US/11366/US11366289B2/table-17,corrected,yes,"surface 11: K -1.4650 had been lost (""56.n"" for the Abbe number); Abbe number of element 6 12.52 -> 56.11"
+US/11366/US11366289B2/table-5,ok,,
+US/11372/US11372208B2/table-1,ok,,
+US/11372/US11372208B2/table-10,corrected,yes,minus sign lost in the patent text: A12 of surface 4
+US/11372/US11372208B2/table-13,corrected,yes,"minus sign lost in the patent text: A16 of surface 5, A20 of surface 2, A10 of surface 10, A6 of surface 7"
+US/11372/US11372208B2/table-16,corrected,yes,minus sign lost in the patent text: A16 of surface 4
+US/11372/US11372208B2/table-4,ok,,
+US/11372/US11372208B2/table-7,corrected,yes,half field 30.7 -> 30.6
+US/11372/US11372214B2/table-10,corrected,yes,surface 2: A14 -1.001 -> 1.001
+US/11372/US11372214B2/table-4,ok,,
+US/11385/US11385439B2/table-1,corrected,yes,focal length 5.42 -> 5.51
+US/11385/US11385439B2/table-4,corrected,yes,focal length 5.42 -> 5.51; half field 6 -> 23.2
+US/11402/US11402609B2/table-8,corrected,yes,"focal length 2 -> 2.41; columns B, C, D, E are r^4 to r^10 (stood one power too high), K as printed"
+US/11415/US11415776B2/table-9,ok,,
+US/11422/US11422341B2/table-10,corrected,yes,focal length 2.25 -> 2.26; half field 58.4 -> 58.5
+US/11422/US11422341B2/table-13,ok,,
+US/11422/US11422341B2/table-16,ok,,
+US/11422/US11422341B2/table-4,ok,,
+US/11435/US11435557B2/table-7,corrected,yes,focal length 6 -> 6.20; image height image height 9 -> 4.7; edge rays cannot be traced: terms printed with five decimals only
+US/11442/US11442247B2/table-11,corrected,yes,half field 15 -> 60
+US/11442/US11442247B2/table-3,corrected,yes,half field 5 -> 55
+US/11442/US11442247B2/table-5,corrected,yes,"half field 6 -> 60; surface 12: A6 to A16 had been lost (""-5.541 E-02"")"
+US/11442/US11442247B2/table-9,corrected,yes,half field 12 -> 55
+US/11460/US11460672B2/table-1,ok,,
+US/11460/US11460672B2/table-5,ok,,
+US/11460/US11460672B2/table-7,ok,,
+US/11460/US11460672B2/table-9,ok,,
+US/11474/US11474326B2/example-1,corrected,yes,half field 50 -> 12.66
+US/11474/US11474326B2/example-2,corrected,yes,half field 12.445 added
+US/11474/US11474328B2/example-1,ok,,
+US/11474/US11474328B2/example-2,ok,,
+US/11474/US11474328B2/example-5,ok,,
+US/11480/US11480767B2/table-9,corrected,yes,half field 40.97 added
+US/11480/US11480769B2/table-1,corrected,yes,half field 21.1 -> 42.2
+US/11493/US11493731B2/table-1,ok,,
+US/11493/US11493731B2/table-10,ok,,
+US/11493/US11493731B2/table-13,ok,,
+US/11493/US11493731B2/table-19,ok,,
+US/11493/US11493731B2/table-22,corrected,yes,image height image height 3.6 -> 3.63
+US/11493/US11493731B2/table-4,ok,,
+US/11493/US11493731B2/table-7,corrected,yes,image height image height 3.64 -> 3.65
+US/11493/US11493733B2/table-10,corrected,yes,image height image height 3.31 -> 2.93
+US/11493/US11493733B2/table-22,ok,,
+US/11493/US11493733B2/table-25,ok,,
+US/11493/US11493733B2/table-4,ok,,
+US/11493/US11493736B2/table-16,corrected,yes,focal length 4.05 -> 4.10; image height image height 3.48 -> 3.52
+US/11493/US11493736B2/table-4,ok,,
+US/11500/US11500177B2/example-1,corrected,yes,half field 15.1 added
+US/11500/US11500177B2/example-2,corrected,yes,half field 15.1 added
+US/11500/US11500177B2/example-3,corrected,yes,half field 15.1 added
+US/11500/US11500177B2/example-4,corrected,yes,half field 15.0 added
+US/11500/US11500177B2/example-5,corrected,yes,half field 15.0 added
+US/11500/US11500182B2/example-2,corrected,yes,stop between lenses first and second was missing
+US/11500/US11500182B2/example-3,corrected,yes,surface 9: A14 -0.522214 -> 0.522214; stop between lenses first and second was missing
+US/11500/US11500182B2/example-4,unclear,yes,"A8 of surface 6 probably misprinted, kept; stop between lenses first and second was missing"
+US/11513/US11513319B2/example-2,ok,,
+US/11513/US11513319B2/example-4,ok,,
+US/11513/US11513319B2/example-5,ok,,
+US/11525/US11525980B2/table-16,ok,,
+US/11525/US11525980B2/table-19,ok,,
+US/11525/US11525980B2/table-25,corrected,yes,focal length 2 -> 2.06; half field 6 -> 89.0
+US/11531/US11531190B2/table-15,unclear,yes,"aspheric terms are for a scaled height, scale not printed; rays do not meet"
+US/11543/US11543634B2/example-2,corrected,yes,"heading ""Al2"" for A12: terms A12 to A20 stood one power too high"
+US/11543/US11543634B2/example-4,corrected,yes,"heading ""Al2"" for A12: terms A12 to A20 stood one power too high"
+US/11543/US11543634B2/example-7,ok,,
+US/11550/US11550124B2/table-3,corrected,yes,focal length 6.1 added; half field 37.8 added
+US/11550/US11550124B2/table-4,corrected,yes,focal length 6.13 -> 6.1; half field 37.5 added
+US/11561/US11561377B2/table-1,ok,,
+US/11561/US11561377B2/table-11,ok,,
+US/11561/US11561377B2/table-13,ok,,
+US/11561/US11561377B2/table-15,corrected,yes,surface 3: A16 to A20 had been lost
+US/11561/US11561377B2/table-3,ok,,
+US/11561/US11561377B2/table-5,ok,,
+US/11561/US11561377B2/table-7,corrected,yes,minus sign lost in the patent text: A20 of surface 4
+US/11561/US11561377B2/table-9,ok,,
+US/11567/US11567295B2/table-3,ok,,
+US/11567/US11567295B2/table-7,ok,,
+US/11567/US11567295B2/table-9,ok,,
+US/11567/US11567298B2/example-10,ok,,
+US/11567/US11567298B2/example-14,ok,,
+US/11567/US11567298B2/example-15,ok,,
+US/11567/US11567298B2/example-7,ok,,
+US/11573/US11573402B2/table-11,corrected,yes,half field 81 -> 40.7
+US/11573/US11573402B2/table-14,corrected,yes,half field 45.5 -> 41.3
+US/11573/US11573402B2/table-17,ok,,
+US/11573/US11573402B2/table-20,ok,,
+US/11573/US11573402B2/table-23,ok,,
+US/11573/US11573402B2/table-26,ok,,
+US/11573/US11573402B2/table-29,ok,,
+US/11573/US11573402B2/table-5,corrected,yes,focal length 4.57 -> 4.54; F-number 1.79 -> 1.84; half field 71 -> 41.0
+US/11573/US11573402B2/table-8,corrected,yes,half field 71 -> 41.3
+US/11573/US11573403B2/table-1,ok,,
+US/11579/US11579405B2/table-13,ok,,
+US/11579/US11579405B2/table-7,ok,,
+US/11579/US11579406B2/table-11,ok,,
+US/11579/US11579406B2/table-13,ok,,
+US/11579/US11579406B2/table-3,ok,,
+US/11579/US11579406B2/table-5,ok,,
+US/11579/US11579406B2/table-7,ok,,
+US/11579/US11579406B2/table-9,ok,,
+US/11579/US11579407B2/table-1,ok,,
+US/11579/US11579407B2/table-11,ok,,
+US/11579/US11579407B2/table-13,ok,,
+US/11579/US11579407B2/table-15,ok,,
+US/11579/US11579407B2/table-17,ok,,
+US/11579/US11579407B2/table-19,ok,,
+US/11579/US11579407B2/table-3,ok,,
+US/11579/US11579407B2/table-5,ok,,
+US/11579/US11579407B2/table-7,ok,,
+US/11598/US11598934B2/table-11,corrected,yes,"minus sign lost in the patent text: A10 of surface 2, A10 of surface 3, A12 of surface 4, A12 of surface 8, A10 of surface 12, A12 of surface 13, A12 of surface 14, A18 of surface 2, A18 of surface 3"
+US/11598/US11598934B2/table-15,ok,,
+US/11614/US11614600B2/table-1,corrected,yes,F-number 2.06 added; half field 90 added
+US/11614/US11614600B2/table-2,corrected,yes,F-number 2.22 added; half field 62 added
+US/11614/US11614600B2/table-3,ok,,
+US/11630/US11630283B2/table-11,unclear,yes,"rays off the axis do not meet, higher aspheric terms seem to be missing in the patent"
+US/11630/US11630283B2/table-3,unclear,yes,"rays off the axis do not meet, higher aspheric terms seem to be missing in the patent"
+US/11630/US11630283B2/table-5,unclear,yes,"surface 7: A10 -2.6602 -> -0.26602, surface 5: A20 0.029499 -> 0.0029499; rays off the axis do not meet, higher aspheric terms seem to be missing in the patent"
+US/11635/US11635587B2/example-1,ok,,
+US/11635/US11635587B2/example-2,ok,,
+US/11635/US11635587B2/example-3,ok,,
+US/11635/US11635587B2/example-4,ok,,
+US/11635/US11635587B2/example-5,ok,,
+US/11635/US11635587B2/example-6,ok,,
+US/11635/US11635588B2/table-14,ok,,
+US/11635/US11635588B2/table-2,corrected,yes,half field 53 -> 40.1; minus sign lost in the patent text: A20 of surface 9
+US/11635/US11635588B2/table-20,corrected,yes,minus sign lost in the patent text: A20 of surface 2
+US/11635/US11635588B2/table-23,corrected,yes,minus sign lost in the patent text: A10 of surface 7
+US/11644/US11644642B2/table-5,corrected,yes,F-number 2.18 -> 2.14; edge rays cannot be traced: terms printed with three decimals only
+US/11644/US11644647B2/table-15,corrected,yes,F-number 1.583 added; half field 39.8 added
+US/11644/US11644647B2/table-19,corrected,yes,F-number 1.590 added; half field 37.32 added
+US/11644/US11644647B2/table-21,corrected,yes,F-number 1.680 added; half field 37.19 added
+US/11644/US11644647B2/table-31,corrected,yes,F-number 2.039 added; half field 37.8525 added
+US/11644/US11644647B2/table-41,corrected,yes,F-number 1.610 added; half field 38.65 added
+US/11644/US11644647B2/table-43,corrected,yes,F-number 1.750 added; half field 38.825 added
+US/11644/US11644647B2/table-47,corrected,yes,F-number 1.687 added; half field 38.4505 added
+US/11644/US11644647B2/table-49,corrected,yes,F-number 1.793 added; half field 38.448 added
+US/11644/US11644647B2/table-51,corrected,yes,F-number 1.691 added; half field 40.2145 added
+US/11644/US11644647B2/table-55,corrected,yes,F-number 2.365 added; half field 39.224 added
+US/11644/US11644647B2/table-57,corrected,yes,F-number 1.845 added; half field 40.901 added
+US/11644/US11644647B2/table-7,corrected,yes,F-number 1.581 added; half field 40.109 added
