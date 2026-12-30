@@ -32468,3 +32468,14 @@ US/7110/US7110190B2/embodiment-2,ok,,
 US/7110/US7110190B2/embodiment-3,ok,,
 US/7110/US7110190B2/embodiment-4,ok,,
 US/7113/US7113345B2/example-1,ok,,
+US/5907/US5907442A/embodiment-1,corrected,note,"numbers fine; the opening must stand 60 to 110 mm beside the axis (traced), the patent prints no shift: note added"
+US/5907/US5907442A/embodiment-2,corrected,note,numbers fine; note about the opening beside the axis
+US/6104/US6104553A/embodiment-1,corrected,expected values,back focus without filter and f1/f added
+US/6104/US6104553A/embodiment-2,corrected,expected values,back focus without filter and f1/f added
+US/6104/US6104553A/embodiment-3,corrected,expected values,back focus without filter and f1/f added
+US/6104/US6104553A/embodiment-4,corrected,expected values,back focus without filter and f1/f added
+US/6236/US6236501B1/table-1,ok,,
+US/6246/US6246517B1/table-1,corrected,expected values,front focus and entrance pupil added; both follow to 4 digits
+US/6507/US6507443B2/table-1,ok,,
+US/7154/US7154683B1/example-1,corrected,radii,negative lens turned round: claims 12 to 14 against table I; image distance now 10.588 for 10.58
+US/7154/US7154683B1/example-2,corrected,radii,"negative lens turned round, as in example 1"
