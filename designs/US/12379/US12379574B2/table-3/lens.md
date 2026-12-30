@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- **Doubtful values:** with the printed aspheric terms real rays do not meet. The terms fall off so
+  slowly with the power that they seem to be meant for a height divided by a normalization radius,
+  but the patent tells none. The first-order values are not affected.

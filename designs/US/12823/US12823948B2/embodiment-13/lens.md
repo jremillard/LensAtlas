@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 | 12 | 79 | 4.06E-03 | -6.93E-05 | -1.55E-04 | -1.42E-05 | 1.17E-06 | 2.06E-07 | -1.88E-08 |
 | 13 | -62.1 | 6.51E-03 | 9.63E-04 | -1.53E-03 | 4.29E-04 | -5.74E-05 | 4.35E-06 | -1.91E-07 |
 | 14 | -1.89 | 8.11E-03 | 8.17E-04 | -2.56E-03 | 1.11E-03 | -2.61E-04 | 3.74E-05 | -3.21E-06 |
-| 15 | -0.0000153 | -2.71E-03 | -6.44E-03 | 9.81E-03 | -1.47E-02 | 1.37E-02 | -2.3E-04 | 3.37E-03 |
+| 15 | -0.0000153 | -2.71E-03 | -6.44E-03 | 9.81E-03 | -1.47E-02 | 1.37E-02 | -8.23E-03 | 3.37E-03 |
 | 16 | -1.74 | -1.34E-02 | -1.59E-03 | 1.69E-03 | -1.03E-03 | 3.36E-04 | 3.68E-05 | -8.96E-05 |
 
 | surface | A18 | A20 |
@@ -82,7 +82,6 @@ Materials are index / Abbe number.
 | 3 | -1.23E-09 | 1.88E-11 |
 | 7 | 2.12E-07 | -6.26E-09 |
 | 8 | -3.65E-08 | 1.21E-09 |
-| 9 | 0 | 0 |
 | 10 | 2.78E-06 | -1.37E-07 |
 | 11 | 8.85E-10 | 2.62E-13 |
 | 12 | -8.3E-11 | -4.18E-12 |
@@ -106,3 +105,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints A14 of surface 15 as "-.23E-03", a digit is lost. The neighboring terms and the
+  sister embodiments point to about -8E-03, so -8.23E-03 is used.

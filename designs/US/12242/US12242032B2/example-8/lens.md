@@ -106,3 +106,5 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- The patent prints the aspheric terms with four or five decimals. The high ones cancel each other,
+  so rays near the edge of the field do not meet well.

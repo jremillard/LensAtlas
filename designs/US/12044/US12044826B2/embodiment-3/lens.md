@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 6 | 99 | -5.5091E-02 | 5.7193E-03 | -2.8144E-02 | 6.3125E-02 | -1.0533E-01 | 1.0126E-01 | -5.1896E-02 |
 | 7 | 16.5401 | -4.5913E-02 | -1.1094E-02 | 4.3449E-02 | -9.7687E-02 | 1.2504E-01 | -9.7741E-02 | 4.598E-02 |
 | 8 | -54.3418 | -5.2874E-03 | -7.475E-03 | 6.8537E-03 | -7.0533E-03 | 3.6809E-03 | -1.0805E-03 | 1.8294E-04 |
-| 9 | -0.408 | 1.1685E-02 | -9.2207E-03 | 7.9943E-03 | 5.9421E-03 | 2.3824E-03 | -5.2122E-04 | 6.4028E-05 |
+| 9 | -0.408 | 1.1685E-02 | -9.2207E-03 | 7.9943E-03 | -5.9421E-03 | 2.3824E-03 | -5.2122E-04 | 6.4028E-05 |
 | 10 | -6.5322 | -8.7255E-02 | 3.7498E-02 | -1.502E-02 | 4.6126E-03 | -8.6859E-04 | 9.8214E-05 | -6.5687E-06 |
 | 11 | -99 | 9.9166E-03 | -1.3672E-02 | 4.9745E-03 | -1.0888E-03 | 1.5902E-04 | -1.5697E-05 | 9.9399E-07 |
 
@@ -108,3 +108,6 @@ Materials are index / Abbe number.
 - Focal length: the table gives 5.074 mm and the patent prints 5.19. The indices are printed with
   two decimals only, which explains the difference. The tolerance of the expected value is wide
   enough for this.
+- The patent prints A10 of surface 9 as 5.9421E-03. With -0.0059421 the image of a point is about
+  6.3 um wide per mm of focal length in place of more than 200, so the printed number is a misprint.
+  The table has the corrected number.

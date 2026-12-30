@@ -111,3 +111,6 @@ Materials are index / Abbe number.
 - Focal length: the table gives 6.460 mm and the patent prints 6.32. The indices are printed with
   two decimals only, which explains the difference. The tolerance of the expected value is wide
   enough for this.
+- **Doubtful values:** at full aperture real rays do not meet, not even on the axis; at half
+  aperture they do. One of the high aspheric terms is probably misprinted, but no single change of
+  sign or power of ten repairs it.

@@ -80,3 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the aspheric terms with three decimals. That is too coarse for the high ones:
+  real rays far from the axis do not meet in a point. The first-order values are not affected.

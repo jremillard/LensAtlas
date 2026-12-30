@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 2 | -9.05 | 2.39E-03 | -3.08E-04 | 6.31E-05 | -8.25E-06 | 6.6E-07 | -3E-08 | 6.45E-10 |
 | 3 | 4.8 | 1.03E-03 | -3.41E-04 | 8.24E-05 | -1.09E-05 | 7.78E-07 | -2.2E-08 | -4.77E-10 |
 | 7 | 0.819 | -9.18E-04 | 5.48E-04 | -7.7E-04 | 4.37E-04 | -1.47E-04 | 3.02E-05 | -3.75E-06 |
-| 8 | -0.0000000000851 | 6.59E-03 | -1.57E-03 | 3.5E-04 | -1.01E-04 | 3.05E-05 | -6.65E-06 | 9E-07 |
+| 8 | -0.851 | 6.59E-03 | -1.57E-03 | 3.5E-04 | -1.01E-04 | 3.05E-05 | -6.65E-06 | 9E-07 |
 | 9 | 3.05 | -3.07E-04 | 2.03E-04 | 2.36E-05 | -2.29E-06 | 0 | 0 | 0 |
 | 10 | -0.981 | -5.16E-03 | 1.09E-03 | 4.78E-04 | 7.95E-05 | -2.53E-04 | 1.31E-04 | -3.24E-05 |
 | 11 | -95.5 | -3.61E-03 | -3.15E-05 | 1.95E-04 | -5.14E-05 | -3.97E-06 | 4.98E-07 | 3.67E-10 |
@@ -82,7 +82,6 @@ Materials are index / Abbe number.
 | 3 | 4.32E-11 | -6.86E-13 |
 | 7 | 2.58E-07 | -7.64E-09 |
 | 8 | -6.78E-08 | 2.13E-09 |
-| 9 | 0 | 0 |
 | 10 | 3.99E-06 | -1.96E-07 |
 | 11 | 1.92E-10 | -2.47E-17 |
 | 12 | 5.58E-11 | -4.45E-11 |
@@ -106,3 +105,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints K of surface 8 as "-8.51E-011". It is read as -8.51E-01.

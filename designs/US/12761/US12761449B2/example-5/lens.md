@@ -113,3 +113,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints A16 and higher with three decimals only (0.000 or 0.001), and the others with
+  two digits. That is too coarse for real rays: they do not meet in a point. The first-order values
+  are not affected.

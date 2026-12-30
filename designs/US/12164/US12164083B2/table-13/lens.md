@@ -31,7 +31,7 @@ system". It has 7 elements and 12 aspheric surfaces. The focal length is 3.166 m
 ## System
 
 - Object at infinity.
-- Stop: 0.114 behind surface 4, the middle of the space.
+- Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
