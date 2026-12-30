@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 81.4 to 194.2
 - f_number: 4
+- half_field_deg: 15 to 6.25
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 15 elements with spherical
-surfaces only. The focal length is 81.4 to 194.2 mm at f/4. The table gives 3 positions.
+surfaces only. The focal length is 81.4 to 194.2 mm at f/4, with a half field of 15 to 6.25 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -30,14 +32,14 @@ surfaces only. The focal length is 81.4 to 194.2 mm at f/4. The table gives 3 po
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d5 | d12 | d15 | d27 |
-|---|---|---|---|---|---|
-| 1 | 81.4 | 1.65 | 29.52 | 12 | 40.39547 |
-| 2 | 122.4 | 22.38 | 19.62 | 1.17 | 40.39048 |
-| 3 | 194.2 | 37.65 | 2.23 | 3.29 | 40.40497 |
+| position | focal length | d5 | d12 | d15 | d27 | half field (deg) |
+|---|---|---|---|---|---|---|
+| 1 | 81.4 | 1.65 | 29.52 | 12 | 40.39547 | 15 |
+| 2 | 122.4 | 22.38 | 19.62 | 1.17 | 40.39048 | not given |
+| 3 | 194.2 | 37.65 | 2.23 | 3.29 | 40.40497 | 6.25 |
 
 ## Prescription
 
@@ -88,6 +90,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The printed focal length of surfaces 16 to 19 is 59.97, the calculated one 61.11. In the other
+  examples it agrees to four digits, and their images are about four times sharper on the axis. So
+  one more number of surfaces 16 to 19 must be wrong in the print. Several changes of one digit
+  would fit, so the table stays as printed there.
+- Field: the text gives 12.5 to 30 degrees for the lenses of this invention together.
 - One misprint of the patent text is corrected here: the radius of surface 20 is -519.351, the
   patent text has -39.351. A digit is lost in the text. With this number the focal lengths at all
   positions and the printed focal length of the last group follow, and the image stays in one place.

@@ -7,8 +7,8 @@
 - elements: 7
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: infinity and finite
 - focal_length_mm: 85
 - f_number: 1.4
 - half_field_deg: 14
@@ -19,7 +19,7 @@
 
 A photographic lens by Nikon Corporation from the patent "Gauss type near focus lens". It has 7
 elements with spherical surfaces only. The focal length is 85 mm at f/1.4, with a half field of 14
-degrees.
+degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,11 +29,16 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 9. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 14 degrees.
+- Field: not given in the text for every position.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | half field (deg) | object distance | d8 | d14 |
+|---|---|---|---|---|---|
+| 1 | 85 | 14 | infinity | 28.4636 | 38.6553 |
+| 2 | not given | not given | 738.497 | 15.8372 | 51.2848 |
 
 ## Prescription
 
@@ -46,13 +51,13 @@ degrees.
 | 5 | 36.619 | 6 | 1.6935 / 53.76 | element 3 |
 | 6 | 57.764 | 2.6 | air |  |
 | 7 | 94.999 | 3 | 1.7847 / 26.07 | element 4 |
-| 8 | 24.998 | 28.4636 | air |  |
+| 8 | 24.998 | d8 | air |  |
 | 9 | -26.781 | 3 | 1.7552 / 27.64 | element 5 |
 | 10 | -330.374 | 2.768 | air |  |
 | 11 | -89.408 | 6.6 | 1.84042 / 43.3 | element 6 |
 | 12 | -31.263 | 0.2 | air |  |
 | 13 | 62.983 | 5 | 1.84042 / 43.3 | element 7 |
-| 14 | -841.365 | 38.6553 | air | to the image |
+| 14 | -841.365 | d14 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -60,8 +65,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 85 | mm | 0.34 | printed | Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface |  | 38.6553 | mm | 0.51 | printed | Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 85 | mm | 0.34 | printed | Embodiment 2 in text.md |
+| bf_1 | paraxial focus from the last surface | position 1 | 38.6553 | mm | 0.51 | printed | Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -71,7 +76,8 @@ Materials are index / Abbe number.
 
 - The calculated focal length is 85.45 mm. The patent prints it without decimals; the printed back
   focus follows exactly.
-- For near objects (0.85 m) the space behind surface 8 shrinks to 15.8372 and the back focus grows
-  to 51.2848.
+- Position 2 is the near end of the focusing range. The object distance is not printed there; the
+  one given puts the image at the printed distance, 51.2848. The object is then 850 mm from the
+  image, and the text says that the lens focuses down to about 0.85 m.
 - Stop: the text says that it is between the front and the rear group, which is a variable space.
 - The table was read by an AI from the text of the patent and traced before it was taken.

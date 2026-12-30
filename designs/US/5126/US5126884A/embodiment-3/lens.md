@@ -29,7 +29,7 @@ to 23.9 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.275 behind surface 12, the middle of the space.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

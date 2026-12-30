@@ -79,6 +79,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The indices are printed with three decimals only. That explains why the focal lengths come out 0.4
+  to 0.6 % longer than the printed ones.
 - The calculated focal lengths are 0.4 to 0.6 % above the printed ones. In this example the patent
   prints the indices with three decimals only, which explains the difference.
 - Stop: the text says that the cemented doublet, which begins with surface 9, is just behind the

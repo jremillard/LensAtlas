@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 4
-- object: infinity
+- object: finite
 - focal_length_mm: 98 to 231.6
 - f_number: 8
 - wavelength_um: 0.5876
@@ -27,7 +27,7 @@ surfaces only. The focal length is 98 to 231.6 mm at f/8. The table gives 4 posi
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 13. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.

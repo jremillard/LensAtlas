@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 28.8 to 102
 - f_number: 3.6 to 4.6
+- half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 15
-elements with spherical surfaces only. The focal length is 28.8 to 102 mm at f/3.6 to 4.6. The table
-gives 3 positions.
+elements with spherical surfaces only. The focal length is 28.8 to 102 mm at f/3.6 to 4.6, with a
+half field of 38 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +32,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d7 | d13 | d18 | d23 |
-|---|---|---|---|---|---|---|
-| 1 | 28.8 | 3.6 | 29.49 | 3.4 | 19 | 56.29766 |
-| 2 | 55 | 4 | 9.91 | 18.28 | 10.2 | 65.09345 |
-| 3 | 102 | 4.6 | 0.8 | 40.44 | 1 | 74.29961 |
+| position | focal length | F-number | d7 | d13 | d18 | d23 | half field (deg) |
+|---|---|---|---|---|---|---|---|
+| 1 | 28.8 | 3.6 | 29.49 | 3.4 | 19 | 56.29766 | 38 |
+| 2 | 55 | 4 | 9.91 | 18.28 | 10.2 | 65.09345 | not given |
+| 3 | 102 | 4.6 | 0.8 | 40.44 | 1 | 74.29961 | not given |
 
 ## Prescription
 
@@ -88,6 +89,8 @@ Materials are the refractive index / Abbe number, where printed.
 
 ## Notes
 
+- Field: the text gives a full angle of about 76 degrees at the wide end for the lenses of this
+  invention, not for this table alone.
 - One misprint of the patent text is corrected here: the radius of surface 1 is 82.172, the patent
   text has 87.172. With this number the printed focal length of the first group and of the whole
   lens follow at all positions.
