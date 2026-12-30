@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1 to 11.95
 - f_number: 1.75 to 2
-- half_field_deg: not given
+- half_field_deg: 31.35 to 2.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of rear focus type". It has 10
-elements and one aspheric surface. The focal length is 1 to 11.95 mm at f/1.75 to 2. The table gives
-3 positions.
+elements and one aspheric surface. The focal length is 1 to 11.95 mm at f/1.75 to 2, with a half
+field of 31.35 to 2.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,16 @@ elements and one aspheric surface. The focal length is 1 to 11.95 mm at f/1.75 t
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d16 | d21 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.75 | not given | 0.25 | 4.97 | 1.34 | 1.408767 |
+| 1 | 1 | 1.75 | 31.35 | 0.25 | 4.97 | 1.34 | 1.408767 |
 | 2 | 5.25 | not given | not given | 3.96 | 1.26 | 0.61 | 2.136071 |
-| 3 | 11.95 | 2 | not given | 5 | 0.22 | 1.37 | 1.379099 |
+| 3 | 11.95 | 2 | 2.9 | 5 | 0.22 | 1.37 | 1.379099 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,7 +82,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.004 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 5.25 | mm | 0.021 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 11.95 | mm | 0.0478 | printed | lens table of Example 2 in text.md |
 

@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Optical system having an optical element made of
-resin". It has 3 elements and one aspheric surface. The focal length is 36.1 to 58.5 mm at f/5.8 to
+resin". It has 3 elements and 4 aspheric surfaces. The focal length is 36.1 to 58.5 mm at f/5.8 to
 9.31. The table gives 3 positions.
 
 ## Conventions
@@ -32,9 +32,9 @@ resin". It has 3 elements and one aspheric surface. The focal length is 36.1 to 
 ## System
 
 - Object at infinity.
-- Stop: 0.5 behind surface 2, the middle of the space.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d7 |
@@ -50,10 +50,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | -48.073 | 7.116 | 1.493 / 58.34 | element 1, asphere |
-| 2 | -8.067 | 1 | air |  |
+| 2 | -8.067 | 1 | air | asphere |
 | 3 | infinity | d3 | air | stop |
-| 4 | -17.119 | 5 | 1.62017 / 24.01 | element 2 |
-| 5 | -20.145 | 3.4 | air |  |
+| 4 | -17.119 | 5 | 1.62017 / 24.01 | element 2, asphere |
+| 5 | -20.145 | 3.4 | air | asphere |
 | 6 | -6.688 | 3.349 | 1.67339 / 29.25 | element 3 |
 | 7 | -12.853 | d7 | air | to the image |
 
@@ -61,7 +61,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0 | -5.1911E-04 | 7.2617E-06 | -1.1519E-06 | 2.3222E-08 | -2.0128E-09 | 1.7255E-10 | 6.0774E-14 |
+| 1 | 0 | -5.1911E-04 | 7.2617E-06 | -1.1519E-06 | 2.3222E-08 | -2.0128E-09 | 1.7255E-10 | 0 |
+| 2 | 0 | 2.0926E-05 | -1.7768E-06 | 3.2896E-07 | -1.5209E-08 | -5.1511E-10 | 4.6299E-11 | 0 |
+| 4 | 0 | 1.7544E-04 | 5.0044E-07 | 2.1106E-07 | -1.4237E-09 | -1.3854E-10 | 2.2923E-12 | 6.0774E-14 |
+| 5 | 0 | -1.0549E-04 | 3.8992E-06 | -1.9686E-07 | 1.936E-09 | 4.7541E-11 | -1.0787E-12 | 0 |
 
 ## Expected results
 
@@ -80,3 +83,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The list of aspheric terms counts the aspheric surfaces and not the surfaces of the lens: its "r3*
+  r4*" are the surfaces 4 and 5. A16 is printed once for both and given to the first.

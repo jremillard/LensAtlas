@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 28.95 to 78
 - f_number: 3.62 to 9.75
-- half_field_deg: 1.34 to 2.69
+- half_field_deg: 36.75 to 15.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 6 elements and 3 aspheric
-surfaces. The focal length is 28.95 to 78 mm at f/3.62 to 9.75, with a half field of 1.34 to 2.69
+surfaces. The focal length is 28.95 to 78 mm at f/3.62 to 9.75, with a half field of 36.75 to 15.5
 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -33,16 +33,16 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Half field: see the table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d12 |
 |---|---|---|---|---|---|
-| 1 | 28.95 | 3.62 | 1.345 | 10.93 | 7.63314 |
-| 2 | 56.91 | not given | 2.69 | 3.47 | 36.352854 |
-| 3 | 78 | 9.75 | 2.69 | 1.38 | 58.068753 |
+| 1 | 28.95 | 3.62 | 36.75 | 10.93 | 7.63314 |
+| 2 | 56.91 | not given | not given | 3.47 | 36.352854 |
+| 3 | 78 | 9.75 | 15.5 | 1.38 | 58.068753 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0 | 1.736E-04 | 1.074E-06 | 1.431E-08 | 1.0321E-10 |
+| 2 | -4550 | 1.736E-04 | 1.074E-06 | 1.431E-08 | 1.0321E-10 |
 | 9 | 39.47 | 9.469E-05 | 9.227E-07 | -1.975E-09 | 1.524E-10 |
 | 10 | 0 | 1.503E-06 | 6.886E-07 | -1.226E-08 | 1.938E-10 |
 
@@ -76,9 +76,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.95 | mm | 0.116 | printed | lens table of Example 3 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 1.345 deg, position 1 | 0.67 | mm | 0.0134 | printed | lens table of Example 3 in text.md |
 | f_2 | focal length | position 2 | 56.91 | mm | 0.228 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 78 | mm | 0.312 | printed | lens table of Example 3 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 1.345 deg, position 1 | 0.67 | mm | 0.0134 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 

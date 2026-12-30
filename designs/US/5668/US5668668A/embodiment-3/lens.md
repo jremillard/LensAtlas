@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 20.5 to 34 mm, f/2 to 2.88
+# Zoom lens, 14 elements, 20.5 to 34 mm, f/2.88
 
 - lens: US5668668A/embodiment-3
 - source: US5668668A
@@ -10,16 +10,16 @@
 - configurations: 4
 - object: infinity
 - focal_length_mm: 20.5 to 34
-- f_number: 2 to 2.88
-- half_field_deg: 47.67 to 32.16
+- f_number: 2.88
+- half_field_deg: 47.675 to 32.16
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens with five lens groups". It has 14
-elements and one aspheric surface. The focal length is 20.5 to 34 mm at f/2 to 2.88, with a half
-field of 47.67 to 32.16 degrees. The table gives 4 positions.
+elements and one aspheric surface. The focal length is 20.5 to 34 mm at f/2.88, with a half field of
+47.675 to 32.16 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -33,16 +33,15 @@ field of 47.67 to 32.16 degrees. The table gives 4 positions.
 
 - Object at infinity.
 - Stop: surface 14.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d11 | d13 | d17 | d26 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 20.5 | 2 | 47.675 | 18.54847 | 3.49271 | 1.3 | 9.14416 | 39.817864 |
-| 2 | 24 | not given | 42.57 | 12.02987 | 3.02353 | 3.89859 | 7.61705 | 42.265381 |
-| 3 | 28 | not given | 37.58 | 6.96334 | 6.52852 | 6.19148 | 5.08422 | 45.443719 |
+| 1 | 20.5 | 2.88 | 47.675 | 18.54847 | 3.49271 | 1.3 | 9.14416 | 39.817864 |
+| 2 | 24 | 2.88 | 42.57 | 12.02987 | 3.02353 | 3.89859 | 7.61705 | 42.265381 |
+| 3 | 28 | 2.88 | 37.58 | 6.96334 | 6.52852 | 6.19148 | 5.08422 | 45.443719 |
 | 4 | 34 | 2.88 | 32.16 | 1 | 11.0959 | 7.83521 | 2 | 51.775622 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -102,3 +101,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text prints "F/2 2.88". It is read as F/2.88 at every position, as in the sister embodiments
+  2, 4 and 5: at F/2 the picture at 20.5 mm is blurred.

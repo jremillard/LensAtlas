@@ -72,3 +72,5 @@ Materials are index / Abbe number.
   no other number for one example.
 - Stop: the patent prints dB = 31, more than the space of 5.43 it lies in. The example before it has
   3.23 at the same place, so a decimal point is missing and 3.1 is meant.
+- The F-number is the one the patent names for the invention as a whole ("1:4.5 to 1:4"), not next
+  to the table.

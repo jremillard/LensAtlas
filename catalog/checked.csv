@@ -23015,3 +23015,140 @@ US/7106/US7106521B2/embodiment-2,ok,,
 US/7106/US7106521B2/embodiment-3,ok,,
 US/7106/US7106530B2/embodiment-4,ok,,
 US/5917/US5917658A/example-5,corrected,position,middle position was missing; its printed focal length 129.5 is 1.4 % too large
+US/10131/US10131278B2/example-1,corrected,F-number,"2.00, from the text."
+US/10131/US10131278B2/example-2,corrected,"F-number; asphere of surface 13; A10 of surface 4, A14 of surface 9",The blank K had shifted a row. Two minus signs are lost in the patent; the sharpness and example 1 prove them.
+US/10131/US10131278B2/example-3,corrected,F-number,"2.00, from the text."
+US/10131/US10131278B2/example-4,corrected,F-number,"2.00, from the text."
+US/10131/US10131278B2/example-5,corrected,F-number,"2.00, from the text."
+US/10330/US10330888B2/example-3,corrected,"F-number, stop, note on the curved image",From the text.
+US/10379/US10379319B2/example-1,corrected,stop; A10 of surface 29,"Row ""18) (Diaphragm)"". A10 has lost its minus sign in the patent; the other examples and the sharpness prove it."
+US/10379/US10379319B2/example-10,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-2,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-3,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-4,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-6,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-7,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-8,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10379/US10379319B2/example-9,corrected,stop,"Surface 18, row ""(Diaphragm)""."
+US/10466/US10466454B2/table-3,ok,,
+US/10466/US10466454B2/table-4,ok,,
+US/10466/US10466454B2/table-5,corrected,three positions,Only the first of the printed positions had been given.
+US/10466/US10466454B2/table-6,corrected,three positions,Only the first of the printed positions had been given.
+US/10466/US10466454B2/table-7,corrected,three positions,Only the first of the printed positions had been given.
+US/10663/US10663704B2/example-5,ok,,
+US/10663/US10663704B2/example-6,ok,,
+US/10663/US10663704B2/example-7,ok,,
+US/10663/US10663704B2/table-1,corrected,"half field, F-number at the long end",The text prints only wide and long end; the middle value had been invented.
+US/10663/US10663704B2/table-2,ok,,
+US/10663/US10663704B2/table-3,corrected,"half field, F-number at the long end",The text prints only wide and long end; the middle value had been invented.
+US/10663/US10663704B2/table-4,corrected,"half field, F-number at the long end",The text prints only wide and long end; the middle value had been invented.
+US/11307/US11307400B2/lens-table-1,corrected,stop,Surface 32.
+US/11835/US11835692B2/example-1,corrected,stop,Surface 6.
+US/11835/US11835692B2/example-2,corrected,stop,Surface 6.
+US/11835/US11835692B2/example-3,corrected,stop,Surface 6.
+US/12339/US12339428B2/example-1,ok,,
+US/12339/US12339428B2/example-10,ok,,
+US/12339/US12339428B2/example-11,corrected,"third position, half field",85 mm position was lost.
+US/12339/US12339428B2/example-12,ok,,
+US/12339/US12339428B2/example-13,ok,,
+US/12339/US12339428B2/example-3,ok,,
+US/12339/US12339428B2/example-4,ok,,
+US/12339/US12339428B2/example-5,ok,,
+US/12339/US12339428B2/example-6,ok,,
+US/12339/US12339428B2/example-7,ok,,
+US/12339/US12339428B2/example-8,ok,,
+US/12339/US12339428B2/example-9,ok,,
+US/7196/US7196853B2/example-1,ok,,
+US/7196/US7196853B2/example-2,ok,,
+US/7196/US7196853B2/example-3,ok,,
+US/7196/US7196853B2/example-4,ok,,
+US/7362/US7362509B2/table-2,corrected,"aspheres, three positions, F-number, half field, stop, cover glasses",Only one false asphere was there.
+US/7385/US7385766B2/table-1,unclear,"A8, A10; three positions","Positions 2 and 3 do not meet the printed f and focus: a number of the first group is misprinted (perhaps radius 5, equal to radius 6). Kept as printed."
+US/7423/US7423687B2/table-1,corrected,image height,"5.5, half of the printed circle."
+US/7443/US7443600B2/embodiment-5,corrected,K of surface 4,Printed e-01 for e-02; the sharpness proves it.
+US/7450/US7450275B2/example-2,corrected,"indices, object distance, last thickness, object height",The indices of the d line had been used with the wavelength of the e line.
+US/7450/US7450275B2/example-3,corrected,"indices, object distance, last thickness, object height",The indices of the d line had been used with the wavelength of the e line.
+US/7450/US7450275B2/example-4,corrected,"indices, object distance, last thickness, object height",The indices of the d line had been used with the wavelength of the e line.
+US/7474/US7474480B2/embodiment-1,corrected,"F-number, stop",From the text.
+US/7474/US7474480B2/embodiment-2,corrected,"F-number, stop, asphere of surface 4, false A8 of surface 1, sign of A4 of surface 8",The sign is a misprint; image height and sharpness prove it.
+US/7474/US7474480B2/embodiment-4,corrected,"F-number, stop, asphere of surface 4, false A8 of surface 1",A blank cell had shifted the rows.
+US/7474/US7474480B2/embodiment-5,corrected,"F-number, stop",From the text.
+US/7542/US7542215B2/example-2,ok,,
+US/7542/US7542215B2/example-3,ok,,
+US/7542/US7542215B2/example-4,ok,,
+US/7542/US7542215B2/example-5,ok,,
+US/7542/US7542215B2/table-1,ok,,
+US/7593/US7593166B2/example-i-lens-table-2,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-3,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-4,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-5,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-6,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-7,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i-lens-table-8,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7593/US7593166B2/example-i,corrected,"three positions, stop, example number",Only the first position had been given. Example I-1: half field 12.0465 for the printed 2.0465.
+US/7639/US7639432B2/embodiment-12,corrected,stop,2.6 behind surface 4.
+US/7646/US7646548B2/example-1,corrected,F-number,"""FN0"" was not read."
+US/7646/US7646548B2/example-2,corrected,F-number,"""FN0"" was not read."
+US/7738/US7738184B2/example-2,corrected,"spaces, half field, stop",Spaces for 250 mm had been used. Total length and focus differ from the print by up to 1 %.
+US/7738/US7738184B2/example-3,corrected,"half field, stop, sign of A8 of surface 4",The minus sign is lost in the patent; image height and sharpness prove it.
+US/7738/US7738184B2/example-4,corrected,"spaces, half field, stop",Spaces for 250 mm had been used. Total length and focus differ from the print by up to 1 %.
+US/7742/US7742231B2/embodiment-1,corrected,"F-number, stop, A8, A10","Terms with a plus sign, and those after them, were lost."
+US/7742/US7742231B2/embodiment-2,corrected,"F-number, stop, A8, A10","Terms with a plus sign, and those after them, were lost."
+US/7800/US7800842B2/example-1,corrected,"aspheres of surfaces 1 to 4, K, stop, half field",Four aspheres were lost.
+US/7843/US7843647B2/example-2,corrected,image height,3.52.
+US/7843/US7843647B2/table-1,corrected,image height,3.52.
+US/7982/US7982965B2/example-2,ok,,
+US/7982/US7982965B2/example-3,ok,,
+US/7982/US7982965B2/example-4,ok,,
+US/8144/US8144403B2/example-2,corrected,K of surface 3,Printed K belongs to 1 - K.
+US/8238/US8238039B2/example-2,ok,,
+US/8238/US8238039B2/example-3,ok,,
+US/8238/US8238039B2/example-4,ok,,
+US/8238/US8238039B2/example-5,ok,,
+US/8238/US8238039B2/table-1,ok,,
+US/8238/US8238039B2/table-21,ok,,
+US/8369/US8369021B2/example-1,ok,,
+US/8369/US8369021B2/example-11,ok,,
+US/8369/US8369021B2/example-12,ok,,
+US/8369/US8369021B2/example-13,ok,,
+US/8369/US8369021B2/example-2,ok,,
+US/8369/US8369021B2/example-3,ok,,
+US/8369/US8369021B2/example-4,ok,,
+US/8369/US8369021B2/example-6,ok,,
+US/8369/US8369021B2/example-8,ok,,
+US/8369/US8369021B2/example-9,ok,,
+US/8477/US8477427B2/example-2,ok,,
+US/8477/US8477427B2/example-3,ok,,
+US/8477/US8477427B2/example-4,ok,,
+US/8477/US8477427B2/example-5,ok,,
+US/8477/US8477427B2/example-6,ok,,
+US/8477/US8477427B2/table-1,ok,,
+US/8593/US8593740B2/example-2,ok,,
+US/8593/US8593740B2/example-3,ok,,
+US/8593/US8593740B2/example-4,ok,,
+US/8593/US8593740B2/example-5,ok,,
+US/8692/US8692908B2/example-2,unclear,"half field, F-number, odd terms, space after surface 19","D20 is the space after surface 19. The equation is only an image; sign of the term of surface 14 changed, because only so the rays focus. Page image needed."
+US/8692/US8692908B2/table-1,corrected,"half field, F-number",Half field was the whole angle.
+US/8792/US8792184B2/example-5,corrected,"material of surface 10, image height, stop",The effective radius 2.50 had been taken for an index.
+US/8804/US8804243B2/embodiment-2,corrected,"three positions, five thicknesses",The number of the next row was glued onto the thickness.
+US/8804/US8804243B2/embodiment-3,corrected,"three positions, five thicknesses",The number of the next row was glued onto the thickness.
+US/8804/US8804243B2/embodiment-5,corrected,"three positions, five thicknesses",The number of the next row was glued onto the thickness.
+US/8804/US8804243B2/example-1,corrected,"three positions, five thicknesses",The number of the next row was glued onto the thickness.
+US/8854/US8854701B2/embodiment-1,corrected,"indices, object distance, last thickness, object height",Lens for a near object; had been given at infinity with the indices of the d line.
+US/9030/US9030755B2/example-5,ok,,
+US/9170/US9170398B2/example-2,corrected,stop,Surface 6.
+US/9170/US9170398B2/example-3,ok,,
+US/9170/US9170398B2/example-4,corrected,stop,Surface 6.
+US/9304/US9304303B2/example-10,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-2,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-3,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-4,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-5,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-6,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-7,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-8,corrected,stop,"Row ""(Stop)""."
+US/9304/US9304303B2/example-9,corrected,stop,"Row ""(Stop)""."
+US/9971/US9971131B2/embodiment-2,corrected,stop,"Row ""(stop)""."
+US/9971/US9971131B2/embodiment-3,corrected,stop,"Row ""(stop)""."
+US/9971/US9971131B2/embodiment-4,corrected,stop,"Row ""(stop)""."
+US/9971/US9971131B2/embodiment-5,corrected,stop,"Row ""(stop)""."

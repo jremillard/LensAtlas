@@ -35,13 +35,13 @@ f/2.05 to 2.65, with a half field of 33.7 to 9.5 degrees. The table gives 3 posi
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d12 | d13 | d19 | d24 | d30 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 9.16 | 2.05 | 33.7 | 1.1753 | 31.0299 | 12.7237 | 6.8068 | 4.4949 | 1.235292 |
-| 2 | 18.421 | 2.292 | 17.9 | 18.2721 | 13.933 | 7.4591 | 9.7056 | 6.8606 | 1.232084 |
-| 3 | 35.299 | 2.652 | 9.5 | 29.9465 | 2.2587 | 1.4564 | 11.9414 | 10.6275 | 1.233645 |
+| 1 | 9.16 | 2.05 | 33.7 | 1.1753 | 31.0299 | 12.7237 | 6.8068 | 4.4949 | 1.24 |
+| 2 | 18.421 | 2.292 | 17.9 | 18.2721 | 13.933 | 7.4591 | 9.7056 | 6.8606 | 1.24 |
+| 3 | 35.299 | 2.652 | 9.5 | 29.9465 | 2.2587 | 1.4564 | 11.9414 | 10.6275 | 1.24 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,11 +92,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 9.16 | mm | 0.0366 | printed | lens table of Example 10 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.051 | printed | lens table of Example 10 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.24 | mm | 0.01 | printed | lens table of Example 10 in text.md |
 | f_2 | focal length | position 2 | 18.421 | mm | 0.0737 | printed | lens table of Example 10 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.051 | printed | lens table of Example 10 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.24 | mm | 0.01 | printed | lens table of Example 10 in text.md |
 | f_3 | focal length | position 3 | 35.299 | mm | 0.141 | printed | lens table of Example 10 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.051 | printed | lens table of Example 10 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.24 | mm | 0.01 | printed | lens table of Example 10 in text.md |
 
 ## Printed but not compared
 
@@ -107,6 +107,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 1.23529),
-  `bf_2` (calculated 1.23208), `bf_3` (calculated 1.23365). The patent means something else, or the
-  number was misread.
+- Even at the best focus the rays on the axis spread over about 9 micrometers, more than in the
+  other examples. With A6 of surface 16 as -4.0e-9 the picture would be sharper, but this is not
+  proven, so the numbers are kept as printed.

@@ -7,11 +7,10 @@
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 2.78
-- f_number: not given
-- half_field_deg: not given
+- f_number: 5.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,15 +29,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: behind surface 9, at the distance s9 in the table, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d9 | d11 | d15 |
-|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | not given | 3.5 | 0.1 | 1.11 | 0.9517 |
-| 2 | 2.78 | not given | not given | 1.31 | 0.15 | 3.25 | 0.941681 |
+| position | focal length | F-number | half field (deg) | d4 | d9 | s9 | d11 | d15 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | 5.6 | not given | 3.5 | 0.1 | 0.06 | 1.11 | 0.9517 |
+| 2 | 1.74 | 5.6 | not given | 2.28 | 0.09 | 0.05 | 2.34 | 0.964883 |
+| 3 | 2.78 | 5.6 | not given | 1.31 | 0.15 | 0.11 | 3.25 | 0.941681 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,10 +68,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Table VI in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.97 | mm | 0.006 | printed | lens table of Table VI in text.md |
-| f_2 | focal length | position 2 | 2.78 | mm | 0.0111 | printed | lens table of Table VI in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.97 | mm | 0.006 | printed | lens table of Table VI in text.md |
+| f_1 | focal length | position 1 | 1 | mm | 0.006 | printed | lens table of Table VI in text.md |
+| f_2 | focal length | position 2 | 1.74 | mm | 0.00696 | printed | lens table of Table VI in text.md |
+| f_3 | focal length | position 3 | 2.78 | mm | 0.0111 | printed | lens table of Table VI in text.md |
 
 ## Printed but not compared
 
@@ -82,5 +81,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 0.9517),
-  `bf_2` (calculated 0.941681). The patent means something else, or the number was misread.
+- Stop: the patent puts it 0.04 in front of surface 10. s9 is calculated from this and d9.
+- Misprint corrected: d4 of the middle position is printed as 2.20 and taken as 2.28. The first and
+  the last lens group are fixed, so the three spaces add up to 4.71 in the other two positions. With
+  2.28 this holds here too, and the focal length is 1.737 instead of 1.768.
+- The patent prints the numbers with two decimals only, for a focal length of 1. It prints a back
+  focus of 0.91; the table gives 0.94 to 0.96.

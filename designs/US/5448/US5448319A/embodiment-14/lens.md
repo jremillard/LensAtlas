@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 1 | 1 | 1.1449E-03 | 1.2297E-05 | 1.2531E-06 |
+| 1 | 0 | 1.1449E-03 | 1.2297E-05 | 1.2531E-06 |
 
 ## Expected results
 
@@ -75,3 +75,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The table heading prints S = 1 for the image distance. The table gives 0.9965.

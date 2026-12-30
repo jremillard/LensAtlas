@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 
 | term | surface 3 | surface 5 | surface 7 | surface 9 | surface 11 | surface 13 | surface 15 | surface 17 | surface 19 | surface 21 | surface 23 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| K | -12303 | -2.567 | -12303 | -33.876 | -12303 | -33.876 | -12303 | -2.567 | -0.8092 | 2.2928 | -0.8092 |
+| K | -1.2303E-04 | -2.567 | -1.2303E-04 | -33.876 | -1.2303E-04 | -33.876 | -1.2303E-04 | -2.567 | -0.8092 | 2.2928 | -0.8092 |
 | x^0 y^1 | -3.024600E-06 | -4.527600E-05 | -3.024600E-06 | 7.374200E-06 | -3.024600E-06 | 7.374200E-06 | -3.024600E-06 | -4.527600E-05 | -1.995540E-06 | 8.970800E-05 | -1.995540E-06 |
 | x^2 y^0 | -5.528573E-04 | 0.0011707 | -5.528573E-04 | -0.00112781 | -5.528573E-04 | -0.00112781 | -5.528573E-04 | 0.0011707 | 0.00228673 | 0.00582185 | 0.00228673 |
 | x^0 y^2 | 2.785180E-04 | 9.582363E-04 | 2.785180E-04 | 4.735466E-04 | 2.785180E-04 | 4.735466E-04 | 2.785180E-04 | 9.582363E-04 | -0.00140802 | -6.413974E-04 | -0.00140802 |
@@ -130,7 +130,7 @@ Materials are index / Abbe number.
 - The patent calls 50 degrees the horizontal angle of view. With the display of 10 x 7.5 mm the
   trace gives 40.8 x 31.2 degrees, which is 50 degrees over the diagonal. The fields here are for
   the edges of the display.
-- Two misprints in the shapes of FFS4 and FFS1: c11 is printed "-10037e-005" and read as
+- A misprint in the shape of FFS4: c11 is printed "-10037e-005" and read as
   -1.0037e-005, as in FFS6, which is the same surface.
 - The middle ray meets the display plane at y = -28.06 in the axes of this plane. The middle of
   the picture is there.
@@ -140,3 +140,5 @@ Materials are index / Abbe number.
   ray agree with the trace.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- The conic constant c1 of the shape FFS1 is printed -1.2303e-004. For a surface this flat it may
+  mean -1.2303e+004, but both give the same sharpness, so it is kept as printed.
