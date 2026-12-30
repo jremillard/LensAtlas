@@ -20,12 +20,12 @@
 <rect x="672.6" y="66" width="5.9" height="21" fill="#0f4a96"><title>1970 to 1979, r^18, r^20: 1 of 76</title></rect>
 <text x="688" y="81">76</text>
 <text x="110" y="111" text-anchor="end">1980 to 1989</text>
-<rect x="120.0" y="96" width="166.7" height="21" fill="#b6d5f8"><title>1980 to 1989, up to r^8: 218 of 726</title></rect>
-<rect x="288.2" y="96" width="307.8" height="21" fill="#84b9f3"><title>1980 to 1989, r^10: 401 of 726</title></rect>
-<rect x="597.5" y="96" width="61.8" height="21" fill="#519ced"><title>1980 to 1989, r^12, r^14: 82 of 726</title></rect>
-<rect x="660.7" y="96" width="14.7" height="21" fill="#2370cd"><title>1980 to 1989, r^16: 21 of 726</title></rect>
-<rect x="676.9" y="96" width="1.6" height="21" fill="#0f4a96"><title>1980 to 1989, r^18, r^20: 4 of 726</title></rect>
-<text x="688" y="111">726</text>
+<rect x="120.0" y="96" width="170.0" height="21" fill="#b6d5f8"><title>1980 to 1989, up to r^8: 230 of 751</title></rect>
+<rect x="291.5" y="96" width="307.2" height="21" fill="#84b9f3"><title>1980 to 1989, r^10: 414 of 751</title></rect>
+<rect x="600.2" y="96" width="59.6" height="21" fill="#519ced"><title>1980 to 1989, r^12, r^14: 82 of 751</title></rect>
+<rect x="661.4" y="96" width="14.2" height="21" fill="#2370cd"><title>1980 to 1989, r^16: 21 of 751</title></rect>
+<rect x="677.0" y="96" width="1.5" height="21" fill="#0f4a96"><title>1980 to 1989, r^18, r^20: 4 of 751</title></rect>
+<text x="688" y="111">751</text>
 <text x="110" y="141" text-anchor="end">1990 to 1994</text>
 <rect x="120.0" y="126" width="220.6" height="21" fill="#b6d5f8"><title>1990 to 1994, up to r^8: 416 of 1,049</title></rect>
 <rect x="342.1" y="126" width="235.0" height="21" fill="#84b9f3"><title>1990 to 1994, r^10: 443 of 1,049</title></rect>
