@@ -67,6 +67,7 @@ Materials are given by their refractive index.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| bf | paraxial image of parallel light |  | 0 | mm | 0.05 | printed | the screen lies at R29, TABLE II in text.md |
 
 ## Printed but not compared
 

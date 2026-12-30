@@ -31,7 +31,7 @@ focus. It resolves 320 line pairs per mm.
 ## System
 
 - Object at a distance of 783.165 from surface 1.
-- Stop: 5.59 in front of surface 6, diameter 7.13.
+- Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 12.58 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -44,17 +44,18 @@ focus. It resolves 320 line pairs per mm.
 | 2 | -43.879 | 2.2 | air |  |
 | 3 | 39.994 | 4.56 | 1.784701 / 26.08 |  |
 | 4 | -93.767 | 2.85 | 1.517417 / 52.29 |  |
-| 5 | 5.573 | 20.02 | air |  |
-| 6 | -69.023 | 1.53 | 1.784701 / 26.08 |  |
-| 7 | 20.506 | 3.49 | 1.603112 / 60.70 |  |
-| 8 | -14.5415 | 0.1 | air |  |
-| 9 | 21.5 | 1.88 | 1.603112 / 60.70 |  |
-| 10 | -42.52 | 0.13 | air |  |
-| 11 | 10.9 | 5.1 | 1.603112 / 60.70 |  |
-| 12 | -57.54 | 2.8 | 1.784701 / 26.08 |  |
-| 13 | 26.86 | 4.55 | air |  |
-| 14 | infinity | 3.175 | BK7 | glass plate over the film |
-| 15 | infinity | 0 | air |  |
+| 5 | 5.573 | 14.43 | air |  |
+| 6 | infinity | 5.59 | air | stop, diameter 7.13 |
+| 7 | -69.023 | 1.53 | 1.784701 / 26.08 |  |
+| 8 | 20.506 | 3.49 | 1.603112 / 60.70 |  |
+| 9 | -14.5415 | 0.1 | air |  |
+| 10 | 21.5 | 1.88 | 1.603112 / 60.70 |  |
+| 11 | -42.52 | 0.13 | air |  |
+| 12 | 10.9 | 5.1 | 1.603112 / 60.70 |  |
+| 13 | -57.54 | 2.8 | 1.784701 / 26.08 |  |
+| 14 | 26.86 | 4.55 | air |  |
+| 15 | infinity | 3.175 | BK7 | glass plate over the film |
+| 16 | infinity | 0 | air |  |
 
 Materials are index / Abbe number.
 
