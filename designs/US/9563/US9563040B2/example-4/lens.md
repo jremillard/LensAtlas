@@ -10,8 +10,8 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 0.702
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4.7
+- half_field_deg: 75.0
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +31,9 @@ endoscope". It has 8 elements and 3 aspheric surfaces. The focal length is 0.702
 ## System
 
 - Object at a distance of 8.379325 from surface 1.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 9.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 75.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

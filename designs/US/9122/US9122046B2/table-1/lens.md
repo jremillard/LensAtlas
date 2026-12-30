@@ -31,7 +31,7 @@ has 5 elements and 10 aspheric surfaces. The focal length is 3.828 mm at f/2.05.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.2594931 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

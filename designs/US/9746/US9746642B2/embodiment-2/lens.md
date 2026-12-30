@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.35
+- half_field_deg: 34.74
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,8 +32,8 @@ photographing apparatus". It has 5 elements and 9 aspheric surfaces. The focal l
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 34.74 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

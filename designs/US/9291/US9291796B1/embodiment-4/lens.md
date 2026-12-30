@@ -32,7 +32,7 @@ has 4 elements and 8 aspheric surfaces. The focal length is 2.496 mm at f/2.4, w
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.06 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 42.25 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 | 3 | 49.1 | -3.15E-01 | -1.7E+00 | 9.15E+00 | -1.45E+01 | 6.91E+00 | 0 |
 | 4 | 3.71 | 8.7E-02 | -7.87E-01 | 2.89E+00 | -3.35E+00 | 1.4E+00 | 0 |
 | 5 | 6.86 | 2.85E-01 | -4.22E-01 | 6.88E-01 | -6.29E-01 | 2.88E-01 | 0 |
-| 6 | -4.46 | -2.38E-01 | 3.47E-01 | -3.96E-03 | 4.17E-01 | -1.67E-01 | 0 |
+| 6 | -4.46 | -2.38E-01 | 3.47E-01 | -3.96E-01 | 4.17E-01 | -1.67E-01 | 0 |
 | 7 | -0.495 | -3.71E-01 | 1.36E-01 | 4.69E-03 | -1.08E-02 | 1.54E-03 | -1.7E-05 |
 | 8 | -4.78 | -1.7E-01 | 7.69E-02 | -2.46E-02 | 3.65E-03 | -1.3E-04 | -2.77E-06 |
 
@@ -80,3 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A8 of surface 6 is printed with the power E-03. The power E-01 is used here: real rays then focus
+  over the whole field, and with E-03 they do not.

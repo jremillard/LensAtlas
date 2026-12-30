@@ -33,7 +33,7 @@ and 7 aspheric surfaces. The focal length is 4.43 to 21.04 mm. The table gives 3
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 4.07.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d15 |
