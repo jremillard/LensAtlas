@@ -52,6 +52,7 @@ Materials are the index at 940 nm of the glass in the remarks.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| bf | paraxial focus from the last surface of the table |  | 5 | mm | 0.05 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
 

@@ -31,7 +31,6 @@ bottom of their container directly onto a camera sensor. It fits under the stage
 - Stop: surface 13.
 - Numerical aperture at the object 0.25.
 - Field: not given in the text.
-- The object lies on surface 1, on the bottom of the container.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,4 +90,5 @@ Materials are index / Abbe number.
   patent uses 630 nm as its main wavelength; with indices for that color the printed focal length
   fits within 1 % or as well as can be expected of a lens that is nearly afocal, and the image falls
   on the printed plane.
+- The object lies on surface 1, on the bottom of the container.
 - The table was read by an AI from the text of the patent and traced before it was taken.

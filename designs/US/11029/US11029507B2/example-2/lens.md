@@ -87,6 +87,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| bf | paraxial focus from the last surface of the table |  | 7.5584 | mm | 0.05 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
 
