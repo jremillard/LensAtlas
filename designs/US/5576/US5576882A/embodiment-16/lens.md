@@ -1,4 +1,4 @@
-# Endoscope objective, 25 elements, -59.412 mm, f/0.66
+# Endoscope objective, 25 elements, -59.412 mm
 
 - lens: US5576882A/embodiment-16
 - source: US5576882A
@@ -8,17 +8,17 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: -59.412
-- f_number: 0.66
-- half_field_deg: not given
+- f_number: not given
+- half_field_deg: 47.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Endoscope". It has 25 elements
-and 5 aspheric surfaces. The focal length is -59.412 mm at f/0.66.
+and 5 aspheric surfaces. The focal length is -59.412 mm, with a half field of 47.5 degrees.
 
 ## Conventions
 
@@ -30,11 +30,11 @@ and 5 aspheric surfaces. The focal length is -59.412 mm at f/0.66.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10 from surface 1.
 - Stop: surface 5.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Half field: 47.5 degrees.
+- Image plane: the last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -90,7 +90,7 @@ and 5 aspheric surfaces. The focal length is -59.412 mm at f/0.66.
 | 48 | 5.803 | 2.9 | 1.67003 / 47.25 | element 25 |
 | 49 | -14.858 | 1.5 | air |  |
 | 50 | infinity | 3 | 1.7682 / 71.79 |  |
-| 51 | infinity | 330.410919 | air | to the image |
+| 51 | infinity | -23388.2 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -114,5 +114,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A whole endoscope: objective, relay lenses, eyepiece and camera adapter. The printed object
+  distance is 10, the field is 95 degrees in air (68.8 in water) and the image height 7.5. The
+  patent prints the F-number -1034.540 for the virtual image about 1000 in front of the last
+  surface; it is no aperture for the lens and is not used. The light leaves almost parallel, so the
+  calculated image distance is very uncertain.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

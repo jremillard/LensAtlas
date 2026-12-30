@@ -1,4 +1,4 @@
-# Laser scanning lens, 5 elements, 100 to 70 mm
+# Laser scanning lens, 5 elements, 100 to 70 mm, f/50
 
 - lens: US4917483A/table-8
 - source: US4917483A
@@ -10,7 +10,7 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 100 to 70
-- f_number: not given
+- f_number: 50
 - half_field_deg: 29
 - wavelength_um: 0.78
 - reading: program
@@ -19,7 +19,7 @@
 
 A laser scanning lens by Minolta Camera Kabushiki Kaisha from the patent "F.theta lens system with
 variable focal length". It has 5 elements with spherical surfaces only. The focal length is 100 to
-70 mm, with a half field of 29 degrees. The table gives 2 positions.
+70 mm at f/50, with a half field of 29 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -30,15 +30,15 @@ variable focal length". It has 5 elements with spherical surfaces only. The foca
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d4 | d10 |
-|---|---|---|---|---|---|
-| 1 | 100 | not given | 29 | 3.53 | 133.602022 |
-| 2 | 70 | not given | not given | 37.77 | 114.189109 |
+| position | focal length | F-number | half field (deg) | d5 | d11 | d1 |
+|---|---|---|---|---|---|---|
+| 1 | 100 | 50 | 29 | 3.53 | 133.602022 | 20 |
+| 2 | 70 | 50 | not given | 37.77 | 114.189109 | 5.18 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -46,16 +46,17 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -40.603 | 4.71 | 1.6 | element 1 |
-| 2 | -55.421 | 2.35 | air |  |
-| 3 | -46.421 | 2.35 | 1.6 | element 2 |
-| 4 | -80.026 | d4 | air |  |
-| 5 | -79.012 | 20 | 1.65 | element 3 |
-| 6 | -58.09 | 0.59 | air |  |
-| 7 | -537.28 | 22 | 1.63 | element 4 |
-| 8 | -111.38 | 0.29 | air |  |
-| 9 | 219.88 | 13.53 | 1.6 | element 5 |
-| 10 | -256.74 | d10 | air | to the image |
+| 1 | infinity | d1 | air | stop |
+| 2 | -40.603 | 4.71 | 1.6 | element 1 |
+| 3 | -55.421 | 2.35 | air |  |
+| 4 | -46.421 | 2.35 | 1.6 | element 2 |
+| 5 | -80.026 | d5 | air |  |
+| 6 | -79.012 | 20 | 1.65 | element 3 |
+| 7 | -58.09 | 0.59 | air |  |
+| 8 | -537.28 | 22 | 1.63 | element 4 |
+| 9 | -111.38 | 0.29 | air |  |
+| 10 | 219.88 | 13.53 | 1.6 | element 5 |
+| 11 | -256.74 | d11 | air | to the image |
 
 ## Expected results
 
@@ -70,6 +71,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 ## Notes
 
+- The sum of the stop distance, the lens and the image distance is the same in both positions, so
+  the printed distances are right.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

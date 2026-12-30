@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Telescopic photographing lens
-system". It has 4 elements with spherical surfaces only. The focal length is 100 mm at f/3.5.
+system". It has 4 elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with a
+half field of 6 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ system". It has 4 elements with spherical surfaces only. The focal length is 100
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,6 +63,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The half field is the angle of view of about ±6 degrees that the text names for the invention as a
+  whole.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

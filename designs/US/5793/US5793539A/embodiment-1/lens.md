@@ -1,4 +1,4 @@
-# Endoscope objective, 24 elements, 1 mm
+# Endoscope objective, 24 elements, 1 mm, f/19.131
 
 - lens: US5793539A/embodiment-1
 - source: US5793539A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 19.131
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Optical system for endoscopes".
-It has 24 elements and 2 aspheric surfaces. The focal length is 1 mm.
+It has 24 elements and 2 aspheric surfaces. The focal length is 1 mm at f/19.131.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ It has 24 elements and 2 aspheric surfaces. The focal length is 1 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 0.655.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -112,6 +112,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A whole endoscope: objective, relay lenses, eyepiece and camera adapter. Surface 44 is a second
+  stop, at the pupil of the eyepiece. The object distance is not printed for this embodiment.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

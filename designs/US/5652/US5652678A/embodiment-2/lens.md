@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 28.8 to 68
 - f_number: 3.6 to 4.67
-- half_field_deg: 38.27
+- half_field_deg: 38.27 to 17.51
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system with function for reducing
 vibration". It has 9 elements and 2 aspheric surfaces. The focal length is 28.8 to 68 mm at f/3.6 to
-4.67, with a half field of 38.27 degrees. The table gives 2 positions.
+4.67, with a half field of 38.27 to 17.51 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -34,13 +34,13 @@ vibration". It has 9 elements and 2 aspheric surfaces. The focal length is 28.8 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d16 |
 |---|---|---|---|---|---|
 | 1 | 28.8 | 3.6 | 38.27 | 42.961 | 40.895525 |
-| 2 | 68 | 4.67 | not given | 3.235 | 71.335969 |
+| 2 | 68 | 4.67 | 17.51 | 3.235 | 71.335969 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text places the stop between the first and the second lens group, near the second, without a
+  distance.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

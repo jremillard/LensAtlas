@@ -1,9 +1,9 @@
-# Converter lens, 3 elements, 36 mm, f/3.5
+# Camera lens, 3 elements, 36 mm, f/3.5
 
 - lens: US4900141A/table-1
 - source: US4900141A
 - example: Table 1, in text.md
-- type: converter lens
+- type: camera lens
 - elements: 3
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A converter lens by Nikon Corporation from the patent "Rear conversion lens". It has 3 elements with
+A camera lens by Nikon Corporation from the patent "Rear conversion lens". It has 3 elements with
 spherical surfaces only. The focal length is 36 mm at f/3.5, with a half field of 31.6 degrees.
 
 ## Conventions
@@ -29,7 +29,7 @@ spherical surfaces only. The focal length is 36 mm at f/3.5, with a half field o
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1 behind surface 6, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -52,6 +52,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 36 | mm | 0.144 | printed | lens table of Table 1 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 28.716 | mm | 0.05 | printed | table 1 in text.md |
 
 ## Printed but not compared
 
@@ -59,5 +60,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- This is the camera lens (main lens) to which the rear converters of the other tables are attached.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

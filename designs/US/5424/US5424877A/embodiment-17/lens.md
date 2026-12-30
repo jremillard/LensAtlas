@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 7.12
 - half_field_deg: not given
@@ -31,11 +31,11 @@ endoscopes". It has 6 elements and 2 aspheric surfaces. The focal length is 1 mm
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 12.3153 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 1.2315.
+- Image plane: the last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -51,7 +51,7 @@ endoscopes". It has 6 elements and 2 aspheric surfaces. The focal length is 1 mm
 | 8 | 4.9893 | 1.8261 | 1.51633 / 64.15 | element 4 |
 | 9 | -3.9785 | 1.1977 | 1.84666 / 23.78 | element 5 |
 | 10 | 22.2049 | 1.5955 | 1.56384 / 60.69 | element 6 |
-| 11 | -4.3091 | 5.107836 | air | asphere, to the image |
+| 11 | -4.3091 | 5.18319 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The last thickness is the image distance for the printed object distance.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

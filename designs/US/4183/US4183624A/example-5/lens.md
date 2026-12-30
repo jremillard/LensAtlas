@@ -1,24 +1,24 @@
-# Camera lens, 6 elements, 50 mm, f/1
+# Eyepiece, 6 elements, 50 mm, f/0.61
 
 - lens: US4183624A/example-5
 - source: US4183624A
 - example: Example 5, in text.md
-- type: camera lens
+- type: eyepiece
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 50
-- f_number: 1
-- half_field_deg: not given
+- f_number: 0.61
+- half_field_deg: 29.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Pilkington P. E. Limited from the patent "Lenses". It has 6 elements with spherical
-surfaces only. The focal length is 50 mm at f/1.
+An eyepiece by Pilkington P. E. Limited from the patent "Lenses". It has 6 elements with spherical
+surfaces only. The focal length is 50 mm at f/0.61, with a half field of 29.5 degrees.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ surfaces only. The focal length is 50 mm at f/1.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 29.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -64,6 +64,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A magnifier for both eyes at once (biocular). The table prints F/0.61 and a field of view of 59
+  degrees.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.

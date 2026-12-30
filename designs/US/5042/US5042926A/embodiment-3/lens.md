@@ -5,7 +5,7 @@
 - example: Embodiment 3, in text.md
 - type: zoom lens
 - elements: 11
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 4
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens and focusing method". It has 11
-elements with spherical surfaces only. The focal length is 30.943 to 101.998 mm at f/2.97 to 7.73,
-with a half field of 37 to 11.9 degrees. The table gives 4 positions.
+elements and one aspheric surface. The focal length is 30.943 to 101.998 mm at f/2.97 to 7.73, with
+a half field of 37 to 11.9 degrees. The table gives 4 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -63,7 +65,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | 30.694 | 3.2 | 1.58913 / 61.3 | element 7 |
 | 13 | -24.511 | d13 | air |  |
 | 14 | -52.789 | 4 | 1.5927 / 35.5 | element 8 |
-| 15 | -17.689 | 1.5 | air |  |
+| 15 | -17.689 | 1.5 | air | asphere |
 | 16 | -19.616 | 1.6 | 1.713 / 53.9 | element 9 |
 | 17 | -78.448 | 4.6 | air |  |
 | 18 | -16.143 | 1.4 | 1.7725 / 49.6 | element 10 |
@@ -71,6 +73,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 20 | -33.488 | d20 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A6 | A8 |
+|---|---|---|---|
+| 15 | 0 | -3.56724E-09 | -2.80937E-10 |
 
 ## Expected results
 
