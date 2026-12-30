@@ -43,7 +43,7 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 7,349 | 27% | 2,444 | 1894 to 2026 |
+| Spheres and planes, nothing else | 7,358 | 27% | 2,447 | 1894 to 2026 |
 | Conic constant, on any surface | 12,910 | 48% | 3,286 | 1974 to 2026 |
 | Even powers of r | 17,890 | 67% | 4,314 | 1976 to 2026 |
 | Odd powers of r | 1,305 | 5% | 345 | 1986 to 2026 |
@@ -63,7 +63,7 @@ of curvature and c = 1/R.
 | Gradient index | 506 | 2% | 48 | 1978 to 2003 |
 | Ideal lens (stands for unknown optics) | 15 | under 1% | 11 | 1936 to 2001 |
 
-A lens counts in every form it has, so the shares add up to more than 100%. 24,784 of 26,786 lenses need nothing but spheres, conics, even powers and odd powers.
+A lens counts in every form it has, so the shares add up to more than 100%. 24,793 of 26,795 lenses need nothing but spheres, conics, even powers and odd powers.
 
 <!-- end of forms -->
 
@@ -81,7 +81,7 @@ polynomials, Zernike terms and off-axis conics.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | before 1970 | 226 | 0 | 0 | 0 | 1 | 0 | 0 | 227 |
 | 1970 to 1979 | 644 | 12 | 61 | 0 | 5 | 0 | 0 | 722 |
-| 1980 to 1989 | 1,663 | 22 | 599 | 23 | 276 | 0 | 10 | 2,593 |
+| 1980 to 1989 | 1,672 | 22 | 599 | 23 | 276 | 0 | 10 | 2,602 |
 | 1990 to 1994 | 881 | 38 | 855 | 21 | 336 | 0 | 1 | 2,132 |
 | 1995 to 1999 | 1,125 | 60 | 1,204 | 24 | 342 | 0 | 38 | 2,793 |
 | 2000 to 2004 | 654 | 6 | 1,431 | 10 | 221 | 0 | 307 | 2,629 |

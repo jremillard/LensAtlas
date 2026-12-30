@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **26,786 lenses** from 6,688 sources.
+There are **26,795 lenses** from 6,691 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -26,15 +26,15 @@ There are **26,786 lenses** from 6,688 sources.
 | &emsp;6 elements | 1,374 | 1 | 1,373 | 6 | 1 to 9.9 |
 | &emsp;7 elements | 733 | 0 | 733 | 7 | 2.7 to 9.6 |
 | &emsp;8 elements or more | 449 | 0 | 449 | 8 to 11 | 3.4 to 10 |
-| **Zoom lenses for cameras** | 8,286 | 2,104 | 6,182 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 4,022 | 1,326 | 2,696 | 1 to 32 | 0.47 to 1,700 |
+| **Zoom lenses for cameras** | 8,292 | 2,110 | 6,182 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 4,025 | 1,329 | 2,696 | 1 to 32 | 0.47 to 1,700 |
 | &emsp;3x to 6x | 2,154 | 463 | 1,691 | 3 to 30 | 0.4 to 980 |
-| &emsp;6x to 12x | 1,065 | 116 | 949 | 5 to 34 | 0.27 to 968 |
+| &emsp;6x to 12x | 1,068 | 119 | 949 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,045 | 199 | 846 | 7 to 37 | 1 to 2,945 |
-| **Camera lenses, normal field** | 3,602 | 1,843 | 1,759 | 1 to 45 | 0.12 to 3,000 |
+| **Camera lenses, normal field** | 3,605 | 1,846 | 1,759 | 1 to 45 | 0.12 to 3,000 |
 | &emsp;F-number not given | 188 | 97 | 91 | 1 to 17 | 1 to 250 |
 | &emsp;f/2 or faster | 1,427 | 684 | 743 | 2 to 32 | 0.12 to 300 |
-| &emsp;f/2 to f/4 | 1,568 | 790 | 778 | 1 to 37 | 0.19 to 392 |
+| &emsp;f/2 to f/4 | 1,571 | 793 | 778 | 1 to 37 | 0.19 to 392 |
 | &emsp;slower than f/4 | 419 | 272 | 147 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,423 | 279 | 2,144 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,403 | 97 | 1,306 | 2 to 30 | 0.19 to 194 |
@@ -81,12 +81,12 @@ There are **26,786 lenses** from 6,688 sources.
 | gradient index | 493 |
 | mirrors | 1,281 |
 | tilted or decentered parts | 744 |
-| several zoom or focus positions | 9,264 |
-| object at a finite distance | 3,988 |
+| several zoom or focus positions | 9,273 |
+| object at a finite distance | 3,991 |
 | infrared, beyond 2 um | 128 |
 | extreme ultraviolet | 114 |
 
-How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 6142 by an AI from the source.
+How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 6151 by an AI from the source.
 
 <!-- end of lenses -->
 
