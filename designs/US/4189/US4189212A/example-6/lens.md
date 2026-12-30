@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d23 |
@@ -78,9 +78,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 25 | mm | 0.1 | printed | lens table of Example 6 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.828 | mm | 0.155 | printed | lens table of Example 6 in text.md |
 | f_2 | focal length | position 2 | 34.461 | mm | 0.138 | printed | lens table of Example 6 in text.md |
 | f_3 | focal length | position 3 | 47.766 | mm | 0.191 | printed | lens table of Example 6 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.828 | mm | 0.155 | printed | lens table of Example 6 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 47.392 | mm | 0.19 | printed | lens table of Example 6 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 59.437 | mm | 0.238 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 

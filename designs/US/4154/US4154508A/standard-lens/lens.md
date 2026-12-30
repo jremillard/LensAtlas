@@ -1,24 +1,24 @@
-# Converter lens, 6 elements, 51.6 mm
+# Camera lens, 6 elements, 51.6 mm, f/2
 
-- lens: US4154508A/embodiment-3
+- lens: US4154508A/standard-lens
 - source: US4154508A
-- example: Embodiment 3, in text.md
-- type: converter lens
+- example: The standard lens of Embodiments 1 and 3 to 12, in text.md
+- type: camera lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 51.6
-- f_number: not given
+- f_number: 2
 - half_field_deg: 23
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A converter lens by Nippon Kogaku K. K. from the patent "Rear conversion lens". It has 6 elements
-with spherical surfaces only. The focal length is 51.6 mm, with a half field of 23 degrees.
+A camera lens by Nippon Kogaku K. K. from the patent "Rear conversion lens". It has 6 elements with
+spherical surfaces only. The focal length is 51.6 mm at f/2, with a half field of 23 degrees.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ with spherical surfaces only. The focal length is 51.6 mm, with a half field of 
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -56,7 +56,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 51.6 | mm | 0.206 | printed | lens table of Embodiment 3 in text.md |
+| f | focal length |  | 51.6 | mm | 0.206 | printed | table of the standard lens in text.md |
 
 ## Printed but not compared
 
@@ -66,3 +66,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The rear conversion lenses of the patent are attached behind this lens. They are printed in
+  text.md and are not in this file.

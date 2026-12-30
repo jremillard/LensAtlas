@@ -1,8 +1,8 @@
 # Camera lens, 9 elements, 100 mm, f/2.8
 
-- lens: US4487485A/claim-3
+- lens: US4487485A/example-2
 - source: US4487485A
-- example: Claim 3, in text.md
+- example: Example 2, in text.md
 - type: camera lens
 - elements: 9
 - surfaces: sphere
@@ -63,8 +63,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Claim 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 137.8 | mm | 0.551 | printed | lens table of Claim 3 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 136.66 | mm | 0.547 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -76,3 +76,5 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 136.66). The
   patent means something else, or the number was misread.
+- Claim 3 prints the same table with a back focus of 137.8. The value of Example 2, 136.66, follows
+  from the table.

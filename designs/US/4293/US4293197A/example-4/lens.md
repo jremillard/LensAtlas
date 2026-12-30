@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100.25
 - f_number: 4
-- half_field_deg: not given
+- half_field_deg: 4.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Telephoto lens with small
 telephoto ratio". It has 8 elements with spherical surfaces only. The focal length is 100.25 mm at
-f/4.
+f/4, with a half field of 4.5 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/4.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 4.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
