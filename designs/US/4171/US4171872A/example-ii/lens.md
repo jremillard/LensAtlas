@@ -1,0 +1,74 @@
+# Teleconverter in front of a camera lens, 1.49 times
+
+- lens: US4171872A/example-ii
+- source: US4171872A
+- example: Example II, in text.md
+- type: converter lens
+- elements: 8
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+Four lenses in front of the lens of an instant camera make its focal length one and a half times as
+long. By Polaroid.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+
+## System
+
+- Object at infinity.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Aperture: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 0.2579 | 0.1218 | 1.720 / 50.4 | LaK-10 |
+| 2 | 0.1612 | 0.0816 | 1.465 / 65.8 | FK-3 |
+| 3 | -2.93 | 0.0021 | air |  |
+| 4 | -2 | 0.018 | 1.717 / 48.0 | LaF-N3 |
+| 5 | 0.1853 | 0.082 | 1.465 / 65.8 | FK-3 |
+| 6 | 0.758 | 0.0734 | air |  |
+| 7 | 0.219 | 0.0189 | 1.678 / 55.2 | LaK-N12 |
+| 8 | infinity | 0.0057 | air |  |
+| 9 | -0.5792 | 0.0079 | 1.511 / 60.4 | K-7 |
+| 10 | 0.3279 | 0.0105 | air |  |
+| 11 | -0.5321 | 0.0079 | 1.626 / 35.7 | F-1 |
+| 12 | 0.3397 | 0.0271 | air |  |
+| 13 | 1.126 | 0.0168 | 1.651 / 55.9 | LaK-22 |
+| 14 | -0.2673 | 0.9789 | air |  |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| height_ratio | height of the axis ray at the last surface divided by its height at surface 1 |  | 0.672 |  | 0.005 | printed | Table II (Hn) |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The patent prints all lengths as parts of the focal length of the objective, which is 1. The unit
+  is called mm here.
+- Surfaces 1 to 6 are the attachment, surfaces 7 to 14 the objective of the camera with four lenses.
+  It is focused by moving its first lens, so the spaces after surfaces 6, 8 and 14 are for use with
+  the attachment.
+- The patent prints 1.0012 for the last space. The paraxial focus lies at 0.9789 for an object at
+  infinity; the patent focuses for all colors and a wide aperture.
+- The table was read by an AI from the text of the patent and traced before it was taken.

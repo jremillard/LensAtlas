@@ -1,0 +1,80 @@
+# Relay lens for a rigid endoscope, natural size
+
+- lens: US4676606A/embodiment-6
+- source: US4676606A
+- example: Embodiment 6, in text.md
+- type: relay lens
+- elements: 12
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+Carries the image through the tube of a rigid endoscope. Thick meniscus lenses face each other so
+that the field curves the other way than in usual relays and balances their error. By Olympus.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+
+## System
+
+- Object at a distance of 6.629 from surface 1.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Aperture: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 279.608 | 5.017 | 1.6968 / 55.52 |  |
+| 2 | -31.85 | 1.108 | air |  |
+| 3 | 8.248 | 5.954 | 1.6968 / 55.52 |  |
+| 4 | -42.739 | 1.654 | 1.5927 / 35.29 |  |
+| 5 | 4.042 | 6.982 | air |  |
+| 6 | -4.001 | 1.786 | 1.78472 / 25.71 |  |
+| 7 | 67.283 | 6.3513 | 1.6968 / 55.52 |  |
+| 8 | -8.302 | 3.407 | air |  |
+| 9 | -308.943 | 4.477 | 1.788 / 47.38 |  |
+| 10 | -25.8713 | 6.643 | air |  |
+| 11 | 25.8713 | 4.477 | 1.788 / 47.38 |  |
+| 12 | 308.943 | 3.407 | air |  |
+| 13 | 8.302 | 6.3513 | 1.6968 / 55.52 |  |
+| 14 | -67.283 | 1.786 | 1.78472 / 25.71 |  |
+| 15 | 4.001 | 6.982 | air |  |
+| 16 | -4.042 | 1.654 | 1.5927 / 35.29 |  |
+| 17 | 42.739 | 5.954 | 1.6968 / 55.52 |  |
+| 18 | -8.248 | 1.108 | air |  |
+| 19 | 31.85 | 5.017 | 1.6968 / 55.52 |  |
+| 20 | -279.608 | 6.629 | air |  |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| m | magnification |  | -1 |  | 0.001 | printed | text: relay at natural size |
+| f_half | focal length of surfaces 11 to 20 |  | 52.361 | mm | 0.3 | printed | Embodiment 6 |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The lens is symmetric to its middle and used at natural size. The distances to the object and the
+  image are not printed; they are the two equal ones that give the magnification -1. At these
+  distances the light on the axis is sharp to a few hundredths of a wavelength.
+- The text says that each system carries the image over 100 mm. The lens with these distances is
+  93.4 mm long. The rest is not explained in the text.
+- The printed focal length f = 52.361 is that of the lenses on one side of the middle.
+- The table was read by an AI from the text of the patent and traced before it was taken.
