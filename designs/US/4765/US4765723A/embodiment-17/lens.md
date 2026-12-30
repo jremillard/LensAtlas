@@ -33,7 +33,7 @@ the disc are part of the table. From Minolta.
 
 - Object at a distance of 0.067 from surface 1, in a medium 1.49.
 - Stop: not given in the text. Use surface 2. No expected value depends on it.
-- Aperture: numerical aperture 0.47.
+- Aperture: numerical aperture 0.47. It is printed for the side of the image.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -70,3 +70,6 @@ Materials are the index alone.
 - The table begins with the window of the laser. Light starts at its left side: only then the
   printed magnification and the image at the far side of the disc come out.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 0.47 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification -0.23), and the patent gives
+  the numerical aperture where the picture is.

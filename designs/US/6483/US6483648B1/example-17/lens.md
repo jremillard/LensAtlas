@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 6 | 0 | -3.2997E-06 | 6.1402E-09 | 3.5468E-10 | 0 |
 | 8 | 0 | 3.7305E-06 | 3.2973E-09 | -3.195E-09 | 1.8754E-11 |
-| 15 | 0 | -3.9222E-05 | 1.5884E-08 | 1.0595E-10 | -8.3897E-13 |
+| 15 | 0 | -4.9222E-05 | 1.5884E-08 | 1.0595E-10 | -8.3897E-13 |
 | 16 | 0 | -7.1882E-06 | -2.3229E-08 | -6.0073E-10 | 3.788E-12 |
 | 22 | 0 | -2.2483E-05 | -3.5594E-09 | -9.0793E-11 | -4.0807E-15 |
 | 23 | 0 | 8.5333E-06 | -5.0694E-09 | -1.0354E-10 | 0 |
@@ -104,3 +104,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Corrected misprint:** the aspheric term A4 of surface 15 is -4.9222E-05, not -3.9222E-05; one
+  digit is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now at position 1 2, 6.9, 7.9, 28; at position 2 9.3, 9.9, 14, 83; at position 3
+  9.4, 21, 26, 39 micrometers (rms radius); with the printed value they are 42, 43, 45, 50; 124,
+  129, 132, 118; 456, 468, 479, 497. No other single wrong digit, sign or power of ten in the table
+  does as well, and the printed focal lengths don't depend on this value.

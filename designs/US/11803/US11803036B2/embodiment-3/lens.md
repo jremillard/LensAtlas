@@ -32,7 +32,8 @@ A wide-angle lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: 0.357 behind surface 3, as printed in the patent. The patent counts it from the front of the
+  first lens: 0.581 behind surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 55.5 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +42,7 @@ A wide-angle lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera op
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.581 | air | stop in the patent, stop |
+| 1 | infinity | -0.581 | air | printed place of the stop |
 | 2 | 8.652 | 0.224 | 1.5346 / 55.69 | 1 in the patent, element 1, asphere |
 | 3 | 2.818 | 0.362 | air | 2 in the patent, asphere |
 | 4 | 3.473 | 0.891 | 1.5444 / 55.82 | 3 in the patent, element 2, asphere |
@@ -109,3 +110,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `ih` (calculated 3.82769): IH 3.711 is the same nominal sensor half diagonal
   for all embodiments; the printed design does not reproduce it exactly at the stated FOV (or the
   edge ray cannot be traced).
+- Corrected on 2026-12-30: the stop is 0.357 behind surface 3; LensAtlas had surface 1 before,
+  because the table prints the stop as its first row with a negative distance, and that was read as
+  a stop in front of the lens. The text of the patent puts the aperture between the first and the
+  second lens, and the printed distance of 0.581 leads there.

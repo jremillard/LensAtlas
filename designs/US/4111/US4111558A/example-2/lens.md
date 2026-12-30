@@ -88,3 +88,5 @@ Materials are index / Abbe number.
   distance 14.970 (printed 5.5 and 14.97); as printed they are 7.46 and 16.92. In example I the same
   thickness is 18.93.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Surface 1, A6 is used with a minus sign, which the text does not show. With a plus sign the light
+  spot is 5 times larger.

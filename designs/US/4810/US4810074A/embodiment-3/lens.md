@@ -54,7 +54,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 7 | 0 | -9.6162E-07 | 2.6364E-10 | -4.9746E-12 | 1.465E-17 | 9.843E-23 |
+| 7 | 0 | -9.6162E-07 | 2.6364E-10 | 4.9746E-12 | 1.465E-17 | 9.843E-23 |
 
 ## Expected results
 
@@ -72,3 +72,7 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - Asphere: some exponents of the coefficients stand on a line of their own in the text. They were
   put back so that the coefficients give the deviations d(h) which the patent prints.
+- **Corrected misprint:** the aspheric term A8 of surface 7 is 4.9746E-12, not -4.9746E-12; the
+  patent prints -0.49746 x 10^-11, and the minus sign is wrong. The patent also prints how far the
+  surface departs from a sphere at five heights: 0.0170 at 12 mm and 0.0334 at 15.1 mm. With the
+  plus sign the terms give 0.0170 and 0.0334, as printed; with the minus sign 0.0213 and 0.0603.

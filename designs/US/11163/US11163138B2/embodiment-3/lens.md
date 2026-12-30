@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height, aspheric terms.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
+- Surface 13, A16 is printed 2.1765E-03 and used as 2.1765E-08, in line with the terms before it. As
+  printed the light spot is 4 times larger.

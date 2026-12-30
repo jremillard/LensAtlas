@@ -54,7 +54,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 8 | 0 | 3.5283E-05 | -1.0117E-06 | -1.6169E-08 | -1.4026E-10 |
+| 8 | 0 | 3.5283E-05 | -1.0117E-06 | 1.6169E-08 | -1.4026E-10 |
 
 ## Expected results
 
@@ -75,3 +75,8 @@ Materials are index / Abbe number.
 - The field is the one the patent names for the invention as a whole, not next to the table.
 - Stop: the text puts the aperture stop between the second and the third lens element. As a second
   possibility it names the space between the third and the fourth.
+- **Corrected misprint:** the aspheric term A8 of surface 8 is 1.6169E-08, not -1.6169E-08; the sign
+  is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of the
+  field are now 25, 26, 24, 341 micrometers (rms radius); with the printed value they are 26, 235,
+  619, 682. No other single wrong digit, sign or power of ten in the table does as well, and the
+  printed focal lengths don't depend on this value.

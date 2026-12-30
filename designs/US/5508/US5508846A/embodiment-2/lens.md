@@ -46,7 +46,7 @@ its surfaces are conic sections, which are easier to make than general aspheres.
 | 3 | 16.9671 | 2.0166 | 1.725042 | BaSF54 |
 | 4 | 19.29467 | 3.0697 | air | asphere |
 | 5 | infinity | 0.1 | air | stop |
-| 6 | 1241.459 | 1.4 | 1.727984 | SF54 |
+| 6 | 1241.4592 | 1.4 | 1.727984 | SF54 |
 | 7 | 16.1366 | 6.1723 | 1.778378 | YGH52 (Ohara) |
 | 8 | -34.7865 | 0.1 | air |  |
 | 9 | 36.8618 | 7.6698 | 1.712596 | LaK10 |
@@ -91,3 +91,5 @@ Materials are the index alone. The glass names are in the remarks.
   on the axis falls from 1.8 to 0.3 waves and the blur at 20 degrees from 0.25 to 0.02 mm. No other
   change of a sign does this.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Corrected on 2026-12-30: the radius of surface 6 is 1241.4592; LensAtlas had 1241.459 before,
+  because a digit was lost in reading. Text of the patent.

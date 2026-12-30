@@ -63,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | -8.5328 | 1.2 | 1.53071 / 55.69 | element 7 |
 | 12 | -4.3793 | d12 | air | asphere |
 | 13 | -6.6156 | 0.6 | 1.53071 / 55.69 | element 8, asphere |
-| 14 | 21109.3853 | 0.3 | air |  |
+| 14 | 2110.9385 | 0.3 | air |  |
 | 15 | infinity | 0.5 | 1.51633 / 64.14 |  |
 | 16 | infinity | 0.33456 | air | to the image |
 
@@ -105,3 +105,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
+- **Corrected misprint:** the radius of surface 14 is 2110.9385, not 21109.3853; the decimal point
+  is one place off in the patent. With 2110.9385 the fourth lens group has -12.425 mm (printed
+  -12.4255), and so do the focal lengths and back focuses of all positions. As printed the group has
+  -12.462 mm. No other single change does this.

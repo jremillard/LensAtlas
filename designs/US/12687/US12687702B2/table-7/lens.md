@@ -32,7 +32,8 @@ has 7 elements and 10 aspheric surfaces. The focal length is 2.85 mm at f/1.85, 
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: 1.791 behind surface 7, as printed in the patent. The patent counts it from the front of the
+  first lens: 14.317 behind surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,7 +42,7 @@ has 7 elements and 10 aspheric surfaces. The focal length is 2.85 mm at f/1.85, 
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -14.317 | air | stop in the patent, stop |
+| 1 | infinity | -14.317 | air | printed place of the stop |
 | 2 | 14.557 | 2 | 2.0221 / 29.06 | 1 in the patent, element 1 |
 | 3 | 4.834 | 1.967 | air | 2 in the patent |
 | 4 | 171.804 | 1.038 | 1.5365 / 55.98 | 3 in the patent, element 2, asphere |
@@ -115,3 +116,8 @@ Materials are index / Abbe number.
 - **Doubtful values** `f_element3` (calculated 15.2842), `f_element6` (calculated -4.29088): the
   printed focal length of this high-dispersion element is about 1% below what the listed index
   gives; presumably computed at another wavelength.
+- Corrected on 2026-12-30: the stop is 1.791 behind surface 7; LensAtlas had surface 1 before,
+  because the table prints the stop as its first row with a negative distance, and that was read as
+  a stop in front of the lens. The text of the patent puts the aperture between the third and the
+  fourth lens, and the printed distance of 14.317 leads there. At half to two thirds of the field
+  the light spot is now 4.6 micrometers (rms radius); before, the light did not get through.

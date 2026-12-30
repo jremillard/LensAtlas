@@ -34,7 +34,7 @@ field beside the axis.
 
 - Object at a distance of 74.5841 from surface 1.
 - Stop: surface 27.
-- Aperture: numerical aperture 1.2.
+- Aperture: numerical aperture 1.2. It is printed for the side of the image.
 - Field: image heights up to 17.5.
 - Image plane at the printed distance, the last thickness.
 
@@ -122,3 +122,6 @@ the liquid.
 - Surfaces called ASP in the patent are printed with their curvature; the radii here are calculated
   from it.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 1.2 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification 0.2), and the patent gives the
+  numerical aperture where the picture is.

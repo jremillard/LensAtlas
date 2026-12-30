@@ -32,7 +32,7 @@ lens shapes in a systematic way, by putting thin lenses into known ones ("saddle
 
 - Object at a distance of 32 from surface 1.
 - Stop: surface 27.
-- Aperture: numerical aperture 0.85.
+- Aperture: numerical aperture 0.85. It is printed for the side of the image.
 - Field: image heights up to 14.02.
 - Image plane at the printed distance, the last thickness.
 
@@ -112,3 +112,6 @@ Materials are given by index: fused silica, and gas of 1.0003 between the lenses
 - The light on the axis meets within 0.01 waves at full aperture; the patent prints an rms of 0.0008
   waves.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 0.85 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification -0.25), and the patent gives
+  the numerical aperture where the picture is.

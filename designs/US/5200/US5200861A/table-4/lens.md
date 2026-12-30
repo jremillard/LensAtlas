@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 | 1 | 0 | 4.9155E-05 | 2.2463E-07 | -5.7949E-09 | 9.9282E-11 | -6.8862E-13 | 1.9504E-15 |
 | 2 | 0 | 6.5098E-05 | 5.6798E-07 | 4.46E-09 | -1.3934E-10 | 1.6961E-12 | 1.6243E-15 |
 | 4 | 0 | -6.5098E-05 | -5.6798E-07 | -4.46E-09 | 1.3934E-10 | -1.6961E-12 | -1.6243E-15 |
-| 5 | 0 | -4.9155E-05 | -2.2463E-07 | 5.7949E-09 | -9.9282E-11 | 6.8862E-13 | 1.9504E-15 |
+| 5 | 0 | -4.9155E-05 | -2.2463E-07 | 5.7949E-09 | -9.9282E-11 | 6.8862E-13 | -1.9504E-15 |
 | 13 | 0 | -2.3027E-06 | -1.5752E-09 | -6.6567E-13 | -9.0928E-15 | 1.7995E-17 | -5.3345E-21 |
 | 14 | 0 | 1.8696E-06 | -5.2905E-09 | -4.4993E-13 | 4.0746E-16 | 1.896E-18 | 3.867E-21 |
 
@@ -90,3 +90,9 @@ Materials are index / Abbe number.
 - The last distance of the table is the best place for the picture, a little off the paraxial focus.
   So the paraxial image distance is compared only where both are close, with a tolerance for that.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Corrected misprint:** the aspheric term A14 of surface 5 is -1.9504E-15, not 1.9504E-15; the
+  sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now 30, 36, 97, 756 micrometers (rms radius); with the printed value they are 5076,
+  2983, 3191, 1806. No other single wrong digit, sign or power of ten in the table does as well, and
+  the printed focal lengths don't depend on this value. The lens is built like a mirror image around
+  its middle, and in the printed table only this term breaks the symmetry.

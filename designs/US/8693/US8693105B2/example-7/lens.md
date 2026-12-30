@@ -38,9 +38,9 @@ degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d11 | d15 | d21 | d39 |
 |---|---|---|---|---|---|---|---|
-| 1 | 10 | 2.49 | 27.6 | 27.9979 | 5.0631 | 1.0333 | 0.001649 |
-| 2 | 12.81 | 2.49 | not given | 20.213 | 1.0422 | 12.8391 | 0.003674 |
-| 3 | 16.4 | 2.49 | 17.5 | 8.1069 | 0.6278 | 25.3596 | 0.00353 |
+| 1 | 10 | 2.49 | 27.6 | 27.9979 | 5.0631 | 1.0333 | 0.001591 |
+| 2 | 12.81 | 2.49 | not given | 20.213 | 1.0422 | 12.8391 | 0.003617 |
+| 3 | 16.4 | 2.49 | 17.5 | 8.1069 | 0.6278 | 25.3596 | 0.003474 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,7 +69,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 19 | -49.1414 | 0.1523 | air |  |
 | 20 | 49.3308 | 2.47 | 1.618 / 63.33 | element 11 |
 | 21 | -67.9405 | d21 | air |  |
-| 22 | -44.29 | 4 | 1.48749 / 70.23 | element 12 |
+| 22 | -44.2904 | 0.5179 | 1.48749 / 70.23 | element 12 |
 | 23 | 22.8154 | 1.2 | air |  |
 | 24 | infinity | 5.8245 | air | stop |
 | 25 | 41.8849 | 1.7003 | 1.69895 / 30.13 | element 13 |
@@ -107,3 +107,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the radius of surface 22 is -44.2904; LensAtlas had -44.29 before, while
+  the patent prints -44.2904; the program split the number in two. Text of the patent, and the same
+  glass piece in its sister examples.
+- Corrected on 2026-12-30: the thickness of surface 22 is 0.5179; LensAtlas had 4 before, while the
+  patent prints 0.5179; the lost end of the radius (04) was taken as the thickness. Text of the
+  patent.

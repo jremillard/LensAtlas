@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 | 4 | -0.6750988 | -9.580167E-05 | -5.194715E-06 | -9.256678E-08 | -1.4236E-09 | -2.774E-11 | 0 |
 | 5 | -0.2849603 | -5.6919E-05 | 9.286641E-07 | 6.189397E-08 | 1.54363E-09 | 2.586E-11 | -4.3E-13 |
 | 6 | 3.933454 | 2.051521E-04 | 1.985735E-05 | 2.853734E-07 | -5.527219E-08 | 2.9953E-09 | 9.8731E-10 |
-| 8 | 38.60484 | -3.25913E-04 | -7.98144E-06 | -1.012572E-06 | 9.907847E-08 | 7.4246E-08 | -3.5583E-10 |
+| 8 | 38.60484 | -3.25913E-04 | -7.98144E-06 | -1.012572E-06 | 9.907847E-08 | 7.4246E-09 | -3.5583E-10 |
 | 9 | 0.2380207 | -2.839258E-04 | -6.140481E-06 | 2.575404E-08 | 1.171E-10 | -7.053E-11 | -3.27E-12 |
 | 10 | -1.960669 | -2.349293E-05 | -2.272014E-08 | 7.8753E-10 | -3.042E-11 | -3.8E-13 | 0 |
 | 11 | -2.123206 | 4.885172E-05 | -1.12162E-07 | -3.16588E-09 | -2.164E-11 | -1E-14 | 0 |
@@ -106,3 +106,8 @@ Materials are index / Abbe number.
   the indices are d-line values.
 - The focus on the axis is not sharp with the printed numbers and F-number. It gets sharp with A12
   of surface 8 a tenth as large, so that term may be misprinted. The table has it as printed.
+- **Corrected misprint:** the aspheric term A12 of surface 8 is 7.4246E-09, not 7.4246E-08; the
+  power of ten is wrong in the patent. Traced with TrueRay, the light spots from the middle to the
+  edge of the field are now 33, 35, 35, 182 micrometers (rms radius); with the printed value they
+  are 1262, 1156, 1167, 1218. No other single wrong digit, sign or power of ten in the table does as
+  well, and the printed focal lengths don't depend on this value.

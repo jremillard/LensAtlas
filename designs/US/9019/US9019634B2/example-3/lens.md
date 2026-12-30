@@ -86,3 +86,6 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: aspheric terms.
 - Field: the plots of the patent are labelled up to this angle.
 - Aperture: the plots of the patent are labelled with this F-number.
+- Surface 12, A7: the exponent and the next number run together in the text (E-04-1.4895527E-04), so
+  its sign is not certain. The plus sign is used: the light spot is about 6 times smaller with it
+  than with a minus sign.

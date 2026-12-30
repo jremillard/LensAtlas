@@ -32,7 +32,7 @@ Both mirrors have their common center in the plate, where the stop lies. By Mats
 
 - Object at a distance of 496.84 from surface 1.
 - Stop: surface 10.
-- Aperture: numerical aperture 0.32.
+- Aperture: numerical aperture 0.32. It is printed for the side of the image.
 - Field: not given in the text.
 - Image: surface 13, plane.
 
@@ -85,3 +85,6 @@ Materials are the index at 193 nm.
 - The stop is taken at surface 10, the face of the plate where the common center of both mirrors
   lies (text (33): the center of the entrance pupil).
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 0.32 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification -0.2), and the patent gives the
+  numerical aperture where the picture is.

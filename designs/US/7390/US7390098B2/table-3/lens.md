@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 75.07691 | 4.5764E-06 | 2.15349E-12 | -7.14138E-13 | 3.70308E-16 |
+| 1 | -75.07691 | 4.5764E-06 | 2.15349E-12 | -7.14138E-13 | 3.70308E-16 |
 | 2 | -1.01734 | -4.89142E-06 | 1.3694E-08 | -1.45652E-11 | 4.28218E-15 |
 
 ## Expected results
@@ -91,3 +91,9 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
+- **Corrected misprint:** the conic constant K of surface 1 is -75.07691, not 75.07691; the sign is
+  wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of the field
+  are now 25, 20, 37, 112 micrometers (rms radius); with the printed value they are 29, no light, no
+  light, no light. No other single wrong digit, sign or power of ten in the table does as well, and
+  the printed focal lengths don't depend on this value. In all the other examples of the patent this
+  constant is negative.

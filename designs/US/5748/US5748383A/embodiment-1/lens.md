@@ -40,10 +40,10 @@ half field of 36.25 to 8.15 degrees. The table gives 4 positions.
 
 | position | focal length | F-number | half field (deg) | d3 | d8 | d11 | d16 | d22 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 30.8998 | 4.28 | 36.25 | 1.3329 | 7.2489 | 3.4992 | 18.1965 | 7.619083 |
-| 2 | 60.588 | 6.63 | 19.09 | 11.7434 | 3.9698 | 4.1256 | 10.4219 | 27.18432 |
-| 3 | 109.0585 | 9.27 | 10.93 | 22.1481 | 2.0599 | 4.9212 | 4.7835 | 51.92435 |
-| 4 | 147.8331 | 11 | 8.15 | 27.2882 | 1.8177 | 5.2106 | 1.8177 | 70.06264 |
+| 1 | 30.8998 | 4.28 | 36.25 | 1.3329 | 7.2489 | 3.4992 | 18.1965 | 7.5727 |
+| 2 | 60.588 | 6.63 | 19.09 | 11.7434 | 3.9698 | 4.1256 | 10.4219 | 27.071515 |
+| 3 | 109.0585 | 9.27 | 10.93 | 22.1481 | 2.0599 | 4.9212 | 4.7835 | 51.695957 |
+| 4 | 147.8331 | 11 | 8.15 | 27.2882 | 1.8177 | 5.2106 | 1.8177 | 69.732886 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -60,7 +60,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | -21.9421 | 0.9694 | 1.835 / 42.97 | element 5 |
 | 8 | 96.1461 | d8 | air |  |
 | 9 | 139.1311 | 1.8176 | 1.6228 / 56.93 | element 6 |
-| 10 | -25.7861 | 1.2118 | air |  |
+| 10 | -25.7561 | 1.2118 | air |  |
 | 11 | infinity | d11 | air | stop |
 | 12 | -13.4641 | 2.4235 | 1.48749 / 70.45 | element 7 |
 | 13 | -11.1444 | 0.9694 | 1.84666 / 23.83 | element 8 |
@@ -103,8 +103,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1`
-  (calculated 7.61908), `bf_2` (calculated 27.1843), `bf_3` (calculated 51.9243), `bf_4` (calculated
-  70.0626). The patent means something else, or the number was misread.
-- Bf: the printed focal lengths and back focus are 0.2 to 0.5 % smaller than calculated at every
-  position, so one of the printed values of the table is probably a misprint. It was not found.
+- **Corrected misprint:** the radius of surface 10 is -25.7561, not -25.7861; one digit is wrong in
+  the patent. With -25.7561 the third lens group has 35.0437 mm, as printed to the last digit, and
+  the four focal lengths and four back focuses agree within 0.01 mm. As printed all eight are 0.05
+  to 0.3 mm off. No other single digit does this.

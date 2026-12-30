@@ -83,7 +83,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 6 | 0 | -5.23081E-05 | -9.36403E-07 | -2.59551E-08 | -1.67452E-09 |
-| 7 | 0 | -1.61371E-04 | 2.00053E-06 | -1.86006E-07 | -1.78281E-09 |
+| 7 | 0 | -1.61371E-04 | 2.00053E-06 | -1.86006E-07 | 1.78281E-09 |
 | 13 | 0 | -1.06873E-04 | 8.6667E-07 | -3.76373E-08 | 1.09596E-09 |
 | 14 | 0 | 1.84878E-04 | -6.30759E-07 | 3.67989E-08 | 0 |
 | 22 | 0 | -3.16628E-05 | 3.28018E-07 | -2.59225E-08 | 0 |
@@ -107,3 +107,9 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and found no mistake.
+- **Corrected misprint:** the aspheric term A10 of surface 7 is 1.78281E-09, not -1.78281E-09; the
+  sign is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now at position 1 7.6, 7, 8.4, 18; at position 2 10, 7.9, 7.5, 11; at position 3
+  5.5, 5.5, 6.4, 14 micrometers (rms radius); with the printed value they are 7.6, 14, 199, no
+  light; 11, 12, 19, 59; 15, 17, 20, 37. No other single wrong digit, sign or power of ten in the
+  table does as well, and the printed focal lengths don't depend on this value.

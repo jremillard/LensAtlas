@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 | 10 | 0 | 2.69744E-01 | -2.391135E-01 | 7.376445E-02 | 1.627236E-03 | -8.765424E-03 | 2.422761E-03 | -2.065078E-04 |
 | 11 | 0 | 3.588678E-01 | -3.689691E-01 | 1.915278E-01 | -6.216931E-02 | 1.230582E-02 | -1.331186E-03 | 5.975778E-05 |
 | 12 | -0.279031 | -1.8701206E-01 | 4.169125E-02 | -8.120134E-03 | 3.164097E-03 | -8.042506E-04 | 9.358626E-05 | -4.085893E-06 |
-| 13 | -4.03428 | -1.054381E-01 | 4.272189E-02 | -1.477106E-02 | 3.697161E-03 | -5.654726E-04 | 4.600857E-05 | -1.514257E-05 |
+| 13 | -4.03428 | -1.054381E-01 | 4.272189E-02 | -1.477106E-02 | 3.697161E-03 | -5.654726E-04 | 4.600857E-05 | -1.514257E-06 |
 
 ## Expected results
 
@@ -90,3 +90,8 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The field is the one the patent names for the invention as a whole, not next to the table.
+- **Corrected misprint:** the aspheric term A16 of surface 13 is -1.514257E-06, not -1.514257E-05;
+  the power of ten is wrong in the patent. Traced with TrueRay, the light spots from the middle to
+  the edge of the field are now 2.8, 7, 11, 249 micrometers (rms radius); with the printed value
+  they are 2.8, 7.3, 213, no light. No other single wrong digit, sign or power of ten in the table
+  does as well, and the printed focal lengths don't depend on this value.

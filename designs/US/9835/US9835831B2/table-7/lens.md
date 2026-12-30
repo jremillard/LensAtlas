@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | 7 | -0.9621586 | 1.072596E-02 | -8.790456E-03 | 3.233125E-03 | -7.17415E-04 | 9.754134E-05 | -7.750199E-06 | 2.738341E-07 |
 | 8 | 46.56054 | 1.070986E-02 | -7.964556E-03 | 2.848458E-03 | -5.716041E-04 | 6.824275E-05 | -4.621737E-06 | 1.338013E-07 |
 | 9 | -15.06072 | -2.328261E-03 | -1.112969E-03 | 3.524178E-04 | -6.26138E-05 | 9.114956E-06 | -8.301954E-07 | 2.944219E-08 |
-| 10 | -0.8908616 | 2.514134E-02 | -8.683162E-03 | 1.770667E-04 | -2.367895E-04 | 2.032129E-05 | -1.025564E-06 | 2.270383E-08 |
+| 10 | -0.8908616 | 2.514134E-02 | -8.683162E-03 | 1.770667E-03 | -2.367895E-04 | 2.032129E-05 | -1.025564E-06 | 2.270383E-08 |
 | 11 | -0.4153787 | 1.533485E-02 | -3.976145E-03 | 6.061738E-04 | -5.73169E-05 | 3.435847E-06 | -1.227677E-07 | 2.01694E-09 |
 | 12 | -1.440067 | -1.483034E-02 | 2.862703E-03 | -3.83259E-04 | 3.23237E-05 | -1.903324E-06 | 6.751249E-08 | -1.00702E-09 |
 | 13 | 23.45828 | -1.243722E-02 | 3.05933E-03 | -3.034689E-04 | 1.36657E-05 | -2.484401E-07 | 1.0898E-10 | 3.193E-11 |
@@ -105,3 +105,8 @@ Materials are index / Abbe number.
   reference wavelength, the indices are d-line values.
 - The focus on the axis is not sharp with the printed numbers and F-number. It gets sharp with A8 of
   surface 10 ten times as large, so that term may be misprinted. The table has it as printed.
+- **Corrected misprint:** the aspheric term A8 of surface 10 is 1.770667E-03, not 1.770667E-04; the
+  power of ten is wrong in the patent. Traced with TrueRay, the light spots from the middle to the
+  edge of the field are now 1.9, 2.5, 3, 5.7 micrometers (rms radius); with the printed value they
+  are 195, 1963, 1617, no light. No other single wrong digit, sign or power of ten in the table does
+  as well, and the printed focal lengths don't depend on this value.

@@ -33,7 +33,7 @@ a mask four times smaller on a wafer, one narrow ring at a time.
 
 - Object at a distance of 599 from surface 1.
 - Stop: surface 2.
-- Aperture: numerical aperture 0.3.
+- Aperture: numerical aperture 0.3. It is printed for the side of the image.
 - Field: image heights up to 29.5.
 - Image plane at the printed distance, the last thickness.
 
@@ -81,3 +81,6 @@ Materials are index / Abbe number.
   simple misprint, and the printed number is kept. Magnification and image distance follow. `bf` is
   printed 346.62, calculated 346.37 for rays near the axis.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Made clear on 2026-12-30: the numerical aperture 0.3 belongs to the side of the image; LensAtlas
+  had not said so. The lens makes the picture smaller (magnification 0.25), and the patent gives the
+  numerical aperture where the picture is.

@@ -39,9 +39,9 @@ with a half field of 29.6 to 11.3 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d19 | d21 | d25 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 6.87 | 4.04 | 29.6 | 0.45 | 5.07 | 4.512 | 3.282 | 2.809 | 0.575459 |
-| 2 | 11.54 | 4.76 | 18.7 | 2.385 | 3.135 | 2.463 | 3.333 | 4.807 | 0.559328 |
-| 3 | 19.57 | 5.63 | 11.3 | 4.141 | 1.379 | 0.5 | 3.018 | 7.085 | 0.587562 |
+| 1 | 6.87 | 4.04 | 29.6 | 0.45 | 5.07 | 4.512 | 3.282 | 2.809 | 0.576066 |
+| 2 | 11.54 | 4.76 | 18.7 | 2.385 | 3.135 | 2.463 | 3.333 | 4.807 | 0.560579 |
+| 3 | 19.57 | 5.63 | 11.3 | 4.141 | 1.379 | 0.5 | 3.018 | 7.085 | 0.590139 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -55,7 +55,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 4 | infinity | 0.2 | air |  |
 | 5 | 11.212 | 2.4 | 1.80139 / 45.4 | element 2, asphere |
 | 6 | -19.301 | d6 | air | asphere |
-| 7 | -19.93 | 0.5 | 1.9036 / 31.3 | element 3 |
+| 7 | -19.93 | 0.5 | 1.90366 / 31.3 | element 3 |
 | 8 | 9.774 | 0.92 | air |  |
 | 9 | -24.206 | 0.5 | 1.72916 / 54.7 | element 4 |
 | 10 | 5.522 | 1.16 | 1.94595 / 18 | element 5 |
@@ -109,3 +109,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the glass of surface 7 is 1.90366; LensAtlas had 1.9036 before, while the
+  patent prints 1.90366. The other lenses of the patent use the same glass with this index.

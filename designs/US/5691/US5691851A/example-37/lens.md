@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 6 | 5.916 | -2.317E-05 | 1.248E-07 | -1.129E-08 |
-| 9 | -1.654 | -4.728E-05 | 3.065E-09 | 2.003E-08 |
+| 9 | -1.654 | -4.728E-05 | 3.065E-09 | 2.003E-10 |
 | 10 | 0.6679 | 4.738E-06 | 9.728E-08 | 1.586E-10 |
 
 ## Expected results
@@ -89,3 +89,9 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Asphere: printed for surfaces 6, 9 and 10. The spots are much smaller if the coefficients of
   surfaces 9 and 10 are exchanged, so the patent probably mixed them up. They stand here as printed.
+- **Corrected misprint:** the aspheric term A8 of surface 9 is 2.003E-10, not 2.003E-08; the power
+  of ten is wrong in the patent. Traced with TrueRay, the light spots from the middle to the edge of
+  the field are now at position 1 12, 18, 28, 33; at position 2 503; at position 3 4.5, 9.7, 17, 46
+  micrometers (rms radius); with the printed value they are 15, 239, 713, 271006; 1175; 38, 1042,
+  3363, 33279. No other single wrong digit, sign or power of ten in the table does as well, and the
+  printed focal lengths don't depend on this value.

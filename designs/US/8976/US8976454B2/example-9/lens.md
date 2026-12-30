@@ -63,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 42.5918 | d13 | air |  |
 | 14 | 55.207 | 6.9495 | 1.7859 / 44.2 | element 8 |
 | 15 | -34.1978 | d15 | air |  |
-| 16 | 199.8885 | 3.261 | 1.51633 / 64.1 | element 9 |
+| 16 | 199.8885 | 3.261 | 1.51633 / 64.14 | element 9 |
 | 17 | -30.1092 | 0.1304 | air |  |
 | 18 | -28.275 | 0.879 | 1.7552 / 27.51 | element 10 |
 | 19 | -182.1918 | 3.4555 | air |  |
@@ -107,3 +107,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Corrected on 2026-12-30: the glass of surface 16 is 64.14; LensAtlas had 64.1 before, because a
+  digit was lost in reading. Text of the patent.
