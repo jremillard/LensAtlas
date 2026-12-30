@@ -29,8 +29,8 @@
 <text x="110" y="141" text-anchor="end">1990 to 1994</text>
 <rect x="120.0" y="126" width="209.9" height="21" fill="#b6d5f8"><title>1990 to 1994, up to r^8: 319 of 845</title></rect>
 <rect x="331.4" y="126" width="255.0" height="21" fill="#84b9f3"><title>1990 to 1994, r^10: 387 of 845</title></rect>
-<rect x="587.9" y="126" width="88.0" height="21" fill="#519ced"><title>1990 to 1994, r^12, r^14: 135 of 845</title></rect>
-<rect x="677.3" y="126" width="1.2" height="21" fill="#2370cd"><title>1990 to 1994, r^16: 4 of 845</title></rect>
+<rect x="587.9" y="126" width="87.3" height="21" fill="#519ced"><title>1990 to 1994, r^12, r^14: 134 of 845</title></rect>
+<rect x="676.7" y="126" width="1.8" height="21" fill="#2370cd"><title>1990 to 1994, r^16: 5 of 845</title></rect>
 <text x="688" y="141">845</text>
 <text x="110" y="171" text-anchor="end">1995 to 1999</text>
 <rect x="120.0" y="156" width="149.7" height="21" fill="#b6d5f8"><title>1995 to 1999, up to r^8: 381 of 1,411</title></rect>
