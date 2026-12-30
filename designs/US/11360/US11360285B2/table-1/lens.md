@@ -56,14 +56,14 @@ system and camera module". It has 6 elements and 6 aspheric surfaces. The focal 
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 3 | -0.992224 | -3.1E-04 | -1.7E-05 | 0 |
-| 4 | -0.991743 | 5.68E-04 | 9.65E-04 | 0 |
-| 5 | -1.01791 | -7E-04 | 0 | 0 |
-| 6 | -0.995979 | 6.87E-04 | 0 | 0 |
-| 10 | -0.97666 | -2.677E-02 | 5.554E-03 | 4E-04 |
-| 11 | -1.0048 | -2.16E-03 | 5.1E-05 | 0 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | 0 | 7.776E-03 | -3.1E-04 | -1.7E-05 | 0 |
+| 4 | 0 | 8.257E-03 | 5.68E-04 | 9.65E-04 | 0 |
+| 5 | 0 | -1.791E-02 | -7E-04 | 0 | 0 |
+| 6 | 0 | 4.021E-03 | 6.87E-04 | 0 | 0 |
+| 10 | 0 | 2.334E-02 | -2.677E-02 | 5.554E-03 | 4E-04 |
+| 11 | 0 | -4.8E-03 | -2.16E-03 | 5.1E-05 | 0 |
 
 ## Expected results
 
@@ -79,7 +79,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- In the table of aspheric terms A is the conic constant and B stands for r^4. Only so do the rays
-  meet.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.
+- The rays do not meet well (about 0.05 mm on the axis at 70 percent of F/2, 0.1 mm off the axis).
+  The patent prints terms for surfaces 3 to 6, 10 and 11 only. In the other examples the last lens
+  is aspheric too, so terms of surfaces 12 and 13 seem to be missing in the table.

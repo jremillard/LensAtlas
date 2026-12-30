@@ -95,3 +95,6 @@ Materials are index / Abbe number.
   1.656 for 1.66 / 21.5 the focal length is 4.399 mm and the rays meet; with the printed ones it is
   4.351 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- The aspheric terms cannot be used as printed: with them no rays meet. A4 is up to -1.9 and the
+  terms fall steadily from A4 to A20 on every surface, so they seem to belong to a height divided by
+  a radius that the patent does not print. Only the focal length can be compared.

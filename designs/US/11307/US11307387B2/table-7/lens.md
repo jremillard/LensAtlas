@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.24 mm
+# Miniature camera lens, 7 elements, 4.26 mm, f/1.28
 
 - lens: US11307387B2/table-7
 - source: US11307387B2
@@ -9,7 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.24
+- focal_length_mm: 4.26
+- f_number: 1.28
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +18,7 @@
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system
 including seven lenses of +−++−+−, +−+−++− or +−+−+−− refractive powers". It has 7 elements and 14
-aspheric surfaces. The focal length is 4.24 mm.
+aspheric surfaces. The focal length is 4.26 mm at f/1.28.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ aspheric surfaces. The focal length is 4.24 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 1.28 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 3.65.
 - Image plane at the printed distance, the last thickness.
 
@@ -80,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.24 | mm | 0.0437 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 4.26 | mm | 0.0437 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 

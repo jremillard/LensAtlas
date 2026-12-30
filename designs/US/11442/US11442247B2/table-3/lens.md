@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 2.66
 - f_number: 2.2
-- half_field_deg: 5
+- half_field_deg: 55
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by TOKYO VISIONARY OPTICS CO., LTD. from the patent "Imaging lens". It has 6
-elements and 11 aspheric surfaces. The focal length is 2.66 mm at f/2.2, with a half field of 5
+elements and 11 aspheric surfaces. The focal length is 2.66 mm at f/2.2, with a half field of 55
 degrees.
 
 ## Conventions
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: surface 2.
 - F-number 2.2 (focal length divided by entrance pupil diameter).
-- Half field: 5 degrees.
+- Half field: 55 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

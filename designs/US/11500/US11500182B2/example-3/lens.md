@@ -32,7 +32,7 @@ of 60 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - F-number 2.28 (focal length divided by entrance pupil diameter).
 - Half field: 60 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 6 | -1.55644 | -3.75929E-01 | 6.18328E-01 | -8.29356E-01 | 7.98591E-01 | -4.9798E-01 | 1.34589E-01 | 0 |
 | 7 | 99 | 2.83148E-01 | -6.13361E-01 | 1.057906E+00 | -1.108043E+00 | 6.58226E-01 | -1.67942E-01 | 0 |
 | 8 | -0.77008 | 6.62606E-01 | -1.302372E+00 | 2.207116E+00 | -2.301321E+00 | 1.410241E+00 | -3.52595E-01 | 0 |
-| 9 | 0 | -7.38227E-01 | 5.87993E-01 | -9.51832E-01 | 1.279264E+00 | -1.108475E+00 | -5.22214E-01 | -1.02222E-01 |
+| 9 | 0 | -7.38227E-01 | 5.87993E-01 | -9.51832E-01 | 1.279264E+00 | -1.108475E+00 | 5.22214E-01 | -1.02222E-01 |
 | 10 | -3.63303 | -2.71495E-01 | 1.91432E-01 | -9.8564E-02 | 3.1833E-02 | -6.221E-03 | 6.45E-04 | -2.7E-05 |
 
 ## Expected results
@@ -83,3 +83,7 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- A14 of surface 9 is printed as -0.522214. With the plus sign the rays meet within 0.001 mm up to
+  50 degrees, with the minus sign not beyond 20 degrees, and example 4 has +0.647 there.
+- Stop: the patent says that the stop is between the first and the second lens and prints no
+  distance. It is taken at the first surface of the second lens.

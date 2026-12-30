@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.754
 - f_number: 1.6
+- half_field_deg: 40.97
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
 including eight lenses of +−+++−+− refractive powers". It has 8 elements and 16 aspheric surfaces.
-The focal length is 6.754 mm at f/1.6.
+The focal length is 6.754 mm at f/1.6, with a half field of 40.97 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ The focal length is 6.754 mm at f/1.6.
 - Object at infinity.
 - Stop: 0.83 behind surface 1, as printed in the patent.
 - F-number 1.6 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 40.97 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

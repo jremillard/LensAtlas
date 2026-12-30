@@ -32,7 +32,7 @@ with a half field of 41.57 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - F-number 1.99 (focal length divided by entrance pupil diameter).
 - Half field: 41.57 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -90,3 +90,5 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 5.3 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- Stop: the patent says that the stop is between the first and the second lens and prints no
+  distance. It is taken at the first surface of the second lens.

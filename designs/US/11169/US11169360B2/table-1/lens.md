@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.72
 - f_number: 1.79
+- half_field_deg: 41.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Camera lens assembly
 comprising four lenses of +-+-, five lenses of +-+-, six lenses of +-+-+-, or seven lenses of
 +-++++-, refractive powers". It has 4 elements and 8 aspheric surfaces. The focal length is 2.72 mm
-at f/1.79.
+at f/1.79, with a half field of 41.2 degrees.
 
 ## Conventions
 
@@ -34,7 +35,7 @@ at f/1.79.
 - Object at infinity.
 - Stop: 0.271 behind surface 1, as printed in the patent.
 - F-number 1.79 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 0.63.
+- Half field: 41.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

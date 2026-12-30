@@ -1,4 +1,4 @@
-# Wide-angle lens, 8 elements, 5.095 mm, f/2
+# Wide-angle lens, 8 elements, 5.095 mm, f/1.490
 
 - lens: US11340424B2/table-19
 - source: US11340424B2
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.095
-- f_number: 2
-- half_field_deg: 71.5
+- f_number: 1.490
+- half_field_deg: 38.96
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system".
-It has 8 elements and 16 aspheric surfaces. The focal length is 5.095 mm at f/2, with a half field
-of 71.5 degrees.
+It has 8 elements and 16 aspheric surfaces. The focal length is 5.095 mm at f/1.490, with a half
+field of 38.96 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ of 71.5 degrees.
 
 - Object at infinity.
 - Stop: surface 4.
-- F-number 2 (focal length divided by entrance pupil diameter).
-- Half field: 71.5 degrees.
+- F-number 1.490 (focal length divided by entrance pupil diameter).
+- Half field: 38.96 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

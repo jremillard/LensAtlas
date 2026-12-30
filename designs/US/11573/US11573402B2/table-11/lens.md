@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.75
 - f_number: 1.86
-- half_field_deg: 81
+- half_field_deg: 40.7
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A wide-angle lens by Zhejiang Sunny Optical Co., Ltd. from the patent "Optical imaging lens
 assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 4.75 mm at f/1.86, with a
-half field of 81 degrees.
+half field of 40.7 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ half field of 81 degrees.
 - Object at infinity.
 - Stop: 0.5456 behind surface 1, as printed in the patent.
 - F-number 1.86 (focal length divided by entrance pupil diameter).
-- Half field: 81 degrees.
+- Half field: 40.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

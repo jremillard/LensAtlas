@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 1.152 mm
+# Miniature camera lens, 7 elements, 1.152 mm, f/2.22
 
 - lens: US11614600B2/table-2
 - source: US11614600B2
@@ -10,6 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.152
+- f_number: 2.22
+- half_field_deg: 62
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +19,8 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Optical lens assembly
 including seven lenses of -+++-+ refractive powers, and electronic device comprising same". It has 7
-elements and 12 aspheric surfaces. The focal length is 1.152 mm.
+elements and 12 aspheric surfaces. The focal length is 1.152 mm at f/2.22, with a half field of 62
+degrees.
 
 ## Conventions
 
@@ -31,8 +34,8 @@ elements and 12 aspheric surfaces. The focal length is 1.152 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.22 (focal length divided by entrance pupil diameter).
+- Half field: 62 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

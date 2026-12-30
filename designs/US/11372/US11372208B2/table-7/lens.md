@@ -10,14 +10,14 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.48
-- half_field_deg: 30.7
+- half_field_deg: 30.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Imaging lens assembly".
-It has 5 elements and 10 aspheric surfaces. The focal length is 5.48 mm, with a half field of 30.7
+It has 5 elements and 10 aspheric surfaces. The focal length is 5.48 mm, with a half field of 30.6
 degrees.
 
 ## Conventions
@@ -33,7 +33,7 @@ degrees.
 - Object at infinity.
 - Stop: 0.4467 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 30.7 degrees.
+- Half field: 30.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

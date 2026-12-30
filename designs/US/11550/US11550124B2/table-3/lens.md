@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.1
 - f_number: 1.6
+- half_field_deg: 37.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A camera lens by JIANGXI LIANCHUANG ELECTRONIC CO., LTD. from the patent "Camera lens including six
 lenses of −++−++ refractive powers, camera module and vehicle". It has 6 elements. The focal length
-is 6.1 mm at f/1.6.
+is 6.1 mm at f/1.6, with a half field of 37.8 degrees.
 
 ## Conventions
 
@@ -31,7 +32,7 @@ is 6.1 mm at f/1.6.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number 1.6 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 37.8 degrees.
 - Image: surface 16, plane.
 
 ## Prescription

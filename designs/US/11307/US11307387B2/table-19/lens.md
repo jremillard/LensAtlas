@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.25 mm, f/1.46
+# Miniature camera lens, 7 elements, 4.25 mm, f/1.48
 
 - lens: US11307387B2/table-19
 - source: US11307387B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.25
-- f_number: 1.46
+- f_number: 1.48
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +18,7 @@
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging system
 including seven lenses of +−++−+−, +−+−++− or +−+−+−− refractive powers". It has 7 elements and 14
-aspheric surfaces. The focal length is 4.25 mm at f/1.46.
+aspheric surfaces. The focal length is 4.25 mm at f/1.48.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 4.25 mm at f/1.46.
 
 - Object at infinity.
 - Stop: 0.52 behind surface 1, as printed in the patent.
-- F-number 1.46 (focal length divided by entrance pupil diameter).
+- F-number 1.48 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 3.65.
 - Image plane at the printed distance, the last thickness.
 
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 | 10 | -86.2296 | -1.6401E-01 | 2.309E-01 | -2.2353E-01 | 1.9451E-01 | -2.3728E-01 | 2.1545E-01 | -1.0682E-01 | 2.6432E-02 | -2.5799E-03 |
 | 11 | -70.1298 | 1.3647E-01 | -4.5756E-01 | 5.8251E-01 | -4.8917E-01 | 2.52E-01 | -7.7672E-02 | 1.3833E-02 | -1.2687E-03 | 4.2235E-05 |
 | 12 | -8.9672 | 1.0692E-01 | -2.8683E-01 | 2.892E-01 | -1.9005E-01 | 8.2304E-02 | -2.3056E-02 | 4.0263E-03 | -4.0028E-04 | 1.7393E-05 |
-| 13 | -65.1972 | -2.2245E-01 | 8.8663E-02 | -1.4964E-02 | 9.602E-04 | -1.1445E-07 | 6.9475E-06 | 0 | 0 | 0 |
+| 13 | -65.1972 | -2.2245E-01 | 8.8663E-02 | -1.4964E-02 | 9.602E-04 | -1.1445E-07 | 6.9475E-06 | -1.6014E-06 | 6.2441E-08 | 1.2428E-09 |
 | 14 | -9.7969 | -1.3337E-01 | 6.8143E-02 | -3.0203E-02 | 1.043E-02 | -2.4716E-03 | 3.6953E-04 | -3.2587E-05 | 1.5234E-06 | -2.8592E-08 |
 
 ## Expected results
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (4.203 mm) can differ a little from the printed one.
+- The text prints A16 of the image-side lens as "E6014E-06" and A18 as "6.244IE-08"; they are read
+  as -1.6014E-06 and 6.2441E-08, as in the other examples.

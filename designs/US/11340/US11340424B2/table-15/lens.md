@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 5.126 mm
+# Miniature camera lens, 8 elements, 5.126 mm, f/1.553
 
 - lens: US11340424B2/table-15
 - source: US11340424B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.126
+- f_number: 1.553
+- half_field_deg: 38.86
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 8 elements and 16 aspheric surfaces. The focal length is 5.126 mm.
+system". It has 8 elements and 16 aspheric surfaces. The focal length is 5.126 mm at f/1.553, with a
+half field of 38.86 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ system". It has 8 elements and 16 aspheric surfaces. The focal length is 5.126 m
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 1.553 (focal length divided by entrance pupil diameter).
+- Half field: 38.86 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

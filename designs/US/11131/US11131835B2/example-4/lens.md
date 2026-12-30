@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | 7 | 0 | -1.629287E-01 | 2.67163E-01 | -1.37618E+00 | 3.794339E+00 | -6.071245E+00 | 5.750399E+00 | -3.047796E+00 | 7.975242E-01 | -7.362294E-02 |
 | 8 | 0 | 2.213665E-02 | -1.64767E-01 | 2.553021E-01 | -2.808731E-01 | 2.064987E-01 | -9.154503E-02 | 2.346485E-02 | -3.221564E-03 | 1.843476E-04 |
 | 9 | -5.863885 | -1.400553E-01 | 1.942153E-01 | -2.696324E-01 | 2.853964E-01 | -1.78286E-01 | 6.493708E-02 | -1.365712E-02 | 1.537816E-03 | -7.173496E-05 |
-| 10 | -0.3340484 | -1.313673E-01 | 1.655381E-02 | 8.276029E-02 | -6.51815E-02 | 2.440675E+02 | -5.332544E-03 | 6.958247E-04 | -5.04618E+05 | 1.570298E-06 |
+| 10 | -0.3340484 | -1.313673E-01 | 1.655381E-02 | 8.276029E-02 | -6.51815E-02 | 2.440675E-02 | -5.332544E-03 | 6.958247E-04 | -5.04618E-05 | 1.570298E-06 |
 | 11 | -8.395325 | -1.216473E-01 | 7.688223E-02 | -3.604905E-02 | 1.186768E-02 | -2.695108E-03 | 4.04608E-04 | -3.747776E-05 | 1.906639E-06 | -4.00167E-08 |
 
 ## Expected results
@@ -83,9 +83,9 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 75 percent of the aperture meet within 2.6 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   7, 8, 9, 10, 11, 18, 19.
+- A12 and A18 of surface 10 are printed as 2.440675E+02 and -5.046180E+05. The minus signs of the
+  exponents are missing: with 2.440675E-02 and -5.046180E-05 the rays meet, and the other examples
+  have values of this size.

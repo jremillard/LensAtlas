@@ -32,7 +32,7 @@ assembly". It has 8 elements and 16 aspheric surfaces. The focal length is 3.98 
 - Object at infinity.
 - Stop: surface 3.
 - F-number 1.78 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.31.
+- Field: image heights up to 2.93.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

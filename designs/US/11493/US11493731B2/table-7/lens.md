@@ -31,7 +31,7 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 4.25 
 - Object at infinity.
 - Stop: 0.4067 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 3.64.
+- Field: image heights up to 3.65.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

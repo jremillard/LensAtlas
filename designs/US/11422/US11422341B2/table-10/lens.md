@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 2.25 mm
+# Wide-angle lens, 6 elements, 2.26 mm
 
 - lens: US11422341B2/table-10
 - source: US11422341B2
@@ -9,15 +9,15 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.25
-- half_field_deg: 58.4
+- focal_length_mm: 2.26
+- half_field_deg: 58.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera lens assembly". It has
-6 elements and 12 aspheric surfaces. The focal length is 2.25 mm, with a half field of 58.4 degrees.
+6 elements and 12 aspheric surfaces. The focal length is 2.26 mm, with a half field of 58.5 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera len
 - Object at infinity.
 - Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 58.4 degrees.
+- Half field: 58.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.25 | mm | 0.0328 | printed | TABLE-US-00010 or the text next to it |
+| f | focal length |  | 2.26 | mm | 0.0328 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 

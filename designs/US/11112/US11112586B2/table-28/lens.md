@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.44 mm
+# Miniature camera lens, 7 elements, 4.50 mm
 
 - lens: US11112586B2/table-28
 - source: US11112586B2
@@ -9,14 +9,14 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.44
+- focal_length_mm: 4.50
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.44 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 4.50 mm.
 
 ## Conventions
 
@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.44 | mm | 0.0178 | printed | TABLE-US-00028 or the text next to it |
+| f | focal length |  | 4.50 | mm | 0.0178 | printed | TABLE-US-00028 or the text next to it |
 
 ## Printed but not compared
 

@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.42 mm
+# Miniature camera lens, 5 elements, 5.51 mm
 
 - lens: US11385439B2/table-1
 - source: US11385439B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.42
+- focal_length_mm: 5.51
 - half_field_deg: 23.3
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging lens
-set". It has 5 elements and 10 aspheric surfaces. The focal length is 5.42 mm, with a half field of
+set". It has 5 elements and 10 aspheric surfaces. The focal length is 5.51 mm, with a half field of
 23.3 degrees.
 
 ## Conventions
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.42 | mm | 0.0217 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 5.51 | mm | 0.0217 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 

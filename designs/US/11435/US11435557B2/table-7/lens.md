@@ -1,4 +1,4 @@
-# Miniature camera lens, 8 elements, 6 mm, f/1.29
+# Miniature camera lens, 8 elements, 6.20 mm, f/1.29
 
 - lens: US11435557B2/table-7
 - source: US11435557B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 6
+- focal_length_mm: 6.20
 - f_number: 1.29
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
 system including eight lenses of ++−+−+−− or ++−+−++− refractive powers". It has 8 elements and 16
-aspheric surfaces. The focal length is 6 mm at f/1.29.
+aspheric surfaces. The focal length is 6.20 mm at f/1.29.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ aspheric surfaces. The focal length is 6 mm at f/1.29.
 - Object at infinity.
 - Stop: surface 2.
 - F-number 1.29 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 9.
+- Field: image heights up to 4.7.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6 | mm | 0.756 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 6.20 | mm | 0.756 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The aspheric terms are printed with five decimals only. For the high powers that is too coarse
+  near the edge, so rays through the outer part of the aperture and field do not meet.
