@@ -102,7 +102,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The patent prints P = 1 + K for the aspheric surfaces.
-- Surface 1 is plane with a term in r², which acts like a radius: A2 = 0.05 is a radius of 10.
+- Surface 1 is plane with a term in r², which acts like a radius: A2 = 0.104 is a radius of 4.8.
 - The last printed surface is the back of the last plate. The picture of a distant object lies 0.14
   in front of it (paraxial).
 - The table was read by an AI from the text of the patent and traced before it was taken.

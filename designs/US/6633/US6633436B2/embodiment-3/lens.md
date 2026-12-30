@@ -105,3 +105,11 @@ Materials are index / Abbe number.
   The reason is not known. The image stays in one place with the table as printed, so nothing was
   changed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The patent says that its indices are for the d line. In embodiments 1 to 5 they are those of the
+  e line (546.1 nm): 1.69948 / 55.5 is the glass that embodiments 9 and 12 print as 1.69680 / 55.5.
+  The focal lengths change by less than 0.1 percent with it.
+- Doubtful: the asphere as printed is sharp on the axis (0.012 mm at 36.8 mm), so the radius of the
+  table, K and A4 are right, but a point at the edge of the picture is blurred by 1.6 mm, against
+  0.2 mm in embodiments 1 and 2. A8 or A10 may be misprinted. No single changed sign or power of ten
+  repairs it, so nothing was changed. The list of the asphere also repeats the radius, as -34.372;
+  the table prints -34.872, and with this one the focal lengths come out.

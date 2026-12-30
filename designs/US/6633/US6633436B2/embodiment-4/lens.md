@@ -97,3 +97,6 @@ Materials are index / Abbe number.
   in place, which supports the table.
 - F-number and half field of the middle position are not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The patent says that its indices are for the d line. In embodiments 1 to 5 they are those of the
+  e line (546.1 nm): 1.69948 / 55.5 is the glass that embodiments 9 and 12 print as 1.69680 / 55.5.
+  The focal lengths change by less than 0.1 percent with it.
