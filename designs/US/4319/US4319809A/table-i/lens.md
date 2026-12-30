@@ -29,7 +29,7 @@ front of the stop and the same five turned round behind it. The original lies on
 
 - Object at a distance of 0 from surface 1.
 - Stop: surface 11.
-- F-number 2.5, printed for a far object.
+- Entrance pupil diameter 3.18.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -73,8 +73,8 @@ Materials are index / Abbe number.
 
 - The table says "f = 100", but its numbers give a focal length of 7.94. With the original on the
   outer face of the glass plate they give the magnification -1 of the title, so the table fits
-  together and only the scale differs. The unit is not printed. It could be inches; mm are used
-  here.
+  together and only the scale differs. The entrance pupil is the focal length divided by the printed
+  f/2.5. The unit is not printed. It could be inches; mm are used here.
 - The radius of surface 16 is printed as -3.480, that of its twin (surface 5) as 3.4850.
 - The stop is in the middle of the space; the table only has the word STOP there.
 - The table was read by an AI from the text of the patent and traced before it was taken.
