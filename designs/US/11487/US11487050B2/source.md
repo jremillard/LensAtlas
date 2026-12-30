@@ -20,3 +20,5 @@
 - [lens-table-2](lens-table-2/lens.md)
 - [lens-table-3](lens-table-3/lens.md)
 - [lens-table-4](lens-table-4/lens.md)
+- [numerical-data-1](numerical-data-1/lens.md)
+- [numerical-data-2](numerical-data-2/lens.md)
