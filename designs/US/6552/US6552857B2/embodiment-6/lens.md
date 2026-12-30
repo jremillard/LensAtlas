@@ -67,9 +67,9 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 120 | mm | 0.48 | printed | Embodiment 6 in text.md |
-| bf_1 | paraxial focus from the last surface | position 1 | 57.01 | mm | 0.72 | printed | Embodiment 6 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 57.01 | mm | 0.72 | printed | Embodiment 6 in text.md |
 | f_2 | focal length | position 2 | 119.2 | mm | 0.477 | printed | Embodiment 6 in text.md |
-| bf_2 | paraxial focus from the last surface | position 2 | 69.53 | mm | 0.7152 | printed | Embodiment 6 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 69.53 | mm | 0.7152 | printed | Embodiment 6 in text.md |
 
 ## Printed but not compared
 

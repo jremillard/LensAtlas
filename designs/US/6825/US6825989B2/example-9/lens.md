@@ -97,15 +97,15 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.2601 | mm | 0.029 | printed | Example 9 in text.md |
-| bf_1 | paraxial focus from the last surface | position 1 | 1.24 | mm | 0.0435606 | printed | Example 9 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.24 | mm | 0.0435606 | printed | Example 9 in text.md |
 | f_2 | focal length | position 2 | 13.0001 | mm | 0.052 | printed | Example 9 in text.md |
-| bf_2 | paraxial focus from the last surface | position 2 | 1.24 | mm | 0.0780006 | printed | Example 9 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.24 | mm | 0.0780006 | printed | Example 9 in text.md |
 | f_3 | focal length | position 3 | 23.3 | mm | 0.0932 | printed | Example 9 in text.md |
-| bf_3 | paraxial focus from the last surface | position 3 | 1.24 | mm | 0.1398 | printed | Example 9 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.24 | mm | 0.1398 | printed | Example 9 in text.md |
 | f_4 | focal length | position 4 | 41.72939 | mm | 0.167 | printed | Example 9 in text.md |
-| bf_4 | paraxial focus from the last surface | position 4 | 1.24 | mm | 0.25037634 | printed | Example 9 in text.md |
+| bf_4 | paraxial focus from the last surface of the table | position 4 | 1.24 | mm | 0.25037634 | printed | Example 9 in text.md |
 | f_5 | focal length | position 5 | 74.74571 | mm | 0.299 | printed | Example 9 in text.md |
-| bf_5 | paraxial focus from the last surface | position 5 | 1.24 | mm | 0.44847426 | printed | Example 9 in text.md |
+| bf_5 | paraxial focus from the last surface of the table | position 5 | 1.24 | mm | 0.44847426 | printed | Example 9 in text.md |
 
 ## Printed but not compared
 

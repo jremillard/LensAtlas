@@ -98,11 +98,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.27699 | mm | 0.0291 | printed | Example 13 in text.md |
-| bf_1 | paraxial focus from the last surface | position 1 | 1.24 | mm | 0.04366194 | printed | Example 13 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.24 | mm | 0.04366194 | printed | Example 13 in text.md |
 | f_2 | focal length | position 2 | 23.30156 | mm | 0.0932 | printed | Example 13 in text.md |
-| bf_2 | paraxial focus from the last surface | position 2 | 1.24 | mm | 0.13980936 | printed | Example 13 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.24 | mm | 0.13980936 | printed | Example 13 in text.md |
 | f_3 | focal length | position 3 | 74.69868 | mm | 0.299 | printed | Example 13 in text.md |
-| bf_3 | paraxial focus from the last surface | position 3 | 1.24 | mm | 0.44819208 | printed | Example 13 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1.24 | mm | 0.44819208 | printed | Example 13 in text.md |
 
 ## Printed but not compared
 
