@@ -39,11 +39,11 @@ hardly changes with the temperature and the air pressure.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 555.188 | 24 | 1.61548 |  |
-| 2 | -631.38 | 0 | air |  |
+| 2 | -631.38 | 0.5 | air |  |
 | 3 | -1314.268 | 15 | 1.61265 |  |
 | 4 | 308.194 | 9.512 | air |  |
 | 5 | 799.387 | 36 | 1.48858 |  |
-| 6 | -337.323 | 0 | air |  |
+| 6 | -337.323 | 0.5 | air |  |
 | 7 | 392.053 | 24.352 | 1.61548 |  |
 | 8 | -1296.268 | 1.132 | air |  |
 | 9 | 164.687 | 43 | 1.61265 |  |
@@ -67,7 +67,7 @@ hardly changes with the temperature and the air pressure.
 | 27 | 555.883 | 26.228 | 1.61548 |  |
 | 28 | -1325.45 | 0.5 | air |  |
 | 29 | 232.785 | 28.012 | 1.61548 |  |
-| 30 | 737.4 | 0.51 | air |  |
+| 30 | 737.42 | 0.51 | air |  |
 | 31 | 171.317 | 25 | 1.48858 |  |
 | 32 | 263.216 | 4.647 | air |  |
 | 33 | 334.109 | 15 | 1.61265 |  |
@@ -122,11 +122,12 @@ The number in the material column is the index at 365 nm.
   calculated with the magnification.
 - Misprints: the patent prints the radius of surface 38 as -295.224 and one index as 161.265. With
   295.224 and 1.61265 the printed magnification and image distance follow. These are used.
-- Total length: the patent prints 1200, the table adds up to 1197.96. One thickness may have a small
+- Total length: the patent prints 1200, the table adds up to 1198.96. One thickness may have a small
   misprint that was not found.
 - Stop: the text says it lies in the fifth group, behind its second lens. The table has no row for
   it.
 - Field: 31.2 mm is the diameter on the wafer. The height is half of it.
-- With this correction the path difference on the axis at NA 0.57 is 0.32 of a wavelength, so the
-  rest of the table is right.
+- Second patent: US5920379A prints the same table with the distances behind surfaces 2 and 6 as
+  0.500 (here 0.000) and the radius of surface 30 as 737.420 (here 737.40). These are used, because
+  the path difference on the axis at NA 0.57 then falls from 0.31 to 0.04 of a wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.

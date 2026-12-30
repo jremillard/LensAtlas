@@ -40,7 +40,7 @@ hardly changes with the temperature and the air pressure.
 |---|---|---|---|---|
 | 1 | infinity | 24 | 1.61548 |  |
 | 2 | -531.881 | 0.5 | air |  |
-| 3 | 1104.059 | 18 | 1.61548 |  |
+| 3 | 1104.059 | 18 | 1.61265 |  |
 | 4 | 255.431 | 5.483 | air |  |
 | 5 | 327.711 | 35.384 | 1.48858 |  |
 | 6 | -359.443 | 0.5 | air |  |
@@ -102,7 +102,7 @@ hardly changes with the temperature and the air pressure.
 | 62 | 78.815 | 28.615 | 1.61548 |  |
 | 63 | 3000 | 2.102 | air |  |
 | 64 | infinity | 15.007 | 1.61265 |  |
-| 65 | 820.248 | 21.35288 | air |  |
+| 65 | 820.248 | 21.34773 | air |  |
 
 The number in the material column is the index at 365 nm.
 
@@ -125,7 +125,11 @@ The number in the material column is the index at 365 nm.
 - Stop: the text says it lies in the fifth group, behind its second lens. The table has no row for
   it.
 - Field: 31.2 mm is the diameter on the wafer. The height is half of it.
-- Last thickness: the patent prints 21.655. The paraxial image of the table lies at 21.353, and the
+- Last thickness: the patent prints 21.655. The paraxial image of the table lies at 21.348, and the
   last thickness is that.
-- With NA 0.62 the path difference on the axis is 0.42 of a wavelength, so the table is right.
+- Second patent: the index of the lens with surfaces 3 and 4 is printed as 1.61548, but the columns
+  for its expansion and heating are those of the glass with 1.61265. US5920379A prints 1.61265 in
+  the same table, and this is used. The magnification then comes closer to the printed one.
+- With NA 0.62 the path difference on the axis is 0.49 of a wavelength, so the table is right apart
+  from small misprints.
 - The table was read by an AI from the text of the patent and traced before it was taken.

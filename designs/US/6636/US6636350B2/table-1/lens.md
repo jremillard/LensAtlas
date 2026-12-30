@@ -67,7 +67,7 @@ fluoride.
 | 22 | sphere | infinity | 24.980383 | air |  |
 | 23 | sphere | infinity | 67.808099 | air | helper surface in air |
 | 24 | sphere | infinity | 266.861281 | air | helper surface in air |
-| 25 | sphere | -470.52323 | -266.861281 | mirror | concave mirror |
+| 25 | sphere | -470.62323 | -266.861281 | mirror | concave mirror |
 | 26 | even asphere | -210.8457 | 266.861281 | mirror | concave mirror |
 | 27 | sphere | infinity | 35.031723 | air |  |
 | 28 | even asphere | 1621.8 | 33 | CaF2 |  |
@@ -121,14 +121,17 @@ front of it.
 - Correction: the thickness of surface 25 is printed as -255.861281. With -266.861281 the whole
   length is 1152.5365, exactly as printed, and magnification and image are right.
 - The exponent of the term C of surface 28 is cut off, "0.123240E-1". E-16 fits best and is taken.
-- Look again: 3.6 wavelengths of path difference are left, so one more number, perhaps in a radius
-  near the end of the first group, has a small misprint. Which one could not be found from the text.
+- Second patent: US6873476B2 prints the same listing with fewer reading errors. It confirms the two
+  corrections above and gives the radius of surface 25 as 470.62323 (here 470.52323). This is used;
+  the path difference falls from 3.6 to 1.4 wavelengths.
+- Look again: 1.4 wavelengths are left. If the term A of surface 26 were -.719940E-08 in place of
+  -.419940E-08, they would fall to 0.08. Both patents print the 4, so it is kept.
 - The surfaces 21, 23 and 24 are curved in the listing but have air on both sides. They only help
   the drawing and are plane here.
 - The aspheric terms A, B, C, D of the listing are A4, A6, A8, A10.
 - Aperture: the numerical aperture 0.75 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the greatest height in the listing (YOB).
-- Check of the table: with the full aperture the light on the axis has path differences of about 3.6
+- Check of the table: with the full aperture the light on the axis has path differences of about 1.4
   wavelengths at the best focus.
 - The table was read by an AI from the text of the patent and traced before it was taken.
