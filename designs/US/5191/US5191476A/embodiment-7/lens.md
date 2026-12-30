@@ -9,9 +9,8 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 36.026 to 102
+- focal_length_mm: 36.0265 to 101.9999
 - f_number: not given
-- half_field_deg: 2.22
 - wavelength_um: 0.5876
 - reading: program
 
@@ -33,13 +32,13 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d19 | d25 |
 |---|---|---|---|---|---|---|---|
-| 1 | 36.0265 | not given | 2.22 | 1.2462 | 17.3928 | 17.5468 | 42.017269 |
+| 1 | 36.0265 | not given | not given | 1.2462 | 17.3928 | 17.5468 | 42.017269 |
 | 2 | 60 | not given | not given | 13.7753 | 9.6906 | 14.827 | 51.298872 |
 | 3 | 101.9999 | not given | not given | 25.4376 | 2.4544 | 14.952 | 57.549001 |
 
@@ -87,10 +86,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 36.0265 | mm | 0.144 | printed | lens table of Embodiment 7 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 42.0195 | mm | 0.168 | printed | lens table of Embodiment 7 in text.md |
 | f_2 | focal length | position 2 | 60 | mm | 0.24 | printed | lens table of Embodiment 7 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 51.3025 | mm | 0.205 | printed | lens table of Embodiment 7 in text.md |
 | f_3 | focal length | position 3 | 101.9999 | mm | 0.408 | printed | lens table of Embodiment 7 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 42.0195 | mm | 0.168 | printed | lens table of Embodiment 7 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 51.3025 | mm | 0.205 | printed | lens table of Embodiment 7 in text.md |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 57.5552 | mm | 0.23 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
@@ -106,3 +105,5 @@ Materials are index / Abbe number.
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   at every position and the sharpest picture.
+- Stop: the text puts it on the object side of the third lens unit in the first embodiment, and does
+  not print a distance.

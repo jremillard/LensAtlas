@@ -47,7 +47,7 @@ half field of 37 degrees.
 | 5 | 2.98847 | 0.05263 | 1.60729 / 49.3 | element 3 |
 | 6 | 0.8191 | 0.19952 | air |  |
 | 7 | 1.65922 | 0.10526 | 1.72342 / 38 | element 4 |
-| 8 | -10.16219 | 0.112219 | air |  |
+| 8 | -10.16219 | 0.12219 | air |  |
 | 9 | 1.08565 | 0.38597 | 1.60311 / 60.7 | element 5 |
 | 10 | -1.46681 | 0.29961 | air |  |
 | 11 | -0.63435 | 0.03509 | 1.74077 / 27.8 | element 6 |
@@ -55,7 +55,7 @@ half field of 37 degrees.
 | 13 | -2.67331 | 0.09474 | 1.6935 / 53.3 | element 7 |
 | 14 | -0.59919 | 0.00702 | air |  |
 | 15 | 85.43513 | 0.09123 | 1.6935 / 53.3 | element 8 |
-| 16 | -1.33708 | 1.4464 | air | to the image |
+| 16 | -1.33708 | 1.309594 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -77,7 +77,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Object distance: calculated from the printed magnification, -0.134, like the distance of the
   image.
-- Misprint corrected: the thickness of surface 8 is printed as 1.12219 and taken as 0.112219. As
-  printed, the focal length does not follow from the table. A program tried every single wrong
-  digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
-  and the sharpest picture.
+- Misprint corrected: the thickness of surface 8 is printed as 1.12219 and taken as 0.12219. This
+  gives the printed length of the lens (2.0457). The focal length is then 0.995 and the back focus
+  1.310, close to the printed 1 and 1.3133.

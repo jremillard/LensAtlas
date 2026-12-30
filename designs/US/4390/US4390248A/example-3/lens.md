@@ -99,3 +99,5 @@ Materials are index / Abbe number.
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   at every position and the sharpest picture.
+- Stop: the text puts it in front of the relay lens (the space before surface 18), but does not
+  print the distance.

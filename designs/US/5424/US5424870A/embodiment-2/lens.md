@@ -67,18 +67,18 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 2 | 7.2708 | 4.1724E-05 | -4.1979E-07 | 0 | 0 |
-| 3 | 0.8719 | 4.0494E-05 | -7.0784E-07 | 0 | 0 |
-| 4 | 0 | -1.3628E-05 | -1.2224E-07 | -4.3104E-09 | 0 |
-| 5 | 2.0305 | -2.07E-05 | -3.8983E-07 | 6.1214E-09 | 0 |
-| 8 | -2.0388 | -2.5155E-05 | 2.0881E-07 | -2.1777E-09 | 0 |
-| 9 | 0 | -3.6461E-06 | -5.9309E-09 | 2.0862E-11 | 0 |
-| 11 | -4.0098 | 2.8333E-05 | 1.5343E-07 | 3.5186E-09 | -1.1493E-10 |
-| 12 | 0 | -1.6819E-05 | 5.2979E-08 | 4.2974E-10 | -9.4257E-14 |
-| 13 | 0 | -3.2107E-06 | -8.2841E-09 | -1.0059E-10 | 0 |
-| 14 | -14.709 | -1.8504E-05 | 2.5615E-07 | -1.2897E-10 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 2 | 7.2708 | 4.1724E-05 | -4.1979E-07 | 2.5749E-09 | 0 | 0 |
+| 3 | 0.8719 | 4.0494E-05 | -7.0784E-07 | -2.4891E-09 | 0 | 0 |
+| 4 | 0 | -1.3628E-05 | -1.2224E-07 | -4.3104E-09 | 0 | 0 |
+| 5 | 2.0305 | -2.07E-05 | -3.8983E-07 | 6.1214E-09 | 2.1E-17 | 0 |
+| 8 | -2.0388 | -2.5155E-05 | 2.0881E-07 | -2.1777E-09 | -1.2116E-11 | -4.9386E-13 |
+| 9 | 0 | -3.6461E-06 | -5.9309E-09 | 2.0862E-11 | 0 | 0 |
+| 11 | -4.0098 | 2.8333E-05 | 1.5343E-07 | 3.5186E-09 | -1.1493E-10 | 5.3816E-13 |
+| 12 | 0 | -1.6819E-05 | 5.2979E-08 | 4.2974E-10 | -9.4257E-14 | 0 |
+| 13 | 0 | -3.2107E-06 | -8.2841E-09 | -1.0059E-10 | 0 | 0 |
+| 14 | -14.709 | -1.8504E-05 | 2.5615E-07 | -1.2897E-10 | -1.87E-11 | 6.5682E-14 |
 
 ## Expected results
 
@@ -100,7 +100,8 @@ Materials are index / Abbe number.
 - The program could not tell to which surface these aspheric terms belong, so they are missing here:
   A8 = 0.25749E-8, A10 = -0.12116E-10, A12 = -0.49386E-12, A12 = 0.53816E-12, A10 = -0.18700E-10,
   A12 = 0.65682E-13.
-- Misprint corrected: the radius of surface 5 is printed as 28.745 and taken as -28.745. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length at every
-  position and the sharpest picture.
+- Misprint corrected: the radius of surface 5 is printed as 28.745 and taken as -28.745 (sign lost).
+  Only so the printed focal lengths follow, in all three positions.
+- Not sharp at the long end: rays from the axis miss the focus by about 0.1 mm at 87.3 mm. The other
+  embodiments are sharp. One of the many aspheric terms is probably misprinted too, but no single
+  change makes it as sharp as the others. The terms are as printed.

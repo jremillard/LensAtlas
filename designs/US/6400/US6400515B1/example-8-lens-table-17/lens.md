@@ -1,4 +1,4 @@
-# Camera lens, 11 elements, 6.1 mm, f/2.28
+# Camera lens, 11 elements, 6.7 to 25.5 mm, f/2.28 to 2.88
 
 - lens: US6400515B1/example-8-lens-table-17
 - source: US6400515B1
@@ -7,11 +7,10 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 6.1
-- f_number: 2.28
-- half_field_deg: not given
+- focal_length_mm: 6.7 to 25.5
+- f_number: 2.28 to 2.88
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +18,8 @@
 
 A camera lens by Minolta Co., Ltd. from the patent "Taking optical system, image taking apparatus,
 and method for converting frame-format in a taking optical system". It has 11 elements and 5
-aspheric surfaces. The focal length is 6.1 mm at f/2.28.
+aspheric surfaces. The focal length is 6.7 to 25.5 mm at f/2.28 to 2.88. The table gives 3
+positions.
 
 ## Conventions
 
@@ -34,8 +34,16 @@ aspheric surfaces. The focal length is 6.1 mm at f/2.28.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d20 | d22 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 6.7 | 2.28 | not given | 0.835 | 6.897 | 2.918 | 2.096 | 2.745625 |
+| 2 | 16.3 | 2.66 | not given | 8.235 | 2.615 | 1.023 | 3.991 | 2.748543 |
+| 3 | 25.5 | 2.88 | not given | 10.806 | 0.5 | 0.2 | 4.814 | 2.762855 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,25 +52,25 @@ aspheric surfaces. The focal length is 6.1 mm at f/2.28.
 | 1 | 39.393 | 1.1 | 1.8335 / 21 | element 1 |
 | 2 | 23.154 | 3.848 | 1.48749 / 70.44 | element 2 |
 | 3 | -365.665 | 0.1 | air |  |
-| 4 | 17.689 | 0.663 | 1.7545 / 51.57 | element 3 |
-| 5 | 50.349 | 0.835 | air |  |
+| 4 | 17.689 | 2.663 | 1.7545 / 51.57 | element 3 |
+| 5 | 50.349 | d5 | air |  |
 | 6 | -125.878 | 1.2 | 1.7725 / 49.77 | element 4, asphere |
 | 7 | 8.661 | 5.379 | air | asphere |
 | 8 | -6.344 | 0.743 | 1.7725 / 49.77 | element 5 |
 | 9 | 170.925 | 1.109 | 1.8335 / 21 | element 6 |
-| 10 | -13.808 | 6.897 | air |  |
+| 10 | -13.808 | d10 | air |  |
 | 11 | infinity | 0.5 | air | stop |
 | 12 | 6.833 | 1.797 | 1.8491 / 33.85 | element 7 |
 | 13 | 19.895 | 1 | 1.84666 / 23.82 | element 8 |
-| 14 | 7.569 | 2.918 | air | asphere |
+| 14 | 7.569 | d14 | air | asphere |
 | 15 | 8.28 | 3.123 | 1.7545 / 51.57 | element 9 |
 | 16 | -24.676 | 0.1 | air |  |
 | 17 | 68.278 | 1.2 | 1.84666 / 23.82 | element 10, asphere |
 | 18 | 6.577 | 0.1 | air | asphere |
 | 19 | 6.36 | 5.645 | 1.57545 / 56.48 | element 11 |
-| 20 | -56.054 | 2.096 | air |  |
+| 20 | -56.054 | d20 | air |  |
 | 21 | infinity | 3.4 | 1.5168 / 64.2 |  |
-| 22 | infinity | 2.857496 | air | to the image |
+| 22 | infinity | d22 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,7 +86,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.1 | mm | 0.051 | printed | lens table of Example 8 lens table 17 in text.md |
+| f_1 | focal length | position 1 | 6.7 | mm | 0.041 | printed | lens table of Example 8 lens table 17 in text.md |
+| f_2 | focal length | position 2 | 16.3 | mm | 0.0652 | printed | lens table of Example 8 lens table 17 in text.md |
+| f_3 | focal length | position 3 | 25.5 | mm | 0.102 | printed | lens table of Example 8 lens table 17 in text.md |
 
 ## Printed but not compared
 
@@ -89,9 +99,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 5, 10, 14, 20 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
-- Misprint corrected: the thickness of surface 4 is printed as 2.663 and taken as 0.663. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length and the
-  sharpest picture.
+- Misprint: the patent prints the focal length of the first position as 6.1. The table gives 6.66
+  there, with the same image distance as in the other positions, and the similar examples 6 and 7
+  have 6.8 and 6.7. 6.7 is used.

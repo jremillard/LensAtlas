@@ -40,9 +40,9 @@ field of 28.17 to 13.86 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 |
 |---|---|---|---|---|---|
-| 1 | 39.3 | 3.6 | 28.17 | 13.571 | 8.933688 |
-| 2 | 58.6 | 5.3 | 20.13 | 6.9828 | 26.369787 |
-| 3 | 87.3 | 8 | 13.86 | 2.39 | 53.473935 |
+| 1 | 39.3 | 3.6 | 28.17 | 13.571 | 8.921719 |
+| 2 | 58.6 | 5.3 | 20.13 | 6.9828 | 26.343523 |
+| 3 | 87.3 | 8 | 13.86 | 2.39 | 53.414446 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | 22.8111 | 2.972 | 1.49241 / 57.66 | element 1, asphere |
 | 2 | 22.707 | 4.378 | air |  |
 | 3 | 76.6091 | 1.488 | 1.76182 / 26.55 | element 2 |
-| 4 | 17.0366 | 4.327 | 1.53172 / 48.9 | element 3 |
+| 4 | 17.0366 | 6.327 | 1.53172 / 48.9 | element 3 |
 | 5 | -13.858 | 1.02 | air |  |
 | 6 | infinity | d6 | air | stop |
 | 7 | -35.9097 | 2.8 | 1.58144 / 40.75 | element 4, asphere |
@@ -73,9 +73,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 39.3 | mm | 0.157 | printed | lens table of Example 3 in text.md |
-| f_2 | focal length | position 2 | 58.6 | mm | 0.234 | printed | lens table of Example 3 in text.md |
-| f_3 | focal length | position 3 | 87.3 | mm | 0.349 | printed | lens table of Example 3 in text.md |
+| f_1 | focal length | position 1 | 39.3 | mm | 0.3 | printed | lens table of Example 3 in text.md |
+| f_2 | focal length | position 2 | 58.6 | mm | 0.8 | printed | lens table of Example 3 in text.md |
+| f_3 | focal length | position 3 | 87.3 | mm | 0.35 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -88,7 +88,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 58.1257). The
   patent means something else, or the number was misread.
-- Misprint corrected: the thickness of surface 4 is printed as 6.327 and taken as 4.327. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length at every
-  position and the sharpest picture.
+- Focal length: the table gives 39.08, 57.89 and 87.11 where 39.3, 58.6 and 87.3 are printed. The
+  printed image distances (8.92, 26.34 and 53.41) follow exactly, so the table is right and the
+  printed focal lengths are nominal values. Their tolerance is wide.

@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 12 to 72
 - f_number: 1.2 to 1.7
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,16 +30,16 @@ gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 18.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d18 | d23 | d27 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 12 | 1.2 | not given | 1 | 32.772 | 27.473 | 3.607 | 6.668061 |
-| 2 | 29 | not given | not given | 19.71 | 14.062 | 24.446 | 6.634 | 6.429767 |
-| 3 | 72 | 1.7 | not given | 32.772 | 1 | 28.08 | 3 | 5.033184 |
+| 1 | 12 | 1.2 | not given | 1 | 32.772 | 27.473 | 3.607 | 6.717876 |
+| 2 | 29 | not given | not given | 19.71 | 14.062 | 24.446 | 6.634 | 6.71711 |
+| 3 | 72 | 1.7 | not given | 32.772 | 1 | 28.08 | 3 | 6.718674 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,7 +48,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 151.7233 | 1.5 | 1.80518 / 25.43 | element 1 |
-| 2 | 59.3632 | 5.08 | air |  |
+| 2 | 59.3632 | 0.08 | air |  |
 | 3 | 60.4104 | 7.1 | 1.60311 / 60.7 | element 2 |
 | 4 | -195.3134 | 0.15 | air |  |
 | 5 | 42.4112 | 4.9 | 1.6968 / 55.52 | element 3 |
@@ -82,9 +81,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 12 | mm | 0.051 | printed | lens table of Embodiment 8 in text.md |
-| f_2 | focal length | position 2 | 29 | mm | 0.116 | printed | lens table of Embodiment 8 in text.md |
-| f_3 | focal length | position 3 | 72 | mm | 0.288 | printed | lens table of Embodiment 8 in text.md |
+| f_1 | focal length | position 1 | 12 | mm | 0.5 | printed | lens table of Embodiment 8 in text.md |
+| f_2 | focal length | position 2 | 29 | mm | 0.6 | printed | lens table of Embodiment 8 in text.md |
+| f_3 | focal length | position 3 | 72 | mm | 2.9 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 
@@ -95,7 +94,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Misprint corrected: the thickness of surface 2 is printed as 0.08 and taken as 5.08. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length at every
-  position and the sharpest picture.
+- Focal length: the table gives 12.36, 29.40 and 69.80 where the patent prints 12, 29 and 72. The
+  image stays in place in all three positions (within 0.003 mm) with the numbers as printed, and all
+  embodiments of the patent differ in the same way, so the printed focal lengths are nominal values
+  and not a sign of a misprint. The tolerance is wide for this reason.

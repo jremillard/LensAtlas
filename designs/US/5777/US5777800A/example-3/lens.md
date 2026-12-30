@@ -64,10 +64,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 3 | -0.91122 | -5.6656E-05 | -9.7061E-07 | -4.6257E-09 | -2.2552E-11 | 1.8609E-13 |
-| 4 | 0.30361 | 1.1365E-05 | -7.0899E-07 | -2.1974E-10 | -2.2552E-11 | 1.8609E-13 |
+| 3 | -0.91122 | -5.6656E-05 | -9.7061E-07 | -4.6257E-09 | 0 | 0 |
+| 4 | 0.30361 | 1.1365E-05 | -7.0899E-07 | -2.1974E-10 | 0 | 0 |
 | 7 | -0.93396 | 5.1969E-05 | 1.3581E-07 | 1.6289E-09 | -2.2552E-11 | 1.8609E-13 |
-| 8 | 0.00035115 | -2.7714E-07 | -2.8E-08 | -4.8353E-10 | -4.9531E-12 | -3.5276E-14 |
+| 8 | 3.5115E-04 | -2.7714E-07 | -2.8E-08 | -4.8353E-10 | -4.9531E-12 | -3.5276E-14 |
 
 ## Expected results
 
@@ -93,3 +93,4 @@ Materials are index / Abbe number.
   the focal length does not follow from the table. A program tried every single wrong digit, lost
   sign and shifted decimal point. This is the change that gives the printed focal length at every
   position and the sharpest picture.
+- Stop: the text puts it behind the first lens group (surface 6), but does not print the distance.

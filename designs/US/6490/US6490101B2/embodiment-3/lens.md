@@ -34,14 +34,14 @@ field of 44.8 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d11 | d19 |
 |---|---|---|---|---|---|
 | 1 | 36 | 3.6 | 44.8 | 13.534 | 57.798278 |
-| 2 | 36.11 | 3.65 | 44.8 | 12.588 | 57.841333 |
-| 3 | 36.91 | 4 | 44.8 | 5.792 | 58.158437 |
+| 2 | 36.11 | 3.65 | not given | 12.588 | 57.841333 |
+| 3 | 36.91 | 4 | not given | 5.792 | 58.158437 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,9 +83,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 3 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 57.8 | mm | 0.231 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 36.11 | mm | 0.144 | printed | lens table of Embodiment 3 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 58.75 | mm | 0.235 | printed | lens table of Embodiment 3 in text.md |
 | f_3 | focal length | position 3 | 36.91 | mm | 0.148 | printed | lens table of Embodiment 3 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 65.54 | mm | 0.262 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -96,9 +94,11 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 57.8413),
-  `bf_3` (calculated 58.1584). The patent means something else, or the number was misread.
 - Misprint corrected: the radius of surface 19 is printed as 148.734 and taken as -148.734. As
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   at every position and the sharpest picture.
+- Object: the second and third position are the settings for a close object, at the magnifications
+  -0.025 and -0.2. The file gives them with the object at infinity, as the printed focal lengths
+  are. The printed back focus, 58.75 and 65.54, belongs to the close object: it is the calculated
+  one plus 0.025 and 0.2 times the focal length.

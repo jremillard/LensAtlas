@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 5.2 to 15.2 mm, f/2.8
+# Zoom lens, 9 elements, 5.2 to 15.2 mm, f/2.8 to 4.1
 
 - lens: US5969878A/example-7
 - source: US5969878A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.2 to 15.2
-- f_number: 2.8
+- f_number: 2.8 to 4.1
 - half_field_deg: 33.2 to 11.8
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens system". It has 9 elements and 2
-aspheric surfaces. The focal length is 5.2 to 15.2 mm at f/2.8, with a half field of 33.2 to 11.8
-degrees. The table gives 3 positions.
+aspheric surfaces. The focal length is 5.2 to 15.2 mm at f/2.8 to 4.1, with a half field of 33.2 to
+11.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,16 @@ degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d17 | d19 | d22 |
 |---|---|---|---|---|---|---|---|
 | 1 | 5.2 | 2.8 | 33.2 | 15.98 | 0.4 | 1 | 5.569664 |
 | 2 | 8.8 | not given | not given | 6.3 | 3.63 | 1.3 | 6.565616 |
-| 3 | 15.2 | not given | 11.8 | 1.6 | 14.73 | 1.03 | 5.569388 |
+| 3 | 15.2 | 4.1 | 11.8 | 1.6 | 14.73 | 1.03 | 5.569388 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,8 +84,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 5.2 | mm | 0.051 | printed | lens table of Example 7 in text.md |
-| f_2 | focal length | position 2 | 8.8 | mm | 0.051 | printed | lens table of Example 7 in text.md |
+| f_1 | focal length | position 1 | 5.2 | mm | 0.0208 | printed | lens table of Example 7 in text.md |
+| f_2 | focal length | position 2 | 8.8 | mm | 0.0352 | printed | lens table of Example 7 in text.md |
 | f_3 | focal length | position 3 | 15.2 | mm | 0.0608 | printed | lens table of Example 7 in text.md |
 
 ## Printed but not compared

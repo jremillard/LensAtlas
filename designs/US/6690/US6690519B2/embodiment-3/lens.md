@@ -32,16 +32,16 @@ field of 38.1 to 4.1 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 15, at the distance s15 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d15 | d22 | d25 | d30 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 29 | 3.5 | 38.1 | 1.73 | 28.19 | 3.12 | 9.95 | 38.709681 |
-| 2 | 84.99 | 5.4 | 13.8 | 31.75 | 14.03 | 4.35 | 4.81 | 73.46051 |
-| 3 | 290.01 | 6.3 | 4.1 | 68.46 | 2.5 | 4.62 | 3.31 | 90.463499 |
+| position | focal length | F-number | half field (deg) | d6 | d15 | s15 | d22 | d25 | d30 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 29 | 3.5 | 38.1 | 1.73 | 28.19 | 27.69 | 3.12 | 9.95 | 38.709681 |
+| 2 | 84.99 | 5.4 | 13.8 | 31.75 | 14.03 | 13.53 | 4.35 | 4.81 | 73.46051 |
+| 3 | 290.01 | 6.3 | 4.1 | 68.46 | 2.5 | 2 | 4.62 | 3.31 | 90.463499 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -111,3 +111,4 @@ Materials are index / Abbe number.
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   at every position and the sharpest picture.
+- Stop: the patent puts it 0.50 in front of surface 16. s15 is calculated from this and d15.

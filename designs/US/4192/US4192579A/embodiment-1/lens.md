@@ -70,3 +70,5 @@ Materials are index / Abbe number.
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   and the sharpest picture.
+- Stop: it is behind the lens (the patent calls the lens a behind-stop type). The distance is not
+  printed.

@@ -38,9 +38,9 @@ half field of 16.3 to 4.05 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d9 | d13 | d19 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 76.5 | 4.32 | 16.3 | 2.7195 | 2.9937 | 50.8448 | 24.7594 | 42.413532 |
-| 2 | 150 | not given | not given | 25.5358 | 13.2937 | 22.0377 | 17.8495 | 67.932028 |
-| 3 | 292 | 5.56 | 4.05 | 58.8423 | 10.4787 | 2.3511 | 1.8495 | 106.338561 |
+| 1 | 76.5 | 4.32 | 16.3 | 2.7195 | 2.9937 | 50.8448 | 24.7594 | 42.377726 |
+| 2 | 150 | not given | not given | 25.5358 | 13.2937 | 22.0377 | 17.8495 | 67.794265 |
+| 3 | 292 | 5.56 | 4.05 | 58.8423 | 10.4787 | 2.3511 | 1.8495 | 105.814438 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -49,9 +49,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 505.495 | 1.8 | 1.80454 / 39.6 | element 1 |
-| 2 | 88.945 | 7.2 | 1.49782 / 82.5 | element 2 |
+| 2 | 84.945 | 7.2 | 1.49782 / 82.5 | element 2 |
 | 3 | -260.522 | 0.4 | air |  |
-| 4 | 86.39 | 5.9 | 1.603 / 65.4 | element 3 |
+| 4 | 84.39 | 5.9 | 1.603 / 65.4 | element 3 |
 | 5 | -2033.468 | d5 | air |  |
 | 6 | -117.357 | 1.7 | 1.77279 / 45.9 | element 4 |
 | 7 | 47.537 | 2 | air |  |
@@ -93,7 +93,8 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 293.435). The
   patent means something else, or the number was misread.
-- Misprint corrected: the radius of surface 4 is printed as 84.39 and taken as 86.39. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length at every
-  position and the sharpest picture.
+- Misprint corrected: the radius of surface 2 is printed as 88.945 and taken as 84.945. With this
+  change the printed focal lengths follow, and the printed image distances of the three positions
+  too (42.3778, 67.7948 and 105.7953).
+- Stop: the text puts it in front of surface 14, as the first part of the fourth lens group, but
+  does not print the distance.

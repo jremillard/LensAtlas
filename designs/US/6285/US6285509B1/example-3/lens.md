@@ -38,9 +38,9 @@ f/2.31 to 3, with a half field of 25.15 to 16.15 degrees. The table gives 3 posi
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d15 | d20 | d24 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 100 | 2.31 | 25.15 | 38.59 | 27.71 | 36.45 | 2.76 | 24.655196 |
-| 2 | not given | not given | not given | 20.45 | 41.43 | 29.19 | 16.57 | 22.736563 |
-| 3 | 158.06 | 3 | 16.15 | 3.01 | 60.14 | 13.35 | 28.99 | 23.356391 |
+| 1 | 100 | 2.31 | 25.15 | 38.59 | 27.71 | 36.45 | 2.76 | 26.54829 |
+| 2 | 124.72 | not given | not given | 18.32 | 41.43 | 29.19 | 16.57 | 26.54242 |
+| 3 | 158.06 | 3 | 16.15 | 3.01 | 60.14 | 13.35 | 28.99 | 26.551908 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -57,7 +57,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 131.408 | 7.17 | 1.80518 / 25.4 | element 4 |
 | 8 | 352.793 | d8 | air |  |
 | 9 | 231.211 | 7.99 | 1.834 / 37.2 | element 5 |
-| 10 | -215.15 | 0.48 | air |  |
+| 10 | -221.515 | 0.48 | air |  |
 | 11 | 413.645 | 15.16 | 1.72 / 50.2 | element 6 |
 | 12 | -55.333 | 3.31 | 1.76182 / 26.5 | element 7 |
 | 13 | -323.885 | d13 | air | stop |
@@ -92,7 +92,9 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
-- Misprint corrected: the radius of surface 10 is printed as -21.515 and taken as -215.15. As
-  printed, the focal length does not follow from the table. A program tried every single wrong
-  digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
-  at every position and the sharpest picture.
+- Misprint corrected: the radius of surface 10 is printed as -21.515 and taken as -221.515 (one
+  digit lost). As printed, the focal lengths do not follow from the table. With this change they do,
+  and the image distance is the same at both ends of the zoom.
+- Misprint corrected: the space 8 of the middle position is printed as 20.45 and taken as 18.32.
+  Only then the length of the lens (all four spaces add up to 105.5), the printed focal length
+  124.72 and the image distance agree with the other positions.

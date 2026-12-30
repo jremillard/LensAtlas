@@ -1,11 +1,11 @@
-# Zoom lens, 5 elements, 39.34 to 101.33 mm, f/4.66 to 9.21
+# Compact zoom with a diffractive surface, 39.34 to 101.33 mm, example 9
 
 - lens: US6154323A/example-9
 - source: US6154323A
 - example: Example 9, in text.md
 - type: zoom lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -13,21 +13,25 @@
 - f_number: 4.66 to 9.21
 - half_field_deg: 27.97 to 11.99
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
-A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system using a diffractive
-optical element". It has 5 elements and 3 aspheric surfaces. The focal length is 39.34 to 101.33 mm
-at f/4.66 to 9.21, with a half field of 27.97 to 11.99 degrees. The table gives 3 positions.
+A zoom lens for compact film cameras, by Olympus. It has a front group that gathers light and a rear
+group that spreads it, and only the space between them changes. One surface carries a fine
+diffractive pattern, whose color error has the opposite sign of that of glass, so that few elements
+are enough.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The diffractive surface is written as in the patent: a layer without thickness that has the index
+  1001 at the d line (587.6 nm) and an Abbe number of -3.45. At another wavelength its index minus 1
+  grows in proportion to the wavelength.
 
 ## System
 
@@ -35,15 +39,13 @@ at f/4.66 to 9.21, with a half field of 27.97 to 11.99 degrees. The table gives 
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 |
 |---|---|---|---|---|---|
-| 1 | 39.34 | 4.66 | 27.97 | 12.18031 | 8.780402 |
-| 2 | 63.12 | 6.55 | 18.62 | 6.34159 | 29.345557 |
-| 3 | 101.33 | 9.21 | 11.99 | 2.7 | 62.224102 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
+| 1 | 39.34 | 4.66 | 27.97 | 12.18031 | 8.8 |
+| 2 | 63.12 | 6.55 | 18.62 | 6.34159 | 29.46 |
+| 3 | 101.33 | 9.21 | 11.99 | 2.7 | 62.64 |
 
 ## Prescription
 
@@ -56,10 +58,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 5 | -12.5639 | 1 | air |  |
 | 6 | infinity | d6 | air | stop |
 | 7 | -37.67224 | 2 | 1.49241 / 57.66 | element 4, asphere |
-| 8 | -46.6015 | 0 | air |  |
+| 8 | -42.6015 | 0 | 1001 / -3.45 | diffractive element |
 | 9 | -42.60342 | 5.90749 | air | asphere |
 | 10 | -8.64077 | 1.5 | 1.62299 / 58.16 | element 5 |
-| 11 | -20.625 | d11 | air | to the image |
+| 11 | -20.625 | d11 | air |  |
 
 Materials are index / Abbe number.
 
@@ -73,22 +75,20 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 39.34 | mm | 0.157 | printed | lens table of Example 9 in text.md |
-| f_2 | focal length | position 2 | 63.12 | mm | 0.252 | printed | lens table of Example 9 in text.md |
-| f_3 | focal length | position 3 | 101.33 | mm | 0.405 | printed | lens table of Example 9 in text.md |
+| f_1 | focal length | position 1 | 39.34 | mm | 0.157 | printed | table |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 8.8 | mm | 0.157 | printed | table |
+| f_2 | focal length | position 2 | 63.12 | mm | 0.252 | printed | table |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 29.46 | mm | 0.252 | printed | table |
+| f_3 | focal length | position 3 | 101.33 | mm | 0.405 | printed | table |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 62.64 | mm | 0.405 | printed | table |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 100.708). The
-  patent means something else, or the number was misread.
-- Misprint corrected: the radius of surface 8 is printed as -42.6015 and taken as -46.6015. As
-  printed, the focal length does not follow from the table. A program tried every single wrong
-  digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
-  at every position and the sharpest picture.
+- The power of the diffractive layer is 1000 times the small difference of the curvatures of its two
+  sides. The last printed digit of these radii changes the focal length by some tenths of a percent,
+  so small differences from the printed values are due to rounding.
+- The table was read by an AI from the text of the patent and traced before it was taken.

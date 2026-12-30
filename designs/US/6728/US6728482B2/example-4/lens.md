@@ -73,9 +73,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A9 | A10 |
 |---|---|---|---|---|---|---|
-| 3 | 0 | 1.1455958E-04 | -3.3371789E-07 | 1.6291474E-08 | -2.2174114E-08 | 1.7243267E-07 |
-| 8 | 0 | 1.1930738E-04 | -4.1125994E-05 | 9.3638465E-07 | -2.2174114E-08 | 1.7243267E-07 |
-| 10 | 0 | -6.2127445E-05 | 1.4433401E-05 | -2.3787289E-07 | 0 | 1.7243267E-07 |
+| 3 | 0 | 1.1455958E-04 | -3.3371789E-07 | 1.6291474E-08 | 0 | 0 |
+| 8 | 0 | 1.1930738E-04 | -4.1125994E-05 | 9.3638465E-07 | -2.2174114E-08 | 0 |
+| 10 | 0 | -6.2127445E-05 | 1.4433401E-05 | -2.3787289E-07 | 0 | 0 |
 | 15 | 0 | 1.5502859E-03 | 4.773883E-05 | 4.2055482E-06 | 0 | 1.7243267E-07 |
 | 16 | 0 | -1.7058224E-03 | 7.6334079E-05 | -1.4552475E-05 | 0 | 6.9411194E-07 |
 | 17 | 0 | 8.8231293E-05 | -1.8063594E-05 | 7.0394395E-07 | 0 | 0 |
@@ -97,7 +97,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Misprint corrected: the radius of surface 17 is printed as 5.934 and taken as -5.934. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length at every
-  position and the sharpest picture.
+- Misprint corrected: the radius of surface 17 is printed as 5.934 and taken as -5.934 (sign lost).
+  Only then the printed focal lengths follow. The other examples have a negative radius there too.
+- The last term of surface 8 is printed as A9, the other surfaces have A10. It may be a misprint.
+  The picture is about equally sharp with both.
