@@ -39609,3 +39609,176 @@ US/7692/US7692870B2/table-1,ok,,
 US/7719/US7719774B2/example-2,ok,,
 US/7719/US7719774B2/example-3,ok,,
 US/7719/US7719774B2/example-4,ok,,
+US/7738/US7738181B2/example-1,corrected,field,4.096 was read as the half field; it is the condition value F1/Fw. The table gives no field.
+US/7738/US7738183B2/example-2,corrected,d15 at position 1,"digits exchanged in d15, proven by the printed back focus"
+US/7738/US7738183B2/example-3,ok,,"the doubtful back focus is a small defocus, explained in the notes"
+US/7738/US7738183B2/example-7,corrected,field,field of position 2 is a misprint
+US/7738/US7738183B2/example-1,ok,,
+US/7738/US7738183B2/example-4,ok,,
+US/7738/US7738183B2/example-6,ok,,
+US/7889/US7889437B2/example-2,corrected,"aperture, wavelength, field, position 2","middle position has a printed focal length and F-number; indices are d-line values, not g-line"
+US/7889/US7889437B2/example-3,corrected,"aperture, wavelength, field, position 2","middle position has a printed focal length and F-number; indices are d-line values, not g-line"
+US/7889/US7889437B2/example-4,corrected,"aperture, wavelength, field, position 2","middle position has a printed focal length and F-number; indices are d-line values, not g-line"
+US/7889/US7889437B2/example-5,corrected,"aperture, wavelength, field, position 2","middle position has a printed focal length and F-number; indices are d-line values, not g-line"
+US/7808/US7808720B2/table-1,corrected,"A10 terms, stop",A10 terms stood in a second block of the table; stop told in the text
+US/7808/US7808720B2/embodiment-5,corrected,"A10 terms, stop",A10 terms stood in a second block of the table; stop told in the text
+US/7817/US7817350B2/example-i,corrected,stop,"the stop row is surface 5, not surface 4"
+US/7817/US7817350B2/example-i-lens-table-2,corrected,stop,"the stop row is surface 5, not surface 4"
+US/7817/US7817350B2/example-i-lens-table-3,corrected,stop,"the stop row is surface 5, not surface 4"
+US/7817/US7817350B2/example-i-lens-table-4,corrected,stop,"the stop row is surface 5, not surface 4"
+US/7808/US7808720B2/embodiment-3,corrected,"A10 terms, stop, A8 of surface 4",A10 terms stood in a second block; stop told in the text; sign of one term is a misprint
+US/7817/US7817350B2/example-ii,corrected,"stop, plates",the two plane plates in front of the image and the printed d14 were left out; the stop row is surface 5
+US/7764/US7764439B2/lens-table-1,corrected,"A10 terms, stop",the A10 row of Table 1-1 was lost; 8(S) is the stop
+US/7764/US7764438B2/example-1,corrected,aspheric surface,heading of the asphere table is one surface off
+US/7764/US7764439B2/example-4,corrected,stop,8(S) in the table is the stop
+US/7764/US7764439B2/example-5,corrected,stop,8(S) in the table is the stop
+US/7764/US7764439B2/example-6,corrected,stop,8(S) in the table is the stop
+US/7764/US7764439B2/example-7,corrected,stop,8(S) in the table is the stop
+US/7764/US7764438B2/example-4,ok,,
+US/7764/US7764438B2/example-5,ok,,
+US/7764/US7764438B2/example-6,ok,,
+US/7791/US7791817B2/example-2,corrected,zoom positions,third zoom position and the fields were left out
+US/7791/US7791817B2/example-3,corrected,"zoom positions, type",was a camera lens with one position; three positions and the fields added
+US/7791/US7791817B2/example-1,ok,,
+US/7813/US7813056B2/table-1,corrected,"stop, focal length",2.24 is the focal length of the next example
+US/7813/US7813056B2/table-16,corrected,stop,stop row is printed
+US/7848/US7848028B2/embodiment-1,ok,,
+US/7848/US7848028B2/embodiment-3,ok,,
+US/7848/US7848028B2/embodiment-4,ok,,
+US/7920/US7920341B2/example-2,corrected,"K of surface 3, stop",conical coefficient is misprinted; stop is row 13
+US/8259/US8259400B2/example-2,corrected,K of surface 3,conical coefficient is misprinted; the image height is right with it
+US/8259/US8259400B2/example-4,corrected,K of surface 3,conical coefficient is misprinted; the image height is right with it
+US/8259/US8259400B2/table-1,corrected,K of surface 3,conical coefficient is misprinted; the image height is right with it
+US/8189/US8189271B2/example-2,corrected,"A9 of surface 9, wavelength, field, K",K = 0 of the patent is a parabola (sharp to 80 degrees with it); A9 of surface 9 was 0; field and image distance stand in table 13; indices are e-line
+US/8611/US8611024B2/example-1,corrected,"K, type, field, wavelength",K = 0 of the patent is a parabola; field and image distance stand in table 17; not a disc lens; indices are e-line
+US/7940/US7940474B2/embodiment-1,corrected,stop,R5 = ST in the table is the stop
+US/7940/US7940474B2/embodiment-2,corrected,stop,R5 = ST in the table is the stop
+US/7940/US7940474B2/embodiment-3,corrected,stop,R5 = ST in the table is the stop
+US/7995/US7995284B2/embodiment-2,corrected,zoom positions,three zoom positions instead of one
+US/8055/US8055126B2/embodiment-1,ok,,
+US/8055/US8055126B2/embodiment-2,ok,,
+US/8055/US8055126B2/embodiment-3,ok,,
+US/7995/US7995284B2/embodiment-4,ok,,
+US/7995/US7995284B2/embodiment-5,ok,,
+US/8212/US8212898B2/table-6,ok,,
+US/8947/US8947786B2/example-1,corrected,"F-number, half field",F-number and full angle stand in the zoom table
+US/8947/US8947786B2/example-4,corrected,"F-number, half field",F-number and full angle stand in the zoom table
+US/8947/US8947786B2/example-5,corrected,"F-number, half field",F-number and full angle stand in the zoom table
+US/8947/US8947786B2/example-6,corrected,"F-number, half field",F-number and full angle stand in the zoom table
+US/8947/US8947786B2/example-7,corrected,"F-number, half field",F-number and full angle stand in the zoom table
+US/8947/US8947786B2/example-8,corrected,"F-number, half field",F-number and full angle stand in the zoom table
+US/8654/US8654451B2/example-4,corrected,"F-number, half field",F-number and full angle stand below the lens table
+US/8947/US8947786B2/example-3,corrected,"F-number, half field, A11 and A16 of surface 12, A12 to A15 of surface 12",F-number and full angle stand in the zoom table; two terms of surface 12 were lost; A12 to A15 of surface 12 were one power too high
+US/8228/US8228620B2/embodiment-4,corrected,"F-number, half field, A6 of surface 10",full angle of view stands in the zoom table; sign of A6 of surface 10 is a misprint
+US/8228/US8228620B2/example-1,ok,,
+US/8284/US8284496B2/lens-table-8,corrected,"aspheric terms, zoom positions",all aspheric terms were lost and K was filed as -1; two zoom positions were missing
+US/8284/US8284496B2/lens-table-1,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
+US/8284/US8284496B2/lens-table-2,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
+US/8284/US8284496B2/lens-table-3,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
+US/8284/US8284496B2/lens-table-4,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
+US/8284/US8284496B2/lens-table-5,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
+US/8284/US8284496B2/lens-table-7,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
+US/8284/US8284496B2/lens-table-6,corrected,added,left out before because its aspheric terms were lost; read and traced in the second check
+US/8254/US8254042B2/embodiment-1,corrected,field,image height 2.25 stands in table 2
+US/8315/US8315000B2/example-2,corrected,"type, field","a phone camera lens, not a disc lens; the image diagonal 2Y = 7.14 mm stands in the text"
+US/8315/US8315000B2/example-4,corrected,"type, field","a phone camera lens, not a disc lens; the image diagonal 2Y = 7.14 mm stands in the text"
+US/8315/US8315000B2/example-5,corrected,"type, field","a phone camera lens, not a disc lens; the image diagonal 2Y = 7.14 mm stands in the text"
+US/8315/US8315000B2/example-6,corrected,"type, field","a phone camera lens, not a disc lens; the image diagonal 2Y = 7.14 mm stands in the text"
+US/8315/US8315000B2/example-7,corrected,"type, field","a phone camera lens, not a disc lens; the image diagonal 2Y = 7.14 mm stands in the text"
+US/8315/US8315000B2/example-8,corrected,"type, field","a phone camera lens, not a disc lens; the image diagonal 2Y = 7.14 mm stands in the text"
+US/8358/US8358471B2/lens-table-1,corrected,"stop, F-number, half field","F-numbers stand in the zoom table (""F N o""); stop taken at the third group, where the lens is sharp at every position"
+US/8358/US8358471B2/lens-table-3,corrected,"stop, F-number, half field","F-numbers stand in the zoom table (""F N o""); stop taken at the third group, where the lens is sharp at every position"
+US/8427/US8427758B2/example-1,corrected,aspheric terms,"A4 of surface 3 was lost (""3td surface"" in the text)"
+US/8427/US8427758B2/example-2,corrected,aspheric terms,"A4 of surface 3 was lost (""3td surface"" in the text)"
+US/8427/US8427758B2/example-4,corrected,aspheric terms,"A4 of surface 3 was lost (""3td surface"" in the text)"
+US/8427/US8427758B2/example-5,corrected,aspheric terms,"A4 of surface 3 was lost (""3td surface"" in the text)"
+US/8427/US8427758B2/example-6,corrected,aspheric terms,"A4 of surface 3 was lost (""3td surface"" in the text)"
+US/8482/US8482861B2/example-2,corrected,stop,stop from the printed entrance pupil
+US/8482/US8482861B2/example-4,corrected,stop,stop from the printed entrance pupil
+US/8599/US8599491B2/example-6,corrected,half field,the printed angle is 2 omega
+US/8482/US8482861B2/example-1,corrected,"powers of the aspheric terms, stop","B, C, D, E are the terms of r^4, r^6, r^8, r^10, not r^4 to r^7; stop from the printed entrance pupil"
+US/8599/US8599491B2/example-2,corrected,half field,the printed angle is 2 omega; image plane explained
+US/8599/US8599491B2/example-3,corrected,half field,the printed angle is 2 omega; image plane explained
+US/8599/US8599491B2/example-4,corrected,half field,the printed angle is 2 omega; image plane explained
+US/7719/US7719774B2/example-5,corrected,,back focus explained
+US/7719/US7719774B2/example-6,corrected,,back focus explained
+US/7719/US7719774B2/example-7,corrected,,back focus explained
+US/8611/US8611017B2/embodiment-3,corrected,K of surface 14,minus sign of K of surface 14 lost in the patent; the numbers and the stop are right
+US/8711/US8711488B2/example-1,ok,,
+US/8711/US8711488B2/example-2,ok,,
+US/8711/US8711488B2/example-3,ok,,
+US/8711/US8711488B2/example-4,ok,,
+US/8711/US8711488B2/example-6,ok,,
+US/7764/US7764445B2/embodiment-2,corrected,stop,stop is told in the text: in front of the first lens
+US/8715/US8715170B2/example-1,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-10,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-11,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-12,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-13,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-14,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-15,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-16,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-17,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-2,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-3,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-4,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-5,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/table-9,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/8715/US8715170B2/example-7,corrected,added,new: was left out because the focal length is only in Table 19
+US/8715/US8715170B2/example-8,corrected,added,new: was left out because the focal length is only in Table 19
+US/8976/US8976468B2/example-6,corrected,"aperture, field","focal length, F-number and field are in Table 19 (summary of all examples)"
+US/9706/US9706906B2/example-1,corrected,decentered rear group,rear group stands 0.72 mm beside the axis (stereo pair)
+US/9706/US9706906B2/example-2,corrected,"decentered rear group, bf","rear group stands 0.72 mm beside the axis (stereo pair); back focus is 3.68799, not 1.252 (that is fs/fb)"
+US/8670/US8670186B2/example-2,ok,,
+US/8670/US8670186B2/example-4,ok,,
+US/8670/US8670186B2/example-6,ok,,
+US/8670/US8670186B2/example-8,ok,,
+US/8670/US8670186B2/example-9,ok,,
+US/8670/US8670186B2/example-10,ok,,
+US/8780/US8780452B2/embodiment-1,ok,,
+US/8780/US8780452B2/embodiment-2,ok,,
+US/8861/US8861093B2/example-1,ok,,
+US/8711/US8711488B2/example-5,corrected,,"back focus explained; the text prints A10 of surface 5 twice, both readings give the same picture"
+US/8861/US8861093B2/example-2,corrected,stop,stop is marked in the table; it was put into the space behind surface 2
+US/8861/US8861093B2/example-3,corrected,stop,stop is marked in the table; it was put into the space behind surface 2
+US/8861/US8861093B2/example-4,corrected,stop,stop is marked in the table; it was put into the space behind surface 2
+US/8824/US8824061B2/example-3,corrected,"aspheric terms A12 to A16, stop","A12 of all aspheres was lost, A13 to A16 stood one power too low; stop is marked (St)"
+US/8824/US8824061B2/example-4,corrected,"aspheric terms A12 to A16, stop","A12 of all aspheres was lost, A13 to A16 stood one power too low; stop is marked (St)"
+US/8958/US8958151B2/example-3,corrected,"stop, direction, back focus",turned around so that the eye is the stop (printed eye relief); printed place of the focus Ff added as expected value
+US/8958/US8958151B2/example-4,corrected,"stop, direction, back focus",turned around so that the eye is the stop (printed eye relief); printed place of the focus Ff added as expected value
+US/8958/US8958151B2/table-1,corrected,"stop, direction, back focus",turned around so that the eye is the stop (printed eye relief); printed place of the focus Ff added as expected value
+US/9507/US9507122B2/example-1,corrected,"diffractive surfaces, aspheric terms, focal length","the terms B1 to B7 are the diffractive path of two surfaces, not odd aspheric terms; the focal length stood there from the neighbouring example; now sharp and f right"
+US/9507/US9507122B2/example-3,corrected,added,new: was left out because its diffractive terms were not read
+US/9507/US9507122B2/example-5,corrected,added,new: was left out because its diffractive terms were not read
+US/9507/US9507122B2/example-6,corrected,"diffractive surfaces, aspheric terms, focal length","the terms B1 to B7 are the diffractive path of two surfaces, not odd aspheric terms; the focal length stood there from the neighbouring example; now sharp and f right"
+US/9541/US9541732B2/example-1,corrected,stop,stop is marked in the table; it was put into the space in front of it
+US/9541/US9541732B2/example-2,corrected,stop,stop is marked in the table; it was put into the space in front of it
+US/9541/US9541732B2/example-3,corrected,stop,stop is marked in the table; it was put into the space in front of it
+US/9541/US9541732B2/example-4,corrected,stop,stop is marked in the table; it was put into the space in front of it
+US/9541/US9541732B2/example-5,corrected,stop,stop is marked in the table; it was put into the space in front of it
+US/9541/US9541732B2/example-6,corrected,stop,stop is marked in the table; it was put into the space in front of it
+US/9122/US9122041B2/embodiment-2,corrected,"stop, zoom positions","third zoom position, printed spaces D3 and D4 (Table 6) and stop (ST) were missing; position 3 is 1.7 % short, from the rounded indices"
+US/9541/US9541768B2/embodiment-2,corrected,stop,stop is marked (ST); back focus explained
+US/9541/US9541768B2/embodiment-6,corrected,stop,stop is marked (ST); back focus explained
+US/9541/US9541768B2/embodiment-7,corrected,stop,stop is marked (ST); back focus explained
+US/9563/US9563106B2/example-1,corrected,stop,stop is marked in the table
+US/9612/US9612419B2/embodiment-1,unclear,conic constants,"K was one too small (the formula has k+1), corrected. As printed the lens is not sharp (0.19 mm); K of surface 13 is probably a misprint (-0.51 would be sharp, printed -0.244)"
+US/9703/US9703112B2/example-7,ok,,
+US/9817/US9817215B2/table-7,corrected,"image plane, aperture, field, focal length","F-number, field and focal length stand in the text in front of the table and were those of the neighbour or missing; image distance is the sum of the last two rows"
+US/9817/US9817215B2/table-9,corrected,"image plane, aperture, field","F-number, field and focal length stand in the text in front of the table and were those of the neighbour or missing; image distance is the sum of the last two rows"
+US/9817/US9817215B2/table-11,corrected,"image plane, aperture, field","F-number, field and focal length stand in the text in front of the table and were those of the neighbour or missing; image distance is the sum of the last two rows"
+US/9817/US9817215B2/table-13,corrected,"image plane, aperture, field, focal length","F-number, field and focal length stand in the text in front of the table and were those of the neighbour or missing; image distance is the sum of the last two rows"
+US/9817/US9817215B2/table-17,corrected,"image plane, aperture, field","F-number, field and focal length stand in the text in front of the table and were those of the neighbour or missing; image distance is the sum of the last two rows"
+US/9817/US9817215B2/embodiment-10,corrected,"powers of the aspheric terms, image plane, aperture, field","F-number, field and focal length stand in the text in front of the table and were those of the neighbour or missing; image distance is the sum of the last two rows; powers r^4 to r^14"
+US/9817/US9817215B2/table-1,corrected,added,new: was left out because the focal length was taken from the neighbouring embodiment
+US/9817/US9817215B2/table-3,corrected,added,new: was left out because the focal length was taken from the neighbouring embodiment
+US/9817/US9817215B2/table-5,corrected,added,new: was left out because the focal length was taken from the neighbouring embodiment
+US/9817/US9817215B2/table-15,corrected,added,new: was left out because the focal length was taken from the neighbouring embodiment
+US/9939/US9939634B2/embodiment-1,ok,,
+US/9939/US9939634B2/embodiment-4,corrected,field,half field was missing (printed as ANGLE OF VIEW; 3.18 mm / 3.70 mm shows that it is the half angle)
+US/8941/US8941926B2/example-4,corrected,"stop, aspheric terms","stop is marked; the text has ""-4.919536-04"" for -4.91953E-04 (a 6 in place of the E) at all four terms of surface 8"
+US/8941/US8941926B2/example-5,corrected,stop,stop is marked in the table
+US/9432/US9432585B2/embodiment-1,ok,,
+US/9432/US9432585B2/embodiment-2,ok,,
+US/9432/US9432585B2/embodiment-4,ok,,
+US/9432/US9432585B2/embodiment-5,ok,,
