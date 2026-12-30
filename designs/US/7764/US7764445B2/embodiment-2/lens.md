@@ -1,4 +1,4 @@
-# Camera lens, 3 elements, 1.33 mm, f/3
+# Camera lens, 3 elements, 1.41 mm, f/3
 
 - lens: US7764445B2/embodiment-2
 - source: US7764445B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1.33
+- focal_length_mm: 1.41
 - f_number: 3
 - half_field_deg: 33
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical system". It has 3
-elements and 2 aspheric surfaces. The focal length is 1.33 mm at f/3, with a half field of 33
+elements and 3 aspheric surfaces. The focal length is 1.41 mm at f/3, with a half field of 33
 degrees.
 
 ## Conventions
@@ -41,26 +41,27 @@ degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 0.8759 | 0.22 | 1.59 / 34 | element 1 |
+| 1 | 0.9178 | 0.11 | 1.59 / 34 | element 1, asphere |
 | 2 | infinity | 0.4 | 1.52 / 54.5 |  |
 | 3 | infinity | 0.15 | 1.48 / 48.5 | element 2 |
-| 4 | 0.7693 | 0.108 | air | asphere |
-| 5 | 0.764 | 0.23 | 1.59 / 34 | element 3, asphere |
-| 6 | infinity | 0.4 | 1.52 / 54.5 |  |
-| 7 | infinity | 0.4 | air | to the image |
+| 4 | 0.6762 | 0.105 | air | asphere |
+| 5 | 0.7212 | 0.22 | 1.59 / 34 | element 3, asphere |
+| 6 | infinity | 0.4 | 1.52 / 54.6 |  |
+| 7 | infinity | 0.55 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 4 | -20.8658 | 7.448E-01 | 3.5191E+00 | -1.33958E+01 |
-| 5 | -13.4559 | 2.062E-01 | 2.03E-02 | -5.89E-02 |
+| 1 | 0.16 | -8.03E-02 | 0 | 0 |
+| 4 | -20.6679 | 1.1443E+00 | -3.321E-01 | -2.1492E+00 |
+| 5 | -12.3249 | 2.591E-01 | -1.614E-01 | 9.52E-02 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.33 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 1.41 | mm | 0.006 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

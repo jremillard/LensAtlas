@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
 | 1 | 0 | 1.70392E-04 | -2.36418E-06 | 1.14962E-08 | 3.13033E-10 | -5.19506E-12 | 2.48049E-14 |
-| 3 | 0 | 1.33513E-04 | -1.87741E-06 | -1.49663E-08 | 3.63709E-11 | 0 | 0 |
+| 3 | 0 | 1.33513E-04 | -1.87741E-06 | 1.49663E-08 | 3.63709E-11 | 0 | 0 |
 | 4 | 0.597 | -1.74298E-04 | -1.34175E-06 | -8.12069E-08 | -2.96234E-09 | 0 | 0 |
 | 5 | 0 | -7.7674E-05 | -8.1852E-07 | -1.51793E-07 | -4.25649E-10 | 0 | 0 |
 | 10 | 0 | -3.34112E-04 | 1.72489E-06 | -1.12625E-07 | 0 | 0 | 0 |
@@ -96,3 +96,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints A8 of surface 3 as -1.49663E-08. With 1.49663e-08 the image of a point is 1.6 um
+  wide per mm of focal length in place of 20, so the printed number is a misprint. The table has the
+  corrected number.

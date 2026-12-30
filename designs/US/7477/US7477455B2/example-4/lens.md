@@ -89,3 +89,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 4, 8, 14, 16 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- The other settings are left out because their printed focal lengths do not follow from the printed
+  spaces. No single digit explains it.

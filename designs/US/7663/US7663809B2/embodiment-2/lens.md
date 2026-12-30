@@ -88,3 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent has three positions. The column of spaces for the telephoto position repeats the one
+  for the wide-angle position, which is a misprint, so the third position is left out.

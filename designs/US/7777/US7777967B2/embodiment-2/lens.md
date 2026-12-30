@@ -100,5 +100,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 12.9438). The
-  patent means something else, or the number was misread.
+- **Doubtful values:** `f_2` is printed as 13.03 and calculates to 12.94, 0.7 % less. The two other
+  positions agree within 0.1 %. With 3.78 in place of 3.38 for the space d16 it agrees too, so that
+  space is probably a misprint. The printed numbers are kept.

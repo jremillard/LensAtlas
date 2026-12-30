@@ -92,3 +92,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Real rays at the wide-angle end do not meet well at the edge of the field; A8 of surface 11 with
+  the other sign would be sharper. The printed number is kept.
