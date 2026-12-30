@@ -93,8 +93,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| y1 | half of the picture along y, half the distance between the y of the two middle rays | fields (0, 20) and (0, -20) | 2 | mm | 0.1 | printed | head of the table |
-| x1 | half of the picture along x, x of the middle ray | field (15.3, 0) | 1.5 | mm | 0.075 | printed | head of the table |
+| center | distance between the middle of the image and the ray through the middle of the stop | field (0, 0) | 0 | mm | 0.02 | printed | place of the image in the table |
 
 ## Printed but not compared
 
@@ -102,6 +101,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The size of the picture is not printed for this embodiment. The traced one is 4.0 x 3.0 mm, as
+  printed for the embodiments 4 and 5.
 - Check: rays were traced through the stop to the image for all these fields. They meet within
   0.026 to 0.032 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were

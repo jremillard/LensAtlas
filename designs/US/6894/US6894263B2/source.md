@@ -18,12 +18,14 @@
 ## Lenses in this file
 
 - [embodiment-2](embodiment-2/lens.md)
+- [embodiment-3](embodiment-3/lens.md)
 - [embodiment-9](embodiment-9/lens.md)
 - [embodiment-10](embodiment-10/lens.md)
+- [embodiment-11](embodiment-11/lens.md)
 - [embodiment-13](embodiment-13/lens.md)
 - [embodiment-14](embodiment-14/lens.md)
 - [embodiment-15](embodiment-15/lens.md)
 - [embodiment-16](embodiment-16/lens.md)
 - [embodiment-17](embodiment-17/lens.md)
 
-Numerical embodiments 1, 3, 11 and 12 are not here. Their tables hold misprints that could not be found: the picture stays blurred at the ends of the line.
+Numerical embodiments 1 and 12 are not here. Their tables hold misprints that could not be found: the picture stays blurred at the ends of the line.

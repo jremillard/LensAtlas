@@ -168,6 +168,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- F-number nearly 2.8, the same at all positions.
 - Curves of the lateral aberrations in figures of the patent.
 
 ## Notes
@@ -175,7 +176,12 @@ Materials are index / Abbe number.
 - The angle of surface 20 is printed -32.17. The places of the surfaces and the law of reflection
   need +32.17, and this is used. At the lower edge of the field the rays only meet within about
   0.2 mm.
+- The lower half of the field stays blurred at all positions and the focal length at the wide end is
+  3.73 mm in x and 3.67 mm in y instead of 3.64 mm. So one more misprint of the table is likely; it was
+  not found.
 - Check: rays were traced through the stop to the image. In the three positions they meet within
   0.012 to 0.250, 0.014 to 0.344, 0.028 to 0.191 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+| f1 | focal length: height of a ray that comes in parallel to the axis, divided by the tangent of its angle to the middle ray behind the last surface | position 1, ray close to the axis, in x | 3.64 | mm | 0.18 | printed | text |
+| f3 | focal length: height of a ray that comes in parallel to the axis, divided by the tangent of its angle to the middle ray behind the last surface | position 3, ray close to the axis, in x | 10.92 | mm | 0.55 | printed | text |

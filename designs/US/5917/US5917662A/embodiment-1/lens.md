@@ -43,8 +43,8 @@ device".
 
 - Object at infinity.
 - Stop: surface 1, diameter 4.
-- Fields, field angle in deg as (x, y): (0, 0), (0, 13.5), (0, -13.5), (10.2, 0), (10.2, 13.5),
-  (10.2, -13.5).
+- Fields, field angle in deg as (x, y): (0, 0), (0, 10.2), (0, -10.2), (13.5, 0), (13.5, 10.2),
+  (13.5, -10.2).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
 - Image: surface 9, plane.
 
@@ -92,8 +92,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| y1 | half of the picture along y, half the distance between the y of the two middle rays | fields (0, 13.5) and (0, -13.5) | 2.4 | mm | 0.12 | printed | head of the table |
-| x1 | half of the picture along x, x of the middle ray | field (10.2, 0) | 1.8 | mm | 0.09 | printed | head of the table |
+| y1 | half of the picture along y, half the distance between the y of the two middle rays | fields (0, 10.2) and (0, -10.2) | 1.8 | mm | 0.09 | printed | head of the table |
+| x1 | half of the picture along x, x of the middle ray | field (13.5, 0) | 2.4 | mm | 0.12 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -101,7 +101,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the patent prints a horizontal half angle of 10.2 degrees, which it measures in the plane
+  of y and z, and a vertical one of 13.5 degrees, along x. The text says that the longer side of the
+  picture (4.8 mm) lies along y, but by the traced rays the angle of 10.2 degrees gives half of
+  3.6 mm and the one of 13.5 degrees half of 4.8 mm.
 - Check: rays were traced through the stop to the image for all these fields. They meet within
-  0.014 to 0.094 mm (rms diameter).
+  0.014 to 0.061 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

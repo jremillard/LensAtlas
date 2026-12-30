@@ -97,7 +97,7 @@ SiO2 is fused silica with the index 1.5603261; CaF2 is calcium fluoride with the
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 2 | 0 | 3.77826E-08 | 1.834493E-12 | -8.61369E-17 | -3.10456E-21 |
-| 6 | 0 | -1.19582E-07 | 5.72777E-13 | 2.53461E-17 | 0 |
+| 6 | 0 | -1.19582E-07 | 5.72777E-13 | 2.53461E-17 | -1.74207E-21 |
 | 26 | 0 | 1.01023E-07 | -1.16323E-11 | -5.88509E-16 | 2.98472E-20 |
 | 47 | 0 | 4.35107E-08 | -2.37192E-12 | -2.46845E-16 | 1.56567E-20 |
 
@@ -120,6 +120,11 @@ SiO2 is fused silica with the index 1.5603261; CaF2 is calcium fluoride with the
 - Aperture: the numerical aperture 0.8 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives this greatest image height.
+- For surface 6 the constant D is printed as "-174207E-20", without its decimal point. It is read as
+  -0.174207E-20, like all other constants of the table. This halves the blur at the edge of the field.
+- At the edge of the field the light still meets only within 2.5 micrometers (rms radius), much more than a
+  lens for making chips allows. So one more small misprint is likely; it was not found. A10 of surface
+  47 is the first to look at: with 1.58E-20 for 1.56567E-20 the blur is less than half.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
   differences of about 0.4 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.
