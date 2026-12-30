@@ -32,7 +32,7 @@ mm at f/3.51 to 6.78, with a half field of 35.94 to 1.17 degrees. The table give
 ## System
 
 - Object at infinity.
-- Stop: surface 19.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -76,6 +76,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 25 | -46.565 | d25 | air |  |
 | 26 | infinity | 1 | 1.51633 / 64.1 |  |
 | 27 | infinity | 0.54 | air | to the image |
+
+Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|

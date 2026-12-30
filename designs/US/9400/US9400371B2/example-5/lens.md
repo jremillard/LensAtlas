@@ -1,9 +1,9 @@
-# Camera lens, 14 elements, 296.99 mm
+# Telephoto lens, 14 elements, 296.99 mm
 
 - lens: US9400371B2/example-5
 - source: US9400371B2
 - example: Example 5, in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 14
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 296.99
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 2.135
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Corporation from the patent "Image forming lens system and image pickup
+A telephoto lens by Olympus Corporation from the patent "Image forming lens system and image pickup
 apparatus using the same". It has 14 elements with spherical surfaces only. The focal length is
-296.99 mm.
+296.99 mm, with a half field of 2.135 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ apparatus using the same". It has 14 elements with spherical surfaces only. The 
 ## System
 
 - Object at infinity.
-- Stop: 1.15 behind surface 20, the middle of the space.
+- Stop: surface 15.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 2.135 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -85,3 +85,4 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - The space after surface 10, 14 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- F-number: the patent prints 36.49, surely a misprint. The other examples have 4.05 to 4.09.

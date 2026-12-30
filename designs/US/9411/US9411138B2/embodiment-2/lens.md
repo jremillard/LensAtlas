@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 51.5 to 145.545
 - f_number: 2.82 to 2.81
-- half_field_deg: 7.98 to 2.75
+- half_field_deg: 7.98 to 2.755
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Telephoto zoom lens system and
 electronic apparatus including the same". It has 22 elements with spherical surfaces only. The focal
-length is 51.5 to 145.545 mm at f/2.82 to 2.81, with a half field of 7.98 to 2.75 degrees. The table
-gives 3 positions.
+length is 51.5 to 145.545 mm at f/2.82 to 2.81, with a half field of 7.98 to 2.755 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -31,7 +31,7 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 21 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 21.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

@@ -1,8 +1,8 @@
 # Zoom lens, 18 elements, 18.576 to 291.016 mm, f/3.58 to 6.36
 
-- lens: US9523843B2/embodiment-1
+- lens: US9523843B2/example-2
 - source: US9523843B2
-- example: Embodiment 1, in text.md
+- example: Example 2, in text.md
 - type: zoom lens
 - elements: 18
 - surfaces: sphere, even asphere
@@ -94,13 +94,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 18.57581 | mm | 0.0743 | printed | lens table of Embodiment 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.02328 | mm | 0.152 | printed | lens table of Embodiment 1 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 38.753 deg, position 1 | 14.2 | mm | 0.284 | printed | lens table of Embodiment 1 in text.md |
-| f_2 | focal length | position 2 | 134.79308 | mm | 0.539 | printed | lens table of Embodiment 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 85.33826 | mm | 0.341 | printed | lens table of Embodiment 1 in text.md |
-| f_3 | focal length | position 3 | 291.01598 | mm | 1.16 | printed | lens table of Embodiment 1 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 92.60805 | mm | 0.37 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 18.57581 | mm | 0.0743 | printed | lens table of Example 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.02328 | mm | 0.152 | printed | lens table of Example 2 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 38.753 deg, position 1 | 14.2 | mm | 0.284 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 134.79308 | mm | 0.539 | printed | lens table of Example 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 85.33826 | mm | 0.341 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 291.01598 | mm | 1.16 | printed | lens table of Example 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 92.60805 | mm | 0.37 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 

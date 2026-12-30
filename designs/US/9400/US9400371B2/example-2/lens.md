@@ -1,9 +1,9 @@
-# Camera lens, 17 elements, 291.95 mm, f/4.05
+# Telephoto lens, 17 elements, 291.95 mm, f/4.05
 
 - lens: US9400371B2/example-2
 - source: US9400371B2
 - example: Example 2, in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 17
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 291.95
 - f_number: 4.05
-- half_field_deg: not given
+- half_field_deg: 2.18
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Corporation from the patent "Image forming lens system and image pickup
+A telephoto lens by Olympus Corporation from the patent "Image forming lens system and image pickup
 apparatus using the same". It has 17 elements with spherical surfaces only. The focal length is
-291.95 mm at f/4.05.
+291.95 mm at f/4.05, with a half field of 2.18 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ apparatus using the same". It has 17 elements with spherical surfaces only. The 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 2.18 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

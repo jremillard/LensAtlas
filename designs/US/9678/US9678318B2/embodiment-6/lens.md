@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 8 to 120
 - f_number: 1.8 to 2.35
-- half_field_deg: not given
+- half_field_deg: 34.51 to 2.62
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
 including the same". It has 23 elements with spherical surfaces only. The focal length is 8 to 120
-mm at f/1.8 to 2.35. The table gives 3 positions.
+mm at f/1.8 to 2.35, with a half field of 34.51 to 2.62 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ mm at f/1.8 to 2.35. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 24.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d11 | d20 | d23 |
 |---|---|---|---|---|---|---|
-| 1 | 8 | 1.8 | not given | 0.7 | 40.32 | 4.88 |
-| 2 | 32 | 1.8 | not given | 29.97 | 8.35 | 7.59 |
-| 3 | 120 | 2.35 | not given | 42.44 | 2.77 | 0.7 |
+| 1 | 8 | 1.8 | 34.51 | 0.7 | 40.32 | 4.88 |
+| 2 | 32 | 1.8 | 9.75 | 29.97 | 8.35 | 7.59 |
+| 3 | 120 | 2.35 | 2.62 | 42.44 | 2.77 | 0.7 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

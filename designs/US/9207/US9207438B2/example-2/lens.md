@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.6 to 193.3
 - f_number: 3.45 to 5.88
-- half_field_deg: 18.14 to 2.02
+- half_field_deg: 18.145 to 2.02
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pick-up apparatus having
 the same". It has 17 elements and 3 aspheric surfaces. The focal length is 18.6 to 193.3 mm at
-f/3.45 to 5.88, with a half field of 18.14 to 2.02 degrees. The table gives 3 positions.
+f/3.45 to 5.88, with a half field of 18.145 to 2.02 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,7 @@ f/3.45 to 5.88, with a half field of 18.14 to 2.02 degrees. The table gives 3 po
 | position | focal length | F-number | half field (deg) | d5 | d11 | d13 | d19 | d24 | d31 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 18.6 | 3.45 | 18.145 | 1.19 | 2.12 | 27.13 | 2.5 | 7.55 | 41.448394 |
-| 2 | not given | 4.86 | 6.355 | 0.52 | 3.67 | 12.86 | 8.11 | 1.94 | 66.947703 |
+| 2 | 60.56 | 4.86 | 6.355 | 30.52 | 3.67 | 12.86 | 8.11 | 1.94 | 58.901262 |
 | 3 | 193.3 | 5.88 | 2.02 | 53.84 | 10.03 | 2.5 | 9.46 | 0.59 | 73.631723 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -95,6 +95,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 18.6 | mm | 0.0744 | printed | lens table of Example 2 in text.md |
 | f_3 | focal length | position 3 | 193.3 | mm | 0.773 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 60.56 | mm | 0.242 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -105,4 +106,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
+- **Corrected: d5 at position 2.** The patent prints 0.52. It is 30.52: only so the spaces add up to
+  the printed length of 181.75 and the focal length is 60.56.

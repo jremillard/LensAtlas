@@ -1,9 +1,9 @@
-# Telephoto lens, 4 elements, 2.241 mm, f/4
+# Wide-angle lens, 4 elements, 2.241 mm, f/4
 
 - lens: US9459431B2/example-3
 - source: US9459431B2
 - example: Example 3, in text.md
-- type: telephoto lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.241
 - f_number: 4
-- half_field_deg: 5
+- half_field_deg: 42.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by KONICA MINOLTA, INC. from the patent "Wide angle lens, imaging optical device
+A wide-angle lens by KONICA MINOLTA, INC. from the patent "Wide angle lens, imaging optical device
 and digital equipment". It has 4 elements and 6 aspheric surfaces. The focal length is 2.241 mm at
-f/4, with a half field of 5 degrees.
+f/4, with a half field of 42.5 degrees.
 
 ## Conventions
 
@@ -32,10 +32,10 @@ f/4, with a half field of 5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 5.0 degrees.
-- Image plane at the printed distance, the last thickness.
+- Half field: 42.5 degrees.
+- Image: surface 8, sphere with the radius -7.144.
 
 ## Prescription
 
@@ -47,7 +47,8 @@ f/4, with a half field of 5 degrees.
 | 4 | infinity | 1.0391 | 1.53048 / 55.7 | element 3 |
 | 5 | -1.4752 | 0.2 | air | asphere |
 | 6 | 2.5485 | 0.8 | 1.632 / 23.4 | element 4, asphere |
-| 7 | 2.2141 | 1.4999 | air | asphere, to the image |
+| 7 | 2.2141 | 1.4999 | air | asphere |
+| 8 | -7.144 |  | air | image |
 
 Materials are index / Abbe number.
 
@@ -65,7 +66,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 2.241 | mm | 0.00896 | printed | lens table of Example 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.4999 | mm | 0.006 | printed | lens table of Example 3 in text.md |
+| bf | paraxial focus from surface 7 |  | 1.4999 | mm | 0.006 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -76,3 +77,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints ω = 85, the full angle. The image height is 2.5.
+- The image sensor is curved. The patent prints its radius, -7.144.

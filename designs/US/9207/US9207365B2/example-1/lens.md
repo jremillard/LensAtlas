@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 4.88 mm, f/2
+# Miniature camera lens, 4 elements, 4.88 mm, f/2.2
 
 - lens: US9207365B2/example-1
 - source: US9207365B2
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.88
-- f_number: 2
-- half_field_deg: 15.2
+- f_number: 2.2
+- half_field_deg: 30.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Kabushiki Kaisha Toshiba from the patent "Imaging lens and solid state
-imaging device". It has 4 elements and 8 aspheric surfaces. The focal length is 4.88 mm at f/2, with
-a half field of 15.2 degrees.
+imaging device". It has 4 elements and 8 aspheric surfaces. The focal length is 4.88 mm at f/2.2,
+with a half field of 30.4 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ a half field of 15.2 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 15.2 degrees.
+- Half field: 30.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,3 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints ω = 30.4. It is the half angle: the full field of 61 degrees is usual for
+  a telephone camera.
