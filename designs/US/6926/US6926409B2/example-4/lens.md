@@ -55,9 +55,9 @@ faces throws it to the plate. By Olympus, from the patent "Projection viewing sy
 | 3 | coordinate break |  | 0 |  |  |
 | 4 | sphere | infinity | -1.4142136 | mirror | stop, scanning mirror, surface 3 in the patent |
 | 5 | coordinate break |  | 0 |  |  |
-| 6 | XY polynomial | infinity | 1.5556349 | mirror | mirror inside the prism, surface 4 in the patent |
+| 6 | XY polynomial | infinity | 1.5556349 | mirror | free-standing mirror, surface 4 in the patent |
 | 7 | coordinate break |  | 0 |  |  |
-| 8 | XY polynomial | infinity | 205.0609665 | mirror | mirror inside the prism, surface 5 in the patent |
+| 8 | XY polynomial | infinity | 205.0609665 | mirror | free-standing mirror, surface 5 in the patent |
 | 9 | coordinate break |  | 0 |  |  |
 | 10 | sphere | infinity |  |  | image |
 
@@ -110,3 +110,5 @@ Materials are index / Abbe number.
   along it. 90 degrees is used, so the light meets it head-on.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- The patent prints K = -6.4654 x 10^6 for surface 2. Its radius is infinite, so K changes nothing
+  and is left at 0.

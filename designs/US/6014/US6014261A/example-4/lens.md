@@ -67,8 +67,8 @@ Materials are index / Abbe number.
 
 | surface | Kx | Ky | AR | BR | CR | DR | AP | BP | CP | DP |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 4 | -0.204808 | -0.893441 | -3.327670E-08 | -3.295570E-11 | 0 | 0 | 0.262425 | 0 | 0 | 0 |
-| 6 | 0 | 0 | -7.625130E-08 | -2.277770E-10 | 0 | 0 | -1.60098 | 0 | 0 | 0 |
+| 4 | -0.204808 | -0.893441 | -3.327670E-08 | -3.295570E-11 | 0 | 0 | 0.262425 | 0.671931 | 0 | 0 |
+| 6 | 0 | 0 | -7.625130E-08 | -2.277770E-10 | 0 | 0 | -1.60098 | -1.58374 | 0 | 0 |
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
 |---|---|---|---|---|---|---|
@@ -89,10 +89,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Check: rays through the stop were traced to the image for all fields. They meet within 0.023 to
-  0.067 mm (rms diameter).
+- Check: rays through the stop were traced to the image for all fields. They meet within 0.021 to
+  0.040 mm (rms diameter).
 - Focal length: the patent prints none for this example. 48.02 mm was traced with a ray close to
   the axial ray (in y it is 51.71 mm).
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- Misprint: the table prints AR a second time where BP must stand, after AP. The second number is
+  used as BP.

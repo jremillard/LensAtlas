@@ -117,6 +117,6 @@ Materials are index / Abbe number.
 - The table is for a far object, position 1 of the patent. For objects at a near distance the
   patent prints other coefficients of the mirror that changes its shape and leaves the rest as it
   is.
-- The terms called C_5 for FFS4 are C_8, because the lens is the same on both sides.
+- The terms called C_5 for FFS2 and FFS4 are C_8, because the lens is the same on both sides.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

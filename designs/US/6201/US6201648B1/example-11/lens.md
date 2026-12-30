@@ -84,8 +84,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_x | focal length in x | H / sin of the angle between the ray at height H and the axial ray behind the system | 66.22517 | mm | 0.66 | printed | text, description of the examples |
-| f_y | focal length in y | the same in y | 50.40322 | mm | 0.5 | printed | text, description of the examples |
+| f_x | focal length in x | H / sin of the angle between the ray at height H and the axial ray behind the system | 66.22517 | mm | 0.66 | printed | table of the example, FX and FY |
+| f_y | focal length in y | the same in y | 50.40322 | mm | 0.5 | printed | table of the example, FX and FY |
 | center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.026 | printed | place of the image in the table |
 
 ## Printed but not compared

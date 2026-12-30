@@ -1,4 +1,4 @@
-# Eyepiece for a head-worn display with a freeform prism, 33.1 mm, 35 x 26.6 degrees
+# Eyepiece for a head-worn display with a freeform prism, 32.2 mm, 35 x 26.6 degrees
 
 - lens: US6097542A/example-5
 - source: US6097542A
@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
-- focal_length_mm: 33.08
+- focal_length_mm: 32.23
 - half_field_deg: 21.5
 - wavelength_um: 0.58756
 - reading: AI
@@ -90,6 +90,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f_x | focal length in x | H / sin of the angle between the ray at height H and the axial ray behind the system, H = 1 mm | 32.23 | mm | 1.3 | printed | text, table of the values of the conditions |
+| f_y | focal length in y | the same in y | 32.94 | mm | 0.37 | printed | text, table of the values of the conditions |
 | center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.02 | printed | place of the image in the table |
 
 ## Printed but not compared
@@ -100,8 +102,9 @@ Materials are index / Abbe number.
 
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.047 to
   0.098 mm (rms diameter).
-- Focal length: the patent prints none for this example. 33.08 mm was traced with a ray close to
-  the axial ray (in y it is 32.60 mm).
+- Focal length: the patent prints Fx7 = 32.23 mm and Fy6 = 32.94 mm, from a ray 1 mm beside the
+  axial ray. Traced this way they are 33.08 mm and 32.70 mm. It is not known where the small
+  difference comes from; the picture is sharp.
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

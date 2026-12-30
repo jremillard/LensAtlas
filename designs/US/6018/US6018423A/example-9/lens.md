@@ -55,7 +55,7 @@ patent "Optical system and optical apparatus".
 |---|---|---|---|---|---|
 | 1 | sphere | infinity | 44.607 | air | stop, surface 1 in the patent |
 | 2 | coordinate break |  | 0 |  |  |
-| 3 | anamorphic asphere | y: -735.371, x: 1000000000000000160622113193984 | 10.9566024 | 1.6792 / 51 | surface 2 in the patent |
+| 3 | anamorphic asphere | y: -735.371, x: infinity | 10.9566024 | 1.6792 / 51 | surface 2 in the patent |
 | 4 | coordinate break |  | 0 |  |  |
 | 5 | sphere | -61.61 | 4.153672 | 1.6682 / 32.23 | surface 3 in the patent |
 | 6 | coordinate break |  | 0 |  |  |
@@ -63,7 +63,7 @@ patent "Optical system and optical apparatus".
 | 8 | coordinate break |  | 0 |  |  |
 | 9 | sphere | -61.61 | -32.2765803 | 1.6792 / 51 | surface 5 in the patent |
 | 10 | coordinate break |  | 0 |  |  |
-| 11 | anamorphic asphere | y: -735.371, x: 1000000000000000160622113193984 | -2.9189877 | mirror | mirror inside the prism, surface 6 in the patent |
+| 11 | anamorphic asphere | y: -735.371, x: infinity | -2.9189877 | mirror | mirror inside the prism, surface 6 in the patent |
 | 12 | coordinate break |  | 0 |  |  |
 | 13 | sphere | -290.903 | 16.9606427 | air | surface 7 in the patent |
 | 14 | coordinate break |  | 0 |  |  |
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 | surface | Kx | Ky | AR | BR | CR | DR | AP | BP | CP | DP |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 3 | 0 | 0 | -1.575540E-08 | 9.323920E-14 | 0 | 0 | -1.67996 | 0.122856 | 0 | 0 |
-| 7 | 1.63305 | -8.12791 | -5.167850E-08 | 2.096500E-12 | 0 | 0 | 0.595412 | 0.638703 | 0 | 0 |
+| 7 | 1.633055 | -8.127909 | -5.167850E-08 | 2.096500E-12 | 0 | 0 | 0.595412 | 0.638703 | 0 | 0 |
 | 11 | 0 | 0 | -1.575540E-08 | 9.323920E-14 | 0 | 0 | -1.67996 | 0.122856 | 0 | 0 |
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |

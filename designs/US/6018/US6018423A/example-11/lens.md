@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | surface | Kx | Ky | AR | BR | CR | DR | AP | BP | CP | DP |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 8 | 29.5628 | -59.5471 | 2.289885E-07 | 8.517730E-11 | 0 | 0 | -0.538645 | -0.20468 | 0 | 0 |
+| 8 | 29.562822 | -59.547081 | 2.289885E-07 | 8.517730E-11 | 0 | 0 | -0.538645 | -0.20468 | 0 | 0 |
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
 |---|---|---|---|---|---|---|
