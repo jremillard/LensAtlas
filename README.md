@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **34,801 lenses** from 8,155 sources.
+There are **34,827 lenses** from 8,162 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -57,36 +57,36 @@ There are **34,801 lenses** from 8,155 sources.
 | &emsp;whole microscopes, objective with tube lens | 15 | 15 | 0 | 9 to 28 | 1.6 to 46 |
 | &emsp;relay, scan and condenser lenses | 80 | 76 | 4 | 1 to 22 | 8 to 90 |
 | &emsp;zoom lenses and zoom objectives | 60 | 55 | 5 | 5 to 24 | 1 to 1,320 |
-| **Endoscopes** | 758 | 546 | 212 | 1 to 45 | 0.15 to 59 |
+| **Endoscopes** | 759 | 547 | 212 | 1 to 45 | 0.15 to 59 |
 | **Telescopes** | 43 | 28 | 15 | 1 to 17 | 1 to 149,583 |
 | **Freeform off-axis cameras** | 4 | 0 | 4 | 3 | 90 to 95 |
 | **Projection, with anamorphic** | 1,421 | 478 | 943 | 1 to 31 | 0.6 to 538 |
-| **Lithography** | 651 | 248 | 403 | 1 to 64 | 30 to 5,198 |
+| **Lithography** | 657 | 250 | 407 | 1 to 64 | 30 to 5,198 |
 | **Inspection and measuring** | 20 | 19 | 1 | 3 to 34 | 25 |
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
 | **Eyepieces and headset displays** | 685 | 264 | 421 | 1 to 12 | 0.98 to 614 |
 | **Laser scanning** | 820 | 551 | 269 | 1 to 9 | 1 to 1,176 |
-| **Other** | 4,408 | 1,842 | 2,566 | 1 to 42 | 0.2 to 64,433 |
+| **Other** | 4,427 | 1,856 | 2,571 | 1 to 42 | 0.2 to 64,433 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 21,631 |
+| even aspheres | 21,640 |
 | odd aspheres | 1,343 |
 | conics | 612 |
 | Forbes polynomials | 27 |
 | freeform polynomials | 746 |
 | cylinders and toroids | 599 |
-| diffractive surfaces or gratings | 603 |
+| diffractive surfaces or gratings | 605 |
 | splines and superconics | 4 |
 | gradient index | 709 |
-| mirrors | 1,478 |
+| mirrors | 1,491 |
 | tilted or decentered parts | 897 |
 | several zoom or focus positions | 13,335 |
-| object at a finite distance | 5,607 |
+| object at a finite distance | 5,617 |
 | infrared, beyond 2 um | 149 |
 | extreme ultraviolet | 114 |
 
-How they were read: 22,928 by a program from patent tables, 77 from the LensLibrary, 11796 by an AI from the source.
+How they were read: 22,928 by a program from patent tables, 77 from the LensLibrary, 11822 by an AI from the source.
 
 <!-- end of lenses -->
 
