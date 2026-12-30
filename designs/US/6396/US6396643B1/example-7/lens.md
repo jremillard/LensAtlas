@@ -35,13 +35,13 @@ positions.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d10 | d16 |
 |---|---|---|---|---|---|
-| 1 | 39.77 | 5.455 | not given | 8.8791 | 7.485523 |
-| 2 | 75.17 | 9.052 | not given | 3.6798 | 31.560656 |
-| 3 | 141.12 | 15.857 | not given | 0.95 | 76.414134 |
+| 1 | 39.77 | 5.455 | not given | 8.8791 | 7.486 |
+| 2 | 75.17 | 9.052 | not given | 3.6798 | 31.562 |
+| 3 | 141.12 | 15.857 | not given | 0.95 | 76.414 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

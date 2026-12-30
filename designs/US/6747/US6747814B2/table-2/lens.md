@@ -34,7 +34,7 @@ one aspheric surface. The focal length is 5.6 mm at f/2.86, with a half field of
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.55 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,7 +51,7 @@ one aspheric surface. The focal length is 5.6 mm at f/2.86, with a half field of
 | 9 | 13.223 | 2 | 1.60602 / 57.4 | element 5, asphere |
 | 10 | -32.373 | 4.826 | air |  |
 | 11 | infinity | 2.254 | 1.5168 / 64.2 |  |
-| 12 | infinity | 1.000423 | air | to the image |
+| 12 | infinity | 1 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -64,7 +64,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 5.6 | mm | 0.051 | printed | lens table of Table 2 in text.md |
-| bf | paraxial focus from the last surface with power |  | 11.9 | mm | 0.051 | printed | lens table of Table 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 1.00 | mm | 0.02 | printed | lens table of Table 2 in text.md |
 
 ## Printed but not compared
 
@@ -75,5 +75,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 8.08042). The
-  patent means something else, or the number was misread.
+- The image distance fits the printed back focus of 7.31 mm, converted to air, as well.

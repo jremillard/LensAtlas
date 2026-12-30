@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Compact size zoom lens system". It
-has 5 elements and 2 aspheric surfaces. The focal length is 39.3 to 86.6 mm at f/3.6 to 8.1. The
+has 5 elements and 4 aspheric surfaces. The focal length is 39.3 to 86.6 mm at f/3.6 to 8.1. The
 table gives 3 positions.
 
 ## Conventions

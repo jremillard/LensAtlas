@@ -33,8 +33,9 @@ field of 31.35 to 2.9 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 12.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d16 | d21 |
