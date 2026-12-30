@@ -7,11 +7,11 @@
 - elements: 1
 - surfaces: sphere, even asphere, diffractive
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: finite
 - focal_length_mm: 17.2
 - f_number: 10.4
-- half_field_deg: 27.7
+- half_field_deg: 26.35 to 27.7
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,19 +33,23 @@ error of the single lens.
 
 ## System
 
-- Object at a distance of 53.8 from surface 1.
+- The object distance from surface 1 changes: see the table.
 - Stop: 2.8 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 27.7 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
-  the object.
+- Half field: see the table.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
+
+| position | focal length | F-number | half field (deg) | object distance | d2 |
+|---|---|---|---|---|---|
+| 1 | 17.2 | 10.4 | 26.35 | 53.8 | 25.89644 |
+| 2 | 17.2 | 10.4 | 27.7 | 65.2 | 24.22926 |
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | -11.6748 | 2.6 | 1.5298 / 55.7 | element 1, asphere |
-| 2 | -5.71451 | 25.89644 | air | diffractive, to the image, asphere |
+| 2 | -5.71451 | d2 | air | diffractive, to the image, asphere |
 
 Materials are index / Abbe number.
 
@@ -79,5 +83,7 @@ Diffractive terms, in mm of light path at 0.5876 µm:
 - The two faces differ only in the last printed digit of the radius, so C2 is known to about a
   quarter. The calculated focal length is 17.14 mm; the tolerance is 1.3 %.
 - The page can be at two places, 51.0 and 62.4 mm in front of the aperture, for heights of 25.0 and
-  32.5 mm. The first one is given here.
+  32.5 mm. The object distances are measured from surface 1, 2.8 mm further on.
+- The patent prints the field angle as "55.4 to 52.7" without naming the places. The larger one
+  belongs to the far place: the heights and distances give half angles of 26.1 and 27.5 degrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.

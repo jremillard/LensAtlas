@@ -29,8 +29,7 @@ light onto it, and this plano-convex lens makes the light converge faster, up to
 
 - Object at a distance of -1.63148 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use a numerical aperture of 0.5
-  at the object for drawings.
+- Numerical aperture at the object 0.539.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -58,6 +57,8 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- The numerical aperture is printed for the side of the disc, 0.85 in air. A real ray that arrives
+  there with 0.85 has 0.539 in front of the lens.
 - The light that arrives is already converging, so the object is virtual: it lies behind surface 1
   and its distance is negative. The distance is calculated so that the image falls on the recorded
   layer.

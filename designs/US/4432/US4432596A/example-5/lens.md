@@ -60,6 +60,8 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- Claim 23 prints 3.4984 in place of 3.4948 for thickness 5. Both values give the same magnification
+  within 0.01 percent.
 - The printed magnification is called nominal. The table gives 9.77 times, and the light leaves
   parallel within 0.3 dioptres.
 - The index of germanium is printed in the text behind the examples: 4.00119 at 10.6 µm.
