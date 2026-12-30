@@ -93,6 +93,12 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 17 | mm | 0.068 | printed | lens table of Embodiment 5 in text.md |
 | f_6 | focal length | position 6 | 112.4 | mm | 0.45 | printed | lens table of Embodiment 5 in text.md |
+| magnification_1 | magnification | position 1 | -0.02 |  | 0.0006 | printed | lens table of Embodiment 5 in text.md |
+| magnification_2 | magnification | position 2 | -0.025 |  | 0.0006 | printed | lens table of Embodiment 5 in text.md |
+| magnification_3 | magnification | position 3 | -0.04 |  | 0.0006 | printed | lens table of Embodiment 5 in text.md |
+| magnification_4 | magnification | position 4 | -0.06 |  | 0.0006 | printed | lens table of Embodiment 5 in text.md |
+| magnification_5 | magnification | position 5 | -0.08 |  | 0.0008 | printed | lens table of Embodiment 5 in text.md |
+| magnification_6 | magnification | position 6 | -0.12 |  | 0.0012 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -102,8 +108,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 7, 14, 19, 25 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
-- The patent prints the spaces also for some magnifications in between. Their focal lengths are not
-  printed, so only the two ends are given here.
-- The patent prints no focal length for position 2 and 3 and 4 and 5.
+- The spaces after surface 7, 14, 19, 25 of the patent change from position to position. The object
+  stays where it is.
+- The patent prints the focal length only for the two ends. The positions in between are named by
+  their magnification.

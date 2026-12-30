@@ -90,5 +90,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 16, 20 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The spaces after surface 16, 20 of the patent change with the object distance. The patent prints
+  these spaces for a close distance too, but not how far away the object is. The lens is given at
+  infinity only.

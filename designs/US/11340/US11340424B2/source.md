@@ -19,3 +19,11 @@
 
 - [example-1](example-1/lens.md)
 - [example-7](example-7/lens.md)
+- [table-3](table-3/lens.md)
+- [table-5](table-5/lens.md)
+- [table-7](table-7/lens.md)
+- [table-9](table-9/lens.md)
+- [table-11](table-11/lens.md)
+- [table-15](table-15/lens.md)
+- [table-17](table-17/lens.md)
+- [table-19](table-19/lens.md)

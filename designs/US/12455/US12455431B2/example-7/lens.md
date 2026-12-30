@@ -7,8 +7,8 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 8.15
 - f_number: 2.88
 - half_field_deg: 39.62
@@ -19,7 +19,8 @@
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Optical system and image capturing
 apparatus including the same". It has 9 elements and 5 aspheric surfaces. The focal length is 8.15
-mm at f/2.88, with a half field of 39.62 degrees.
+mm at f/2.88, with a half field of 39.62 degrees. The table gives it focused at infinity and at one
+near distance, to a magnification of -0.095.
 
 ## Conventions
 
@@ -31,11 +32,18 @@ mm at f/2.88, with a half field of 39.62 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.62 degrees.
 - Image plane at the printed distance, the last thickness.
+
+| position | object distance | d14 | d16 |
+|---|---|---|---|
+| 1 | infinity | 1.66 | 2.72 |
+| 2 | 80.595 | 2.65 | 1.73 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -54,9 +62,9 @@ mm at f/2.88, with a half field of 39.62 degrees.
 | 11 | -11.094 | 0.35 | 1.69895 / 30.1 | element 6 |
 | 12 | 16.182 | 0.33 | air |  |
 | 13 | 10.346 | 1.84 | 1.76802 / 49.2 | element 7, asphere |
-| 14 | -13.304 | 1.66 | air | asphere |
+| 14 | -13.304 | d14 | air | asphere |
 | 15 | -169.196 | 0.4 | 1.95375 / 32.3 | element 8 |
-| 16 | 20.16 | 2.72 | air |  |
+| 16 | 20.16 | d16 | air |  |
 | 17 | 28.135 | 2.7 | 1.5316 / 55.8 | element 9, asphere |
 | 18 | -135.241 | 0.5 | air |  |
 | 19 | infinity | 0.5 | 1.51633 / 64.1 |  |
@@ -78,8 +86,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 8.15 | mm | 0.0326 | printed | lens table of Example 7 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 3.07 | mm | 0.0123 | printed | lens table of Example 7 in text.md |
+| f_1 | focal length | position 1 | 8.15 | mm | 0.0326 | printed | lens table of Example 7 in text.md |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 3.07 | mm | 0.0123 | printed | lens table of Example 7 in text.md |
+| magnification_2 | magnification | position 2 | -0.1 |  | 0.0071 | printed | lens table of Example 7 in text.md |
 
 ## Printed but not compared
 
@@ -90,5 +99,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 14, 16 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The spaces after surface 14, 16 of the patent change with the object distance. The table gives all
+  printed settings.
+- The object distance of the near setting is not printed. It was calculated so that the image falls
+  on the image plane, and the printed magnification then follows.

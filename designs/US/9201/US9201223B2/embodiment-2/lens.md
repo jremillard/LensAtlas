@@ -7,8 +7,8 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 22.99
 - f_number: 2.56
 - half_field_deg: 32.5
@@ -19,7 +19,8 @@
 
 A camera lens by RICOH COMPANY, LTD. from the patent "Imaging lens, camera and hand-held data
 terminal device". It has 6 elements and 2 aspheric surfaces. The focal length is 22.99 mm at f/2.56,
-with a half field of 32.5 degrees.
+with a half field of 32.5 degrees. The table gives it focused at infinity and at one near distance,
+to a magnification of -0.05.
 
 ## Conventions
 
@@ -31,11 +32,18 @@ with a half field of 32.5 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d10 |
+|---|---|---|
+| 1 | infinity | 11.29 |
+| 2 | 469.55 | 12.129 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -50,7 +58,7 @@ with a half field of 32.5 degrees.
 | 7 | 24.308 | 3.01 | 1.83481 / 42.72 | element 4 |
 | 8 | -19.079 | 0.1 | air |  |
 | 9 | -59.475 | 2.36 | 1.77387 / 47.25 | element 5 |
-| 10 | -14.339 | 11.29 | air | asphere |
+| 10 | -14.339 | d10 | air | asphere |
 | 11 | -13.524 | 1.2 | 1.6727 / 32.17 | element 6 |
 | 12 | -22.904 | 5.619 | air |  |
 | 13 | infinity | 1.3 | 1.5168 / 64.2 |  |
@@ -67,7 +75,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 22.99 | mm | 0.092 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 22.99 | mm | 0.092 | printed | lens table of Embodiment 2 in text.md |
+| magnification_2 | magnification | position 2 | -0.05 |  | 0.0006 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -77,5 +86,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 10 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The space after surface 10 of the patent changes with the object distance. The table gives all
+  printed settings.
+- The object distance of the near setting is not printed. It was calculated so that the image falls
+  on the image plane, and the printed magnification then follows.

@@ -7,8 +7,8 @@
 - elements: 9
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 400
 - f_number: 5.6
 - half_field_deg: 3.1
@@ -19,7 +19,8 @@
 
 A telephoto lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Telephoto lens system". It
 has 9 elements with spherical surfaces only. The focal length is 400 mm at f/5.6, with a half field
-of 3.1 degrees.
+of 3.1 degrees. The table gives it focused at infinity and at one near distance, to a magnification
+of -0.19.
 
 ## Conventions
 
@@ -29,11 +30,18 @@ of 3.1 degrees.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 3.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d11 | d17 |
+|---|---|---|---|
+| 1 | infinity | 9.4 | 97.202103 |
+| 2 | 2152 | 42.38 | 64.222103 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,13 +57,13 @@ of 3.1 degrees.
 | 8 | 394.389 | 47.7 | air |  |
 | 9 | 99.532 | 5 | 1.5927 / 35.3 | element 5 |
 | 10 | -36.257 | 2 | 1.804 / 46.6 | element 6 |
-| 11 | 355.566 | 9.4 | air |  |
+| 11 | 355.566 | d11 | air |  |
 | 12 | 77.984 | 2.2 | 1.7725 / 49.6 | element 7 |
 | 13 | 35.775 | 9.4 | air |  |
 | 14 | -164.162 | 2.3 | 1.7725 / 49.6 | element 8 |
 | 15 | 183.368 | 5 | air |  |
 | 16 | 63.526 | 3.9 | 1.64769 / 33.8 | element 9 |
-| 17 | -475.79 | 97.202103 | air | to the image |
+| 17 | -475.79 | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -63,8 +71,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 400 | mm | 1.6 | printed | lens table of Example 4 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 97.2 | mm | 0.389 | printed | lens table of Example 4 in text.md |
+| f_1 | focal length | position 1 | 400 | mm | 1.6 | printed | lens table of Example 4 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 97.2 | mm | 0.389 | printed | lens table of Example 4 in text.md |
+| image_2 | paraxial image behind the last surface | position 2 | 64.2221 | mm | 0.26 | printed | lens table of Example 4 in text.md |
+| magnification_2 | magnification | position 2 | -0.189 |  | 0.0019 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -75,5 +85,10 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 11 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The space after surface 11 of the patent changes with the object distance. The table gives all
+  printed settings.
+- The patent prints the distance from the object to the image plane, 2400 mm. The object distance
+  from surface 1 follows from it.
+- The total length does not change, so the image distance shrinks as d11 grows.
+- The table prints 40.38 for the second value of d11. This is a misprint of 42.38: only then do the
+  printed distance of 2400 mm and the magnification of -0.189 follow.

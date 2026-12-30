@@ -87,5 +87,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 17 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The space after surface 17 of the patent changes with the object distance. The patent prints this
+  space for a "close range" too, 12.16, but not how far away the object is. The lens is given at
+  infinity only.

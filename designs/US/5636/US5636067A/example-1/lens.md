@@ -7,8 +7,8 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 35
 - f_number: 2.87
 - half_field_deg: 31.31
@@ -19,6 +19,7 @@
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Taking lens system". It has 5 elements
 and 2 aspheric surfaces. The focal length is 35 mm at f/2.87, with a half field of 31.31 degrees.
+The table gives it focused at infinity and at one near distance, to a magnification of -0.13.
 
 ## Conventions
 
@@ -30,11 +31,18 @@ and 2 aspheric surfaces. The focal length is 35 mm at f/2.87, with a half field 
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.31 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d4 | d10 |
+|---|---|---|---|
+| 1 | infinity | 3.815 | 22.508199 |
+| 2 | 309.91 | 4.073 | 26.889 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,13 +51,13 @@ and 2 aspheric surfaces. The focal length is 35 mm at f/2.87, with a half field 
 | 1 | 14.0012 | 5.213 | 1.816 / 46.62 | element 1, asphere |
 | 2 | 69.39 | 0.3 | air |  |
 | 3 | 43.5162 | 1 | 1.68893 / 31.08 | element 2 |
-| 4 | 9.2531 | 3.815 | air |  |
+| 4 | 9.2531 | d4 | air |  |
 | 5 | infinity | 1.701 | air | stop |
 | 6 | 33.8582 | 4.157 | 1.7725 / 49.66 | element 3 |
 | 7 | -9.6394 | 0.9 | 1.53256 / 45.91 | element 4 |
 | 8 | 22.7996 | 0.883 | air |  |
 | 9 | 57.0686 | 1.594 | 1.51633 / 64.15 | element 5 |
-| 10 | -1634.9132 | 22.508199 | air | asphere, to the image |
+| 10 | -1634.9132 | d10 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -62,8 +70,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 35 | mm | 0.14 | printed | lens table of Example 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 22.51 | mm | 0.09 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 35 | mm | 0.14 | printed | lens table of Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 22.51 | mm | 0.09 | printed | lens table of Example 1 in text.md |
+| magnification_2 | magnification | position 2 | -0.125 |  | 0.0013 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -74,5 +83,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- The space after surface 4 of the patent changes with the object distance. The table gives all
+  printed settings.
+- The object distance of the near setting is not printed. It was calculated so that the image falls
+  on the image plane, and the printed magnification then follows.

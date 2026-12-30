@@ -22,3 +22,5 @@
 - [embodiment-3](embodiment-3/lens.md)
 - [embodiment-6](embodiment-6/lens.md)
 - [embodiment-10](embodiment-10/lens.md)
+- [example-8](example-8/lens.md)
+- [example-9](example-9/lens.md)

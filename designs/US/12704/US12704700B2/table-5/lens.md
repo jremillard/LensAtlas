@@ -101,5 +101,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The space after surface 8, 15, 19 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The spaces after surface 8, 15, 19 of the patent change from position to position.

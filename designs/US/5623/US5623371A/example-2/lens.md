@@ -7,8 +7,8 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 3
+- object: finite
 - focal_length_mm: 50
 - f_number: 2.8
 - half_field_deg: 23.7
@@ -19,7 +19,8 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Macro lens system". It has 9 elements
-and one aspheric surface. The focal length is 50 mm at f/2.8, with a half field of 23.7 degrees.
+and one aspheric surface. The focal length is 50 mm at f/2.8, with a half field of 23.7 degrees. The
+table gives it focused at infinity and at 2 near distances, to a magnification of -1.
 
 ## Conventions
 
@@ -31,11 +32,19 @@ and one aspheric surface. The focal length is 50 mm at f/2.8, with a half field 
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.705 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | object distance | d4 | d8 | d14 |
+|---|---|---|---|---|
+| 1 | infinity | 1.6251 | 2 | 2.3976 |
+| 2 | 524.45 | 1.467 | 1.292 | 7.7494 |
+| 3 | 74.761 | 0.4 | 2 | 55.0738 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,17 +53,17 @@ and one aspheric surface. The focal length is 50 mm at f/2.8, with a half field 
 | 1 | 68.7064 | 1.7 | 1.8061 / 40.95 | element 1 |
 | 2 | 26.2445 | 2.327 | air |  |
 | 3 | 25.8586 | 5.5 | 1.81554 / 44.36 | element 2 |
-| 4 | -142.165 | 1.6251 | air |  |
+| 4 | -142.165 | d4 | air |  |
 | 5 | 29.346 | 1.92 | 1.83481 / 42.72 | element 3 |
 | 6 | 35.8017 | 1.592 | air |  |
 | 7 | -66.5874 | 2.968 | 1.58144 / 40.77 | element 4 |
-| 8 | 30.5368 | 2 | air |  |
+| 8 | 30.5368 | d8 | air |  |
 | 9 | infinity | 5.276 | air | stop |
 | 10 | -16.9524 | 1.15 | 1.69895 / 30.12 | element 5 |
 | 11 | 64.7026 | 3.273 | 1.7725 / 49.6 | element 6 |
 | 12 | -33.5334 | 0.14 | air | asphere |
 | 13 | -546.6155 | 3.677 | 1.83481 / 42.72 | element 7 |
-| 14 | -24.8379 | 2.3976 | air |  |
+| 14 | -24.8379 | d14 | air |  |
 | 15 | -622.9217 | 4.8 | 1.51009 / 63.63 | element 8 |
 | 16 | -25.9229 | 0.929 | air |  |
 | 17 | -25.4089 | 1.15 | 1.6228 / 57.06 | element 9 |
@@ -70,7 +79,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 50 | mm | 0.2 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 50 | mm | 0.2 | printed | lens table of Example 2 in text.md |
+| magnification_2 | magnification | position 2 | -0.1 |  | 0.001 | printed | lens table of Example 2 in text.md |
+| magnification_3 | magnification | position 3 | -1 |  | 0.01 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -83,5 +94,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 8, 14 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The spaces after surface 4, 8, 14 of the patent change with the object distance. The table gives
+  all printed settings.
+- The object distance of the near settings is not printed. It was calculated so that the image falls
+  on the image plane, and the printed magnification then follows.

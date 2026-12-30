@@ -18,3 +18,11 @@
 ## Lenses in this file
 
 - [example-6](example-6/lens.md)
+- [example-1-ordinary](example-1-ordinary/lens.md)
+- [example-1-close-up](example-1-close-up/lens.md)
+- [example-2-ordinary](example-2-ordinary/lens.md)
+- [example-2-close-up](example-2-close-up/lens.md)
+- [example-4-ordinary](example-4-ordinary/lens.md)
+- [example-4-close-up](example-4-close-up/lens.md)
+- [example-5-ordinary](example-5-ordinary/lens.md)
+- [example-5-close-up](example-5-close-up/lens.md)

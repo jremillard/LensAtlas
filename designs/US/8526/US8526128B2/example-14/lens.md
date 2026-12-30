@@ -85,8 +85,9 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The field is the one the patent names for the invention as a whole, not next to the table.
-- The space after surface 10, 18 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The spaces after surface 10, 18 of the patent change with the object distance. For an object at
+  200 mm the patent prints 4.92 and 15.18. These do not fit that distance: they bring an object at
+  492 mm to a focus. So the lens is given at infinity only.
 - The half field is the least one the text names for these examples (38 degrees or more), not one
   printed next to the table.
 - Real rays focus only within 0.09 mm. With A4 of surface 2 negative, as in example 15, it would be

@@ -7,8 +7,8 @@
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 19.4
 - f_number: 1.85
 - half_field_deg: 48.151
@@ -19,7 +19,8 @@
 
 A camera lens by Nikon Corporation from the patent "Optical system, optical apparatus and method for
 manufacturing the optical system". It has 14 elements and 3 aspheric surfaces. The focal length is
-19.4 mm at f/1.85, with a half field of 48.15 degrees.
+19.4 mm at f/1.85, with a half field of 48.15 degrees. The table gives it focused at infinity and at
+one near distance, to a magnification of -0.18.
 
 ## Conventions
 
@@ -32,11 +33,18 @@ manufacturing the optical system". It has 14 elements and 3 aspheric surfaces. T
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 48.151 degrees.
 - Image plane at the printed distance, the last thickness.
+
+| position | object distance | d7 | d9 | d22 | d24 | d26 |
+|---|---|---|---|---|---|---|
+| 1 | infinity | 2.58845 | 6.71651 | 4.79891 | 8.88903 | 16.779 |
+| 2 | 81.6108 | 7.34608 | 2 | 3.06288 | 10.60081 | 17.007171 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -48,9 +56,9 @@ manufacturing the optical system". It has 14 elements and 3 aspheric surfaces. T
 | 4 | 16.3297 | 13.845 | air | asphere |
 | 5 | 226.386 | 1.6 | 1.49782 / 82.57 | element 3 |
 | 6 | 25.1535 | 4.115 | 1.963 / 24.11 | element 4 |
-| 7 | 37.0353 | 2.58845 | air |  |
+| 7 | 37.0353 | d7 | air |  |
 | 8 | 44.7152 | 3.9 | 1.801 / 34.92 | element 5 |
-| 9 | -507.7065 | 6.71651 | air |  |
+| 9 | -507.7065 | d9 | air |  |
 | 10 | 97.7677 | 1.1 | 1.84666 / 23.8 | element 6 |
 | 11 | 23.9065 | 4 | 1.95375 / 32.33 | element 7 |
 | 12 | 255.948 | 5.9 | air |  |
@@ -63,11 +71,11 @@ manufacturing the optical system". It has 14 elements and 3 aspheric surfaces. T
 | 19 | -20.5482 | 1.2 | 1.95375 / 32.33 | element 11 |
 | 20 | -144.8437 | 0.2 | air |  |
 | 21 | 46.4167 | 4.3 | 1.963 / 24.11 | element 12 |
-| 22 | -94.0236 | 4.79891 | air |  |
+| 22 | -94.0236 | d22 | air |  |
 | 23 | -66.0204 | 1.4 | 1.861 / 37.1 | element 13 |
-| 24 | -222.4288 | 8.88903 | air | asphere |
+| 24 | -222.4288 | d24 | air | asphere |
 | 25 | -21.6485 | 1.4 | 1.861 / 37.1 | element 14 |
-| 26 | -24.3902 | 16.779 | air | asphere, to the image |
+| 26 | -24.3902 | d26 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -81,8 +89,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 19.39989 | mm | 0.0776 | printed | lens table of Example 7 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 16.779 | mm | 0.0671 | printed | lens table of Example 7 in text.md |
+| f_1 | focal length | position 1 | 19.39989 | mm | 0.0776 | printed | lens table of Example 7 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 16.779 | mm | 0.0671 | printed | lens table of Example 7 in text.md |
+| magnification_2 | magnification | position 2 | -0.17797 |  | 0.0018 | printed | lens table of Example 7 in text.md |
 
 ## Printed but not compared
 
@@ -93,5 +102,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 7, 9, 22, 24 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The spaces after surface 7, 9, 22, 24 of the patent change with the object distance. The table
+  gives all printed settings.
+- The image distance of the near setting is not printed. It was calculated from the object distance,
+  and the printed magnification then follows.
