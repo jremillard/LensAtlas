@@ -72,7 +72,7 @@ The liquid has an index of 1.56 and is 8.44 mm thick.
 | 28 | -83.024363434 | 9.31666293 | SiO2 |  |
 | 29 | -271.500870518 | 7.12287902 | HE193 | asphere |
 | 30 | -234.08261682 | 34.813633391 | SiO2 |  |
-| 31 | -128.67921398 | 1.375380851 | HE193 |  |
+| 31 | -128.697921398 | 1.375380851 | HE193 |  |
 | 32 | -371.070689222 | 40.964768288 | SiO2 |  |
 | 33 | -158.555144143 | 2.142646331 | HE193 |  |
 | 34 | 844.565103125 | 42.656894678 | SiO2 | asphere |
@@ -127,13 +127,15 @@ index 1.56. HE193 is helium with the index 0.999712. L710 is air with the index 
 - Correction: the radius of surface 46 is printed as -171.926449461; -371.926449461 is used. The
   thickness behind surface 51 is printed as 60; 80 is used. With both, reduction, image and the
   printed length of 1162 mm follow.
-- The radius of surface 31 is printed with one digit too few (-128.67921398). -128.67921398 is used
-  as it stands; the lost digit can explain the rest of the path difference.
+- Correction: the radius of surface 31 is printed with one digit too few (-128.67921398).
+  -128.697921398 is used. Of all digits in all places this one gives the best image: the path
+  difference on the axis falls from 0.7 to 0.2 waves, and rays from the middle to the edge of the
+  picture meet within 0.24 micrometers (rms) instead of 0.67.
 - The gas between the lenses is not named in this table. Air at 950 mbar in front and helium between
   the lenses are taken, as in the next table.
 - Aperture: the numerical aperture 1.1 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the printed half diameter at the wafer; the text gives an image size of 22 mm.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
-  differences of about 0.7 wavelength. A wrong digit would give much more.
+  differences of about 0.2 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.

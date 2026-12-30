@@ -110,4 +110,7 @@ SiO2 is fused silica with the index 1.5602.
 - Field: the text gives an exposure region of 27.3 mm diameter. This is half of it.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
   differences of about 0.01 wavelength. A wrong digit would give much more.
+- Rays from the edge of the picture: at the full aperture they meet within 0.8 micrometers (rms).
+  The rounding of the table gives less than 0.1, so a small misprint may be left in an aspheric
+  constant. No single digit explains it for sure.
 - The table was read by an AI from the text of the patent and traced before it was taken.

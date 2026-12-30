@@ -32,7 +32,7 @@ All 23 lenses are of calcium fluoride and stand on one straight axis; 7 surfaces
 ## System
 
 - Object at a distance of 64.644427 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 18.9 behind surface 40, calculated.
 - Numerical aperture at the object 0.21125.
 - Field: image heights up to 18.
 - Image: surface 55, plane.
@@ -124,7 +124,10 @@ front of it.
 
 ## Notes
 
-- Stop: neither the table nor the text says where it is in this lens.
+- Stop: the patent does not print where it is in this lens. In the lenses where the table names it,
+  the stop lies so that the side of the wafer is telecentric, to a few millimeters. A ray that
+  arrives parallel to the axis was traced back from the wafer. It crosses the axis 18.9 mm behind
+  surface 40, so the stop is taken there.
 - The light makes two images on the way, near the field lenses between the three parts. The four
   mirrors have a hole or are cut off beside the axis; the table does not show this. A narrow
   rectangle of 22 x 4 mm beside the axis is used, so that no mirror shades the light in the middle.

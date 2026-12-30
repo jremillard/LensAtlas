@@ -134,8 +134,9 @@ magnification, the Notes say so with an item that starts with `Field:`, `Apertur
 - `Stop: surface 5.` The stop is a row of the table. If the source prints its size: `Stop: surface 5, diameter N.`
 - `Stop: N behind surface 5, as printed in the patent.` The stop is not a row of the table but lies in the space
   behind surface 5, at this distance from the vertex of surface 5. If the distance comes from somewhere else, the line
-  says that instead: `from the Zemax file` (of the LensLibrary or of lens-designs.com) or `the middle of the space`, when
-  the source only says that the stop is about there. The distance can be longer than the space, if the stop
+  says that instead: `from the Zemax file` (of the LensLibrary or of lens-designs.com), `the middle of the space`, when
+  the source only says that the stop is about there, or `calculated`, when it follows from something else that the source
+  says, such as a telecentric image side. The notes say how. The distance can be longer than the space, if the stop
   lies inside the hollow of the next surface.
 - `Stop: behind surface 5, at the distance s5 in the table, as printed in the patent.` The same, if the distance is
   different at each position. `s5` is a column after `d5`. It is the part of d5 in front of the stop.

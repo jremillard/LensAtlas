@@ -30,7 +30,7 @@ and 5 aspheric surfaces correct the rest, so 24 lenses are enough. All lenses ar
 ## System
 
 - Object at a distance of 100 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 47.1 behind surface 32, calculated.
 - Numerical aperture at the object 0.13.
 - Field: image heights up to 15.65.
 - Image plane at the printed distance, the last thickness.
@@ -96,7 +96,7 @@ SiO2 is fused silica with the index 1.5085.
 | 13 | 0 | 2.261111E-08 | 5.977927E-12 | -5.548672E-16 | 3.420032E-20 | -4.415014E-25 | 0 |
 | 29 | 0 | 5.769079E-09 | 2.101907E-12 | -7.945428E-17 | 1.130602E-21 | 0 | 0 |
 | 32 | 0 | 3.262461E-09 | -9.342932E-14 | 5.248637E-18 | 1.913566E-21 | 0 | 0 |
-| 47 | 0 | -1.593367E-08 | -4.300366E-12 | -1.64685E-16 | 1.952807E-20 | -6.144185E-26 | 0 |
+| 47 | 0 | -1.593367E-08 | -4.300366E-12 | -1.64685E-16 | 1.952807E-20 | -6.144185E-25 | 0 |
 
 ## Expected results
 
@@ -112,6 +112,12 @@ SiO2 is fused silica with the index 1.5085.
 
 ## Notes
 
+- Stop: the patent does not print where it is in this lens. The text says that the lenses are
+  telecentric on the side of the wafer. A ray that arrives parallel to the axis was traced back from
+  the wafer. It crosses the axis 47.1 mm behind surface 32, so the stop is taken there.
+- Correction: for surface 47 the constant E is printed as -6.144185e-026. -6.144185E-25 is used.
+  Rays from the middle to the edge of the picture then meet within 0.1 micrometers (rms) instead of
+  4.7. The rounding of the table alone gives 0.02. On the axis nothing changes that could be seen.
 - The line of the aspheric constants for surface 47 is numbered 41 in one of its two halves.
 - The text names a length of 1000 mm in one place. The table prints 1100, and that is right.
 - The last thickness is not printed. It is the printed length of 1100 mm from mask to wafer minus

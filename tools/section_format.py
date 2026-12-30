@@ -25,6 +25,7 @@ FORMS = {
         rf"Stop: {N} behind surface \d+, as printed in the patent{END}",
         rf"Stop: {N} behind surface \d+, from the Zemax file{END}",
         rf"Stop: {N} behind surface \d+, the middle of the space{END}",
+        rf"Stop: {N} behind surface \d+, calculated{END}",
         rf"Stop: behind surface \d+, at the distance s\d+ in the table, "
         rf"(?:as printed in the patent|from the Zemax file){END}",
         rf"Stop: {N} in front of surface 1{END}",
