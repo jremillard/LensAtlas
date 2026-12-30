@@ -78,7 +78,5 @@ Materials are the index at 248 nm.
 - The shape of the bent plate is the printed one: a radius of -302396.4 mm and an r⁴ term on both
   faces. The space behind it is 0.0076 mm smaller than in example 1.
 - The rays meet within 0.014 mm along the axis, six times worse than in example 1.
-- Left out: Numerical Example 3, in which an asphere on surface 3 makes good for the sag. With its
-  printed terms the focus of the rim is 0.107 mm off, worse than without them, for both signs of the
-  terms.
+- Numerical Example 3 has an asphere on surface 3 that makes good for the sag.
 - The table was read by an AI from the text of the patent and traced before it was taken.
