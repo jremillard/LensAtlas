@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.7 to 99.83
 - f_number: 1.6 to 2.1
-- half_field_deg: 39
+- half_field_deg: 39.4 to 3.15
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and camera system". It has 28
 elements and 2 aspheric surfaces. The focal length is 6.7 to 99.83 mm at f/1.6 to 2.1, with a half
-field of 39 degrees. The table gives 3 positions.
+field of 39.4 to 3.15 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,15 @@ field of 39 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 35.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d20 | d27 | d34 | d51 |
 |---|---|---|---|---|---|---|---|
-| 1 | 6.7 | 1.6 | 39 | 0.99 | 110.87 | 2.05 | 5.530297 |
-| 2 | 26.63 | not given | not given | 48.99 | 48.6 | 16.32 | 5.541999 |
-| 3 | 99.83 | 2.1 | not given | 70.65 | 3 | 40.25 | 5.676507 |
+| 1 | 6.7 | 1.6 | 39.4 | 0.99 | 110.87 | 2.05 | 5.530297 |
+| 2 | 26.63 | not given | 11.7 | 48.99 | 48.6 | 16.32 | 5.541999 |
+| 3 | 99.83 | 2.1 | 3.15 | 70.65 | 3 | 40.25 | 5.676507 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -126,5 +125,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 99.4277). The
-  patent means something else, or the number was misread.
+- The patent prints the diagonal of the image, 11.0 mm, and no field angle. The half fields are
+  calculated from it, atan(5.5 / focal length), without distortion.
+- The calculated focal length of position 3 (`f_3`) is 0.4 % shorter than printed, and the image
+  moves by 0.15 mm there, by 0.01 mm between the other two. Several changes of one digit would cure
+  it (for example a radius of -128.18 instead of -128.38 at surface 18), so the table is kept as
+  printed.

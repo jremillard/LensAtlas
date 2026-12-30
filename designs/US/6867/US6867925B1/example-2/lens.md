@@ -32,12 +32,12 @@ The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d13 | d24 | d28 |
+| position | focal length | F-number | half field (deg) | d5 | d13 | d25 | d29 |
 |---|---|---|---|---|---|---|---|
 | 1 | 4.4 | 2.85 | 40 | 0.5 | 33.49 | 4.85 | 0.001692 |
 | 2 | 9.8 | 3.3 | 20 | 8.59 | 13.35 | 9.82 | -0.002005 |
@@ -62,27 +62,28 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 11 | 27.653 | 1.5 | air |  |
 | 12 | 16.558 | 2 | 1.84666 / 23.8 | element 7 |
 | 13 | 72.202 | d13 | air |  |
-| 14 | 15.448 | 2.5 | 1.6935 / 53.2 | element 8 |
-| 15 | -34.64 | 0.2 | air | asphere |
-| 16 | 12.383 | 3.5 | 1.6968 / 55.5 | element 9 |
-| 17 | -13.565 | 0.6 | 1.834 / 37.2 | element 10 |
-| 18 | 12.28 | 1.5 | air |  |
-| 19 | 30.7 | 1 | 1.80518 / 25.4 | element 11 |
-| 20 | 11.175 | 1 | air |  |
-| 21 | 64.039 | 2 | 1.48749 / 70.2 | element 12 |
-| 22 | -13.726 | 3.5 | air |  |
-| 23 | 23.153 | 1.8 | 1.48749 / 70.2 | element 13 |
-| 24 | -67.425 | d24 | air |  |
-| 25 | infinity | 1.75 | 1.5488 / 67 |  |
-| 26 | infinity | 0.2 | air |  |
-| 27 | infinity | 1.75 | 1.51633 / 64.1 |  |
-| 28 | infinity | d28 | air | to the image |
+| 14 | infinity | 0 | air | stop |
+| 15 | 15.448 | 2.5 | 1.6935 / 53.2 | element 8 |
+| 16 | -34.64 | 0.2 | air | asphere |
+| 17 | 12.383 | 3.5 | 1.6968 / 55.5 | element 9 |
+| 18 | -13.565 | 0.6 | 1.834 / 37.2 | element 10 |
+| 19 | 12.28 | 1.5 | air |  |
+| 20 | 30.7 | 1 | 1.80518 / 25.4 | element 11 |
+| 21 | 11.175 | 1 | air |  |
+| 22 | 64.039 | 2 | 1.48749 / 70.2 | element 12 |
+| 23 | -13.726 | 3.5 | air |  |
+| 24 | 23.153 | 1.8 | 1.48749 / 70.2 | element 13 |
+| 25 | -67.425 | d25 | air |  |
+| 26 | infinity | 1.75 | 1.5488 / 67 |  |
+| 27 | infinity | 0.2 | air |  |
+| 28 | infinity | 1.75 | 1.51633 / 64.1 |  |
+| 29 | infinity | d29 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 15 | -8.7844 | 3.28E-05 | 5.8796E-07 | -3.23E-08 | 3.9422E-10 |
+| 16 | -7.7844 | 3.28E-05 | 5.8796E-07 | -3.23E-08 | 3.9422E-10 |
 
 ## Expected results
 
@@ -98,6 +99,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the diaphragm between the second and the third lens group and prints its open
+  diameters, 5.1, 5.1 and 5.9 mm, but not its place. It is put directly in front of the third group.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
