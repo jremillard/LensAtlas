@@ -10,14 +10,15 @@
 - configurations: 3
 - object: finite
 - focal_length_mm: 131.81 to 180
+- f_number: 3.6
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A macro lens by Canon Kabushiki Kaisha from the patent "Image pickup optical system and camera
-having it". It has 14 elements with spherical surfaces only. The focal length is 131.81 to 180 mm.
-The table gives 3 positions.
+having it". It has 14 elements with spherical surfaces only. The focal length is 131.81 to 180 mm at
+f/3.6. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,7 +30,7 @@ The table gives 3 positions.
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 13.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 6.85 degrees.
 - Image plane: at the paraxial focus for a far object; the table does not print its distance. It is
   the last thickness, the same at all three positions.
