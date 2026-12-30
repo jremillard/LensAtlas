@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 20.5 to 34.5
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 46.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Ultrawide angle zoom objective". It has 11
-elements and one aspheric surface. The focal length is 20.5 to 34.5 mm. The table gives 3 positions.
+elements and one aspheric surface. The focal length is 20.5 to 34.5 mm, with a half field of 46.5
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,12 +34,12 @@ elements and one aspheric surface. The focal length is 20.5 to 34.5 mm. The tabl
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d22 |
 |---|---|---|---|---|---|
-| 1 | 20.5 | not given | not given | 22.22 | 36.530466 |
+| 1 | 20.5 | not given | 46.5 | 22.22 | 36.530466 |
 | 2 | 26.5 | not given | not given | 10.38 | 43.14858 |
 | 3 | 34.5 | not given | not given | 1.12 | 51.861385 |
 
@@ -94,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the text names an angular field of up to 93 degrees at the wide end for the invention as a
+  whole, not next to the table.

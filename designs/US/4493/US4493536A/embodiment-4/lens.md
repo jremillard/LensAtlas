@@ -57,6 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 4 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 128.01 | mm | 0.512 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 

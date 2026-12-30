@@ -1,9 +1,9 @@
-# Telephoto lens, 6 elements, 100 mm, f/1.8
+# Camera lens, 6 elements, 100 mm, f/1.8
 
 - lens: US4234242A/example-4
 - source: US4234242A
 - example: Example 4, in text.md
-- type: telephoto lens
+- type: camera lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 1.8
-- half_field_deg: 1
+- half_field_deg: 23
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Nippon Kogaku K.K. from the patent "Gauss type photographic lens". It has 6
-elements with spherical surfaces only. The focal length is 100 mm at f/1.8, with a half field of 1
+A camera lens by Nippon Kogaku K.K. from the patent "Gauss type photographic lens". It has 6
+elements with spherical surfaces only. The focal length is 100 mm at f/1.8, with a half field of 23
 degrees.
 
 ## Conventions
@@ -32,7 +32,7 @@ degrees.
 - Object at infinity.
 - Stop: 8.82 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 1.0 degrees.
+- Half field: 23 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

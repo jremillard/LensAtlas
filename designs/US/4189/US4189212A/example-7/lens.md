@@ -32,7 +32,7 @@ with spherical surfaces only. The focal length is 28.647 to 54.512 mm at f/3.5, 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d20 |
@@ -75,9 +75,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.647 | mm | 0.115 | printed | lens table of Example 7 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.724 | mm | 0.163 | printed | lens table of Example 7 in text.md |
 | f_2 | focal length | position 2 | 39.469 | mm | 0.158 | printed | lens table of Example 7 in text.md |
 | f_3 | focal length | position 3 | 54.512 | mm | 0.218 | printed | lens table of Example 7 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.724 | mm | 0.163 | printed | lens table of Example 7 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 49.439 | mm | 0.198 | printed | lens table of Example 7 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 61.556 | mm | 0.246 | printed | lens table of Example 7 in text.md |
 
 ## Printed but not compared
 
