@@ -1,4 +1,4 @@
-# Eyepiece for a head-worn display with a prism and two reflections, 17.81 mm
+# Eyepiece for a head-worn display with a prism and two reflections, 17.78 mm
 
 - lens: US6646809B1/example-2
 - source: US6646809B1
@@ -122,8 +122,6 @@ Materials are index / Abbe number.
   the patent prints 17.78 and 19.01 mm.
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.020 to
   0.050 mm (rms diameter).
-- Focal length: the patent prints none for this example. 17.81 mm was traced with a ray close to
-  the axial ray (in y it is 18.28 mm).
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

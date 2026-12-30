@@ -1,4 +1,4 @@
-# Single-lens camera objective, 1 elements, 2.07 mm, f/2.94
+# Single-lens camera objective, 1 element, 2.07 mm, f/2.94
 
 - lens: US6888687B2/example-3
 - source: US6888687B2

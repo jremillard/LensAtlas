@@ -118,8 +118,9 @@ Materials are index / Abbe number.
   picture is not sharp. With -0.021596 it is, and so this is used.
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.010 to
   0.038 mm (rms diameter).
-- Focal length: the patent prints none for this example. 6 mm was traced with a ray close to the
-  axial ray (in y it is 6.35 mm).
+- Focal length: the patent prints 6 mm. It is the picture height divided by the tangent of the field
+  angle, which the rows height_x and height_y test. Traced with rays close to the axial ray it is
+  6.14 mm in x and 6.35 mm in y.
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

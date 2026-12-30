@@ -114,8 +114,9 @@ Materials are index / Abbe number.
 
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.013 to
   0.105 mm (rms diameter).
-- Focal length: the patent prints none for this example. 5 mm was traced with a ray close to the
-  axial ray (in y it is 4.88 mm).
+- Focal length: the patent prints 5 mm. It is the picture height divided by the tangent of the field
+  angle, which the rows height_x and height_y test. Traced with rays close to the axial ray it is
+  5.91 mm in x and 4.88 mm in y.
 - A face that is used more than once has a row for each pass.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
