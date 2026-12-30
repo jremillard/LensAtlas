@@ -68,10 +68,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 17 | -352.754 | 0.15 | air |  |
 | 18 | 29.237 | 1.12 | 1.80518 / 25.42 | element 10 |
 | 19 | 14.039 | d19 | air |  |
-| 20 | -12.238 | 1.1 | 1.80518 | element 11 |
-| 21 | -39.65 | 3.29 | 1.618 | element 12 |
+| 20 | -12.238 | 1.1 | 1.80518 / 25.42 | element 11 |
+| 21 | -39.65 | 3.29 | 1.618 / 63.33 | element 12 |
 | 22 | -13.82 | 0.15 | air |  |
-| 23 | 66.972 | 3.28 | 1.497 | element 13 |
+| 23 | 66.972 | 3.28 | 1.497 / 81.54 | element 13 |
 | 24 | -39.739 | 0.15 | air |  |
 | 25 | 85.005 | 2.7 | 1.6935 / 53.2 | element 14 |
 | 26 | -90.004 | d26 | air | asphere |
@@ -79,7 +79,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 28 | infinity | 1 | air |  |
 | 29 | infinity | 1.6 | 1.54771 / 62.84 |  |
 | 30 | infinity | 1 | air |  |
-| 31 | infinity | 0.75 | 1.523 / 755 |  |
+| 31 | infinity | 0.75 | 1.523 / 55 |  |
 | 32 | infinity | d32 | air | to the image |
 
 Materials are index / Abbe number.
@@ -106,3 +106,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The Abbe numbers of elements 11 to 13 and of the last plate are from US6646814B2, which prints the
+  same lens; this text has lost them or prints 755 for 55.
