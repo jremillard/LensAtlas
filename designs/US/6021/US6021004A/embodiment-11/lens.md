@@ -127,7 +127,8 @@ Materials are index / Abbe number.
 
 - The patent prints the angles of surface 3 (45 degrees), surface 4 (25 degrees), surface 5 (25
   degrees) without their sign. The right angle follows from the printed places of the surfaces and
-  the law of reflection: -45, -25, -25 degrees.
+  the law of reflection: -45, -25, -25 degrees (surfaces 4 and 5: -24.9945, from the rounded
+  places).
 - The patent prints D1 = 2.74, copied from embodiment 5. The printed places of surfaces 1 and 2
   give 8.74, which is used here.
 - Check: rays with the printed stop size were traced for all fields and positions. They meet
