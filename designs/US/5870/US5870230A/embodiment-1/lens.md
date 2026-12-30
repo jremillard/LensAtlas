@@ -30,7 +30,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -56,7 +56,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 56.72 | 5.2 | air |  |
 | 8 | -341.045 | 1.8 | 1.8335 / 21 | element 4 |
 | 9 | -71.385 | d9 | air |  |
-| 10 | infinity | 9 | air |  |
+| 10 | infinity | 9 | air | stop |
 | 11 | -155.628 | 1 | 1.76182 / 26.55 | element 5 |
 | 12 | 46.061 | 0.37 | air |  |
 | 13 | 86.703 | 2.75 | 1.6968 / 56.47 | element 6 |
