@@ -1,0 +1,89 @@
+# Zoom lens, 13 elements, 51.5 to 242.5 mm, f/5
+
+- lens: US4789226A/embodiment-1
+- source: US4789226A
+- example: Embodiment 1 in text.md
+- type: zoom lens
+- elements: 13
+- surfaces: sphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- focal_length_mm: 51.5 to 242.5
+- f_number: 5
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 13 elements with
+spherical surfaces only. The focal length is 51.5 to 242.5 mm at f/5. The table gives 3 positions.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+
+## System
+
+- Object at infinity.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | d5 | d12 | d17 | d23 |
+|---|---|---|---|---|---|---|
+| 1 | 51.5 | 5 | 2.073 | 36.245 | 14.985 | 39.10943 |
+| 2 | 100 | 5 | 17.72 | 20.598 | 8.21 | 61.44763 |
+| 3 | 242.5 | 5 | 37.918 | 0.4 | 6.996 | 83.46783 |
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 128.727 | 2.5 | 1.84666 / 23.88 | element 1 |
+| 2 | 68.205 | 7.5 | 1.48749 / 70.15 | element 2 |
+| 3 | -299.373 | 0.1 | air |  |
+| 4 | 69.486 | 5.2 | 1.5231 / 50.84 | element 3 |
+| 5 | infinity | d5 | air |  |
+| 6 | -261.031 | 1.5 | 1.7725 / 49.66 | element 4 |
+| 7 | 39.5 | 5.4 | air |  |
+| 8 | -53.505 | 1.5 | 1.7725 / 49.66 | element 5 |
+| 9 | 62.712 | 2.33 | air |  |
+| 10 | 61.045 | 5.5 | 1.78472 / 25.71 | element 6 |
+| 11 | -57.198 | 1.5 | 1.7725 / 49.66 | element 7 |
+| 12 | infinity | d12 | air |  |
+| 13 | 165.028 | 3.8 | 1.66892 / 44.98 | element 8 |
+| 14 | -75.553 | 0.1 | air |  |
+| 15 | 35.272 | 7.8 | 1.48749 / 70.15 | element 9 |
+| 16 | -62.293 | 1.5 | 1.74077 / 27.79 | element 10 |
+| 17 | 79.705 | d17 | air |  |
+| 18 | 34.235 | 4.88 | 1.48749 / 70.15 | element 11 |
+| 19 | 97.153 | 28.3 | air |  |
+| 20 | 86.089 | 5.39 | 1.54072 / 47.2 | element 12 |
+| 21 | -81.16 | 3 | air |  |
+| 22 | -24.571 | 1.5 | 1.7725 / 49.66 | element 13 |
+| 23 | -70.469 | d23 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f_1 | focal length | position 1 | 51.5 | mm | 0.206 | printed | Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 100 | mm | 0.4 | printed | Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 242.5 | mm | 0.97 | printed | Embodiment 1 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The image distance is not printed; it is calculated. With it the lens is 181.71 mm long at the
+  short end; the printed overall length is 181.60 mm.
+- The stop is not in the table.
+- The table was read by an AI from the text of the patent and traced before it was taken.
