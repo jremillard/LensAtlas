@@ -109,7 +109,7 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | 1990 to 1994 | 542 | 562 | 183 | 23 | 3 | 2 | r<sup>10</sup> | r<sup>40</sup> | 2 |
 | 1995 to 1999 | 590 | 1,223 | 242 | 41 | 13 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
 | 2000 to 2004 | 871 | 932 | 391 | 39 | 19 | 2 | r<sup>10</sup> | r<sup>26</sup> | 3 |
-| 2005 to 2009 | 396 | 990 | 355 | 97 | 49 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
+| 2005 to 2009 | 395 | 991 | 355 | 97 | 49 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 402 | 1,258 | 846 | 557 | 61 | 2 | r<sup>10</sup> | r<sup>40</sup> | 6 |
 | 2015 to 2019 | 596 | 1,008 | 1,160 | 1,795 | 364 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
 | 2020 to 2024 | 218 | 449 | 401 | 1,213 | 1,512 | 111 | r<sup>16</sup> | r<sup>30</sup> | 12 |
