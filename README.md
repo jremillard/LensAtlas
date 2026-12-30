@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **43,165 lenses** from 9,822 sources.
+There are **43,198 lenses** from 9,833 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -61,32 +61,32 @@ There are **43,165 lenses** from 9,822 sources.
 | **Telescopes** | 43 | 28 | 15 | 1 to 17 | 1 to 149,583 |
 | **Freeform off-axis cameras** | 5 | 0 | 5 | 3 | 90 to 137 |
 | **Projection, with anamorphic** | 2,527 | 723 | 1,804 | 1 to 32 | 0.38 to 538 |
-| **Lithography** | 691 | 251 | 440 | 1 to 64 | 30 to 5,198 |
+| **Lithography** | 694 | 251 | 443 | 1 to 64 | 30 to 5,198 |
 | **Inspection and measuring** | 26 | 25 | 1 | 3 to 34 | 25 to 35 |
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
 | **Eyepieces and headset displays** | 892 | 276 | 616 | 1 to 12 | 0.98 to 614 |
-| **Laser scanning** | 992 | 592 | 400 | 1 to 11 | 1 to 1,176 |
-| **Other** | 5,658 | 2,189 | 3,469 | 1 to 42 | 0.072 to 64,433 |
+| **Laser scanning** | 993 | 592 | 401 | 1 to 11 | 1 to 1,176 |
+| **Other** | 5,687 | 2,203 | 3,484 | 1 to 42 | 0.072 to 64,433 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 27,841 |
+| even aspheres | 27,854 |
 | odd aspheres | 1,649 |
-| conics | 788 |
+| conics | 796 |
 | Forbes polynomials | 46 |
 | freeform polynomials | 887 |
-| cylinders and toroids | 809 |
-| diffractive surfaces or gratings | 964 |
+| cylinders and toroids | 814 |
+| diffractive surfaces or gratings | 966 |
 | splines and superconics | 4 |
 | gradient index | 801 |
-| mirrors | 1,964 |
-| tilted or decentered parts | 1,173 |
+| mirrors | 1,968 |
+| tilted or decentered parts | 1,174 |
 | several zoom or focus positions | 16,399 |
-| object at a finite distance | 8,235 |
+| object at a finite distance | 8,247 |
 | infrared, beyond 2 um | 184 |
-| extreme ultraviolet | 119 |
+| extreme ultraviolet | 120 |
 
-How they were read: 26,552 by a program from patent tables, 77 from the LensLibrary, 16536 by an AI from the source.
+How they were read: 26,552 by a program from patent tables, 77 from the LensLibrary, 16569 by an AI from the source.
 
 <!-- end of lenses -->
 
