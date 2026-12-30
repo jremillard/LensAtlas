@@ -46,7 +46,7 @@ which would otherwise need a third lens. The table runs from the eye to the pict
 | 1 | 14.0288 | 6.25 | 1.59/30.9 | asphere |
 | 2 | -138.6388 | 0.25 | air | diffractive |
 | 3 | 24.9913 | 15.234 | 1.59/30.9 |  |
-| 4 | 13.3863 | 0.896 | air | asphere |
+| 4 | 13.3863 | 2.496 | air | asphere |
 
 Materials are index / Abbe number.
 
@@ -81,6 +81,9 @@ Diffractive surface:
   in example 2. The table here goes to the picture through air.
 - Examples 1, 4 and 5 are left out: example 1 repeats numbers of another surface, and examples 4 and
   5 are not sharp as printed.
+- **Corrected:** the calculated distance to the picture was 0.896 here. The light meets 2.496 behind the
+  lens, and there the spots are as small as noted above. It fits the printed place of the cover
+  plate.
 - The table was read by an AI from the text of the patent and traced before it was taken.
 - The pupil of 6 mm is the one for which the patent draws its contrast curves, with an object 1500
   mm away.

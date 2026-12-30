@@ -64,7 +64,7 @@ mm at f/3.61, with a half field of 39.96 degrees.
 | 21 | -17.0297 | 0.6 | 1.8061 / 33.3 | element 12 |
 | 22 | -32.9561 | 2.2873 | air |  |
 | 23 | 131.4028 | 3.8636 | 1.81 / 41 | element 13 |
-| 24 | -34.0204 | 14.729081 | air | asphere, to the image |
+| 24 | -34.0204 | 14.949 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
   length follows from the table at every position, at least one other printed number agrees, and
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: thicknesses.
+- **Corrected:** the calculated image distance was 14.729081 here. The narrow beam on the axis meets at 14.949;
+  two separate calculations agree on this.

@@ -57,7 +57,7 @@ diffraction and so correct the colors, a job that needs extra glass otherwise.
 | 6 | 16.38 | 3 | 1.49310 / 83.58 | asphere, diffractive |
 | 7 | -2.888 | d7 | air | asphere |
 | 8 | infinity | 3.6 | 1.54426 / 69.60 |  |
-| 9 | infinity | 5.476373 | air |  |
+| 9 | infinity | 5.0343 | air |  |
 
 Materials are index / Abbe number.
 
@@ -90,3 +90,5 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Corrected:** the calculated image distance was 5.476373 here. The narrow beam on the axis meets at 5.0343;
+  two separate calculations agree on this.

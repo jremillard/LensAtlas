@@ -56,7 +56,7 @@ elements with spherical surfaces only. The focal length is 1 mm.
 | 16 | infinity | 0.7761 | 1.51633 / 64.14 |  |
 | 17 | infinity | 0.0129 | 1.513 / 63.01 |  |
 | 18 | infinity | 0.7761 | 1.506 / 60 |  |
-| 19 | infinity | -0.040242 | air | to the image |
+| 19 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -74,3 +74,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- **Corrected:** the calculated image distance was -0.040242 here. The narrow beam on the axis meets at 0;
+  two separate calculations agree on this.

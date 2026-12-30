@@ -43,7 +43,7 @@ across the line changes from the middle to the ends, which flattens the image in
 - F-number 6.5 (focal length divided by entrance pupil diameter).
 - Field: object heights up to 108.
 - Wavelengths: 0.5876 um. The main one is 0.5876 um.
-- Image: surface 14, plane.
+- Image: surface 13, plane.
 
 ## Prescription
 
