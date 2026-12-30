@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **42,792 lenses** from 9,769 sources.
+There are **42,801 lenses** from 9,769 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -45,9 +45,9 @@ There are **42,792 lenses** from 9,769 sources.
 | &emsp;f/2 to f/4 | 517 | 319 | 198 | 3 to 26 | 0.6 to 693 |
 | &emsp;slower than f/4 | 348 | 287 | 61 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 333 | 45 | 288 | 2 to 14 | 0.43 to 203 |
-| **Microscopes and stereo microscopes** | 977 | 802 | 175 | 1 to 39 | 0.37 to 1,320 |
+| **Microscopes and stereo microscopes** | 983 | 802 | 181 | 1 to 39 | 0.37 to 1,320 |
 | &emsp;objectives, NA below 0.2 | 100 | 80 | 20 | 1 to 18 | 0.84 to 393 |
-| &emsp;objectives, NA 0.2 to 0.5 | 166 | 97 | 69 | 2 to 15 | 0.78 to 57 |
+| &emsp;objectives, NA 0.2 to 0.5 | 172 | 97 | 75 | 2 to 15 | 0.78 to 118 |
 | &emsp;objectives, NA 0.5 to 0.8 | 120 | 95 | 25 | 2 to 24 | 0.37 to 20 |
 | &emsp;objectives, NA 0.8 to 1 | 116 | 107 | 9 | 4 to 21 | 0.38 to 24 |
 | &emsp;objectives, NA 1 or more (immersion) | 123 | 114 | 9 | 4 to 27 | 1 to 17 |
@@ -66,27 +66,27 @@ There are **42,792 lenses** from 9,769 sources.
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
 | **Eyepieces and headset displays** | 884 | 276 | 608 | 1 to 12 | 0.98 to 614 |
 | **Laser scanning** | 992 | 592 | 400 | 1 to 11 | 1 to 1,176 |
-| **Other** | 5,600 | 2,171 | 3,429 | 1 to 42 | 0.072 to 64,433 |
+| **Other** | 5,603 | 2,171 | 3,432 | 1 to 42 | 0.072 to 64,433 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 27,606 |
+| even aspheres | 27,615 |
 | odd aspheres | 1,644 |
 | conics | 777 |
 | Forbes polynomials | 27 |
 | freeform polynomials | 887 |
 | cylinders and toroids | 809 |
-| diffractive surfaces or gratings | 958 |
+| diffractive surfaces or gratings | 951 |
 | splines and superconics | 4 |
 | gradient index | 801 |
 | mirrors | 1,957 |
 | tilted or decentered parts | 1,173 |
 | several zoom or focus positions | 16,308 |
-| object at a finite distance | 8,096 |
+| object at a finite distance | 8,105 |
 | infrared, beyond 2 um | 182 |
 | extreme ultraviolet | 119 |
 
-How they were read: 26,535 by a program from patent tables, 77 from the LensLibrary, 16180 by an AI from the source.
+How they were read: 26,535 by a program from patent tables, 77 from the LensLibrary, 16189 by an AI from the source.
 
 <!-- end of lenses -->
 
