@@ -1,22 +1,22 @@
-# Folded camera lens with 10 freeform mirrors, 5.32 mm, 40 x 31 degrees
+# Folded camera lens with 5 freeform mirrors, 5.37 mm, 40 x 31 degrees
 
 - lens: US6549332B2/embodiment-2
 - source: US6549332B2
 - example: embodiment 2
 - type: camera lens, folded
-- elements: 2
+- elements: 1
 - surfaces: sphere, freeform XY polynomial, mirror, tilted and decentered
 - materials: index and Abbe number
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.32
+- focal_length_mm: 5.37
 - half_field_deg: 24.5
 - wavelength_um: 0.58756
 - reading: AI
 
 ## Description
 
-A camera lens from blocks with ten curved mirrors inside. The mirrors are tilted and have no axis
+A camera lens from blocks with five curved mirrors inside. The mirrors are tilted and have no axis
 of symmetry, only a plane. By Canon, from the patent "Reflecting optical system".
 
 ## Conventions
@@ -45,14 +45,14 @@ of symmetry, only a plane. By Canon, from the patent "Reflecting optical system"
 - Fields, field angle in deg as (x, y): (0, 0), (0, 20), (0, -20), (15.3, 0), (15.3, 20), (15.3,
   -20).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
-- Image: surface 28, plane.
+- Image: surface 15, plane.
 
 ## Prescription
 
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
 | 1 | sphere | infinity | 4 | air | stop, surface 1 in the patent |
-| 2 | sphere | -552.94 | 8 | 1.51633 / 64.15 | surface 2 in the patent |
+| 2 | sphere | infinity | 8 | 1.51633 / 64.15 | surface 2 in the patent |
 | 3 | coordinate break |  | 0 |  |  |
 | 4 | XY polynomial | infinity | -9.2397913 | mirror | mirror inside the prism, surface 3 in the patent |
 | 5 | coordinate break |  | 0 |  |  |
@@ -62,36 +62,23 @@ of symmetry, only a plane. By Canon, from the patent "Reflecting optical system"
 | 9 | coordinate break |  | 0 |  |  |
 | 10 | XY polynomial | infinity | 7.8583282 | mirror | mirror inside the prism, surface 6 in the patent |
 | 11 | coordinate break |  | 0 |  |  |
-| 12 | XY polynomial | infinity | -17.9498446 | mirror | mirror inside the prism, surface 7 in the patent |
+| 12 | XY polynomial | infinity | -6.4159188 | mirror | mirror inside the prism, surface 7 in the patent |
 | 13 | coordinate break |  | 0 |  |  |
-| 14 | sphere | 9.454 | -2.78 | air | surface 8 in the patent |
-| 15 | sphere | 12.087 | -7 | 1.51633 / 64.15 | surface 9 in the patent |
-| 16 | coordinate break |  | 0 |  |  |
-| 17 | XY polynomial | infinity | 9.7117083 | mirror | mirror inside the prism, surface 10 in the patent |
-| 18 | coordinate break |  | 0 |  |  |
-| 19 | XY polynomial | infinity | -9.326203 | mirror | mirror inside the prism, surface 11 in the patent |
-| 20 | coordinate break |  | 0 |  |  |
-| 21 | XY polynomial | infinity | 10.3284608 | mirror | mirror inside the prism, surface 12 in the patent |
-| 22 | coordinate break |  | 0 |  |  |
-| 23 | XY polynomial | infinity | -9.32 | mirror | mirror inside the prism, surface 13 in the patent |
-| 24 | coordinate break |  | 0 |  |  |
-| 25 | XY polynomial | infinity | 9.612617 | mirror | mirror inside the prism, surface 14 in the patent |
-| 26 | coordinate break |  | 0 |  |  |
-| 27 | sphere | 10.967 | 10.99 | air | surface 15 in the patent |
-| 28 | sphere | infinity |  |  | image |
+| 14 | sphere | -10.952 | -8.06 | air | surface 8 in the patent |
+| 15 | sphere | infinity |  |  | image |
 
 Materials are index / Abbe number.
 
-| term | surface 4 | surface 6 | surface 8 | surface 10 | surface 12 | surface 17 | surface 19 | surface 21 | surface 23 | surface 25 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| K | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| x^2 y^0 | -0.0411546 | -0.0814436 | -0.0359879 | -0.0112822 | -0.0170323 | 0.0233512 | 0.01173 | 0.0319858 | 0.0147716 | 0.0308719 |
-| x^0 y^2 | -0.0330513 | -0.0265687 | -0.0253347 | -0.00770463 | -0.0253531 | 0.0213066 | 0.00573294 | 0.0250561 | 0.00772528 | 0.02574 |
-| x^2 y^1 | -3.459490E-04 | 0.00137463 | 1.585910E-04 | 0.00102846 | -6.360300E-04 | -0.00116964 | 0.00115995 | -8.652360E-04 | 0.00249407 | -9.451230E-04 |
-| x^0 y^3 | 1.353860E-04 | 0.00230675 | 4.695660E-04 | 0.00142491 | 3.506550E-04 | 7.473530E-05 | 5.383130E-04 | 8.176160E-05 | -0.00130043 | -1.577110E-04 |
-| x^4 y^0 | -2.772440E-05 | -7.818620E-05 | -4.161830E-05 | -7.384090E-05 | -1.626590E-05 | 2.530720E-05 | -1.017600E-04 | 2.689290E-05 | -1.918140E-04 | 2.353760E-05 |
-| x^2 y^2 | -6.710790E-05 | 5.829490E-04 | -7.238960E-05 | -3.277370E-04 | -9.996280E-05 | 1.192090E-04 | -2.772570E-04 | 2.518540E-05 | -6.382850E-04 | -3.124220E-05 |
-| x^0 y^4 | 6.332810E-06 | -1.148630E-05 | -3.664620E-05 | -2.651840E-04 | -7.118540E-05 | 1.765550E-05 | 8.766780E-05 | 1.765800E-05 | 1.379070E-04 | 2.386270E-05 |
+| term | surface 4 | surface 6 | surface 8 | surface 10 | surface 12 |
+|---|---|---|---|---|---|
+| K | 0 | 0 | 0 | 0 | 0 |
+| x^2 y^0 | -0.0387628 | -0.0804832 | -0.0321031 | -0.0184016 | -0.0226946 |
+| x^0 y^2 | -0.0307038 | -0.0146712 | -0.0154524 | -0.00351167 | -0.0208695 |
+| x^2 y^1 | -2.476780E-04 | -0.00288424 | -6.309650E-04 | -0.00304934 | -0.00104282 |
+| x^0 y^3 | 1.836600E-04 | 0.00182943 | 6.718830E-04 | 3.355680E-04 | 9.059910E-05 |
+| x^4 y^0 | -9.912860E-06 | -7.746790E-04 | -5.654560E-05 | -1.934760E-04 | -3.076780E-05 |
+| x^2 y^2 | -1.814790E-05 | -8.943160E-04 | -7.005250E-05 | -2.380330E-04 | -3.440330E-05 |
+| x^0 y^4 | 1.820850E-05 | 7.710580E-05 | -4.484120E-05 | -1.524910E-04 | -4.516640E-05 |
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
 |---|---|---|---|---|---|---|
@@ -100,13 +87,7 @@ Materials are index / Abbe number.
 | 7 | 0 | -5.0864745 | 13 | 0 | 0 | decenter first |
 | 9 | 0 | -3.017495 | 8 | 0 | 0 | decenter first |
 | 11 | 0 | -4.1865472 | 5 | 0 | 0 | decenter first |
-| 13 | 0 | -7.619257 | -23 | 0 | 0 | decenter first |
-| 16 | 0 | 0 | 28 | 0 | 0 | decenter first |
-| 18 | 0 | -5.1652319 | -4 | 0 | 0 | decenter first |
-| 20 | 0 | -5.8270866 | -12 | 0 | 0 | decenter first |
-| 22 | 0 | -3.7648636 | -12 | 0 | 0 | decenter first |
-| 24 | 0 | -5.83 | -16 | 0 | 0 | decenter first |
-| 26 | 0 | -2.7563736 | 16 | 0 | 0 | decenter first |
+| 13 | 0 | -2.723396 | -23 | 0 | 0 | decenter first |
 
 ## Expected results
 
@@ -114,6 +95,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | y1 | half of the picture along y, half the distance between the y of the two middle rays | fields (0, 20) and (0, -20) | 2 | mm | 0.1 | printed | head of the table |
 | x1 | half of the picture along x, x of the middle ray | field (15.3, 0) | 1.5 | mm | 0.075 | printed | head of the table |
+| f | reduced focal length: height of a ray that comes in parallel to the axis, divided by the tangent of its angle to the middle ray behind the last surface | ray at y = 1.2, the edge of the stop | 5.37 | mm | 0.022 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -121,10 +103,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The C03 of surface 13 is printed "-130043e-03" and read as -1.30043e-03. At one edge of the
-  field the rays only meet within 0.12 mm. Another sign of C04 at surface 12 would make it
-  sharper, but nothing proves this, so the printed sign is kept.
 - Check: rays were traced through the stop to the image for all these fields. They meet within
-  0.021 to 0.123 mm (rms diameter).
+  0.011 to 0.035 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

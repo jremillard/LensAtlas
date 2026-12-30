@@ -8,15 +8,15 @@
 - surfaces: sphere, freeform XY polynomial, mirror, tilted and decentered
 - materials: index and Abbe number
 - configurations: 1
-- object: infinity
+- object: finite
 - half_field_deg: 10.0
 - wavelength_um: 0.58756
 - reading: AI
 
 ## Description
 
-A viewfinder. The light goes in parallel and leaves parallel, and the eye sees the view smaller
-than without it. It has two curved mirrors and lens faces. The mirrors are tilted and have no axis
+A viewfinder. The light from an object 1 m away leaves as if it still came from 1 m in front of the
+eye, and the eye sees the view smaller than without it. It has two curved mirrors and lens faces. The mirrors are tilted and have no axis
 of symmetry, only a plane. By Canon, from the patent "Reflecting optical system and optical
 apparatus".
 
@@ -41,11 +41,11 @@ apparatus".
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1000 from surface 1.
 - Stop: surface 7, diameter 4.
 - Fields, field angle in deg as (x, y): (0, 0), (0, 8), (0, -8), (6, 0), (6, 8), (6, -8).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
-- Image plane: none, the light leaves parallel. The last surface is the pupil of the eye.
+- No image: the light leaves at -1 diopter, as if from a point 1 m in front of the eye. The last surface is the pupil of the eye.
 - Rays are aimed at the stop, the pupil of the eye.
 
 ## Prescription
@@ -90,8 +90,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| m | angular magnification, tangent of the half angle between the two leaving middle rays divided by the tangent of the angle that comes in | fields (0, 8) and (0, -8) | 0.8 |  | 0.016 | printed | head of the table |
-| m_x | angular magnification in x, tangent of the angle of the leaving middle ray divided by the tangent of the angle that comes in | field (6, 0) | 0.8 |  | 0.016 | printed | head of the table |
+| m | angular magnification, tangent of the half angle between the two leaving middle rays divided by the tangent of the angle that comes in | fields (0, 8) and (0, -8) | 0.8 |  | 0.042 | printed | head of the table |
+| m_x | angular magnification in x, tangent of the angle of the leaving middle ray divided by the tangent of the angle that comes in | field (6, 0) | 0.8 |  | 0.042 | printed | head of the table |
+| vergence | where the light seems to come from, seen from the pupil of the eye, in 1/m, mean of x and y; negative in front of the eye | field (0, 0) | -1 | 1/m | 0.05 | printed | text |
 
 ## Printed but not compared
 
@@ -99,7 +100,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Check: parallel light through the pupil was traced for all these fields. It leaves parallel
-  within 1.7 to 2.2 arc minutes (rms).
+- The text says that the light comes from an object 1 m away and leaves at -1 diopter. The traced
+  rays give -1.0 diopter for this object. For an object at infinity they give only -0.4.
+- The angular magnification in the traced rays is 0.79 to 0.81 with the object at infinity and 0.76 to 0.78 for this object. The
+  patent prints one digit.
+- Check: light from these object points was traced through the pupil. Apart from the -1 diopter the
+  rays are parallel within 0.7 arc minutes (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
