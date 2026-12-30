@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 - The calculated focal lengths are about 2 % shorter than printed (0.295, 0.986 and 2.182).
 - The Abbe number of lens L5 is printed as 5.9; 50.9 is used, as for lens L6 of the same glass.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful values** `f_1`, `f_2`, `f_3` (calculated 0.29499, 0.985728 and 2.18177): the reason is
+  given in the notes above.

@@ -65,3 +65,4 @@ Materials are index / Abbe number.
 - The header says f = 1 for all embodiments. This table gives 1.050. The printed angles at the fiber
   bundle follow from the table within 0.02 degrees, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f` (calculated 1.04993): the reason is given in the notes above.

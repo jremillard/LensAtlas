@@ -81,3 +81,6 @@ Materials are index / Abbe number.
 - Index: the patent does not say for which light it is. All 7 glasses are in the glass catalogs with
   this index at the e line (546.1 nm), none at the d line: 1.51825 is the glass with 1.51633 at the
   d line.
+- **Doubtful value** `f` (calculated 0.992645): all lengths are scaled to a focal length of 1. The
+  lens is sharp as printed, and no single changed digit gives the missing 0.7 % and a sharper image,
+  so nothing is changed.

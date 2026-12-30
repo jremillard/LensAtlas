@@ -73,3 +73,4 @@ number is not the usual Abbe number: it is (nD - 1) / (nG' - nD), where G' is th
   length by up to 1.5%, so the table can't give the printed 100 exactly. It gives 101.11.
 - A second AI compared the numbers with the source and corrected: meaning of the second glass number
   (not an Abbe number for F and C).
+- **Doubtful value** `f` (calculated 101.11): the reason is given in the notes above.

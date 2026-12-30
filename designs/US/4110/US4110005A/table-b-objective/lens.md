@@ -92,3 +92,5 @@ Materials are index / Abbe number.
 - The lengths of the zoom spaces are printed with two decimals only; the calculated long focal
   length is 2.008 (printed 2.03).
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful values** `f_2`, `f_3` (calculated 1.00627 and 2.00806): the reason is given in the
+  notes above.

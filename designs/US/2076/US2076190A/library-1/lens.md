@@ -12,7 +12,7 @@
 - focal_length_mm: 100
 - f_number: 1.6
 - half_field_deg: 8
-- wavelength_um: 0.5875618, 0.55
+- wavelength_um: 0.5875618
 - reading: LensLibrary
 
 ## Description
@@ -31,8 +31,7 @@ A fast lens for cinema projection with a small field, from the patent "Projectio
 - Stop: surface 1.
 - F-number 1.6 (focal length divided by entrance pupil diameter).
 - Fields, field angle in deg, in y: 0, 5, 8.
-- Wavelengths: 0.5875618 um for the values of the patent, which gives the indices for the D line only. 0.55 um
-  for the values of the Zemax file.
+- Wavelengths: 0.5875618 um. The patent gives the indices for the D line only.
 - Rays are aimed at the stop, so its paraxial size is filled for every field.
 - Image: surface 9, plane.
 
@@ -43,24 +42,14 @@ A fast lens for cinema projection with a small field, from the patent "Projectio
 | 1 | 71.4 | 21.9 | 1.52628 / 59.6 | 31.68 | stop |
 | 2 | -68.3 | 3.52 | 1.61644 / 36.6 | 31.11 |  |
 | 3 | 936 | 77.3 | air | 30.57 |  |
-| 4 | 34.75 | 17.54 | 1.51385 / 64 | 25.65 |  |
+| 4 | 34.75 | 17.54 | 1.51685 / 64 | 25.65 |  |
 | 5 | -53.4 | 3.52 | 1.61644 / 36.6 | 25.81 |  |
 | 6 | 235.5 | 19.6 | air | 22.58 |  |
 | 7 | -34.75 | 1.985 | 1.61644 / 36.6 | 16.6 |  |
-| 8 | -246.8 | 5.483242792 | air | 16.58 | to the image |
+| 8 | -246.8 | 5.33789 | air | 16.58 | to the image |
 | 9 | infinity |  |  | 16.29 | image |
 
 Materials with two numbers are index / Abbe number at the d line (587.6 nm).
-
-| material | 0.55 um |
-|---|---|
-| 1.52628 / 59.6 | 1.5281676 |
-| 1.61644 / 36.6 | 1.6200119 |
-| 1.51385 / 64 | 1.5155689 |
-
-Refractive index at each wavelength, from the Zemax report of the LensLibrary.
-
-The rows with index / Abbe number show how Zemax made a dispersion curve of the two numbers. Use them for the values with `zemax_`, which depend on it.
 
 ## Expected results
 
@@ -71,9 +60,6 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 | f_4_6 | focal length of the second component, surfaces 4-6 in air | 0.5875618 um | 88.9 | mm | 0.711 | printed | text |
 | f_7_8 | focal length of the rear element, surfaces 7-8 in air | 0.5875618 um | -65.7 | mm | 0.526 | printed | text |
 | bf | paraxial back focus, surface 8 to the image, object at infinity | 0.5875618 um | 5.315 | mm | 0.0213 | printed | text |
-| zemax_f | focal length, magnitude, in the image medium | 0.55 um | 101.3721 | mm | 0.101 | zemax | 2076190.txt |
-| zemax_bf | paraxial image distance from the last surface before the image, object at infinity | 0.55 um | 5.483243 | mm | 0.0203 | zemax | 2076190.txt |
-| zemax_ih | largest distance of the top and bottom edge rays (Px = 0, Py = 1 and -1) from the center of the image surface, all fields | 0.55 um | 16.289365 | mm | 0.163 | zemax | 2076190.txt |
 
 ## Printed but not compared
 
@@ -84,10 +70,17 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/2076190.zmx` and
   `prescription_files/2076190.txt`. They were converted by a script.
-- Radii, thicknesses and glasses agree with the table of the patent. The table leaves out the sign of the
-  second radius (68.3); the drawing sheet has -68.3. The distance to the image is the paraxial one of the
-  Zemax file.
+- Radii, thicknesses and glasses agree with the table of the patent, but for the corrected index.
+  The table leaves out the sign of the second radius (68.3); the drawing sheet has -68.3. The
+  distance to the image is the paraxial one.
 - The back focus is printed as 2.70 mm for the lens scaled by 0.508 to a focal length of 50.80 mm, which is
   5.315 mm here.
 - A second AI compared the numbers with the source and corrected: focal lengths of the three components and
   back focus added; wavelength of the printed values is the line of the printed indices.
+- **Corrected misprint:** the patent prints the index 1.51385 for the glass of surface 4 with the
+  Abbe number 64. With 1.51685, the usual crown glass with this Abbe number, the second component
+  has the focal length 88.99 (printed 88.9, before 90.08), the back focus is 5.338 (printed 5.315,
+  before 5.532) and the whole lens has 100.64 instead of 101.44. The Zemax report of the library has
+  the values before the correction, so it is not used here.
+- **Doubtful value** `f` (calculated 100.644): the printed 100 is a rounded number; the parts agree
+  with their printed focal lengths. `bf` (calculated 5.338) is 0.4 % longer than printed.

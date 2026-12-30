@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - The printed focal lengths 150, 300 and 600 are nominal: the calculated ones are up to 1.4 % away,
   while the image distance stays the same at all three positions to 0.01 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful values** `f_1`, `f_2` (calculated 152.117 and 301.412): the reason is given in the
+  notes above.

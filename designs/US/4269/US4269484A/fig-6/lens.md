@@ -112,3 +112,5 @@ Materials are index / Abbe number.
   over the zoom range. The radii are printed with three or four digits, and the patent gives them as
   an example "within a deviation of up to 10 %", so everything is kept as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful values** `f_1`, `f_2`, `f_3`, `f_4`, `f_5`, `f_6` (calculated 9.93375, 30.6772,
+  54.0777, 95.3242, 193.128 and 290.779): the reason is given in the notes above.

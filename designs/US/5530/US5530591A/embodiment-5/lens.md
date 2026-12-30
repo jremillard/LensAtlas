@@ -71,3 +71,5 @@ Materials are index / Abbe number.
 - The indexes of the first lens at the g, F and C lines are printed too: 1.77296, 1.76506, 1.75063.
 - US5724190A of the same company has the same nine lenses.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f` (calculated 0.813089): the spaces of 0.03 and 0.07 mm are printed with two
+  decimals. Their rounding explains the difference.

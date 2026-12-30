@@ -120,3 +120,4 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 - The plate in front of the image is a filter and does not count as an element.
 - A second AI compared the numbers with the source and corrected: number of elements; f-number;
   entrance pupil; half field; r^6 term of surface 4; f/f3 added.
+- **Doubtful value** `f` (calculated 4.70719): the reason is given in the notes above.

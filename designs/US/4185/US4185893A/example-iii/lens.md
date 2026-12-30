@@ -81,3 +81,4 @@ Materials are index / Abbe number.
 - The calculated values are 0.3 to 0.4 % longer than printed at both ends of the zoom range. Several
   small changes would explain this, so everything is kept as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f_2` (calculated 39.269): the reason is given in the notes above.

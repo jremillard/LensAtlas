@@ -100,3 +100,5 @@ Materials are index / Abbe number.
 - Radius R21 is printed as +77.35. Used: -77.35, as in example 6 with the same rear part; only then
   the lens forms an image.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful values** `f_1`, `f_3` (calculated 151.682 and 595.083): the reason is given in the
+  notes above.

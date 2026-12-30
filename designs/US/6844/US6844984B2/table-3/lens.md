@@ -78,3 +78,5 @@ Materials are index / Abbe number.
   meters away moves it outward.
 - The F-number is printed for the lens as a whole ("max. aperture ratio").
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f_1` (calculated 19.2653): the difference is 0.3 %. The other focal length
+  agrees, so the table is taken as printed.

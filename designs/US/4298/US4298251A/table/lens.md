@@ -108,3 +108,6 @@ Materials are index / Abbe number.
   that the closest object at both ends is 6.8 inches away and is pictured 6.8 times smaller; it does
   not say from where that counts. So these settings are not in the table of positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f_3` (calculated 42.8302): the long focal length depends strongly on indices
+  with three decimals. The rounding of the printed numbers alone allows for 0.3 % (one standard
+  deviation).

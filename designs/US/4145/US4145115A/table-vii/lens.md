@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - For close objects D6 grows to 42.
 - The text says that the diaphragm is just in front of element L12.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f_1` (calculated 89.4455): the reason is given in the notes above.

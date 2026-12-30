@@ -69,3 +69,4 @@ Materials are index / Abbe number. 1.491 / 57.2 is acrylic.
 - The claims print an equivalent focal length of essentially 299 mm for the same tables.
 - K is -1 for all aspheres, as the text says. D, E, F and G belong to r to the power 4, 6, 8 and 10.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f` (calculated 302.955): the reason is given in the notes above.

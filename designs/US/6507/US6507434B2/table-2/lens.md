@@ -56,3 +56,4 @@ Materials are index / Abbe number.
 
 - The whole array has many of these lenses. Only one is described.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f` (calculated 15.9548): 16 mm is a rounded number.

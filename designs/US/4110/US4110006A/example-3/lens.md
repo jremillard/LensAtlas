@@ -97,3 +97,5 @@ Materials are index / Abbe number.
   while the image distance stays the same at all three positions to 0.01 mm.
 - The sign of radius R32 is damaged in the text (".upsilon.53.983"). Used: -53.983.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful values** `f_1`, `f_3` (calculated 151.691 and 595.057): the reason is given in the
+  notes above.

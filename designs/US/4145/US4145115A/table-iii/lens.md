@@ -112,3 +112,6 @@ Materials are index / Abbe number.
 - Table IX of the patent has the two doublets of Tables III and V the wrong way round.
 - The text says that the diaphragm is just in front of element L12.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful values** `f_2`, `f_3`, `f_4`, `f_5`, `f_6`, `f_7`, `f_8`, `f_9` (calculated 100.821,
+  121.05, 131.184, 141.33, 151.491, 161.676, 171.878 and 177.426): the reason is given in the notes
+  above.

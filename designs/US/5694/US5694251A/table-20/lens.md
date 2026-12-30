@@ -70,3 +70,4 @@ Materials are index / Abbe number.
   they are measured. A ray trace over the half field gives focus shifts of the same size, so the
   table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f` (calculated 1.00438): the reason is given in the notes above.

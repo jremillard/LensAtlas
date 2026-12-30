@@ -103,3 +103,4 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 - The patent gives the place of the stop only in FIG. 1. 11.95 and 1.95 add up to its 13.9.
 - A second AI compared the numbers with the source and corrected: radius of surface 1, the distance to the image, the vignetting of
   the Zemax file, which was missing, and the size of the stop that the rays fill.
+- **Doubtful value** `f` (calculated 96.96): the reason is given in the notes above.

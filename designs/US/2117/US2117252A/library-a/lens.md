@@ -88,3 +88,5 @@ The rows with index / Abbe number show how Zemax made a dispersion curve of the 
 - This is example I of the patent, whose table is for a focal length of 1. The stop in the middle of the air space
   is from the library.
 - A second AI compared the numbers with the source and found no mistake.
+- **Doubtful value** `f` (calculated 100.59): the table is printed for a focal length of 1 with few
+  digits, and the difference is 0.6 %.

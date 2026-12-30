@@ -74,3 +74,4 @@ Materials are given by their refractive index.
   The signs of the table are taken: with other signs the focal length does not fit (2.40 or 2.81
   inches).
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f` (calculated 75.1737): the reason is given in the notes above.

@@ -97,3 +97,4 @@ Materials are index / Abbe number.
 - The patent prints the image diagonal 0.354. The diaphragm stands in the space behind the prism;
   its exact place is not printed, so the middle of the space is used.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f_3` (calculated 2.65355): the reason is given in the notes above.

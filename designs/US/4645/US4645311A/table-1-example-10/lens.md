@@ -68,3 +68,5 @@ The number in the material column is the index. The patent prints no Abbe number
 - Wavelength: the text names 790 to 810 nm as an example. The indices are printed without a
   wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Doubtful value** `f` (calculated 10.05): indices and thicknesses are printed with two decimals.
+  Their rounding explains the difference.
