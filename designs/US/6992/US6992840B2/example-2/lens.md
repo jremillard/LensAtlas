@@ -66,6 +66,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.32 | mm | 0.0173 | printed | Example 2, tables 4 to 6 in text.md |
 | bf | paraxial focus from the last surface |  | 0.3 | mm | 0.02592 | printed | Example 2, tables 4 to 6 in text.md |
+| xp | exit pupil from the image plane |  | -5.3 | mm | 0.02 | printed | Example 2, first of its tables in text.md |
 
 ## Printed but not compared
 

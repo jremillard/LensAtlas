@@ -33,7 +33,7 @@ bent the other way, and the third corrects the edge of the picture.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Field: image heights up to 2.24.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,6 +68,9 @@ Materials are the refractive index / Abbe number, where printed.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.697 | mm | 0.0148 | printed | Embodiment 2, table 2 in text.md |
 | bf | paraxial focus from the last surface |  | 0.5 | mm | 0.022182 | printed | Embodiment 2, table 2 in text.md |
+| f_L1 | focal length of lens 1 |  | 3.29 | mm | 0.0132 | printed | description of embodiment 2 in text.md |
+| f_L2 | focal length of lens 2 |  | 29.7 | mm | 0.119 | printed | description of embodiment 2 in text.md |
+| f_L3 | focal length of lens 3 |  | -24.12 | mm | 0.0965 | printed | description of embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -75,6 +78,7 @@ Materials are the refractive index / Abbe number, where printed.
 
 ## Notes
 
+- The full picture height of 2.24 mm is told in the description of the curves.
 - The stop is a thin plate with two faces, surfaces 3 and 4.
 - The table prints no index for the cover glass; the text says 1.52.
 - The index of the lenses is that of the resin Zeonex 480R.

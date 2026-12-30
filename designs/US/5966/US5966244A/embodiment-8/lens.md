@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 71.4
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -23,11 +23,11 @@ its color fringes.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), the Abbe number is that of the d line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - Diffractive surface: it adds the optical path φ(r) = C2 r^2 in mm at the design wavelength of
-  587.6 nm, first order. At another wavelength λ the path is φ λ / 587.6. A negative C2 focuses.
+  546.07 nm, first order. At another wavelength λ the path is φ λ / 546.07. A negative C2 focuses.
   The patent prints the phase as (2π/λ) C1 h²; C1 is the C2 of the table here.
 
 ## System
@@ -71,6 +71,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the indices of all examples are those of the e line (546.1 nm). The head said
+  the d line before.
 - The table runs backwards, from the pupil of the eye to the ground glass.
 - The focal length is not printed. It follows from the printed ratio of the powers, 0.071, and the
   coefficient of the diffractive face: 0.071 / (2 x 4.97 x 10^-4) = 71.4 mm. The table gives 71.40

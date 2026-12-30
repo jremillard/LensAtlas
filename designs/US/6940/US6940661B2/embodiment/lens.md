@@ -29,8 +29,8 @@ negative and a positive one, then a cemented pair.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given.
+- Aperture: 3.209208 mm diameter at the stop.
+- Field: image heights up to 4.263435.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,8 +63,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table prints a diameter of 3.209208 mm for the aperture, that is F/2.82. The text prints a
+  "height of the image" of 8.52687 mm. It is the whole height: with 4.26 mm from the axis (25
+  degrees) the light is sharp over the field, and 8.53 mm from the axis (43 degrees) could not be
+  reached at all.
 - The cemented face between the elements 4 and 5 is printed twice, as R8 with the thickness 3.311205
   and as R9 with the thickness 0. The glass of R9 fills this thickness.
-- The text gives the picture height 8.52687 mm without saying if it is the whole height or half of
-  it. It is taken here as the largest distance from the middle.
 - The table was read by an AI from the text of the patent and traced before it was taken.

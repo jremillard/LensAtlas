@@ -34,7 +34,7 @@ than glass does, so cheap plastic or ordinary glass is enough.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 4. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.4 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -69,6 +69,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The place of the stop is not printed. The text prefers lens types with the stop behind the second
+  element, and there the light of the field meets best, so surface 4 is used for drawings and ray
+  traces.
 - Surface 3 is diffractive. Table 11 gives its terms in wavelengths: P2 -1.839, P4 0.00842, P6
   -5.244e-06. They are multiplied here by 0.58756 x 10^-3 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

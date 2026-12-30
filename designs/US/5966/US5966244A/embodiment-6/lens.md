@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -22,11 +22,11 @@ and takes away the color fringes a single lens has.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), the Abbe number is that of the d line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - Diffractive surface: it adds the optical path φ(r) = C2 r^2 in mm at the design wavelength of
-  587.6 nm, first order. At another wavelength λ the path is φ λ / 587.6. A negative C2 focuses.
+  546.07 nm, first order. At another wavelength λ the path is φ λ / 546.07. A negative C2 focuses.
   The patent prints the phase as (2π/λ) C1 h²; C1 is the C2 of the table here.
 
 ## System
@@ -68,6 +68,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the indices of all examples are those of the e line (546.1 nm). The head said
+  the d line before.
 - The object is the ground glass, 18.199 mm in front of the lens. The light leaves with -3.6
   dioptres.
 - The table was read by an AI from the text of the patent and traced before it was taken.

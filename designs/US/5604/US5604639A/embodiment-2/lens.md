@@ -1,4 +1,4 @@
-# Camera lens, 2 elements, 32.221 mm
+# Camera lens, 2 elements, 32.221 mm, f/9
 
 - lens: US5604639A/embodiment-2
 - source: US5604639A
@@ -10,6 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 32.221
+- f_number: 9
+- half_field_deg: 34
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,9 +32,9 @@ face, and is faster than f/11. The film is bent to match the curved picture.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 5. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given.
+- Stop: surface 5, the smallest printed opening.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 34 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -55,7 +57,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_text | focal length |  | 32 | mm | 1 | printed | text: about 32 mm |
+| f_546 | focal length | at 546 nm, where the plastic has the index 1.494 | 32.08 | mm | 0.0962 | printed | text, second embodiment |
+| f_front_546 | focal length of the front element | at 546 nm, where the plastic has the index 1.494 | 74.06 | mm | 0.222 | printed | text, second embodiment |
+| f_rear_546 | focal length of the rear element | at 546 nm, where the plastic has the index 1.494 | 49.22 | mm | 0.148 | printed | text, second embodiment |
 
 ## Printed but not compared
 
@@ -63,8 +67,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The text only says that the focal length is about 32 mm.
-- Stop: the text places it behind the lenses, near the shutter, without a distance.
+- The text only says that the stop stands between the lenses or on one of their inner faces. The
+  printed "clear apertures" are radii. The smallest, 3.08 mm, is that of the last surface, and the
+  light at F/9 fills 3.04 mm there, so it is taken as the stop.
+- The text prints a focal length of 32.08 mm, F/9 and a full field of 68 degrees. The three printed
+  focal lengths are 0.4 percent shorter than those of the table with its index at the d line
+  (1.492); with 1.494, the index of this plastic for green light (546 nm), all three fit.
 - The film is bent to a cylinder with a radius of 120 mm.
 - Surface 3 is a baffle.
 - The table was read by an AI from the text of the patent and traced before it was taken.
