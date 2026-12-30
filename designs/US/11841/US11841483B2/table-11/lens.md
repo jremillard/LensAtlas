@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 0.834 mm, f/2
+# Camera lens, 6 elements, 0.848 mm, f/2
 
 - lens: US11841483B2/table-11
 - source: US11841483B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 0.834
+- focal_length_mm: 0.848
 - f_number: 2
 - half_field_deg: 107.5
 - wavelength_um: 0.5876
@@ -19,7 +19,7 @@
 
 A camera lens by RAYS OPTICS INC. from the patent "Optical lens including five lenses of −−+−+,
 −−+++ or −−+−+, or six lenses of −−−+−+ or −−++−+ refractive powers". It has 6 elements and 9
-aspheric surfaces. The focal length is 0.834 mm at f/2, with a half field of 107.5 degrees.
+aspheric surfaces. The focal length is 0.848 mm at f/2, with a half field of 107.5 degrees.
 
 ## Conventions
 
@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 0.834 | mm | 0.00334 | printed | lens table of Table 11 in text.md |
+| f | focal length |  | 0.848 | mm | 0.0144 | printed | table 21 in text.md |
 
 ## Printed but not compared
 
@@ -87,3 +87,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The focal length of this lens (10f) is in table 21. The program had taken 0.834 mm of lens 10c. The
+  table gives 0.836 mm, because its indices have two decimals only.
