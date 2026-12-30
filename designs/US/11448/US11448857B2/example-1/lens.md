@@ -32,7 +32,7 @@ of 97 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 97.0 degrees.
 - Image plane at the printed distance, the last thickness.

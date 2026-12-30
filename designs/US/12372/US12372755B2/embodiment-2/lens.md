@@ -1,25 +1,25 @@
-# Telephoto lens, 5 elements, 1.89 mm, f/5.75
+# Miniature camera lens, 5 elements, 1.89 mm, f/1.8
 
 - lens: US12372755B2/embodiment-2
 - source: US12372755B2
 - example: Embodiment 2, in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.89
-- f_number: 5.75
-- half_field_deg: 5
+- f_number: 1.8
+- half_field_deg: 39.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Optical lens assembly and
+A miniature camera lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Optical lens assembly and
 photographing module". It has 5 elements and 10 aspheric surfaces. The focal length is 1.89 mm at
-f/5.75, with a half field of 5 degrees.
+f/1.8, with a half field of 39.5 degrees.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ f/5.75, with a half field of 5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 5.0 degrees.
+- Half field: 39.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.12 | air |  |
+| 1 | infinity | -0.12 | air | stop |
 | 2 | 1.058 | 0.4 | 1.54 / 56 | element 1, asphere |
 | 3 | 9.43 | 0.1 | air | asphere |
 | 4 | 4.289 | 0.18 | 1.67 / 19.24 | element 2, asphere |
@@ -87,3 +87,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 1.8989). The
   patent means something else, or the number was misread.
+- A8 of surface 6: the text prints the same number for A8 and A10 (101.51), so A8 is a misprint. It
+  stays as printed. With about -14.7 real rays reach one focus over the full aperture; with the
+  printed number they miss it by up to a few tenths of a millimeter and more.

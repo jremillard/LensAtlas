@@ -7,11 +7,11 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
-- object: finite
+- configurations: 2
+- object: infinity
 - focal_length_mm: 18.435
 - f_number: 3.52
-- half_field_deg: not given
+- half_field_deg: 50
 - magnification: -0.084
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 ## Description
 
 A camera lens by Nikor Corp. from the patent "Retrofocus type lens system". It has 11 elements and
-one aspheric surface. The focal length is 18.435 mm at f/3.52.
+one aspheric surface. The focal length is 18.435 mm at f/3.52, with a half field of 50 degrees.
 
 ## Conventions
 
@@ -31,11 +31,18 @@ one aspheric surface. The focal length is 18.435 mm at f/3.52.
 
 ## System
 
-- Object at a distance of 203.332 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- The object distance from surface 1 changes: see the table.
+- Stop: 0.5 behind surface 11, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | object distance | focal length | F-number | half field (deg) | d16 | d19 |
+|---|---|---|---|---|---|---|
+| 1 | infinity | 18.435 | 3.52 | 50 | 3.467 | 37.958 |
+| 2 | 204.265 | not given | not given | not given | 1.92 | 39.505 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -56,10 +63,10 @@ one aspheric surface. The focal length is 18.435 mm at f/3.52.
 | 13 | -17.244 | 1.2 | 1.86074 / 23 | element 8 |
 | 14 | 90.144 | 0.4 | air |  |
 | 15 | 96.165 | 3 | 1.66755 / 42 | element 9 |
-| 16 | -19.675 | 3.467 | air |  |
+| 16 | -19.675 | d16 | air |  |
 | 17 | -58.405 | 5.2 | 1.59319 / 67.9 | element 10, asphere |
 | 18 | -11.825 | 1.4 | 1.86074 / 23 | element 11 |
-| 19 | -14.529 | 39.5064 | air | to the image |
+| 19 | -14.529 | d19 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -71,8 +78,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 18.435 | mm | 0.0737 | printed | lens table of Embodiment 7 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 37.958 | mm | 0.152 | printed | lens table of Embodiment 7 in text.md |
+| f_1 | focal length | position 1 | 18.435 | mm | 0.0737 | printed | lens table of Embodiment 7 in text.md |
+| bf_1 | paraxial image distance from the last surface | position 1 | 37.958 | mm | 0.152 | printed | lens table of Embodiment 7 in text.md |
+| bf_2 | paraxial image distance from the last surface | position 2 | 39.505 | mm | 0.158 | printed | lens table of Embodiment 7 in text.md |
+| magnification_2 | magnification | position 2 | -0.084 |  | 0.002 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 
@@ -80,10 +89,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the text gives an angle of view of 100 degrees for this embodiment.
+- Object distance at position 2: calculated from the printed magnification. The patent calls this
+  setting R = 300, the distance from the object to the image in mm. The magnification is printed
+  without its sign.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -0.084, like the distance of the
-  image.
-- The space after surface 16 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.

@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 14 | 0 | 6.2703E-05 | 1.8438E-07 | 1E-09 |
-| 16 | 0 | 2.6148E-05 | 9.0155E-08 | 9.1176E-10 |
+| 16 | 0 | -2.6148E-05 | 9.0155E-08 | 9.1176E-10 |
 
 ## Expected results
 
@@ -93,3 +93,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - Field: the patent prints 6464 degrees for the third 2ω. It is read as 64.64 degrees.
+- A4 of surface 16: the patent prints 2.6148e-05. With that number rays don't focus. With the
+  opposite sign they do, at all positions, so the printed number is a misprint and -2.6148e-05 is
+  used.

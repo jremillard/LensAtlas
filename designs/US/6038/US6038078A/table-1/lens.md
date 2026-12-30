@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: 1
+- f_number: 2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A projection lens by Fuji Photo Optical Co., Ltd. from the patent "Projection lens". It has 10
-elements with spherical surfaces only. The focal length is 1 mm at f/1.
+elements with spherical surfaces only. The focal length is 1 mm at f/2.
 
 ## Conventions
 
@@ -75,3 +75,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- F-number: the patent names the range 1.8 to 2.0 for all its embodiments, not next to the table.

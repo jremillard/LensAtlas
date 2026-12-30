@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.069 mm, f/1
+# Miniature camera lens, 5 elements, 3.069 mm, f/2.04
 
 - lens: US11378776B2/embodiment-1
 - source: US11378776B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.069
-- f_number: 1
+- f_number: 2.04
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 5 elements and 9 aspheric surfaces. The focal length is 3.069 mm at f/1.
+has 5 elements and 9 aspheric surfaces. The focal length is 3.069 mm at f/2.04.
 
 ## Conventions
 

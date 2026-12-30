@@ -1,4 +1,4 @@
-# Wide-angle lens, 7 elements, 1.61 mm
+# Wide-angle lens, 7 elements, 1.61 mm, f/2.6
 
 - lens: US11940601B2/example-3
 - source: US11940601B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.61
-- f_number: not given
+- f_number: 2.6
 - half_field_deg: 78
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 12 aspheric surfaces. The focal length is 1.61 mm, with a half
-field of 78 degrees.
+assembly". It has 7 elements and 12 aspheric surfaces. The focal length is 1.61 mm at f/2.6, with a
+half field of 78 degrees.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ field of 78 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.33025 behind surface 6, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.6605 behind surface 6, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 78.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -46,7 +46,7 @@ field of 78 degrees.
 | 3 | 2.9721 | 0.5419 | 1.54 / 55.7 | element 2, asphere |
 | 4 | 1.2448 | 0.7981 | air | asphere |
 | 5 | 3.0009 | 0.6461 | 1.73 / 28.3 | element 3 |
-| 6 | -49.2211 | 0.6605 | air |  |
+| 6 | -49.2211 | 0.6354 | air |  |
 | 7 | 2.4184 | 0.6696 | 1.55 / 56.1 | element 4, asphere |
 | 8 | -1.7984 | 0.025 | air | asphere |
 | 9 | -3.7786 | 0.28 | 1.68 / 19.2 | element 5, asphere |
@@ -99,3 +99,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 1.59687). The
   patent means something else, or the number was misread.
+- Space behind surface 6: the patent prints 0.6605 up to the stop and -0.0251 from there, together
+  0.6354. The file had only the first number.

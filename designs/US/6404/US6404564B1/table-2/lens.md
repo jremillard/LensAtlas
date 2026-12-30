@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 24.53
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 27.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A projection lens by Fuji Photo Optical Co., Ltd. from the patent "Projection lens". It has 5
-elements with spherical surfaces only. The focal length is 24.53 mm.
+elements with spherical surfaces only. The focal length is 24.53 mm, with a half field of 27.3
+degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ elements with spherical surfaces only. The focal length is 24.53 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 10.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 27.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

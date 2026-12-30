@@ -8,11 +8,10 @@
 - surfaces: sphere
 - materials: constant index
 - configurations: 1
-- object: finite
+- object: infinity
 - focal_length_mm: 103
 - f_number: 2.92
 - half_field_deg: 11.86
-- magnification: -1
 - wavelength_um: 0.4358
 - reading: program
 
@@ -30,11 +29,11 @@ with a half field of 11.86 degrees.
 
 ## System
 
-- Object at a distance of 218.912 from surface 1.
-- Stop: 0.36 behind surface 5, the middle of the space.
+- Object at infinity.
+- Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 11.86 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -73,7 +72,7 @@ with a half field of 11.86 degrees.
 | 31 | -186.072 | 1.91 | 1.80518 / 25.4 | element 16 |
 | 32 | -86.876 | 17.95 | air |  |
 | 33 | -54.071 | 1.81 | 1.883 / 40.8 | element 17 |
-| 34 | 389.203 | 118.098 | air | to the image |
+| 34 | 389.203 | 15.14 | air | to the image |
 
 ## Expected results
 
@@ -91,6 +90,7 @@ with a half field of 11.86 degrees.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -1, like the distance of the image.
 - The space after surface 11, 17, 18, 24 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- The patent also prints spaces for "β = -1.0" and "β = -2.0". With them and the image at the
+  printed 15.14 mm, the magnification comes out as -0.50 and about -1.5, so they are not filed.

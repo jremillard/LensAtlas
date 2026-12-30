@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 16.06 to 27.16
 - f_number: 2.91
-- half_field_deg: not given
+- half_field_deg: 51.83 to 38.495
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Group Corporation from the patent "Zoom lens and imaging apparatus". It has 13
-elements and 7 aspheric surfaces. The focal length is 16.06 to 27.16 mm at f/2.91. The table gives 3
-positions.
+elements and 7 aspheric surfaces. The focal length is 16.06 to 27.16 mm at f/2.91, with a half field
+of 51.83 to 38.49 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d8 | d18 | d21 | d25 | d26 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 16.06 | 2.91 | not given | 13.76 | 12.82 | 2.5 | 2.5 | 19.84 | 0.003599 |
-| 2 | 19.39 | 2.91 | not given | 8.36 | 9.46 | 3.5 | 2.54 | 22.15 | -0.01633 |
-| 3 | 27.16 | 2.91 | not given | 2.2 | 2.99 | 5.93 | 2.83 | 25.9 | -0.039668 |
+| 1 | 16.06 | 2.91 | 51.83 | 13.76 | 12.82 | 2.5 | 2.5 | 19.84 | 0.003599 |
+| 2 | 19.39 | 2.91 | 47.69 | 8.36 | 9.46 | 3.5 | 2.54 | 22.15 | -0.01633 |
+| 3 | 27.16 | 2.91 | 38.495 | 2.2 | 2.99 | 5.93 | 2.83 | 25.9 | -0.039668 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

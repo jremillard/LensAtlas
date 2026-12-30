@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 9.616 mm
+# Camera lens, 7 elements, 9.938 mm, f/1.3
 
 - lens: US12782687B2/embodiment-4
 - source: US12782687B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 9.616
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 9.938
+- f_number: 1.3
+- half_field_deg: 44.305
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens comprising seven
-lenses". It has 7 elements and 4 aspheric surfaces. The focal length is 9.616 mm.
+A camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens comprising
+seven lenses". It has 7 elements and 4 aspheric surfaces. The focal length is 9.938 mm at f/1.3,
+with a half field of 44.305 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lenses". It has 7 elements and 4 aspheric surfaces. The focal length is 9.616 mm
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 2.956 behind surface 5, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 44.305 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,13 +78,17 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 9.616 | mm | 0.0385 | printed | lens table of Embodiment 4 in text.md |
+| f | focal length |  | 9.938 | mm | 0.0398 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
+- Image height 4.8075 mm (half of the printed image circle).
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
+- The table was read by a program and not by a person. It had taken the focal length of embodiment 5.
+- The printed distance puts the stop 0.577 mm in front of surface 6, inside element 3. The text
+  says that it is between the third and the fourth lens.
+- **Doubtful values:** `f` (calculated 9.611). The figures of the patent are for 930 to 950 nm,
+  where the indices are lower. The table prints the indices at the d line only.

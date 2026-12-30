@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.1 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 29.7 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -52,13 +52,13 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 1 | -1 | -1.7716E-02 | -6.2865E-03 |
-| 2 | -1 | 5.0528E-04 | -3.7597E-03 |
-| 4 | -1 | -2.5028E-02 | 2.8395E-03 |
-| 5 | -1 | -6.0209E-03 | 2.356E-04 |
-| 6 | -1 | 1.3621E-04 | -5.1099E-04 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | -1.7716E-02 | -6.2865E-03 | 3.8626E-04 | 0 |
+| 2 | 0 | 5.0528E-04 | -3.7597E-03 | 0 | 0 |
+| 4 | 0 | -2.5028E-02 | 2.8395E-03 | -8.2932E-04 | -1.4358E-04 |
+| 5 | 0 | -6.0209E-03 | 2.356E-04 | -1.0452E-05 | 0 |
+| 6 | 0 | 1.3621E-04 | -5.1099E-04 | 1E-05 | 0 |
 
 ## Expected results
 

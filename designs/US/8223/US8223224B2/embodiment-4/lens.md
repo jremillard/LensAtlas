@@ -110,7 +110,7 @@ Materials are index / Abbe number.
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 122.038 | -3.54481E-06 | 2.53837E-06 | -3.22306E-08 | -2.87657E-10 | 8.19704E-12 | -2.0766E-13 | 1.05404E-14 |
-| 10 | 0.70596 | 5.624E-06 | 2.85924E-07 | 2.11908E-08 | -4.91785E-10 | -1.76532E-11 | -5.15859E-13 | 1.82369E-14 |
+| 10 | 0.70596 | 5.624E-06 | 2.85924E-07 | 2.11908E-08 | -4.91785E-10 | -1.76532E-11 | -5.15859E-13 | -1.82369E-14 |
 | 13 | -0.956112 | -4.67533E-06 | 3.56634E-07 | -1.30225E-08 | 1.77109E-10 | 1.4399E-11 | 2.02544E-13 | 3.29094E-15 |
 
 | surface | A10 | A11 | A12 |
@@ -148,3 +148,6 @@ Materials are index / Abbe number.
 - The focus on the axis is not sharp at position 3 with the printed numbers and F-number. It gets
   sharp with A9 of surface 10 with the opposite sign, so that term may be misprinted. The table has
   it as printed.
+- A9 of surface 10: the patent prints 1.82369e-14. With that number rays don't focus. With the
+  opposite sign they do, at all positions, so the printed number is a misprint and -1.82369e-14 is
+  used.

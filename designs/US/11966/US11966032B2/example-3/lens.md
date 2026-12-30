@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 16.48 to 48.5
 - f_number: 3.62 to 6.6
-- half_field_deg: 42.98 to 15.85
+- half_field_deg: 42.985 to 15.85
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Variable magnification optical system, optical
 equipment, and method for producing variable magnification optical system". It has 11 elements and 5
-aspheric surfaces. The focal length is 16.48 to 48.5 mm at f/3.62 to 6.6, with a half field of 42.98
-to 15.85 degrees. The table gives 3 positions.
+aspheric surfaces. The focal length is 16.48 to 48.5 mm at f/3.62 to 6.6, with a half field of
+42.985 to 15.85 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ to 15.85 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: 1.15 behind surface 9, the middle of the space.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 14.1993 | 1 | 1.83441 / 37.28 | element 4, asphere |
 | 7 | 8.4743 | 3.3 | 1.755 / 52.33 | element 5 |
 | 8 | 69.9056 | 1.5 | air |  |
-| 9 | 9 | 2.3 | air |  |
+| 9 | infinity | 2.3 | air | stop |
 | 10 | 12.4272 | 0.7 | 1.953747 / 32.32 | element 6 |
 | 11 | 8.3425 | 4.1 | 1.496997 / 81.61 | element 7 |
 | 12 | -66.3702 | 1.2 | air |  |
@@ -103,3 +103,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 9 is the plane stop. The file had its number, 9, as radius.

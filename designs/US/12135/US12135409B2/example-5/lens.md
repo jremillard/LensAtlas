@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.48 mm
+# Miniature camera lens, 7 elements, 3.48 mm, f/2.05
 
 - lens: US12135409B2/example-5
 - source: US12135409B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.48
-- f_number: not given
+- f_number: 2.05
 - half_field_deg: 42
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-group". It has 7 elements and 14 aspheric surfaces. The focal length is 3.48 mm, with a half field
-of 42 degrees.
+group". It has 7 elements and 14 aspheric surfaces. The focal length is 3.48 mm at f/2.05, with a
+half field of 42 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ of 42 degrees.
 
 - Object at infinity.
 - Stop: 0.3052 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 42.0 degrees.
 - Image plane at the printed distance, the last thickness.
 

@@ -518,15 +518,14 @@ US/10324/US10324269B2/lens-table-3,US/10324/US10324269B2/objective-3,direction d
 US/10416/US10416410B2/example-1,US/20170351/US20170351051A1/example-1,aspheric terms differ,left out
 US/10678/US10678031B2/lens-table-1,US/10545/US10545335B2/lens-table-1,,left out
 US/11099/US11099364B2/example-1,US/10757/US10757317B2/table-1,aspheric terms differ,left out
-US/10838/US10838183B2/lens-table-1,US/10948/US10948704B2/objective-3,direction differ,kept
+US/10838/US10838183B2/objective-1,US/10948/US10948704B2/objective-3,,left out
 US/10914/US10914920B2/embodiment-1,US/10914/US10914920B2/table-9,,left out
-US/10976/US10976520B2/embodiment-1-lens-table-15,US/10976/US10976520B2/embodiment-1,air spaces and aspheric terms differ,kept
 US/11092/US11092782B2/table-13,US/11092/US11092782B2/embodiment-5,,left out
 US/11150/US11150445B2/example-1,US/11796/US11796766B2/example-1,aspheric terms differ,left out
 US/11899/US11899174B2/example-4,US/11150/US11150445B2/example-4,air spaces and aspheric terms differ,left out
 US/11187/US11187878B2/embodiment-1,US/11187/US11187876B2/embodiment-1,,left out
 US/11435/US11435556B2/embodiment-2,US/11435/US11435556B2/table-13,,left out
-US/9402/US9402032B2/table-1,US/12066/US12066747B2/table-10,,left out
+US/9402/US9402032B2/table-1,US/12066/US12066747B2/lens-system-1000,,left out
 US/12529/US12529866B2/embodiment-4,US/9904/US9904043B2/embodiment-1,air spaces differ,kept
 US/7808/US7808723B2/table-1,US/20100073/US20100073777A1/embodiment-1,,left out
 US/4514/US4514051A/embodiment-2,US/4338/US4338001A/embodiment-2,the size differs,left out
@@ -677,8 +676,8 @@ US/12724/US12724242B2/embodiment-2,US/12724/US12724242B2/table-5,,left out
 US/12724/US12724242B2/embodiment-3,US/12724/US12724242B2/table-9,,left out
 US/12724/US12724242B2/embodiment-4,US/12724/US12724242B2/table-13,,left out
 US/12782/US12782690B2/embodiment-1,US/12782/US12782690B2/table-1,aspheric terms differ,kept
-US/12782/US12782690B2/embodiment-2,US/12782/US12782690B2/table-5,aspheric terms differ,kept
-US/12782/US12782690B2/embodiment-4,US/12782/US12782690B2/table-13,aspheric terms differ,kept
+US/12782/US12782690B2/embodiment-2,US/12782/US12782690B2/table-5,,left out
+US/12782/US12782690B2/embodiment-4,US/12782/US12782690B2/table-13,,left out
 US/12782/US12782692B2/embodiment-1,US/12782/US12782692B2/table-1,aspheric terms differ,kept
 US/12782/US12782692B2/embodiment-2,US/12782/US12782692B2/table-5,aspheric terms differ,kept
 US/12782/US12782692B2/embodiment-3,US/12782/US12782692B2/table-9,,left out
@@ -688,7 +687,7 @@ US/12800/US12800883B2/embodiment-1,US/12800/US12800883B2/table-1,,left out
 US/12800/US12800883B2/embodiment-3,US/12800/US12800883B2/table-5,,left out
 US/12831/US12831098B2/example-1,US/12831/US12831098B2/table-1,aspheric terms differ,kept
 US/12831/US12831098B2/example-2,US/12831/US12831098B2/table-3,,left out
-US/12831/US12831098B2/example-3,US/12831/US12831098B2/table-5,aspheric terms differ,kept
+US/12831/US12831098B2/example-3,US/12831/US12831098B2/table-5,,left out
 US/12831/US12831098B2/example-4,US/12831/US12831098B2/table-7,,left out
 US/7256/US7256949B2/example-9,US/6721/US6721105B2/example-9,,left out
 US/8508/US8508865B2/embodiment-1,US/8508/US8508865B2/table-1,,left out
@@ -710,3 +709,4 @@ US/5721/US5721642A/embodiment-6,US/5668/US5668668A/embodiment-6,,left out
 US/6246/US6246529B1/embodiment-5,US/6327/US6327098B1/embodiment-5,air spaces differ,kept
 US/5721/US5721986A/table-1,US/5751/US5751498A/embodiment-3,nearly all numbers are the same,left out
 US/5748/US5748384A/embodiment-1,US/5786/US5786942A/embodiment-1,nearly all numbers are the same,left out
+US/12771/US12771918B2/lens-table-8,US/12771/US12771918B2/lens-table-7,the same lens printed for 85 degrees Celsius,left out

@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 1.87 mm, f/11
+# Wide-angle lens, 6 elements, 1.87 mm
 
 - lens: US12135408B2/example-2
 - source: US12135408B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.87
-- f_number: 11
+- f_number: not given
 - half_field_deg: 87.2
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,7 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera lens assembly". It has
-6 elements and 12 aspheric surfaces. The focal length is 1.87 mm at f/11, with a half field of 87.2
-degrees.
+6 elements and 12 aspheric surfaces. The focal length is 1.87 mm, with a half field of 87.2 degrees.
 
 ## Conventions
 
@@ -33,7 +32,7 @@ degrees.
 
 - Object at a distance of 1000 from surface 1.
 - Stop: surface 5.
-- Entrance pupil diameter: focal length divided by F-number.
+- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
 - Half field: 87.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -61,18 +60,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 99.99 | 1.5669E-03 | -7.1605E-06 | 0 | 0 | 0 | 0 | 0 |
-| 2 | -0.96 | 1.5461E-02 | -6.7337E-03 | 3.7756E-04 | -2.1638E-04 | 1.4003E-04 | 3.7021E-05 | -1.2399E-05 |
-| 3 | -0.7393 | 3.4946E-02 | -2.3179E-02 | 2.6936E-03 | 0 | 0 | 0 | 0 |
-| 4 | -0.0833 | 9.737E-02 | -6.6705E-02 | 2.6421E-01 | -5.6865E-01 | 7.5517E-01 | -5.3454E-01 | 1.6076E-01 |
-| 6 | 26.1965 | 3.6796E-02 | -3.6799E-01 | 1.869E+00 | -5.2531E+00 | 8.3818E+00 | -7.0904E+00 | 2.4715E+00 |
-| 7 | 0 | -5.9527E-02 | 5.277E-02 | -4.4458E-02 | 1.8599E-02 | 5.5036E-03 | -8.465E-03 | 2.3913E-03 |
-| 8 | -7.4333 | -3.3142E-02 | 2.6736E-02 | -1.3044E-02 | 3.9835E-03 | -5.2018E-04 | -2.6957E-05 | 9.3045E-06 |
-| 9 | -22.7501 | 1.0462E-02 | -4.1849E-02 | 3.8705E-02 | -1.9498E-02 | 5.677E-03 | -8.8558E-04 | 5.6921E-05 |
-| 10 | -99.99 | 4.8843E-02 | -6.1866E-02 | 3.4395E-02 | -9.1933E-03 | 8.4436E-04 | 7.0166E-05 | -1.2828E-05 |
-| 11 | 0 | -2.9056E-02 | 2.4966E-02 | -1.816E-02 | 1.0483E-02 | -3.2538E-03 | 4.9375E-04 | -2.8947E-05 |
-| 12 | -5.3183 | -6.7189E-03 | -2.4285E-03 | 1.7466E-03 | -4.5858E-04 | 6.0997E-05 | -4.0675E-06 | 1.0964E-07 |
-| 13 | -0.1512 | -4.4153E-02 | 7.8862E-03 | -1.2337E-03 | 1.0332E-04 | -3.9068E-06 | 0 | 0 |
+| 1 | 99.99 | 0.0015669 | -7.1605E-06 | 0 | 0 | 0 | 0 | 0 |
+| 2 | -0.96 | 0.015461 | -0.0067337 | 3.7756E-04 | -2.1638E-04 | 1.4003E-04 | 3.7021E-05 | -1.2399E-05 |
+| 3 | -0.7393 | 0.034946 | -0.023179 | 0.0026936 | 0 | 0 | 0 | 0 |
+| 4 | -0.0833 | 0.09737 | -0.066705 | 0.26421 | -0.56865 | 0.75517 | -0.53454 | 0.16076 |
+| 6 | 26.1965 | 0.036796 | -0.36799 | 1.869 | -5.2531 | 8.3818 | -7.0904 | 2.4715 |
+| 7 | 1.3029 | -0.059527 | 0.05277 | -0.044458 | 0.018599 | 0.0055036 | -0.008465 | 0.0023913 |
+| 8 | -7.4333 | -0.033142 | 0.026736 | -0.013044 | 0.0039835 | -5.2018E-04 | -2.6957E-05 | 9.3045E-06 |
+| 9 | -22.7501 | 0.010462 | -0.041849 | 0.038705 | -0.019498 | 0.005677 | -8.8558E-04 | 5.6921E-05 |
+| 10 | -99.99 | 0.048843 | -0.061866 | 0.034395 | -0.0091933 | 8.4436E-04 | 7.0166E-05 | -1.2828E-05 |
+| 11 | 2.6163 | -0.029056 | 0.024966 | -0.01816 | 0.010483 | -0.0032538 | 4.9375E-04 | -2.8947E-05 |
+| 12 | -5.3183 | -0.0067189 | -0.0024285 | 0.0017466 | -4.5858E-04 | 6.0997E-05 | -4.0675E-06 | 1.0964E-07 |
+| 13 | -0.1512 | -0.044153 | 0.0078862 | -0.0012337 | 1.0332E-04 | -3.9068E-06 | 0 | 0 |
 
 ## Expected results
 
@@ -97,4 +96,3 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 1.85232). The
   patent means something else, or the number was misread.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.

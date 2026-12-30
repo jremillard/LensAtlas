@@ -111,3 +111,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2 and 3.
+- Positions 2 and 3: the patent prints focal lengths of 16.00 and 18.00 mm. The spaces give 18.0 and
+  20.0 mm, the numbers printed in its fourth example, so these two are misprints.

@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 1.7 mm
+# Wide-angle lens, 6 elements, 1.7 mm, f/1.94
 
 - lens: US11966011B2/embodiment-5
 - source: US11966011B2
 - example: Embodiment 5, in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: finite
 - focal_length_mm: 1.7
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.94
+- half_field_deg: 60.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 1.7 mm.
+A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 1.7 mm at f/1.94, with a
+half field of 60.2 degrees.
 
 ## Conventions
 
@@ -27,14 +28,13 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 1.7 m
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at a distance of 50 from surface 1.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 60.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,18 +61,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | -1 | 1.2738E-01 | -9.985E-02 | 5.7686E-02 | -2.316E-02 | 6.361E-03 | -1.13E-03 | 1.17E-04 |
-| 2 | -1.3795 | 1.2178E-01 | -8.387E-02 | -1.063E-02 | 3.4734E-02 | -1.599E-02 | 2.281E-03 | 0 |
-| 3 | -0.7862 | -1.062E-02 | 5.378E-02 | -1.2373E-01 | 2.1404E-01 | -1.1629E-01 | 0 | 0 |
-| 4 | 5.6372 | 6.1092E-02 | 2.7128E-02 | 1.2973E-01 | -8.031E-02 | 1.8707E-01 | 0 | 0 |
-| 6 | 8.3748 | -1.478E-02 | -2.17E-02 | -1.25E-03 | -7.103E-02 | 0 | 0 | 0 |
-| 7 | 0 | -3.451E-02 | 5.506E-03 | 7.9167E-02 | -4.0056E-01 | 5.0998E-01 | 4.1476E-01 | -1.3778E+00 |
-| 8 | 4.1264 | -1.1862E-01 | -3.7257E-01 | 2.1056E+00 | -5.6047E+00 | 8.6436E+00 | -8.0673E+00 | 4.2118E+00 |
-| 9 | -1 | -4.291E-02 | -5.7628E-01 | 1.9112E+00 | -3.2057E+00 | 3.27E+00 | -2.0232E+00 | 6.9719E-01 |
-| 10 | -72.1483 | 6.1764E-02 | -5.362E-01 | 1.1296E+00 | -1.4308E+00 | 1.1828E+00 | -6.0509E-01 | 1.724E-01 |
-| 11 | -0.691 | -3.171E-01 | 7.9555E-01 | -1.3322E+00 | 1.4883E+00 | -1.079E+00 | 4.8551E-01 | -1.2047E-01 |
-| 12 | -4.3479 | -1.7773E-01 | -9.1E-04 | 1.8697E-02 | 9.22E-04 | -5.16E-03 | 2.111E-03 | -3.6E-04 |
-| 13 | -3.3649 | -2.1017E-01 | 9.9381E-02 | -3.259E-02 | 6.625E-03 | -7.4E-04 | 3.07E-05 | 1.49E-06 |
+| 1 | 0 | 0.12738 | -0.09985 | 0.057686 | -0.02316 | 0.006361 | -0.00113 | 1.17E-04 |
+| 2 | -0.3795 | 0.12178 | -0.08387 | -0.01063 | 0.034734 | -0.01599 | 0.002281 | 0 |
+| 3 | 0.2138 | -0.01062 | 0.05378 | -0.12373 | 0.21404 | -0.11629 | 0 | 0 |
+| 4 | 6.6372 | 0.061092 | 0.027128 | 0.12973 | -0.08031 | 0.18707 | 0 | 0 |
+| 6 | 9.3748 | -0.01478 | -0.0217 | -0.00125 | -0.07103 | 0 | 0 | 0 |
+| 7 | 1.6145 | -0.03451 | 0.005506 | 0.079167 | -0.40056 | 0.50998 | 0.41476 | -1.3778 |
+| 8 | 5.1264 | -0.11862 | -0.37257 | 2.1056 | -5.6047 | 8.6436 | -8.0673 | 4.2118 |
+| 9 | 0 | -0.04291 | -0.57628 | 1.9112 | -3.2057 | 3.27 | -2.0232 | 0.69719 |
+| 10 | -71.1483 | 0.061764 | -0.5362 | 1.1296 | -1.4308 | 1.1828 | -0.60509 | 0.1724 |
+| 11 | 0.309 | -0.3171 | 0.79555 | -1.3322 | 1.4883 | -1.079 | 0.48551 | -0.12047 |
+| 12 | -3.3479 | -0.17773 | -9.1E-04 | 0.018697 | 9.22E-04 | -0.00516 | 0.002111 | -3.6E-04 |
+| 13 | -2.3649 | -0.21017 | 0.099381 | -0.03259 | 0.006625 | -7.4E-04 | 3.07E-05 | 1.49E-06 |
 
 | surface | A18 |
 |---|---|
@@ -81,11 +81,11 @@ Materials are index / Abbe number.
 | 3 | 0 |
 | 4 | 0 |
 | 6 | 0 |
-| 7 | 7.8425E-01 |
-| 8 | -9.2737E-01 |
-| 9 | -1.0254E-01 |
-| 10 | -2.098E-02 |
-| 11 | 1.2392E-02 |
+| 7 | 0.78425 |
+| 8 | -0.92737 |
+| 9 | -0.10254 |
+| 10 | -0.02098 |
+| 11 | 0.012392 |
 | 12 | 2.26E-05 |
 | 13 | -1.4E-07 |
 
@@ -112,3 +112,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element6` (calculated
   51.5381). The patent means something else, or the number was misread.
+- K of surface 7: the file had 0. The patent prints 1.6145.
+- K is used as printed. The formula of the patent has (1 + K), so it is the usual conic constant.

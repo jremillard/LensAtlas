@@ -1,25 +1,25 @@
-# Telephoto lens, 5 elements, 1.63 mm, f/5.06
+# Miniature camera lens, 5 elements, 1.63 mm, f/1.86
 
 - lens: US12372755B2/embodiment-8
 - source: US12372755B2
 - example: Embodiment 8, in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.63
-- f_number: 5.06
-- half_field_deg: 6
+- f_number: 1.86
+- half_field_deg: 43.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Optical lens assembly and
+A miniature camera lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Optical lens assembly and
 photographing module". It has 5 elements and 10 aspheric surfaces. The focal length is 1.63 mm at
-f/5.06, with a half field of 6 degrees.
+f/1.86, with a half field of 43.8 degrees.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ f/5.06, with a half field of 6 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.0 degrees.
+- Half field: 43.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.07 | air |  |
+| 1 | infinity | -0.07 | air | stop |
 | 2 | 1.128 | 0.3 | 1.54 / 55.99 | element 1, asphere |
 | 3 | 4.314 | 0.11 | air | asphere |
 | 4 | 2.554 | 0.18 | 1.66 / 20.37 | element 2, asphere |

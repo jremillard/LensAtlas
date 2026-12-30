@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.22
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 82.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical lens group". It
-has 6 elements and 10 aspheric surfaces. The focal length is 1.22 mm.
+has 6 elements and 10 aspheric surfaces. The focal length is 1.22 mm, with a half field of 82.5
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ has 6 elements and 10 aspheric surfaces. The focal length is 1.22 mm.
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 82.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -52,22 +53,22 @@ has 6 elements and 10 aspheric surfaces. The focal length is 1.22 mm.
 | 10 | -1.5344 | 0.244 | 1.67 / 20.4 | 9 in the patent, element 5, asphere |
 | 11 | 9.4652 | 0.3464 | air | 10 in the patent, asphere |
 | 12 | 1.8362 | 0.5314 | 1.55 / 56.1 | 11 in the patent, element 6, asphere |
-| 13 | 11.6924 | 1.484 | air | 12 in the patent, asphere, to the image |
+| 13 | 11.6924 | 1.484 | air | 12 in the patent, to the image, asphere |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
 | 1 | 0.8813 | -5.118E-04 | 1.9127E-05 | 0 | 0 | 0 | 0 |
-| 2 | -0.1774 | 1.2235E-03 | -9.8278E-03 | 0 | 0 | 0 | 0 |
-| 3 | -11.249 | 4.5198E-03 | 2.7472E-05 | 0 | 0 | 0 | 0 |
-| 4 | 0 | 1.7496E-01 | -3.9243E-02 | 0 | 0 | 0 | 0 |
-| 8 | -0.423 | 8.7315E-04 | -1.0572E+00 | 5.9127E+00 | -1.6905E+01 | 1.4503E+01 | 0 |
-| 9 | -0.0091 | 3.9381E-01 | -1.6635E+00 | 4.1152E+00 | -6.6907E+00 | 2.2468E+00 | 0 |
-| 10 | -1.9649 | 4.2454E-01 | -1.3171E+00 | 2.0226E+00 | -2.5066E+00 | 0 | 0 |
-| 11 | -91.8192 | 1.195E-01 | -3.7646E-02 | -9.1249E-02 | -5.1741E-02 | 4.9806E-29 | 0 |
-| 12 | -21.8519 | 1.7216E-01 | -3.7902E-01 | 4.9725E-01 | -4.1001E-01 | 1.8106E-01 | -3.348E-02 |
-| 13 | 8.1008 | -3.0309E-02 | 1.2582E-01 | -2.4607E-01 | 2.6178E-01 | -1.4476E-01 | 3.3125E-02 |
+| 2 | -0.1774 | 0.0012235 | -0.0098278 | 0 | 0 | 0 | 0 |
+| 3 | -11.249 | 0.0045198 | 2.7472E-05 | 0 | 0 | 0 | 0 |
+| 4 | 1.7793 | 0.17496 | -0.039243 | 0 | 0 | 0 | 0 |
+| 8 | -0.423 | 8.7315E-04 | -1.0572 | 5.9127 | -16.905 | 14.503 | 0 |
+| 9 | -0.0091 | 0.39381 | -1.6635 | 4.1152 | -6.6907 | 2.2468 | 0 |
+| 10 | -1.9649 | 0.42454 | -1.3171 | 2.0226 | -2.5066 | 0 | 0 |
+| 11 | -91.8192 | 0.1195 | -0.037646 | -0.091249 | -0.051741 | 4.9806E-29 | 0 |
+| 12 | -21.8519 | 0.17216 | -0.37902 | 0.49725 | -0.41001 | 0.18106 | -0.03348 |
+| 13 | 8.1008 | -0.030309 | 0.12582 | -0.24607 | 0.26178 | -0.14476 | 0.033125 |
 
 ## Expected results
 

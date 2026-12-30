@@ -31,7 +31,7 @@ the same". It has 23 elements and one aspheric surface. The focal length is 11 m
 ## System
 
 - Object at infinity.
-- Stop: 0.1 behind surface 8, the middle of the space.
+- Stop: surface 26.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

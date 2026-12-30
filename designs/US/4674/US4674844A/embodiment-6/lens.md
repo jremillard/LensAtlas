@@ -5,7 +5,7 @@
 - example: Embodiment 6, in text.md
 - type: wide-angle lens
 - elements: 6
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A wide-angle lens by Olympus Optical Co., Ltd. from the patent "Objective lens system for an
-endscope". It has 6 elements with spherical surfaces only. The focal length is 1 mm at f/3.37, with
-a half field of 49 degrees.
+endscope". It has 6 elements and one aspheric surface. The focal length is 1 mm at f/3.37, with a
+half field of 49 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -39,7 +41,7 @@ a half field of 49 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.2753 | 1.51633 / 64.15 | element 1 |
+| 1 | infinity | 0.2753 | 1.51633 / 64.15 | element 1, asphere |
 | 2 | 0.7513 | 1.4662 | air |  |
 | 3 | 2.3609 | 0.5507 | 1.5927 / 35.29 | element 2 |
 | 4 | -1.0953 | 0.2203 | 1.834 / 37.16 | element 3 |
@@ -52,6 +54,10 @@ a half field of 49 degrees.
 | 11 | -0.9566 | 0.670087 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 |
+|---|---|---|
+| 1 | 0 | 5.8567E-02 |
 
 ## Expected results
 
@@ -69,5 +75,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The first surface is plane at the center and aspheric. The patent writes it as x = E y⁴ + F y⁶
+  with E = 0.58567 x 10^-1 and no F.
 - **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 0.798695). The
   patent means something else, or the number was misread.

@@ -1,9 +1,9 @@
-# Camera lens, 9 elements, 4.4 mm, f/3.5
+# Wide-angle lens, 9 elements, 4.4 mm, f/3.5
 
 - lens: US12429669B2/example-6
 - source: US12429669B2
 - example: Example 6, in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 9
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.4
 - f_number: 3.5
-- half_field_deg: 42.23
+- half_field_deg: 65
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Stereoscopic optical system and image
+A wide-angle lens by Canon Kabushiki Kaisha from the patent "Stereoscopic optical system and image
 pickup apparatus having the same". It has 9 elements with spherical surfaces only. The focal length
-is 4.4 mm at f/3.5, with a half field of 42.23 degrees.
+is 4.4 mm at f/3.5, with a half field of 65 degrees.
 
 ## Conventions
 
@@ -30,9 +30,9 @@ is 4.4 mm at f/3.5, with a half field of 42.23 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 42.23 degrees.
+- Half field: 65 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.4 | mm | 0.051 | printed | lens table of Example 6 in text.md |
 | bf | paraxial focus from the last surface of the table |  | 18.34 | mm | 0.0734 | printed | lens table of Example 6 in text.md |
-| ih | image height of the chief ray, magnitude | 42.23 deg | 4.85 | mm | 0.097 | printed | lens table of Example 6 in text.md |
+| ih | image height of the chief ray, magnitude | 65 deg | 4.85 | mm | 0.097 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -79,5 +79,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 3.19527). The
-  patent means something else, or the number was misread.

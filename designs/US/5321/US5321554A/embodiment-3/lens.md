@@ -5,7 +5,7 @@
 - example: Embodiment 3, in text.md
 - type: wide-angle lens
 - elements: 12
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by Nikon Corporation from the patent "Inverse telescopic wide angle lens". It has
-12 elements with spherical surfaces only. The focal length is 100 mm at f/3.5, with a half field of
-50 degrees.
+12 elements and one aspheric surface. The focal length is 100 mm at f/3.5, with a half field of 50
+degrees.
 
 ## Conventions
 
@@ -40,7 +40,7 @@ A wide-angle lens by Nikon Corporation from the patent "Inverse telescopic wide 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 1333.575 | 9.868 | 1.7481 / 52.3 | element 1 |
-| 2 | 106.71 | 98.305 | air |  |
+| 2 | 106.71 | 98.305 | air | asphere |
 | 3 | 221.38 | 23.026 | 1.713 / 53.93 | element 2 |
 | 4 | 138.762 | 106.382 | 1.59507 / 35.51 | element 3 |
 | 5 | 923.259 | 1.315 | air |  |
@@ -62,6 +62,10 @@ A wide-angle lens by Nikon Corporation from the patent "Inverse telescopic wide 
 
 Materials are index / Abbe number.
 
+| surface | K |
+|---|---|
+| 2 | -1 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -77,3 +81,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The aspheric table was missing here and was added from the text of the patent: the patent names
+  surface 2 a parabola (its kappa = 0 is 1 + K).

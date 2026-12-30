@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 1 to 21.061 mm
+# Zoom lens, 16 elements, 1 to 21.061 mm, f/1.65 to 2.88
 
 - lens: US7245442B2/embodiment-3
 - source: US7245442B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 21.061
-- f_number: not given
+- f_number: 1.65 to 2.88
 - half_field_deg: 30.16 to 1.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A zoom lens by Sony Corporation from the patent "Zoom lens and image pickup". It has 16 elements and
-one aspheric surface. The focal length is 1 to 21.061 mm, with a half field of 30.16 to 1.5 degrees.
-The table gives 3 positions.
+A zoom lens by Sony Corporation from the patent "Zoom lens and image pickup". It has 16 elements
+and 2 aspheric surfaces. The focal length is 1 to 21.061 mm at f/1.65 to 2.88, with a half field of
+30.16 to 1.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d23 | d28 | d30 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | 30.155 | 0.188 | 9.932 | 1.779 | 0.535 | 0.581684 |
-| 2 | 9.196 | not given | 3.57 | 7.97 | 2.15 | 0.733 | 1.581 | 0.581237 |
-| 3 | 21.061 | not given | 1.495 | 9.308 | 0.812 | 2.054 | 0.26 | 0.582216 |
+| 1 | 1 | 1.65 | 30.155 | 0.188 | 9.932 | 1.779 | 0.535 | 0.581684 |
+| 2 | 9.196 | 2.18 | 3.57 | 7.97 | 2.15 | 0.733 | 1.581 | 0.581237 |
+| 3 | 21.061 | 2.88 | 1.495 | 9.308 | 0.812 | 2.054 | 0.26 | 0.582216 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -67,7 +67,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 16 | -5.9219 | 0.151 | 1.7495 / 35.3 | element 9 |
 | 17 | 4.7066 | 0.548 | 1.84666 / 23.8 | element 10 |
 | 18 | -19.4034 | 0.151 | air |  |
-| 19 | 15.6193 | 1.228 | 1.58913 / 61.3 | element 11 |
+| 19 | 15.6193 | 1.228 | 1.58913 / 61.3 | element 11, asphere |
 | 20 | -2.1337 | 0.213 | 1.883 / 40.8 | element 12 |
 | 21 | -7.7932 | 0.085 | air |  |
 | 22 | -21.9672 | 1.221 | 1.497 / 81.6 | element 13 |
@@ -84,7 +84,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 24 | -0.535226 | -3.67375E-03 | -3.40086E-04 | 1.00074E-05 | -2.34761E-05 |
+| 19 | -0.535226 | -3.67375E-03 | -3.40086E-04 | 1.00074E-05 | -2.34761E-05 |
+| 24 | -0.317306 | -5.39214E-04 | -3.00931E-05 | 5.32791E-06 | 1.18175E-07 |
 
 ## Expected results
 

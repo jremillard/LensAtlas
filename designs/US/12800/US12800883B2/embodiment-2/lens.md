@@ -1,24 +1,25 @@
-# Camera lens, 7 elements, 4.469 mm
+# Wide-angle lens, 7 elements, 4.469 mm, f/2.04
 
 - lens: US12800883B2/embodiment-2
 - source: US12800883B2
 - example: Embodiment 2, in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.469
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.04
+- half_field_deg: 68.81
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens". It has 7
-elements and 4 aspheric surfaces. The focal length is 4.469 mm.
+A wide-angle lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens". It has
+7 elements and 4 aspheric surfaces. The focal length is 4.469 mm at f/2.04, with a half field of
+68.81 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 4 aspheric surfaces. The focal length is 4.469 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.235 behind surface 5, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 68.81 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -81,6 +82,7 @@ Materials are index / Abbe number.
 
 ## Printed but not compared
 
+- Image height 4.399 mm (half of the printed image circle).
 - Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

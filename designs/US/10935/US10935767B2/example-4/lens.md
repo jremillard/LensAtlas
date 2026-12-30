@@ -31,7 +31,7 @@ aspheric surfaces. The focal length is 2.29 mm at f/2.5, with a half field of 65
 ## System
 
 - Object at infinity.
-- Stop: 0.4115 behind surface 2, the middle of the space.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 65.0 degrees.
 - Image plane at the printed distance, the last thickness.

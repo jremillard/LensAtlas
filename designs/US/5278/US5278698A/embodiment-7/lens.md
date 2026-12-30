@@ -5,7 +5,7 @@
 - example: Embodiment 7, in text.md
 - type: projection lens
 - elements: 6
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: finite
@@ -19,8 +19,8 @@
 ## Description
 
 A projection lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Magnifying projecting
-lens". It has 6 elements with spherical surfaces only. The focal length is 42.03 mm at f/4.8. It is
-used at a magnification of -0.05.
+lens". It has 6 elements and 2 aspheric surfaces. The focal length is 42.03 mm at f/4.8. It is used
+at a magnification of -0.05.
 
 ## Conventions
 
@@ -40,8 +40,8 @@ used at a magnification of -0.05.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 119.336 | 3 | 1.7725 / 49.6 | element 1 |
-| 2 | 36.603 | 33.144 | air |  |
+| 1 | 119.336 | 3 | 1.7725 / 49.6 | element 1, asphere |
+| 2 | 36.603 | 33.144 | air | asphere |
 | 3 | -462.615 | 4 | 1.7859 / 44.2 | element 2 |
 | 4 | 61.106 | 2.236 | air |  |
 | 5 | -170.162 | 4.882 | 1.7552 / 27.5 | element 3 |
@@ -54,6 +54,11 @@ used at a magnification of -0.05.
 | 12 | -56.225 | 119.9501 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 1 | 0.3893 | -1.637E-06 | 7.665E-10 |
+| 2 | 0 | 2E-06 | 0 |
 
 ## Expected results
 

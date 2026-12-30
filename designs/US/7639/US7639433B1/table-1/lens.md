@@ -70,5 +70,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The indexes are printed with two decimals. That explains the difference between the printed focal
-  length of 5.148 mm and the calculated 5.114 mm.
+- **Doubtful value** `f` (calculated 5.11412). The indexes are printed with two decimals. That
+  explains the difference between the printed focal length of 5.148 mm and the calculated 5.114 mm.

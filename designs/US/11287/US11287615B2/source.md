@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [table-26](table-26/lens.md)
+- [embodiment-9](embodiment-9/lens.md)

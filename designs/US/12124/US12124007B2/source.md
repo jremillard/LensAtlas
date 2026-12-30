@@ -17,6 +17,6 @@
 
 ## Lenses in this file
 
-- [table-10](table-10/lens.md)
-- [table-16](table-16/lens.md)
-- [table-22](table-22/lens.md)
+- [embodiment-4](embodiment-4/lens.md)
+- [embodiment-6](embodiment-6/lens.md)
+- [embodiment-8](embodiment-8/lens.md)

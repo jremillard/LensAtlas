@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 68.1 mm
+# Camera lens, 6 elements, 68.1 mm, f/4
 
 - lens: US5930056A/embodiment-2
 - source: US5930056A
@@ -8,17 +8,19 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 68.1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 4
+- half_field_deg: 17.6
+- magnification: -0.16535
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Ricoh Company, Ltd from the patent "Gauss lens". It has 6 elements with spherical
-surfaces only. The focal length is 68.1 mm.
+surfaces only. The focal length is 68.1 mm at f/4, with a half field of 17.6 degrees. It is used at
+a magnification of -0.16535.
 
 ## Conventions
 
@@ -28,11 +30,11 @@ surfaces only. The focal length is 68.1 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 447.417 from surface 1.
 - Stop: surface 6.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 17.6 degrees.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -48,7 +50,7 @@ surfaces only. The focal length is 68.1 mm.
 | 8 | -31.797 | 4.22 | 1.713 / 53.84 | element 5 |
 | 9 | -20.196 | 0.2 | air |  |
 | 10 | -135.746 | 5.04 | 1.713 / 53.84 | element 6 |
-| 11 | -31.151 | 42.281283 | air | to the image |
+| 11 | -31.151 | 53.534743 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -66,3 +68,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent also lists a cover glass of the sensor, 1.0 thick with 1.51633 / 64.15, without its
+  distance. It is left out.
+- Object distance: calculated from the printed magnification, -0.16535, like the distance of the
+  image. The object height is printed as 152.4.

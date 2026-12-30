@@ -17,9 +17,9 @@
 
 ## Description
 
-A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Inverted-telephoto type wide angle
-lens system". It has 9 elements and one aspheric surface. The focal length is 100 mm at f/1.45, with
-a half field of 32 degrees.
+A camera lens by Minolta Camera Kabushiki Kaisha from the patent "Inverted-telephoto type wide
+angle lens system". It has 9 elements and one aspheric surface. The focal length is 100 mm at
+f/1.45, with a half field of 32 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ a half field of 32 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 2.817 behind surface 11, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -80,3 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it between the second and the third lens group, without a distance. The
+  middle of the space is taken.

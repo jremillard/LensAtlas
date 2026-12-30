@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 13.82
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 29.72
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image pickup apparatus
-having the same". It has 6 elements and 6 aspheric surfaces. The focal length is 13.82 mm at f/2.88.
+having the same". It has 6 elements and 6 aspheric surfaces. The focal length is 13.82 mm at f/2.88,
+with a half field of 29.72 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ having the same". It has 6 elements and 6 aspheric surfaces. The focal length is
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 3 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 29.72 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

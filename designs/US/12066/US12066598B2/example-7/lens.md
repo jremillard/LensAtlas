@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 20.51
 - f_number: 1.85
-- half_field_deg: 37.1
+- half_field_deg: 46.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Optical system, lens apparatus, and image
 capturing apparatus". It has 12 elements and one aspheric surface. The focal length is 20.51 mm at
-f/1.85, with a half field of 37.1 degrees.
+f/1.85, with a half field of 46.5 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ f/1.85, with a half field of 37.1 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 37.1 degrees.
+- Half field: 46.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 20.51 | mm | 0.082 | printed | lens table of Example 7 in text.md |
 | bf | paraxial focus from the last surface of the table |  | 11 | mm | 0.051 | printed | lens table of Example 7 in text.md |
-| ih | image height of the chief ray, magnitude | 37.1 deg | 18.45 | mm | 0.369 | printed | lens table of Example 7 in text.md |
+| ih | image height of the chief ray, magnitude | 46.5 deg | 18.45 | mm | 0.369 | printed | lens table of Example 7 in text.md |
 
 ## Printed but not compared
 
@@ -87,7 +87,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 14.0817). The
-  patent means something else, or the number was misread.
 - The space after surface 17 of the patent is variable. The lens is given at one setting only, the
   first that the patent prints.

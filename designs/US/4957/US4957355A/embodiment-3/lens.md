@@ -7,7 +7,7 @@
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
 - focal_length_mm: 20.43
 - f_number: 2.84
@@ -30,11 +30,18 @@ and one aspheric surface. The focal length is 20.43 mm at f/2.84, with a half fi
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 47.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | object distance | focal length | F-number | half field (deg) | d20 | d22 | d25 |
+|---|---|---|---|---|---|---|---|
+| 1 | infinity | 20.43 | 2.84 | 47 | 3.3105 | 1.5974 | 38.1052 |
+| 2 | 183.325 | not given | not given | not given | 1.106 | 1.4814 | 40.4905 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -59,12 +66,12 @@ and one aspheric surface. The focal length is 20.43 mm at f/2.84, with a half fi
 | 17 | -16.474 | 1.2 | 1.7847 / 26.07 | element 10 |
 | 18 | 103.533 | 1.05 | air |  |
 | 19 | 152.349 | 3.2 | 1.50137 / 56.46 | element 11 |
-| 20 | -20.336 | 3.3105 | air |  |
+| 20 | -20.336 | d20 | air |  |
 | 21 | -80 | 1.8 | 1.49108 / 57.57 | element 12 |
-| 22 | -80.001 | 1.5974 | air | asphere |
+| 22 | -80.001 | d22 | air | asphere |
 | 23 | -83.42 | 6 | 1.6968 / 55.61 | element 13 |
 | 24 | -14.454 | 1.6 | 1.71736 / 29.48 | element 14 |
-| 25 | -27.124 | 38.105897 | air | to the image |
+| 25 | -27.124 | d25 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,8 +83,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 20.43 | mm | 0.0817 | printed | lens table of Embodiment 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 38.1052 | mm | 0.152 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 20.43 | mm | 0.0817 | printed | lens table of Embodiment 3 in text.md |
+| bf_1 | paraxial image distance from the last surface | position 1 | 38.1052 | mm | 0.152 | printed | lens table of Embodiment 3 in text.md |
+| bf_2 | paraxial image distance from the last surface | position 2 | 40.4905 | mm | 0.162 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -85,8 +93,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Object distance at position 2: calculated from the printed image distance. The patent prints the
+  spaces for a near object, but not its distance.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 20, 22 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.

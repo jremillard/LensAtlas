@@ -5,7 +5,7 @@
 - example: Example 5, in text.md
 - type: zoom lens
 - elements: 21
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 5
 - object: infinity
@@ -17,8 +17,8 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 21 elements with spherical
-surfaces only. The focal length is 9.5 to 104.5 mm at f/1.7, with a half field of 30.05 to 3.02
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 21 elements and one
+aspheric surface. The focal length is 9.5 to 104.5 mm at f/1.7, with a half field of 30.05 to 3.02
 degrees. The table gives 5 positions.
 
 ## Conventions
@@ -64,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | 59.53 | 4.48 | air |  |
 | 13 | -19.14 | 0.8 | 1.77621 / 49.6 | element 7 |
 | 14 | 69.53 | 4.23 | 1.85501 / 23.9 | element 8 |
-| 15 | -31.96 | d15 | air |  |
+| 15 | -31.96 | d15 | air | asphere |
 | 16 | -30.49 | 0.9 | 1.77621 / 49.6 | element 9 |
 | 17 | 40.95 | 3.54 | 1.81265 / 25.4 | element 10 |
 | 18 | -665.19 | d18 | air |  |
@@ -92,6 +92,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
+| surface | K | A8 | A10 |
+|---|---|---|---|
+| 15 | 0 | 3.246E-11 | -1.102E-13 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -118,3 +122,4 @@ Materials are index / Abbe number.
 - Index: the patent does not say for which light it is. The glasses are in the glass catalogs with
   this index at the e line (546.1 nm), none at the d line: 1.81265 / 25.4 is the glass with 1.80519
   at the d line.
+- The aspheric table was missing here and was added from the text of the patent.

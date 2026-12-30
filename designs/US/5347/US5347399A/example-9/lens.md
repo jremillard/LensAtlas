@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 103 to 289.99
 - f_number: 4.6 to 5.7
-- half_field_deg: 11.9 to 5.8
+- half_field_deg: 11.9 to 4.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens system". It has 12
 elements with spherical surfaces only. The focal length is 103 to 289.99 mm at f/4.6 to 5.7, with a
-half field of 11.9 to 5.8 degrees. The table gives 3 positions.
+half field of 11.9 to 4.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ half field of 11.9 to 5.8 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d17 | d22 |
 |---|---|---|---|---|---|---|---|
 | 1 | 103 | 4.6 | 11.9 | 3.42 | 42.75 | 48.74 | 48.602036 |
-| 2 | 210 | 5.1 | not given | 21.62 | 15.7 | 49.74 | 56.443432 |
-| 3 | 289.99 | 5.7 | 5.8 | 25.46 | 1.4 | 50.61 | 66.009805 |
+| 2 | 210 | 5.1 | 5.8 | 21.62 | 15.7 | 49.74 | 56.443432 |
+| 3 | 289.99 | 5.7 | 4.2 | 25.46 | 1.4 | 50.61 | 66.009805 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

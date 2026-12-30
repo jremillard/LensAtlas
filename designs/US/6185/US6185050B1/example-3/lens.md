@@ -5,7 +5,7 @@
 - example: Example 3, in text.md
 - type: zoom lens
 - elements: 6
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 3 | -0.43102 | -1.468E-04 | 2.4434E-06 | -7.7106E-08 | -2.1967E-10 | 0 |
+| 3 | -0.43102 | -1.468E-04 | 0 | 0 | 0 | 0 |
 | 4 | -0.080506 | 7.5166E-05 | 4.9071E-06 | -7.313E-08 | 0 | 0 |
 | 7 | -0.020847 | 7.6625E-05 | 3.8347E-06 | -6.081E-08 | -1.5587E-08 | 6.9708E-10 |
 | 8 | 48.535 | 1.755E-04 | 3.327E-06 | -2.1022E-07 | 3.5096E-09 | -2.0421E-11 |
