@@ -31,7 +31,7 @@ a lens of ordinary glass corrects its color error. From Olympus.
 ## System
 
 - Object at a distance of 2.85 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 2.7369 behind surface 1, as printed in the patent.
 - Numerical aperture at the object 0.085.
 - Half field: 15.7 degrees.
 - Wavelengths: 0.4861, 0.5876, 0.6563 um. The main one is 0.5876 um.
@@ -68,4 +68,5 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 ## Notes
 
 - The patent gives an object distance of 2.85 mm and magnification 1.
+- Stop: the text puts it inside the gradient lens, 2.7369 mm behind its front surface.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -32,7 +32,7 @@ error. From Olympus.
 - Object at a distance of 8.3488 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Numerical aperture at the object 0.3.
-- Field: not given in the text.
+- Field: image heights up to 13.25.
 - Wavelengths: 0.4861, 0.5876, 0.6563 um. The main one is 0.5876 um.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

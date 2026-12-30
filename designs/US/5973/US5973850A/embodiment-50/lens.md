@@ -37,8 +37,8 @@ two flat faces. From Olympus.
 | position | focal length | F-number | half field (deg) | d4 | d7 | d9 |
 |---|---|---|---|---|---|---|
 | 1 | 6.56 | 3.6 | 30.2 | 11.06493 | 5.81906 | 1.82166 |
-| 2 | 4.71 | 4.7 | not given | 5.95704 | 6.47619 | 6.3305 |
-| 3 | 18.91 | 6.2 | 18 | 0.5 | 11.96499 | 6.36121 |
+| 2 | not given | 4.7 | 18 | 5.95704 | 6.47619 | 6.3305 |
+| 3 | 18.91 | 6.2 | 10 | 0.5 | 11.96499 | 6.36121 |
 
 ## Prescription
 
@@ -74,7 +74,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.56 | mm | 0.0262 | printed | table of the variable spaces |
-| f_2 | focal length | position 2 | 4.71 | mm | 0.0188 | printed | table of the variable spaces |
 | f_3 | focal length | position 3 | 18.91 | mm | 0.0756 | printed | table of the variable spaces |
 
 ## Printed but not compared
@@ -83,4 +82,7 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 
 ## Notes
 
+- The heading and the table print the middle focal length as 4.71, which is shorter than the short
+  end. The table gives 10.785, and the printed image height of 3.5 and half field of 18 degrees
+  ask for 10.8. So 4.71 is a misprint and is left out.
 - The table was read by an AI from the text of the patent and traced before it was taken.

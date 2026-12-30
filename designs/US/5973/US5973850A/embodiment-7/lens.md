@@ -31,7 +31,7 @@ axis to the edge and does part of the focusing. From Olympus.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 33.35 degrees.
 - Wavelengths: 0.4861, 0.5876, 0.6563 um. The main one is 0.5876 um.
@@ -43,7 +43,7 @@ axis to the edge and does part of the focusing. From Olympus.
 |---|---|---|---|---|
 | 1 | 6.4539 | 0.6 | 1.84666/23.78 |  |
 | 2 | infinity | 0.05 | air |  |
-| 3 | 1.5195 | 0.4 | 1.69680/55 |  |
+| 3 | 1.5195 | 0.4 | 1.69680/55.53 |  |
 | 4 | 1.0326 | 0.4303 | air |  |
 | 5 | infinity | 0.02 | air |  |
 | 6 | -2.8717 | 4.8255 | gradient 1 |  |
@@ -71,4 +71,6 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 
 ## Notes
 
+- Stop: the text puts it on the front surface of the gradient lens, as a thin sheet cemented
+  there.
 - The table was read by an AI from the text of the patent and traced before it was taken.
