@@ -63,17 +63,17 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | 1 | 0 | -1.4E-02 | -1E-03 | -6.4E-02 | 7.3E-02 | -6.9E-02 | 9E-03 |
 | 2 | 0 | -1.45E-01 | 2.39E-01 | -3.83E-01 | 2.86E-01 | -1.19E-01 | 1.5E-02 |
-| 3 | 0 | -2.58E-01 | 5.24E-01 | -6.39E-01 | 4.77E-01 | 1.7E-01 | 2.1E-02 |
-| 4 | -7.719 | -1.2E-01 | 3.31E-01 | -3.48E-01 | 2.2E-01 | -4.5E-02 | 0 |
-| 5 | 0 | -1.01E-01 | 1.2E-02 | -2.5E-02 | 2.2E-02 | -2E-02 | 2.2E-02 |
+| 3 | 0 | -2.58E-01 | 5.24E-01 | -6.39E-01 | 4.77E-01 | -1.7E-01 | 2.1E-02 |
+| 4 | -7.719 | -1.2E-01 | 3.31E-01 | -3.48E-01 | 2.2E-01 | -4.6E-02 | 0 |
+| 5 | 0 | -1.01E-01 | 1.2E-02 | -2.3E-02 | 2.2E-02 | -2E-02 | 2.2E-02 |
 | 6 | 0 | -4.7E-02 | -1.6E-02 | 1.2E-02 | -1.9E-02 | 2.4E-02 | -9E-03 |
-| 7 | -2.215 | 2.7E-02 | 2E-02 | -1.9E-02 | 1E-02 | -2E-03 | -2E-03 |
-| 8 | -0.619 | -2.5E-02 | 3.2E-02 | -1.1E-02 | -2E-03 | 4E-03 | 1E-03 |
-| 9 | 0.052 | 8.1E-02 | 1.4E-02 | 4E-03 | 3E-03 | 1E-03 | 0 |
+| 7 | -2.215 | -2.7E-02 | 2E-02 | -1.9E-02 | 1E-02 | -2E-03 | -2E-03 |
+| 8 | -0.619 | -2.3E-02 | 3.2E-02 | -1.1E-02 | -2E-03 | 4E-03 | 1E-03 |
+| 9 | 0.052 | 5.1E-02 | 1.4E-02 | 4E-03 | 3E-03 | 1E-03 | 0 |
 | 10 | -0.35 | 4.8E-02 | 1.7E-02 | 5E-03 | -4E-03 | 1E-03 | 0 |
 | 11 | 0 | -9.2E-02 | -8E-03 | 1.5E-02 | -1E-02 | 2E-03 | 0 |
 | 12 | 0 | -1.07E-01 | 1.7E-02 | -4E-03 | 0 | 0 | 0 |
-| 13 | -15.289 | -1.54E-01 | 2.2E-02 | 7E-03 | -3E-03 | 0 | 0 |
+| 13 | -15.289 | -1.34E-01 | 2.2E-02 | 7E-03 | -3E-03 | 0 | 0 |
 | 14 | -8.51 | -8.9E-02 | 2.3E-02 | -3E-03 | 0 | 0 | 0 |
 
 ## Expected results
@@ -88,5 +88,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The same example is printed in the sister patents US10018805B2 and US10241300B2, and the three
+  texts differ in single digits and signs. The trace decides: a sharp image needs A12 of surface 3
+  -0.17 (this patent: 0.17); A12 of surface 4 -0.046 (this patent: -0.045); A8 of surface 5 -0.023
+  (this patent: -0.025); A4 of surface 7 -0.027 (this patent: 0.027); A4 of surface 8 -0.023 (this
+  patent: -0.025); A4 of surface 9 0.051 (this patent: 0.081); A4 of surface 13 -0.134 (this patent:
+  -0.154).
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 4.269 mm follows from the table.
