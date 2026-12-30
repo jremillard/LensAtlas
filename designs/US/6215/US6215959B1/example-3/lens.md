@@ -69,5 +69,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints K = 0.519 and -23.068, counted so that 1 is a sphere; 1 is subtracted here. Proof:
+  the focus of the edge rays then lies 0.6 mm from that of the middle, with the printed numbers
+  3.3 mm.
 - The focus moves by -1.6 mm at 50 degrees C and by +1.4 mm at -10 degrees C.
 - The table was read by an AI from the text of the patent and traced before it was taken.

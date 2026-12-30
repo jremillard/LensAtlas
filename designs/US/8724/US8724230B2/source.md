@@ -1,0 +1,20 @@
+# Endoscope objective optical system
+
+- source: US8724230B2
+- kind: patent
+- country: US
+- number: 8724230
+- inventor: Kazuo Morita
+- owner: Olympus Medical Systems Corp.
+- published: 2014-05-13
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8724230)
+
+## Lenses in this file
+
+- [example-6](example-6/lens.md)
