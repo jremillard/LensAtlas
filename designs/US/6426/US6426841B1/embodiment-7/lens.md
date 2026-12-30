@@ -53,13 +53,13 @@ layer of another plastic at its exit. By Canon, from the patent "Optical apparat
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
 - Image: surface 17, plane.
 
-| position | d9 | d16 | entrance pupil diameter | half field x | half field y |
-|---|---|---|---|---|---|
-| 1 | 5.72 | 4 | 2 | 14.5 | 19.1 |
-| 2 | 2.57 | 8.9 | 3 | 9.8 | 13 |
-| 3 | 1 | 13.77 | 4 | 7.4 | 9.8 |
+| position | d9 | d16 | entrance pupil diameter | half field (deg) | half field x (deg) | half field y (deg) |
+|---|---|---|---|---|---|---|
+| 1 | 5.72 | 4 | 2 | 23.4 | 14.5 | 19.1 |
+| 2 | 2.57 | 8.9 | 3 | 16.1 | 9.8 | 13 |
+| 3 | 1 | 13.77 | 4 | 12.2 | 7.4 | 9.8 |
 
-Position 1 is the wide end, 3 the telephoto end. The fields go to the corner: x and y together.
+Position 1 is the wide end, 3 the telephoto end. The half field is that of the corner, with the angles in x and y after it.
 
 ## Prescription
 

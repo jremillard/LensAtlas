@@ -48,13 +48,13 @@ Canon, from the patent "Optical element and optical apparatus".
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
 - Image: surface 42, plane.
 
-| position | d14 | d25 | d38 | entrance pupil diameter | half field x | half field y |
-|---|---|---|---|---|---|---|
-| 1 | -0.88 | -6.81 | 2.2899999 | 1.3 | 20.3 | 26.3 |
-| 2 | -5.35 | -4.55 | 4.4899997 | 2.6 | 10.5 | 13.9 |
-| 3 | -7.68 | -3.37 | 5.6499997 | 3.86 | 7.0 | 9.3 |
+| position | d14 | d25 | d38 | entrance pupil diameter | half field (deg) | half field x (deg) | half field y (deg) |
+|---|---|---|---|---|---|---|---|
+| 1 | -0.88 | -6.81 | 2.29 | 1.3 | 31.7 | 20.3 | 26.3 |
+| 2 | -5.35 | -4.55 | 4.49 | 2.6 | 17.2 | 10.5 | 13.9 |
+| 3 | -7.68 | -3.37 | 5.65 | 3.86 | 11.6 | 7.0 | 9.3 |
 
-Position 1 is the wide end, 3 the telephoto end. The fields go to the corner: x and y together.
+Position 1 is the wide end, 3 the telephoto end. The half field is that of the corner, with the angles in x and y after it.
 
 ## Prescription
 

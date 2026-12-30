@@ -20672,3 +20672,62 @@ US/7114/US7114818B2/example-6,ok,,
 US/7114/US7114818B2/example-7,ok,,
 US/7114/US7114818B2/example-8,ok,,
 US/7114/US7114818B2/example-9,ok,,
+US/6208/US6208468B1/example-5,corrected,"C_15 of the first mirror read as C_16 (x^4, not x^3 y)",
+US/6208/US6208468B1/example-6,ok,,
+US/6201/US6201648B1/example-11,ok,,only the source of the focal lengths named more exactly
+US/6201/US6201648B1/example-12,corrected,"title: printed focal length, as in the header",
+US/6201/US6201648B1/example-13,ok,,
+US/6201/US6201648B1/example-3,corrected,"title: printed focal length, as in the header; note: no display in this lens",
+US/6201/US6201648B1/example-4,corrected,"title: printed focal length, as in the header; note: no display in this lens",
+US/6201/US6201648B1/example-7,ok,,
+US/6201/US6201648B1/example-8,corrected,"title: printed focal length, as in the header",
+US/6201/US6201648B1/example-9,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6926/US6926409B2/example-1,ok,,
+US/6926/US6926409B2/example-2,ok,,
+US/6926/US6926409B2/example-4,corrected,"the two mirrors stand in air, not in a prism",
+US/6926/US6926409B2/example-5,ok,,
+US/6464/US6464363B1/example-1,ok,,
+US/6464/US6464363B1/example-2,ok,,
+US/6464/US6464363B1/example-3,ok,,
+US/6464/US6464363B1/example-4,corrected,note: the misprint C_5 is in FFS2 too,
+US/6464/US6464363B1/example-6,ok,,
+US/6097/US6097542A/example-1,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6097/US6097542A/example-2,corrected,printed focal lengths 32.13 and 31.75 mm added; the note said the patent prints none,
+US/6097/US6097542A/example-3,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6097/US6097542A/example-4,corrected,printed focal lengths 31.86 and 31.81 mm added; the note said the patent prints none,
+US/6097/US6097542A/example-5,corrected,printed focal lengths 32.23 and 32.94 mm added; the note said the patent prints none,
+US/6097/US6097542A/example-6,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6097/US6097542A/example-7,corrected,printed focal lengths 30.74 and 30.82 mm added; the note said the patent prints none,
+US/5940/US5940218A/example-1,ok,,"K_x, K_y now with all printed digits"
+US/5940/US5940218A/example-10,ok,,
+US/5940/US5940218A/example-2,ok,,
+US/5940/US5940218A/example-3,ok,,"K_x, K_y now with all printed digits"
+US/5940/US5940218A/example-4,corrected,"x radius is infinity, not 10^30; K_x, K_y with all printed digits",
+US/5940/US5940218A/example-6,ok,,new: was left out as not sharp; traced with two separate tracers
+US/5940/US5940218A/example-7,ok,,"K_x, K_y now with all printed digits"
+US/5940/US5940218A/example-8,ok,,"K_x, K_y now with all printed digits"
+US/5940/US5940218A/example-9,corrected,"x radius is infinity, not 10^30",
+US/6014/US6014261A/example-1,ok,,"K_x, K_y now with all printed digits"
+US/6014/US6014261A/example-10,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-11,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-12,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-13,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-14,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-15,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-17,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-2,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-3,corrected,"K_x, K_y with all printed digits; BP was 0: the table prints it under the name AR",
+US/6014/US6014261A/example-4,corrected,BP was 0: the table prints it under the name AR,
+US/6014/US6014261A/example-5,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-6,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6014/US6014261A/example-7,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6018/US6018423A/example-1,ok,,
+US/6018/US6018423A/example-10,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6018/US6018423A/example-11,ok,,"K_x, K_y now with all printed digits"
+US/6018/US6018423A/example-2,ok,,"K_x, K_y now with all printed digits"
+US/6018/US6018423A/example-4,ok,,"K_x, K_y now with all printed digits"
+US/6018/US6018423A/example-5,ok,,"K_x, K_y now with all printed digits"
+US/6018/US6018423A/example-6,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6018/US6018423A/example-7,ok,,new: was left out as not sharp; traced with two separate tracers
+US/6018/US6018423A/example-8,ok,,
+US/6018/US6018423A/example-9,corrected,"x radius is infinity, not 10^30; K_x, K_y with all printed digits",
