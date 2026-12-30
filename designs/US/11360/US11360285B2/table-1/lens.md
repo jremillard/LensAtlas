@@ -58,12 +58,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 3 | -0.992224 | -3.1E-04 | -1.7E-05 | 0 |
-| 4 | -0.991743 | 5.68E-04 | 9.65E-04 | 0 |
-| 5 | -1.01791 | -7E-04 | 0 | 0 |
-| 6 | -0.995979 | 6.87E-04 | 0 | 0 |
-| 10 | -0.97666 | -2.677E-02 | 5.554E-03 | 4E-04 |
-| 11 | -1.0048 | -2.16E-03 | 5.1E-05 | 0 |
+| 3 | 0.007776 | -3.1E-04 | -1.7E-05 | 0 |
+| 4 | 0.008257 | 5.68E-04 | 9.65E-04 | 0 |
+| 5 | -0.01791 | -7E-04 | 0 | 0 |
+| 6 | 0.004021 | 6.87E-04 | 0 | 0 |
+| 10 | 0.02334 | -2.677E-02 | 5.554E-03 | 4E-04 |
+| 11 | -0.0048 | -2.16E-03 | 5.1E-05 | 0 |
 
 ## Expected results
 
@@ -81,5 +81,3 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - In the table of aspheric terms A is the conic constant and B stands for r^4. Only so do the rays
   meet.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

@@ -58,10 +58,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | -3.9421 | -2.7746E-05 | -9.5168E-07 | -6.1404E-09 | -8.5528E-11 | 6.4854E-13 |
-| 2 | -4.3719 | -2.4279E-05 | -1.4894E-06 | -1.8092E-08 | -8.8118E-11 | 3.62E-12 |
-| 7 | -1.417 | -8.6229E-05 | -8.9364E-08 | 1.6333E-09 | -1.6762E-11 | 4.3791E-14 |
-| 8 | -0.9951 | 8.5305E-05 | 1.4644E-08 | 1.9477E-09 | -1.2161E-11 | 5.134E-14 |
+| 1 | -2.9421 | -2.7746E-05 | -9.5168E-07 | -6.1404E-09 | -8.5528E-11 | 6.4854E-13 |
+| 2 | -3.3719 | -2.4279E-05 | -1.4894E-06 | -1.8092E-08 | -8.8118E-11 | 3.62E-12 |
+| 7 | -0.417 | -8.6229E-05 | -8.9364E-08 | 1.6333E-09 | -1.6762E-11 | 4.3791E-14 |
+| 8 | 0.0049 | 8.5305E-05 | 1.4644E-08 | 1.9477E-09 | -1.2161E-11 | 5.134E-14 |
 
 ## Expected results
 
@@ -80,5 +80,3 @@ Materials are index / Abbe number.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.17 the focal length is
   16.21 mm and the rays meet; with the printed ones it is 16.21 mm. These finer indices are those of
   common plastics and glasses with the same Abbe number, our choice.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

@@ -60,16 +60,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 4 | -1.68631 | 2.6E-04 | -1E-05 | 0 | 0 | 0 |
-| 5 | -3.34166 | 7.5E-04 | -2E-05 | 0 | 0 | 0 |
-| 6 | -100 | -1.46E-03 | 1.2E-04 | 0 | 0 | 0 |
-| 7 | -0.9279 | -3.25E-03 | 3E-05 | -1E-05 | 0 | 0 |
-| 8 | -0.93164 | -2.75E-03 | 1.9E-04 | -1E-05 | 0 | 0 |
-| 9 | -5.00987 | -3.02E-03 | 3E-04 | -2E-05 | 0 | 0 |
-| 10 | 2.54991 | -2.62E-03 | -5E-05 | 4E-05 | -1E-05 | 0 |
-| 11 | -1.09767 | -5.99E-03 | 3.3E-04 | 1E-04 | 2E-05 | -1E-05 |
-| 12 | -1.62797 | -5.31E-03 | 1.7E-04 | 6E-05 | 1E-05 | 0 |
-| 13 | -22.9438 | -3.83E-03 | -1E-04 | 2E-05 | 1E-05 | 0 |
+| 4 | -0.68631 | 2.6E-04 | -1E-05 | 0 | 0 | 0 |
+| 5 | -2.34166 | 7.5E-04 | -2E-05 | 0 | 0 | 0 |
+| 6 | -99 | -1.46E-03 | 1.2E-04 | 0 | 0 | 0 |
+| 7 | 0.0721 | -3.25E-03 | 3E-05 | -1E-05 | 0 | 0 |
+| 8 | 0.06836 | -2.75E-03 | 1.9E-04 | -1E-05 | 0 | 0 |
+| 9 | -4.00987 | -3.02E-03 | 3E-04 | -2E-05 | 0 | 0 |
+| 10 | 3.54991 | -2.62E-03 | -5E-05 | 4E-05 | -1E-05 | 0 |
+| 11 | -0.09767 | -5.99E-03 | 3.3E-04 | 1E-04 | 2E-05 | -1E-05 |
+| 12 | -0.62797 | -5.31E-03 | 1.7E-04 | 6E-05 | 1E-05 | 0 |
+| 13 | -21.9438 | -3.83E-03 | -1E-04 | 2E-05 | 1E-05 | 0 |
 
 ## Expected results
 
@@ -88,5 +88,3 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 13 micrometers (rms). Rays at the edge of
   the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
   smaller in use.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

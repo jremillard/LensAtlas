@@ -56,10 +56,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | -0.2067 | 3.0421E-04 | 1.016E-05 | -5.0428E-08 | 9.5409E-10 | -3.4494E-11 |
-| 2 | -2.093 | 3.0023E-04 | 7.2448E-06 | 2.6079E-08 | 8.1206E-10 | 4.8022E-12 |
-| 8 | 4.5363 | 2.4654E-04 | 1.2168E-06 | 1.9132E-07 | -9.8778E-09 | 2.2207E-10 |
-| 9 | 20.3948 | 3.3386E-04 | 1.5573E-06 | 1.0879E-07 | -7.3063E-10 | -2.6058E-10 |
+| 1 | 0.7933 | 3.0421E-04 | 1.016E-05 | -5.0428E-08 | 9.5409E-10 | -3.4494E-11 |
+| 2 | -1.093 | 3.0023E-04 | 7.2448E-06 | 2.6079E-08 | 8.1206E-10 | 4.8022E-12 |
+| 8 | 5.5363 | 2.4654E-04 | 1.2168E-06 | 1.9132E-07 | -9.8778E-09 | 2.2207E-10 |
+| 9 | 21.3948 | 3.3386E-04 | 1.5573E-06 | 1.0879E-07 | -7.3063E-10 | -2.6058E-10 |
 
 ## Expected results
 
@@ -78,8 +78,6 @@ Materials are index / Abbe number.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.21 the focal length is
   16.22 mm and the rays meet; with the printed ones it is 16.22 mm. These finer indices are those of
   common plastics and glasses with the same Abbe number, our choice.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 4, 5, 6, 7,
   8, 9, 10, 11, 12.

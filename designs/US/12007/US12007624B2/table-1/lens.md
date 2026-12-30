@@ -58,10 +58,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | -2.2528 | -1.9487E-05 | -2.6375E-07 | -2.4481E-09 | -3.1091E-11 | -5.3115E-14 |
-| 2 | -0.8928 | 1.2436E-05 | 1.3728E-07 | -4.3608E-09 | -1.3093E-10 | 0 |
-| 7 | -2.7194 | -4.8597E-05 | -1.2513E-07 | -5.9151E-09 | 1.3829E-10 | -9.0245E-13 |
-| 8 | 3.479 | 4.5741E-07 | -6.9083E-08 | -1.5E-09 | 8.2123E-11 | -5.6514E-13 |
+| 1 | -1.2528 | -1.9487E-05 | -2.6375E-07 | -2.4481E-09 | -3.1091E-11 | -5.3115E-14 |
+| 2 | 0.1072 | 1.2436E-05 | 1.3728E-07 | -4.3608E-09 | -1.3093E-10 | 0 |
+| 7 | -1.7194 | -4.8597E-05 | -1.2513E-07 | -5.9151E-09 | 1.3829E-10 | -9.0245E-13 |
+| 8 | 4.479 | 4.5741E-07 | -6.9083E-08 | -1.5E-09 | 8.2123E-11 | -5.6514E-13 |
 
 ## Expected results
 
@@ -79,5 +79,3 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals, so the focal length that follows from the table
   (16.41 mm) can differ a little from the printed one.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

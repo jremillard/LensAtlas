@@ -59,12 +59,12 @@ Materials are index / Abbe number.
 
 | surface | K | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|
-| 3 | -1.769079 | 2.70705E-03 | -1.60653E-04 | 5.37853E-06 | -8.15435E-08 |
-| 4 | -2.71633 | 6.40322E-03 | -1.66872E-04 | 8.18927E-06 | -8.16843E-09 |
-| 6 | -1.839844 | -1.85333E-04 | 8.59034E-06 | -5.56907E-08 | 0 |
-| 7 | 6.31789 | -4.46747E-04 | 3.81024E-05 | -3.80322E-07 | 0 |
-| 8 | -4.70256 | -7.59605E-04 | 4.68472E-06 | 3.51524E-07 | -4.72965E-09 |
-| 9 | 0.20079 | 6.28101E-04 | -1.38486E-05 | 7.14766E-07 | 5.23355E-09 |
+| 3 | -0.769079 | 2.70705E-03 | -1.60653E-04 | 5.37853E-06 | -8.15435E-08 |
+| 4 | -1.71633 | 6.40322E-03 | -1.66872E-04 | 8.18927E-06 | -8.16843E-09 |
+| 6 | -0.839844 | -1.85333E-04 | 8.59034E-06 | -5.56907E-08 | 0 |
+| 7 | 7.31789 | -4.46747E-04 | 3.81024E-05 | -3.80322E-07 | 0 |
+| 8 | -3.70256 | -7.59605E-04 | 4.68472E-06 | 3.51524E-07 | -4.72965E-09 |
+| 9 | 1.20079 | 6.28101E-04 | -1.38486E-05 | 7.14766E-07 | 5.23355E-09 |
 
 ## Expected results
 
@@ -80,5 +80,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.
