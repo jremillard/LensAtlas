@@ -1,4 +1,4 @@
-# Zoom viewfinder, angular magnification 0.34 to 0.63
+# Zoom viewfinder, angular magnification 0.342 to 0.632
 
 - lens: US4725130A/embodiment-5
 - source: US4725130A
@@ -14,7 +14,7 @@
 
 ## Description
 
-A zoom viewfinder: the eye looks through it and sees the scene 0.34 to 0.63 times as large as
+A zoom viewfinder: the eye looks through it and sees the scene 0.342 to 0.632 times as large as
 without it. The patent's title is "Zoom finder".
 
 ## Conventions
@@ -31,14 +31,14 @@ without it. The patent's title is "Zoom finder".
 - Stop: surface 15.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.9 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d4 | d8 |
-|---|---|---|---|
-| 1 | 0.342 | 12.631 | 1.436 |
-| 2 | not given | 8.406 | 7.176 |
-| 3 | not given | 5.297 | 14.975 |
+| position | angular magnification | half field (deg) | d4 | d8 |
+|---|---|---|---|---|
+| 1 | 0.342 | 26.3 | 12.631 | 1.436 |
+| 2 | 0.465 | not given | 8.406 | 7.176 |
+| 3 | 0.632 | 15 | 5.297 | 14.975 |
 
 ## Prescription
 
@@ -64,16 +64,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 1 | -88768.508 | 2.050268E-06 | 0 |
-| 9 | 13.640494 | -1.086817E-05 | 3.793458E-07 |
-| 12 | -1.92 | 0 | 0 |
+| 1 | -88767.508 | 2.050268E-06 | 0 |
+| 9 | 14.640494 | -1.086817E-05 | 3.793458E-07 |
+| 12 | -0.92 | 0 | 0 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.342 |  | 0.0014 | printed | head of the table |
-| dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1.02 | 1/m | 0.06 | printed | printed with the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.465 |  | 0.0019 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 0.632 |  | 0.0025 | printed | head of the table |
+| dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1 | 1/m | 0.06 | printed | printed with the table |
 | f2 | focal length of surfaces 5 to 8 |  | 16 | mm | 0.064 | printed | printed with the table |
 
 ## Printed but not compared
@@ -85,6 +87,4 @@ Materials are index / Abbe number.
 - The light leaves with a convergence of -1.00 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.04 dioptres of that.
-- The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
-  together this way. 1 is subtracted here.
 - The table was read by a program and not by a person.

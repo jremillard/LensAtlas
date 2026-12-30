@@ -29,11 +29,10 @@ glass, so the light path is unfolded.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.4 mm for
-  drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Stop: surface 9.
+- Aperture: 4 mm diameter at the stop.
+- Half field: 27.1 degrees.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 ## Prescription
 
@@ -46,21 +45,22 @@ glass, so the light path is unfolded.
 | 5 | 60 | 27 | 1.49241 / 57.66 |  |
 | 6 | infinity | 0.4 | air |  |
 | 7 | 19.625 | 2.8 | 1.49241 / 57.66 | asphere |
-| 8 | -17.916 |  | air |  |
+| 8 | -17.916 | 16 | air |  |
+| 9 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 1 | -0.8 | -3.4264E-04 | -3.5389E-05 | -5.5786E-07 |
-| 2 | -1.25 | 1.0533E-03 | -1.2014E-05 | 2.4697E-07 |
-| 7 | -0.5 | -9.8674E-05 | 1.0351E-06 | -2.2932E-08 |
+| 1 | 0.2 | -3.4264E-04 | -3.5389E-05 | -5.5786E-07 |
+| 2 | -0.25 | 1.0533E-03 | -1.2014E-05 | 2.4697E-07 |
+| 7 | 0.5 | -9.8674E-05 | 1.0351E-06 | -2.2932E-08 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.45 |  | 0.0055 | printed | head of the table |
+| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye | 0.45 |  | 0.0018 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -70,9 +70,5 @@ Materials are index / Abbe number.
 
 - The light leaves with a convergence of -0.01 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
-- Real rays through a pupil of 2 mm diameter leave within 0.01 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
-- The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
-  together this way. 1 is subtracted here.
+- Real rays through a pupil of 2 mm diameter leave within 0.08 dioptres of that.
 - The table was read by a program and not by a person.

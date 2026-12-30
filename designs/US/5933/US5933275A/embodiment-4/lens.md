@@ -1,22 +1,26 @@
-# Telescope, angular magnification 1
+# Relay lens system for an endoscope, 1:1, numerical aperture 0.097
 
 - lens: US5933275A/embodiment-4
 - source: US5933275A
 - example: Embodiment 4, in text.md
-- type: afocal telescope
+- type: relay
 - elements: 12
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
+- magnification: -1
+- numerical_aperture: 0.097
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An afocal system: the eye looks through it and sees the object 1 times as large as without it. The
-patent's title is "Optical system for non-flexible endoscopes". Prisms are listed as plane blocks of
-glass, so the light path is unfolded.
+A relay lens system by Olympus Optical Co., Ltd. from the patent "Optical system for non-flexible
+endoscopes". It carries the picture of the objective lens through the tube of the endoscope. 3
+groups stand one behind the other, and each one pictures its object at the same size and upside
+down. The first 2 groups are alike and have no negative lens. The last one corrects the errors of
+all. There are 12 elements with spherical surfaces only.
 
 ## Conventions
 
@@ -26,11 +30,11 @@ glass, so the light path is unfolded.
 
 ## System
 
-- Object at infinity.
-- Stop: surface 23.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 3 mm for drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
+- Object at a distance of 4 from surface 1.
+- Stop: 1.61785 behind surface 18, the middle of the space.
+- Numerical aperture at the object 0.097.
+- Field: object heights up to 2.18.
+- Image: surface 23, plane.
 
 ## Prescription
 
@@ -42,14 +46,14 @@ glass, so the light path is unfolded.
 | 4 | -30.2291 | 2.657 | air |  |
 | 5 | infinity | 43.7 | 1.62004 / 36.26 |  |
 | 6 | -18.929 | 4 | air |  |
-| 7 | infinity | 4 | air |  |
+| 7 | infinity | 4 | air | intermediate image |
 | 8 | 18.929 | 43.7 | 1.62004 / 36.26 |  |
 | 9 | infinity | 2.657 | air |  |
 | 10 | 30.2291 | 3 | 1.883 / 40.78 |  |
 | 11 | -30.2291 | 2.657 | air |  |
 | 12 | infinity | 43.7 | 1.62004 / 36.26 |  |
 | 13 | -18.929 | 4 | air |  |
-| 14 | infinity | 4 | air |  |
+| 14 | infinity | 4 | air | intermediate image |
 | 15 | 18.929 | 43.7 | 1.62004 / 36.26 |  |
 | 16 | infinity | 2 | 1.56384 / 60.7 |  |
 | 17 | -6.356 | 1 | 1.76182 / 26.55 |  |
@@ -58,7 +62,7 @@ glass, so the light path is unfolded.
 | 20 | 6.356 | 2 | 1.56384 / 60.7 |  |
 | 21 | infinity | 43.7 | 1.62004 / 36.26 |  |
 | 22 | -18.929 | 4 | air |  |
-| 23 | infinity |  | air | pupil of the eye, stop |
+| 23 | infinity |  | air | image |
 
 Materials are index / Abbe number.
 
@@ -66,7 +70,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye | 1 |  | 0.55 | printed | head of the table |
+| magnification | magnification | paraxial | -1 |  | 0.004 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -74,7 +78,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -0.52 dioptres (1/m; negative: as from an object in front
-  of the eye). One wrong radius would change that by much more, so it checks the whole table.
-- Real rays through a pupil of 2 mm diameter leave within 0.11 dioptres of that.
+- Stop: the patent does not mark it. It says that the pupils on both sides are at infinity, so the
+  stop is in the middle of a group. The middle of the last group is taken.
+- The Abbe number of surface 1 is printed as 30.26. All other elements of this glass have 36.26, so
+  it is probably a misprint. It is kept as printed.
+- The printed total length from the object to the image is 312.06. The table gives the same.
 - The table was read by a program and not by a person.

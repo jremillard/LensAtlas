@@ -29,11 +29,11 @@ Prisms are listed as plane blocks of glass, so the light path is unfolded.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.7 mm for
   drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel.
+- Half field: 27.2 degrees.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 ## Prescription
 
@@ -42,7 +42,8 @@ Prisms are listed as plane blocks of glass, so the light path is unfolded.
 | 1 | -150 | 1.2 | 1.4914 |  |
 | 2 | 10.9 | 5 | air | asphere |
 | 3 | 50 | 18.3 | 1.4914 |  |
-| 4 | -24 |  | air |  |
+| 4 | -24 | 15 | air |  |
+| 5 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -54,8 +55,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.58 |  | 0.0055 | printed | head of the table |
-| dioptre | convergence of the light behind the last surface | at the pupil of the eye 15 mm behind the last surface | -1 | 1/m | 0.06 | printed | printed with the table |
+| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye | 0.58 |  | 0.004 | printed | head of the table |
+| dioptre | convergence of the light behind the last surface | at the pupil of the eye | -1 | 1/m | 0.06 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -66,7 +67,5 @@ Materials are index / Abbe number.
 - The light leaves with a convergence of -0.96 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.02 dioptres of that.
-- The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
-  changes the last digit of the values only.
-- The meaning of the letters of the aspheric table was chosen so that real rays come together.
+- The patent prints epsilon, which is 1 + K. 1 is subtracted here.
 - The table was read by a program and not by a person.

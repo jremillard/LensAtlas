@@ -1,4 +1,4 @@
-# Fisheye lens, 5 elements, 14.385 mm, f/1
+# Fisheye lens, 5 elements, 14.385 mm, f/4
 
 - lens: US4525038A/example-8
 - source: US4525038A
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 14.385
-- f_number: 1
-- half_field_deg: not given
+- f_number: 4
+- half_field_deg: 85.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A fisheye lens from the patent "Fish eye lens system". It has 5 elements with spherical surfaces
-only. The focal length is 14.385 mm at f/1.
+only. The focal length is 14.385 mm at f/4, with a half field of 85.4 degrees.
 
 ## Conventions
 
@@ -29,9 +29,9 @@ only. The focal length is 14.385 mm at f/1.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 85.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -65,7 +65,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- F-number: the patent says that its lenses are corrected up to an aperture ratio of 1:4. It names
+  no other number for one example.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.

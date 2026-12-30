@@ -1,4 +1,4 @@
-# Zoom viewfinder, angular magnification 0.51 to 1.2
+# Zoom viewfinder, angular magnification 0.52 to 1.2
 
 - lens: US6154314A/embodiment-3
 - source: US6154314A
@@ -14,7 +14,7 @@
 
 ## Description
 
-A zoom viewfinder: the eye looks through it and sees the scene 0.51 to 1.2 times as large as without
+A zoom viewfinder: the eye looks through it and sees the scene 0.52 to 1.2 times as large as without
 it. The patent's title is "Real image mode variable magnification finder". Prisms are listed as
 plane blocks of glass, so the light path is unfolded.
 
@@ -28,17 +28,17 @@ plane blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at a distance of 2500 from surface 1.
+- Object at a distance of 3000 from surface 1.
 - Stop: surface 14.
 - Aperture: 4 mm diameter at the stop.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.52 | 7.0859 | 2.7979 | 1.3663 |
-| 2 | 0.74 | 3.6866 | 2.2037 | 4.6677 |
-| 3 | 1.2 | 0.7553 | 0.4436 | 11.2316 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.52 | 25.9 | 7.0859 | 2.7979 | 1.3663 |
+| 2 | 0.74 | 17.2 | 3.6866 | 2.2037 | 4.6677 |
+| 3 | 1.2 | 10.4 | 0.7553 | 0.4436 | 11.2316 |
 
 ## Prescription
 
@@ -73,9 +73,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.52 |  | 0.0085 | printed | head of the table |
-| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.74 |  | 0.0055 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.2 |  | 0.055 | printed | head of the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.52 |  | 0.0089 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.74 |  | 0.003 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.2 |  | 0.0048 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -83,10 +83,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 2500 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -0.59 to -0.50 dioptres (1/m; negative: as from an object
+- The light leaves with a convergence of -0.50 to -0.49 dioptres (1/m; negative: as from an object
   in front of the eye). One wrong radius would change that by much more, so it checks the whole
   table.
-- Real rays through a pupil of 2 mm diameter leave within 0.31 dioptres of that.
+- Real rays through a pupil of 2 mm diameter leave within 0.30 dioptres of that.
+- Object: the patent does not print the distance. 3000 mm is taken because the light then leaves at
+  every position of nearly all finders of this patent with a convergence of about -0.5 dioptres.
 - The table was read by a program and not by a person.

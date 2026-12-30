@@ -1,37 +1,38 @@
-# Camera lens, 10 elements, 1 mm
+# Camera lens, 10 elements, 1 mm, f/2.05
 
-- lens: US5754345A/table-9
+- lens: US5754345A/embodiment-9
 - source: US5754345A
-- example: Table 9, in text.md
+- example: Embodiment 9, in text.md
 - type: camera lens
 - elements: 10
 - surfaces: sphere
-- materials: model glass
+- materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: 14.5
-- wavelength_um: 0.5876
+- f_number: 2.05
+- half_field_deg: 39.5
+- wavelength_um: 0.365
 - reading: program
 
 ## Description
 
 A camera lens by Fuji Photo Optical Co., Ltd. from the patent "Wide angle imaging lens". It has 10
-elements with spherical surfaces only. The focal length is 1 mm, with a half field of 14.5 degrees.
+elements with spherical surfaces only. The focal length is 1 mm at f/2.05, with a half field of 39.5
+degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Materials are the refractive index at 0.365 um.
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 14.5 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -61,13 +62,11 @@ elements with spherical surfaces only. The focal length is 1 mm, with a half fie
 | 21 | infinity | 0.1 | 1.4745 |  |
 | 22 | infinity | 1.273404 | air | to the image |
 
-Materials are index / Abbe number.
-
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Table 9 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 9 in text.md |
 
 ## Printed but not compared
 
@@ -77,4 +76,3 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The field is the one the patent names for the invention as a whole, not next to the table.

@@ -1,21 +1,26 @@
-# Telescope, angular magnification 1
+# Relay lens system for an endoscope, 1:1, numerical aperture 0.1
 
 - lens: US5933275A/embodiment-7
 - source: US5933275A
 - example: Embodiment 7, in text.md
-- type: afocal telescope
+- type: relay
 - elements: 12
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
+- magnification: -1
+- numerical_aperture: 0.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An afocal system: the eye looks through it and sees the object 1 times as large as without it. The
-patent's title is "Optical system for non-flexible endoscopes".
+A relay lens system by Olympus Optical Co., Ltd. from the patent "Optical system for non-flexible
+endoscopes". It carries the picture of the objective lens through the tube of the endoscope. 3
+groups stand one behind the other, and each one pictures its object at the same size and upside
+down. The first 2 groups are alike and have no negative lens. The last one corrects the errors of
+all. There are 12 elements with spherical surfaces only.
 
 ## Conventions
 
@@ -25,11 +30,11 @@ patent's title is "Optical system for non-flexible endoscopes".
 
 ## System
 
-- Object at infinity.
-- Stop: surface 25.
-- Aperture: not given. No expected value depends on it. Use an entrance pupil of 3 mm for drawings.
-- Field: not given in the lens table.
-- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
+- Object at a distance of 4 from surface 1.
+- Stop: 0.5 behind surface 19, the middle of the space.
+- Numerical aperture at the object 0.1.
+- Field: object heights up to 2.18.
+- Image: surface 25, plane.
 
 ## Prescription
 
@@ -41,14 +46,14 @@ patent's title is "Optical system for non-flexible endoscopes".
 | 4 | -26.3094 | 27.5 | air |  |
 | 5 | 51.1053 | 3 | 1.883 / 40.78 |  |
 | 6 | -51.1053 | 4 | air |  |
-| 7 | infinity | 4 | air |  |
+| 7 | infinity | 4 | air | intermediate image |
 | 8 | 51.1053 | 3 | 1.883 / 40.78 |  |
 | 9 | -51.1053 | 27.5 | air |  |
 | 10 | 26.3094 | 3 | 1.7725 / 49.6 |  |
 | 11 | -26.3094 | 27.5 | air |  |
 | 12 | 51.1053 | 3 | 1.883 / 40.78 |  |
 | 13 | -51.1053 | 4 | air |  |
-| 14 | infinity | 4 | air |  |
+| 14 | infinity | 4 | air | intermediate image |
 | 15 | 51.1053 | 3 | 1.883 / 40.78 |  |
 | 16 | -51.1053 | 25.3913 | air |  |
 | 17 | 68.257 | 3 | 1.58913 / 61.18 |  |
@@ -59,7 +64,7 @@ patent's title is "Optical system for non-flexible endoscopes".
 | 22 | -68.257 | 25.3913 | air |  |
 | 23 | 51.1053 | 3 | 1.883 / 40.78 |  |
 | 24 | -51.1053 | 4 | air |  |
-| 25 | infinity |  | air | pupil of the eye, stop |
+| 25 | infinity |  | air | image |
 
 Materials are index / Abbe number.
 
@@ -67,7 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye | 1 |  | 0.55 | printed | head of the table |
+| magnification | magnification | paraxial | -1 |  | 0.004 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -75,7 +80,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -1.16 dioptres (1/m; negative: as from an object in front
-  of the eye). One wrong radius would change that by much more, so it checks the whole table.
-- Real rays through a pupil of 2 mm diameter leave within 0.24 dioptres of that.
+- Stop: the patent does not mark it. It says that the pupils on both sides are at infinity, so the
+  stop is in the middle of a group. The middle of the last group is taken.
+- The printed total length from the object to the image is 217.78. The table gives the same.
 - The table was read by a program and not by a person.

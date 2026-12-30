@@ -33,7 +33,7 @@ and 2 aspheric surfaces. The focal length is 3.3 mm at f/1.8.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 2.75.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

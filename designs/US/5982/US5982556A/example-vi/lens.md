@@ -1,4 +1,4 @@
-# Viewfinder, angular magnification 0.5
+# Viewfinder, angular magnification 0.514
 
 - lens: US5982556A/example-vi
 - source: US5982556A
@@ -14,7 +14,7 @@
 
 ## Description
 
-A viewfinder: the eye looks through it and sees the scene 0.5 times as large as without it. The
+A viewfinder: the eye looks through it and sees the scene 0.514 times as large as without it. The
 patent's title is "Optical system and lens element for view finder".
 
 ## Conventions
@@ -31,7 +31,7 @@ patent's title is "Optical system and lens element for view finder".
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.5 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: 29.83 degrees.
 - Image plane: none, the light leaves nearly parallel.
 
 ## Prescription
@@ -39,7 +39,7 @@ patent's title is "Optical system and lens element for view finder".
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | infinity | 1 | 1.492 / 57.5 |  |
-| 2 | 8.312 | 16.58 | air | asphere |
+| 2 | 8.312 | 14.88 | air | asphere |
 | 3 | 25.095 | 2 | 1.492 / 57.5 | asphere |
 | 4 | -45.9 |  | air |  |
 
@@ -54,7 +54,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.514 |  | 0.013 | printed | head of the table |
+| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.514 |  | 0.0023 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -62,9 +62,13 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of 0.60 dioptres (1/m; negative: as from an object in front of
-  the eye). One wrong radius would change that by much more, so it checks the whole table.
+- The light leaves with a convergence of -0.95 dioptres (1/m; negative: as from an object in front
+  of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.01 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
+- The patent draws the light for a pupil of 4 mm diameter at the eye.
+- The patent prints 16.58 for the space behind surface 2. That is the number of Example II and does
+  not fit the printed total length of 17.88, which needs 14.88. With 14.88 the convergence is also
+  the same as in the other examples.
 - The table was read by a program and not by a person.

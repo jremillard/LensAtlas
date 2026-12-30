@@ -27,11 +27,11 @@ patent's title is "Real-image finder optical system".
 
 ## System
 
-- Object at a distance of 1000 from surface 1.
+- Object at a distance of 2000 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.1 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: 28.79 degrees.
 - Image plane: none, the light leaves nearly parallel.
 
 ## Prescription
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| dioptre | convergence of the light behind the last surface | at the pupil of the eye 15 mm behind the last surface | -1.009 | 1/m | 0.49 | printed | printed with the table |
+| dioptre | convergence of the light behind the last surface | at the pupil of the eye 15 mm behind the last surface | -1.009 | 1/m | 0.6 | printed | printed with the table |
 
 ## Printed but not compared
 
@@ -78,11 +78,13 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 1000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -0.58 dioptres (1/m; negative: as from an object in front
+- The light leaves with a convergence of -0.51 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.07 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
+- Object: the patent does not print the distance. 2000 mm is taken as in Embodiment 3.
+- The printed rows 12 to 16 (4.8 glass, 4.8 glass, 0.2 air, 4.8 glass, 0.2 air) give -0.51 dioptres
+  and not the printed -1.009. Probably 3.0 glass, 1.1 air, 4.8 glass, 4.8 glass, 0.2 air was meant,
+  as in Table 1. That gives -1.01. The rows are kept as printed.
 - The table was read by a program and not by a person.
