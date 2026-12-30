@@ -32,7 +32,7 @@ the screen.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 179.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -70,4 +70,5 @@ Materials are index / Abbe number.
 - The other printed distance, 656.326 mm, is that from lens 4 to the focus on the screen side.
 - A mirror between the inner lenses turns the light by 90 degrees. It is left out; the space of
   127.0 mm is the whole way.
+- Field: half the diagonal of the sheet on the projector, printed as 254 x 254 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -27,8 +27,8 @@ A small telescope for near work, worn in glasses by surgeons and dentists, by Kv
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: not given. Use 5. No expected value depends on it.
+- Stop: 12.5 behind surface 5, as printed in the patent.
+- Aperture: 5.1 mm diameter at the stop.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -60,4 +60,8 @@ Materials are index / Abbe number.
   from far away, to test the printed focal length. The table gives focal lengths about 1 % shorter
   than printed in all ten examples. In use the object is at the working distance, and the light
   leaves nearly parallel.
+- Stop: the pupil of the eye. The text prints its distance (12.5 mm, usable from 6.5 to 25 mm) and
+  its diameter.
+- Field: the text prints the width of the field at the working distance. It has no place here,
+  because the object is far away.
 - The table was read by an AI from the text of the patent and traced before it was taken.
