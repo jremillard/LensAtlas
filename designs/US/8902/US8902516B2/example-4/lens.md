@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 1.34 mm
+# Camera lens, 6 elements, 1.34 mm, f/2.0
 
 - lens: US8902516B2/example-4
 - source: US8902516B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.34
-- f_number: not given
-- half_field_deg: 40
+- f_number: 2.0
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus". It has 6
-elements and 6 aspheric surfaces. The focal length is 1.34 mm, with a half field of 40 degrees.
+elements and 6 aspheric surfaces. The focal length is 1.34 mm at f/2.0.
 
 ## Conventions
 
@@ -31,9 +31,10 @@ elements and 6 aspheric surfaces. The focal length is 1.34 mm, with a half field
 ## System
 
 - Object at infinity.
-- Stop: 0.20158 behind surface 6, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 40.0 degrees.
+- Stop: surface 7.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table. The text says that the full field of all examples is about 187
+  to 213 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -60,12 +61,12 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 0 | 3.6895301E-02 | -1.4449016E-03 | -1.3354851E-03 | -2.85187E-04 | -2.7726578E-05 | 4.5133875E-06 | 3.1374421E-06 |
-| 4 | 0 | 7.7675871E-02 | -2.9136598E-02 | 2.1938476E-02 | 9.1478855E-03 | 1.1811636E-04 | -1.2177217E-03 | -7.0163676E-04 |
-| 5 | 0 | -2.0367848E-03 | 2.3021351E-02 | 2.1014123E-03 | 1.22199E-03 | 4.029401E-04 | -2.7115641E-04 | -2.0895292E-04 |
-| 6 | 0 | -7.879397E-04 | 1.943505E-02 | 1.4064488E-02 | -2.1148269E-02 | 1.0446959E-02 | 2.0710501E-02 | 7.9811269E-04 |
-| 12 | 0 | 2.922155E-03 | -8.5080988E-03 | 4.7569663E-04 | 4.5410782E-04 | 6.7070206E-05 | -1.2792171E-05 | -9.778732E-06 |
-| 13 | 0 | -5.8373348E-04 | 1.4832616E-02 | -2.1607847E-03 | -8.6217115E-04 | 1.5584293E-05 | 9.4896238E-05 | 3.2885312E-05 |
+| 3 | -1.0 | 3.6895301E-02 | -1.4449016E-03 | -1.3354851E-03 | -2.85187E-04 | -2.7726578E-05 | 4.5133875E-06 | 3.1374421E-06 |
+| 4 | -1.0 | 7.7675871E-02 | -2.9136598E-02 | 2.1938476E-02 | 9.1478855E-03 | 1.1811636E-04 | -1.2177217E-03 | -7.0163676E-04 |
+| 5 | -1.0 | -2.0367848E-03 | 2.3021351E-02 | 2.1014123E-03 | 1.22199E-03 | 4.029401E-04 | -2.7115641E-04 | -2.0895292E-04 |
+| 6 | -1.0 | -7.879397E-04 | 1.943505E-02 | 1.4064488E-02 | -2.1148269E-02 | 1.0446959E-02 | 2.0710501E-02 | 7.9811269E-04 |
+| 12 | -1.0 | 2.922155E-03 | -8.5080988E-03 | 4.7569663E-04 | 4.5410782E-04 | 6.7070206E-05 | -1.2792171E-05 | -9.778732E-06 |
+| 13 | -1.0 | -5.8373348E-04 | 1.4832616E-02 | -2.1607847E-03 | -8.6217115E-04 | 1.5584293E-05 | 9.4896238E-05 | 3.2885312E-05 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
@@ -101,7 +102,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The F-number 2.0 is the one the text gives for all examples.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The field is the one the patent names for the invention as a whole, not next to the table.

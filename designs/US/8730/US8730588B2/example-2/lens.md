@@ -80,10 +80,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 6 | -0.65 | 1.39E-05 | -1.777E-08 | 3.77E-11 | 1.991E-13 |
-| 23 | -2.58 | -3.908E-05 | -5.932E-08 | -1.096E-09 | 1.064E-11 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 6 | -0.65 | 1.39E-05 | -1.777E-08 | 3.77E-11 | 1.991E-13 | 0 |
+| 23 | -2.58 | -3.908E-05 | -5.932E-08 | -1.096E-09 | 1.064E-11 | -4.813E-14 |
 
 ## Expected results
 
@@ -99,6 +99,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The last term of the aspheric table (E, power 12) stands alone in its row. It belongs to surface
+  23: only there it makes the picture sharp.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

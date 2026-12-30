@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements
+# Miniature camera lens, 4 elements, f/2.8
 
 - lens: US8953263B2/example-1
 - source: US8953263B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 2.25
+- f_number: 2.8
+- half_field_deg: 39.0
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Optical unit and image pickup unit". It
-has 4 elements and 8 aspheric surfaces. The patent prints no focal length; the table gives 2.26 mm.
+has 4 elements and 8 aspheric surfaces. The focal length is 2.25 mm at f/2.8, with a half field of
+39.0 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 4 elements and 8 aspheric surfaces. The patent prints no focal length; the t
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.45 behind surface 2, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | bf | paraxial focus from the last surface of the table |  | 0.2 | mm | 0.045 | printed | last thickness of the lens table in text.md |
+| f | focal length |  | 2.25 | mm | 0.0113 | printed | Table 3 in text.md |
 
 ## Printed but not compared
 
@@ -76,5 +78,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 2.26 mm follows from the table.
+- Focal length: 2.26 mm follows from the table, 0.4 percent more than printed.
+- The stop is between elements 1 and 2; its place is not printed. Just in front of element 2 the
+  field is sharpest.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.

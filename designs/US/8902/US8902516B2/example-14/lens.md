@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 1.36 mm
+# Camera lens, 6 elements, 1.36 mm, f/2.0
 
 - lens: US8902516B2/example-14
 - source: US8902516B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.36
-- f_number: not given
-- half_field_deg: 40
+- f_number: 2.0
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus". It has 6
-elements and 6 aspheric surfaces. The focal length is 1.36 mm, with a half field of 40 degrees.
+elements and 6 aspheric surfaces. The focal length is 1.36 mm at f/2.0.
 
 ## Conventions
 
@@ -32,9 +32,10 @@ elements and 6 aspheric surfaces. The focal length is 1.36 mm, with a half field
 ## System
 
 - Object at infinity.
-- Stop: 0.2922 behind surface 6, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 40.0 degrees.
+- Stop: surface 7.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the lens table. The text says that the full field of all examples is about 187
+  to 213 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,21 +62,21 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | -1 | 3.8301292E-02 | -1.3020555E-03 | -1.2466622E-03 | -2.9505889E-04 | -3.1002177E-05 | 3.7482005E-06 | 3.0486299E-06 |
-| 4 | -1 | 8.1476528E-02 | -3.026584E-02 | 2.3371804E-02 | 9.9953925E-03 | 3.7272084E-04 | -1.1833138E-03 | -7.1648427E-04 |
-| 5 | -1 | 5.4458849E-03 | 2.2404489E-02 | 3.0300218E-03 | 1.864204E-03 | 5.2000539E-04 | -3.2335663E-04 | -2.5236837E-04 |
-| 6 | -1 | 5.3186943E-03 | 2.0389408E-02 | 8.3951141E-03 | -1.6262039E-02 | 0 | 0 | 0 |
-| 12 | -1 | 7.2131851E-03 | -6.9864812E-03 | 5.9346404E-04 | 4.9420028E-04 | 0 | 0 | 0 |
-| 13 | -1 | 1.3649383E-03 | 1.5911569E-02 | -1.5122789E-03 | -7.3084818E-04 | 0 | 0 | 0 |
+| 3 | -1.0 | 3.8301292E-02 | -1.3020555E-03 | -1.2466622E-03 | -2.9505889E-04 | -3.1002177E-05 | 3.7482005E-06 | 3.0486299E-06 |
+| 4 | -1.0 | 8.1476528E-02 | -3.026584E-02 | 2.3371804E-02 | 9.9953925E-03 | 3.7272084E-04 | -1.1833138E-03 | -7.1648427E-04 |
+| 5 | -1.0 | 5.4458849E-03 | 2.2404489E-02 | 3.0300218E-03 | 1.864204E-03 | 5.2000539E-04 | -3.2335663E-04 | -2.5236837E-04 |
+| 6 | -1.0 | 5.3186943E-03 | 2.0389408E-02 | 8.3951141E-03 | -1.6262039E-02 | 1.6576462E-02 | 2.1866804E-02 | -1.5067169E-03 |
+| 12 | -1.0 | 7.2131851E-03 | -6.9864812E-03 | 5.9346404E-04 | 4.9420028E-04 | 1.0756043E-04 | 1.0852771E-05 | -1.0320116E-06 |
+| 13 | -1.0 | 1.3649383E-03 | 1.5911569E-02 | -1.5122789E-03 | -7.3084818E-04 | 2.15851E-05 | 9.576804E-05 | 3.4894164E-05 |
 
 | surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
 |---|---|---|---|---|---|---|---|
 | 3 | 1.0406199E-06 | 2.4297599E-07 | 3.337134E-08 | -4.4381748E-09 | -4.3125566E-09 | -1.6231903E-09 | -3.6930741E-10 |
 | 4 | -2.8879131E-04 | -8.3142149E-05 | -1.0694879E-05 | 6.6259263E-06 | 6.5606052E-06 | 3.3576507E-06 | 1.1447504E-06 |
 | 5 | -3.0495498E-05 | 4.8987603E-05 | 3.1759224E-05 | 8.1309274E-06 | -2.0822846E-06 | -3.4210113E-06 | -1.95287E-06 |
-| 6 | 0 | 0 | 1.331981E-02 | -1.7854956E-02 | 8.4430365E-02 | -7.2822713E-02 | -3.4045007E-02 |
-| 12 | 0 | 0 | -2.315627E-07 | -1.5786055E-07 | -6.7029221E-08 | -1.487114E-08 | 4.839378E-09 |
-| 13 | 0 | 0 | -1.3165378E-06 | -4.5225576E-07 | -2.041383E-08 | 8.283922E-08 | 6.5138606E-08 |
+| 6 | -2.1018727E-02 | -1.8201761E-02 | 1.331981E-02 | -1.7854956E-02 | 8.4430365E-02 | -7.2822713E-02 | -3.4045007E-02 |
+| 12 | -8.9658128E-07 | -4.3334361E-07 | -2.315627E-07 | -1.5786055E-07 | -6.7029221E-08 | -1.487114E-08 | 4.839378E-09 |
+| 13 | 6.6447647E-06 | -1.3189784E-06 | -1.3165378E-06 | -4.5225576E-07 | -2.041383E-08 | 8.283922E-08 | 6.5138606E-08 |
 
 | surface | A17 | A18 | A19 | A20 |
 |---|---|---|---|---|
@@ -102,7 +103,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The F-number 2.0 is the one the text gives for all examples.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The field is the one the patent names for the invention as a whole, not next to the table.

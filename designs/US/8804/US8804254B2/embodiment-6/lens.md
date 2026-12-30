@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 5 elements, 6.45 mm, f/3.01
+# Miniature camera lens, 5 elements, 6.45 mm, f/3.01
 
 - lens: US8804254B2/embodiment-6
 - source: US8804254B2
 - example: Embodiment 6, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
 - materials: model glass
@@ -17,9 +17,8 @@
 
 ## Description
 
-An optical disc lens or collimator by Kantatsu Co., Ltd. from the patent "Image pickup lens". It has
-5 elements and 10 aspheric surfaces. The focal length is 6.45 mm at f/3.01, with a half field of
-37.51 degrees.
+A miniature camera lens by Kantatsu Co., Ltd. from the patent "Image pickup lens". It has 5 elements
+and 10 aspheric surfaces. The focal length is 6.45 mm at f/3.01, with a half field of 37.51 degrees.
 
 ## Conventions
 
