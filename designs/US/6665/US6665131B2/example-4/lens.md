@@ -30,7 +30,7 @@ spherical surfaces only. The focal length is 46.18 mm.
 - Object at a distance of 60.8009 from surface 1.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 15.8.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,4 +67,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table also prints the indexes at the s, C, d and g lines.
+- The text gives the largest image height, 15.80 mm, and a largest numerical aperture of 0.09 in the
+  description of the error curves. It does not say on which side the aperture is meant.
 - The table was read by an AI from the text of the patent and traced before it was taken.

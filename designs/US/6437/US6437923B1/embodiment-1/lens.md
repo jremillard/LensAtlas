@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 29.07 to 193
 - f_number: 3.69 to 5.82
+- half_field_deg: 37.5
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,14 +34,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d6 | d15 | d23 | d33 |
-|---|---|---|---|---|---|---|
-| 1 | 29.07 | 3.69 | 1.768 | 19.553 | 5.785 | 41.12442 |
-| 2 | 74.76 | 5.03 | 23.261 | 10.101 | 3.36 | 62.04248 |
-| 3 | 193 | 5.82 | 42.131 | 0.969 | 1.913 | 73.85027 |
+| position | focal length | F-number | half field (deg) | d6 | d15 | d23 | d33 |
+|---|---|---|---|---|---|---|---|
+| 1 | 29.07 | 3.69 | 37.5 | 1.768 | 19.553 | 5.785 | 41.12442 |
+| 2 | 74.76 | 5.03 | not given | 23.261 | 10.101 | 3.36 | 62.04248 |
+| 3 | 193 | 5.82 | not given | 42.131 | 0.969 | 1.913 | 73.85027 |
 
 ## Prescription
 
@@ -109,4 +110,5 @@ Materials are index / Abbe number.
   not meet the focus (17 mm error near the rim at the far end). With minus signs at A6 and A10 the
   picture is much sharper, but the text does not prove it, so the numbers are as printed.
 - The patent prints A10 of surface 17 as "-1.73954 x -10 12", read as -1.73954 x 10^-12.
+- The field is from the text: "approximately 75 degrees" at the wide end.
 - The table was read by an AI from the text of the patent and traced before it was taken.

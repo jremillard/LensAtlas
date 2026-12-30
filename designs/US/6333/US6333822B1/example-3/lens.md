@@ -103,4 +103,7 @@ Materials are index / Abbe number.
   printed focal lengths and image distances come out.
 - **Doubtful values:** the aspheric terms of surfaces 8, 11 and 12. As printed the picture on the
   axis is not sharp at the long focal lengths. No single misprint explains it.
+- The full angles 38.63 and 19.95 degrees of positions 3 and 7 do not fit the others: they give an
+  image height of 22.0 and 23.4 mm instead of about 20.9. 36.63 and 17.95 would fit. The numbers are
+  as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

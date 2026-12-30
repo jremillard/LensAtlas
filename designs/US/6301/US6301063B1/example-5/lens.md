@@ -27,7 +27,7 @@ elements with spherical surfaces only. The focal length is 57.1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 6.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,7 +41,7 @@ elements with spherical surfaces only. The focal length is 57.1 mm.
 | 3 | 21.552 | 5.61 | 1.57098 / 70.3 | element 2 |
 | 4 | -21.329 | 1 | 1.54982 / 53.3 | element 3 |
 | 5 | 16.807 | 2.4 | air |  |
-| 6 | infinity | 5.88 | air |  |
+| 6 | infinity | 5.88 | air | stop |
 | 7 | -11.242 | 1 | 1.61669 / 44 | element 4 |
 | 8 | 49.997 | 5.41 | 1.57098 / 70.9 | element 5 |
 | 9 | -15.96 | 0.85 | air |  |
@@ -72,4 +72,8 @@ Materials are index / Abbe number.
   It belongs to surface 7.
 - The patent prints the power 0.0175 of the whole lens, not the focal length. The focal length given
   here is one divided by it.
+- The text puts the stop between the third and the fourth lens. That is the flat surface 6 of the
+  table.
+- The text gives the lenses of this patent an effective F-number of about 8 to 11 and magnifications
+  from -0.6 to -1.7. The table is used here for a far object.
 - The table was read by an AI from the text of the patent and traced before it was taken.

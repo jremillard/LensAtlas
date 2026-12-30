@@ -1,4 +1,4 @@
-# Composite camera lens with relay, 15 elements, -4.9127 mm
+# Composite camera lens with relay, 15 elements, -4.9127 mm, f/2.2
 
 - lens: US6392820B1/embodiment-3
 - source: US6392820B1
@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: -4.9127
+- f_number: 2.2
 - half_field_deg: 34.4
 - wavelength_um: 0.5876
 - reading: AI
@@ -32,7 +33,7 @@ system of a composite camera". It has 15 elements and 1 aspheric surface. The fo
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter 2.233.
 - Half field: 34.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -100,6 +101,9 @@ Materials are index / Abbe number.
 
 - The numbers of the surfaces here also count the two diaphragms.
 - The film lens forms its image 32.09 mm behind surface 17, at the condenser lens. The condenser and
-  the relay lens make a smaller, upright picture of it on an image sensor. The F-number is that of
-  the film lens; the relay lens has an effective F-number of 2.2.
+  the relay lens make a smaller, upright picture of it on an image sensor.
+- The patent prints F/3.5 for the film lens and an effective F-number of 2.2 for the relay lens. The
+  relay lens makes the picture so much smaller that light at F/3.5 would reach the sensor at about
+  F/0.6, so the relay lens sets the limit. The entrance pupil here is the focal length divided by
+  2.2.
 - The table was read by an AI from the text of the patent and traced before it was taken.

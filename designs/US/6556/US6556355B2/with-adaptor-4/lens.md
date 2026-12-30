@@ -10,6 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 0.73 to 12.01
+- half_field_deg: 32.8
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,14 +31,14 @@ positions.
 - Object at infinity.
 - Stop: surface 19.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d7 | d15 | d18 | d48 |
-|---|---|---|---|---|---|
-| 1 | 0.73 | 0.11 | 5.76 | 0.27 | 0.0007791643 |
-| 2 | 2.91 | 3.86 | 1.56 | 0.71 | 0.007350929 |
-| 3 | 12.01 | 5.55 | 0.41 | 0.17 | 0.01229602 |
+| position | focal length | half field (deg) | d7 | d15 | d18 | d48 |
+|---|---|---|---|---|---|---|
+| 1 | 0.73 | 32.8 | 0.11 | 5.76 | 0.27 | 0.0007791643 |
+| 2 | 2.91 | not given | 3.86 | 1.56 | 0.71 | 0.007350929 |
+| 3 | 12.01 | not given | 5.55 | 0.41 | 0.17 | 0.01229602 |
 
 ## Prescription
 
