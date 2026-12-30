@@ -42794,3 +42794,26 @@ US/9151/US9151937B2/table-96,corrected,yes,new: example that was missing; diffra
 US/10162/US10162163B2/table-14,corrected,yes,new: example that was missing
 US/10162/US10162163B2/table-15,corrected,yes,new: example that was missing
 US/10162/US10162163B2/table-18,corrected,yes,new: example that was missing
+US/10921/US10921557B2/table-2,corrected,F-number; field,"F-number 2.19, half field and image height from Table 1; 0.747 was a ratio"
+US/10921/US10921557B2/table-5,corrected,F-number; field,from Table 4
+US/10921/US10921557B2/table-8,corrected,F-number; field,from Table 7
+US/11573/US11573402B2/table-2,corrected,focal length; field,Table 1 prints 4.53 mm and 41.3 degrees
+US/11598/US11598934B2/table-7,corrected,aspheres,not Forbes: focal lengths and conic constants had been read as normalization radii. Ordinary power series with conic constants; sign of A4 of surface 10 corrected (trace and sisters)
+US/12044/US12044826B2/table-28,ok,,
+US/12724/US12724231B2/table-1,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12724/US12724231B2/table-11,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12724/US12724231B2/table-13,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12724/US12724231B2/table-15,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12724/US12724231B2/table-17,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12724/US12724231B2/table-19,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12724/US12724231B2/table-3,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12724/US12724231B2/table-5,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12724/US12724231B2/table-7,ok,,"image height added; 1.6 % short of the print and less sharp at the edge than the sisters, no misprint found"
+US/12724/US12724231B2/table-9,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12775/US12775154B2/table-13,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12775/US12775154B2/table-15,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12775/US12775154B2/table-17,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12775/US12775154B2/table-19,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12775/US12775154B2/table-3,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12775/US12775154B2/table-7,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/12775/US12775154B2/table-9,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
