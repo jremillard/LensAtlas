@@ -235,7 +235,7 @@ keep all printed digits.
 - **Toroids**: the radius cell says both radii, `y: -12.5, x: infinity`. Aspheric terms in y are in the table of the
   aspheres. The Conventions say about which axis the curve is turned.
 - **Toroids whose second radius changes along the lens** (laser scanning lenses): a table of its own with `D2`, `D4` and
-  so on, or `D2s` and `D2e` if the two halves differ. If the aspheric terms along the lens differ too, a second table has
+  so on (or `B1`, `B2`, the name in the patent), or `D2s` and `D2e` if the two halves differ. If the aspheric terms along the lens differ too, a second table has
   `A4e` and so on for the half e. The Conventions give the formula.
 - **Twisted toroids**: the row type is `twisted toroid` and the radius cell says both radii like for a toroid. A cross
   curve is moved along a main curve; its radius and its tilt change on the way. The table has the columns `term`,
