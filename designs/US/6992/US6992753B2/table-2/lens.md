@@ -92,8 +92,8 @@ SiO2 is fused silica with the index 1.56033; CaF2 is calcium fluoride with the i
 |---|---|---|---|---|---|---|---|
 | 2 | 0 | -1.043917E-07 | 1.99367E-12 | -6.185713E-17 | 1.5567064E-21 | 0 | 0 |
 | 14 | 0 | 4.1696586E-09 | 5.1370783E-14 | -6.3648136E-19 | 1.1298308E-23 | 0 | 0 |
-| 20 | 0 | 1.6668944E-08 | 4.1932499E-13 | -1.8017385E-17 | -1.3479851E-21 | -1.2379453E-26 | 0 |
-| 24 | 0 | 3.6207859E-08 | -6.8092138E-13 | -1.284953E-17 | 9.1654745E-22 | 0 | 0 |
+| 20 | 0 | 1.6668944E-08 | 4.1932499E-13 | -1.8017385E-17 | -1.3479851E-21 | 0 | 0 |
+| 24 | 0 | 3.6207859E-08 | -6.8092138E-13 | -1.284953E-17 | 9.1654745E-22 | -1.2379453E-26 | 0 |
 | 41 | 0 | -1.7943845E-08 | 1.5113875E-13 | -1.5173149E-18 | -5.3768657E-22 | 1.9572269E-26 | -5.6034618E-31 |
 
 ## Expected results
@@ -108,15 +108,16 @@ SiO2 is fused silica with the index 1.56033; CaF2 is calcium fluoride with the i
 
 ## Notes
 
+- The patent prints two surfaces side by side, and the single term C5 (A12) = -0.12379453E-25 below
+  them stands under surface 20. It belongs to surface 24: only so is the image sharp, with a blur of
+  about 0.1 micrometer everywhere in the field instead of 16 to 30.
 - Stop: the table does not name it. The separate plane in the wide part of the beam is taken.
 - The distance of the reticle is not printed. With 56.547 mm the image is at the printed place, and
   the magnification is then 0.25000 by itself.
 - The numerical aperture is not printed. With 0.75 at the image the beam just fills the printed
   heights of the lenses.
-- The path difference of about 4 wavelengths is explained by the index, which has only five
-  decimals.
 - Field: the printed height at the image plane.
 - Magnification: calculated from the table, not printed.
-- Check of the table: with the full aperture the light on the axis has path differences of about 3.9
-  wavelengths at the best focus.
+- Check of the table: with the full aperture the light on the axis meets in one point with path
+  differences of about 0.1 wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -88,10 +88,13 @@ front of it.
 
 ## Notes
 
+- Look again: the image is sharp on the axis, but the blur is 3.5 micrometers at the edge of the
+  field against 0.3 elsewhere. A number that acts only there must have a misprint; it could not be
+  found from the text.
 - The index 1.56 of calcium fluoride (fluorite) is the one printed in the table.
 - Aperture: the numerical aperture 0.6 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives an arc with image heights from 10.24 to 13.65 mm.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
-  differences of about 0.07 wavelength. A wrong digit would give much more.
+  differences of about 0.07 wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.

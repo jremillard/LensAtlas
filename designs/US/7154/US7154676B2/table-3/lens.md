@@ -107,7 +107,7 @@ CaF2 is calcium fluoride with the index 1.55929035. N2V157 is nitrogen with the 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 2 | 0 | 4.0420075E-08 | 3.81876586E-11 | 5.03315092E-15 | -3.49627521E-18 | 8.55465831E-22 | -1.10162987E-25 | 0 |
-| 4 | 0 | 5.00885457E-07 | -6.73594057E-11 | -5.63021479E-15 | 5.2587466E-18 | -1.7271295E-21 | 3.13784558E-25 | -2.59898831E-29 |
+| 4 | 0 | 5.00885457E-07 | -6.73594057E-11 | -5.63021479E-15 | 5.2587466E-18 | -1.7271295E-21 | 3.18784558E-25 | -2.59898831E-29 |
 | 7 | 0 | 1.63223882E-08 | -1.63813024E-12 | -1.0882838E-16 | -5.14236275E-20 | -4.70980651E-24 | 2.65671689E-27 | -2.41428161E-31 |
 | 10 | 0 | 1.08458836E-08 | 6.34606387E-13 | -4.79999941E-17 | -3.88550006E-21 | -7.97813456E-26 | 5.17810873E-29 | -3.15751405E-33 |
 | 23 | 0 | 1.86228378E-07 | 1.34530827E-11 | 1.90817638E-15 | 2.47700195E-20 | 1.48998352E-22 | -3.26357684E-26 | 6.39194153E-30 |
@@ -133,6 +133,9 @@ CaF2 is calcium fluoride with the index 1.55929035. N2V157 is nitrogen with the 
 
 ## Notes
 
+- Misprint: the term C6 (A14) of surface 4 is printed as 3.13784558e-25. 3.18784558e-25 is used.
+  Light from the edge of the field shows it: as printed the blur in the image is 5 micrometers
+  there, with this value 0.1 micrometer.
 - Stop: the table does not name it. The separate plane in the wide part near the wafer is taken.
 - The whole length from reticle to wafer is 1000.00 mm, as printed.
 - Aperture: the numerical aperture 0.93 at the image is printed. The one at the object is this times

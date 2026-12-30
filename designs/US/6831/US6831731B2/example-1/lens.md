@@ -110,7 +110,7 @@ in front of it.
 | 18 | 0 | 1.02293E-08 | -3.1332E-14 | 7.13401E-18 | -1.6442E-21 | 3.02692E-25 | -2.1846E-29 |
 | 20 | 0 | -1.78974E-08 | -3.14469E-13 | -1.08289E-17 | 1.61279E-22 | -3.64258E-26 | 2.91534E-30 |
 | 28 | 0 | -1.78974E-08 | -3.14469E-13 | -1.08289E-17 | 1.61279E-22 | -3.64258E-26 | 2.91534E-30 |
-| 36 | 0 | -2.10087E-08 | -4.273E-14 | 7.03324E-48 | -8.90549E-23 | -5.62876E-26 | 3.85251E-30 |
+| 36 | 0 | -2.10087E-08 | -4.273E-14 | 7.03324E-18 | -8.90549E-23 | -5.62876E-26 | 3.85251E-30 |
 | 38 | 0 | 2.53912E-08 | 3.91063E-13 | 7.05067E-18 | 2.97494E-22 | -1.09989E-26 | 3.64199E-31 |
 | 41 | 0 | -1.15678E-08 | -1.04478E-13 | -1.72165E-18 | 3.51511E-22 | -2.28722E-27 | 1.43968E-31 |
 | 52 | 0 | -3.26364E-08 | -5.39112E-13 | 4.63415E-17 | -6.39744E-21 | 2.45549E-25 | -5.36486E-30 |
@@ -129,6 +129,9 @@ in front of it.
 
 ## Notes
 
+- Misprint: the term C8 of surface 36 is printed as 7.03324e-48. 7.03324e-18 is used. Light from the
+  edge of the field shows it: as printed the blur in the image is 3 micrometers there, with this
+  value below 0.1 micrometer.
 - The index of calcium fluoride (fluorite) is 1.5593067 at 157.6244 nm.
 - The patent turns the light with flat mirrors. Its table is drawn straight here, without the
   angles.

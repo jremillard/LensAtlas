@@ -107,7 +107,7 @@ index 1.61906768. L710 is air with the index 0.999982.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
 | 2 | 0 | 9.37042284E-09 | -1.34042308E-11 | -2.93763572E-16 | 4.67776977E-20 | -3.20938884E-24 | 6.45491231E-28 |
-| 6 | 0 | 1.89997373E-07 | 5.44778562E-12 | 4.54051764E-16 | 1.82924121E-20 | 1.16522467E-23 | -2.06950311E-27 |
+| 6 | 0 | 1.89997373E-07 | 5.44778562E-12 | 4.54051764E-16 | -1.82924121E-20 | 1.16522467E-23 | -2.06950311E-27 |
 | 11 | 0 | -6.63292769E-08 | 0 | 8.79403482E-17 | -2.95855443E-20 | 3.73744864E-24 | -3.39583572E-28 |
 | 21 | 0 | 4.06377005E-08 | -1.49057229E-12 | 7.25253894E-17 | -5.17120726E-21 | 3.0566824E-25 | -8.62404836E-30 |
 
@@ -124,6 +124,9 @@ index 1.61906768. L710 is air with the index 0.999982.
 
 ## Notes
 
+- Misprint: the term C4 (A10) of the aspheric surface 6 is printed as 1.82924121e-20.
+  -1.82924121e-20 is used. Light from the edge of the field shows it: as printed the blur in the
+  image is 17 micrometers there, with this value below 0.1 micrometer.
 - Stop: the table does not name it. The separate plane in the wide part near the wafer is taken.
 - The numerical aperture is not printed for this table. 0.75 fits the printed half diameters of the
   lenses, and the text prefers more than 0.65.

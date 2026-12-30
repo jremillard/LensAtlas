@@ -134,6 +134,8 @@ front of it.
 
 ## Notes
 
+- Look again: the image is not as sharp as it must be: the blur is about 10 micrometers in the whole
+  field. A number must have a misprint; it could not be found from the text.
 - Stop: the table has a disk that covers the middle of the beam (OD, radius 6.75 mm), not the stop.
 - Correction: the term AS2 of surface 209 is printed as -1.9059e-17. Only -1.9059e-07 works.
 - The table lists the lenses and mirrors once. The light goes through the opening of the mirror M2

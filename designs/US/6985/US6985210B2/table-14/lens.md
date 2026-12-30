@@ -58,7 +58,7 @@ There is no glass.
 | 3 | 0 | -8.71271E-10 | -1.47622E-15 | -3.40869E-20 | 4.32196E-24 | -2.23484E-28 | 0 |
 | 4 | 0 | 2.18165E-12 | 2.65405E-17 | -2.01757E-22 | 1.14856E-28 | 1.49857E-32 | -8.61043E-38 |
 | 5 | 0 | 8.54406E-08 | 2.25929E-12 | 3.36372E-16 | 1.92565E-20 | 5.75469E-24 | 0 |
-| 6 | 0 | -3.61754E-12 | -8.29704E-16 | -1.5344E-20 | -2.24433E-25 | 5.91279E-30 | 0 |
+| 6 | 0 | -3.61754E-12 | -8.29704E-16 | -1.5344E-20 | -2.24433E-25 | -5.91279E-30 | 0 |
 
 ## Expected results
 
@@ -79,11 +79,12 @@ There is no glass.
   are added up here.
 - Vertex curvatures are printed. The radii here are 1/CURV.
 - The term A of mirror 4 is printed as 2.18165E+12. It is read as E-12.
-- Look again: 5.8 wavelengths (0.08 micrometers) are left. The sign of the term E of mirror 6 may be
-  wrong: with a minus sign 1.4 would be left.
+- Misprint: the term E (A12) of mirror 6 is printed as 5.91279E-30. -5.91279e-30 is used. In the
+  ring that is used the blur in the image is then 0.6 micrometer instead of 10, and on the axis 1.4
+  wavelengths are left instead of 5.8.
 - Aperture: the numerical aperture 0.3 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives a ring 2 mm wide with the mean radius 26 mm in the image.
-- Check of the table: with the full aperture the light on the axis has path differences of about 5.8
+- Check of the table: with the full aperture the light on the axis has path differences of about 1.4
   wavelengths at the best focus.
 - The table was read by an AI from the text of the patent and traced before it was taken.

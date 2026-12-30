@@ -26,13 +26,14 @@ the beam is lost at the holes. All lenses are of calcium fluoride and many surfa
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z. It is negative after an odd number of
   mirrors.
-- The index at 157.63 nm, the wavelength of the patent: CaF2 1.5589.
+- The index at 157.63 nm, the wavelength of the patent: CaF2 1.55841. The gas between the
+  lenses has an index of its own: HE 0.99971.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
-- Object at a distance of 26.122 from surface 1.
+- Object at a distance of 26.122 from surface 1, in a medium HE.
 - Stop: surface 29.
 - Numerical aperture at the object 0.2.
 - Field: image heights up to 11.4.
@@ -43,89 +44,89 @@ the beam is lost at the holes. All lenses are of calcium fluoride and many surfa
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
 | 1 | sphere | -204.364 | 4 | CaF2 |  |
-| 2 | sphere | -13179.432 | 7.35 | air |  |
+| 2 | sphere | -13179.432 | 7.35 | HE |  |
 | 3 | sphere | -184.672 | 4.011 | CaF2 |  |
-| 4 | sphere | -1226.241 | 0.753 | air |  |
+| 4 | sphere | -1226.241 | 0.753 | HE |  |
 | 5 | sphere | 259.607 | 26.956 | CaF2 |  |
-| 6 | sphere | -147.776 | 0.75 | air |  |
+| 6 | sphere | -147.776 | 0.75 | HE |  |
 | 7 | sphere | 125.704 | 11.38 | CaF2 |  |
-| 8 | sphere | 178.234 | 0.75 | air |  |
+| 8 | sphere | 178.234 | 0.75 | HE |  |
 | 9 | sphere | 111.88 | 29.403 | CaF2 |  |
-| 10 | sphere | -380.095 | 3.03 | air |  |
+| 10 | sphere | -380.095 | 3.03 | HE |  |
 | 11 | even asphere | -235.417 | 17.184 | CaF2 |  |
-| 12 | sphere | 82.808 | 0.75 | air |  |
+| 12 | sphere | 82.808 | 0.75 | HE |  |
 | 13 | sphere | 67.123 | 8.979 | CaF2 |  |
-| 14 | sphere | 69.627 | 17.234 | air |  |
+| 14 | sphere | 69.627 | 17.234 | HE |  |
 | 15 | sphere | 281.12 | 6.567 | CaF2 |  |
-| 16 | sphere | 272.393 | 0.758 | air |  |
+| 16 | sphere | 272.393 | 0.758 | HE |  |
 | 17 | sphere | 115.088 | 36.934 | CaF2 |  |
-| 18 | sphere | 389.484 | 0.75 | air |  |
+| 18 | sphere | 389.484 | 0.75 | HE |  |
 | 19 | sphere | 88.823 | 4.097 | CaF2 |  |
-| 20 | sphere | 73.172 | 15.989 | air |  |
+| 20 | sphere | 73.172 | 15.989 | HE |  |
 | 21 | sphere | -1528.771 | 10.066 | CaF2 |  |
-| 22 | sphere | 217.517 | 13.37 | air |  |
+| 22 | sphere | 217.517 | 13.37 | HE |  |
 | 23 | sphere | -89.601 | 7.977 | CaF2 |  |
-| 24 | sphere | -76.531 | 9.154 | air |  |
+| 24 | sphere | -76.531 | 9.154 | HE |  |
 | 25 | sphere | -50.697 | 4.001 | CaF2 |  |
-| 26 | even asphere | 259.195 | 189.734 | air |  |
-| 27 | sphere | infinity | 189.734 | air | plane of the opening |
+| 26 | even asphere | 259.195 | 189.734 | HE |  |
+| 27 | sphere | infinity | 189.734 | HE | plane of the opening |
 | 28 | even asphere | -814.1 | -189.734 | mirror | concave mirror |
-| 29 | sphere | infinity | -189.734 | air | stop |
+| 29 | sphere | infinity | -189.734 | HE | stop |
 | 30 | even asphere | 911.247 | 189.734 | mirror | concave mirror |
-| 31 | sphere | infinity | 189.734 | air | plane of the opening |
+| 31 | sphere | infinity | 189.734 | HE | plane of the opening |
 | 32 | even asphere | -276.266 | 4 | CaF2 |  |
-| 33 | sphere | 52.152 | 32.685 | air |  |
+| 33 | sphere | 52.152 | 32.685 | HE |  |
 | 34 | sphere | -80.264 | 6.728 | CaF2 |  |
-| 35 | sphere | -77.215 | 0.85 | air |  |
+| 35 | sphere | -77.215 | 0.85 | HE |  |
 | 36 | sphere | -1419.828 | 32.679 | CaF2 |  |
-| 37 | sphere | -147.648 | 5.801 | air |  |
+| 37 | sphere | -147.648 | 5.801 | HE |  |
 | 38 | sphere | -78.453 | 7.489 | CaF2 |  |
-| 39 | sphere | -70.298 | 0.75 | air |  |
+| 39 | sphere | -70.298 | 0.75 | HE |  |
 | 40 | sphere | -84.334 | 6.166 | CaF2 |  |
-| 41 | sphere | -98.563 | 2.147 | air |  |
+| 41 | sphere | -98.563 | 2.147 | HE |  |
 | 42 | sphere | -80.891 | 21.397 | CaF2 |  |
-| 43 | sphere | -151.52 | 0.75 | air |  |
+| 43 | sphere | -151.52 | 0.75 | HE |  |
 | 44 | sphere | 242.014 | 45.863 | CaF2 |  |
-| 45 | even asphere | -145.419 | 22.791 | air |  |
-| 46 | sphere | infinity | 43.06 | air |  |
+| 45 | even asphere | -145.419 | 22.791 | HE |  |
+| 46 | sphere | infinity | 43.06 | HE |  |
 | 47 | sphere | -77.276 | 4 | CaF2 |  |
-| 48 | sphere | -95.689 | 0.751 | air |  |
+| 48 | sphere | -95.689 | 0.751 | HE |  |
 | 49 | sphere | -894.688 | 22.703 | CaF2 |  |
-| 50 | even asphere | 427.406 | 0.75 | air |  |
+| 50 | even asphere | 427.406 | 0.75 | HE |  |
 | 51 | sphere | 143.694 | 24.676 | CaF2 |  |
-| 52 | sphere | -346.67 | 2.353 | air |  |
+| 52 | sphere | -346.67 | 2.353 | HE |  |
 | 53 | sphere | 347.126 | 29.393 | CaF2 |  |
-| 54 | sphere | -10246.191 | 11.34 | air |  |
+| 54 | sphere | -10246.191 | 11.34 | HE |  |
 | 55 | sphere | 479.165 | 15.8 | CaF2 |  |
-| 56 | sphere | 634.264 | 23.35 | air |  |
+| 56 | sphere | 634.264 | 23.35 | HE |  |
 | 57 | sphere | -81.257 | 4 | CaF2 |  |
-| 58 | sphere | -299.826 | 0.75 | air |  |
+| 58 | sphere | -299.826 | 0.75 | HE |  |
 | 59 | sphere | 128.827 | 26.561 | CaF2 |  |
-| 60 | sphere | -250.11 | 0.783 | air |  |
+| 60 | sphere | -250.11 | 0.783 | HE |  |
 | 61 | sphere | 213.461 | 33.162 | CaF2 |  |
-| 62 | sphere | -4384.454 | 9.042 | air |  |
+| 62 | sphere | -4384.454 | 9.042 | HE |  |
 | 63 | even asphere | -1171.671 | 24.405 | CaF2 |  |
-| 64 | sphere | 1409.721 | 14.203 | air |  |
+| 64 | sphere | 1409.721 | 14.203 | HE |  |
 | 65 | sphere | -79.418 | 7.954 | CaF2 |  |
-| 66 | sphere | -174.125 | 8.406 | air |  |
+| 66 | sphere | -174.125 | 8.406 | HE |  |
 | 67 | sphere | -85.986 | 6.344 | CaF2 |  |
-| 68 | sphere | -94.556 | 0.75 | air |  |
-| 69 | sphere | infinity | 0.75 | air |  |
+| 68 | sphere | -94.556 | 0.75 | HE |  |
+| 69 | sphere | infinity | 0.75 | HE |  |
 | 70 | sphere | 128.15 | 4.001 | CaF2 |  |
-| 71 | even asphere | 99.397 | 2.565 | air |  |
+| 71 | even asphere | 99.397 | 2.565 | HE |  |
 | 72 | even asphere | 116.72 | 23.743 | CaF2 |  |
-| 73 | sphere | -265.459 | 0.75 | air |  |
+| 73 | sphere | -265.459 | 0.75 | HE |  |
 | 74 | sphere | 220.793 | 18.648 | CaF2 |  |
-| 75 | even asphere | -192.915 | 0.751 | air |  |
+| 75 | even asphere | -192.915 | 0.751 | HE |  |
 | 76 | sphere | 55.415 | 43.719 | CaF2 |  |
-| 77 | sphere | 48.232 | 2.666 | air |  |
+| 77 | sphere | 48.232 | 2.666 | HE |  |
 | 78 | sphere | 37.843 | 13.583 | CaF2 |  |
-| 79 | sphere | 77.482 | 0.896 | air |  |
+| 79 | sphere | 77.482 | 0.896 | HE |  |
 | 80 | sphere | 61.588 | 9.014 | CaF2 |  |
-| 81 | sphere | 233.027 | 5.644 | air |  |
+| 81 | sphere | 233.027 | 5.644 | HE |  |
 | 82 | sphere | infinity |  |  | image |
 
-CaF2 is calcium fluoride with the index 1.5589. A mirror sends the light back into the material in
+CaF2 is calcium fluoride with the index 1.55841. A mirror sends the light back into the material in
 front of it.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
@@ -159,14 +160,14 @@ front of it.
 - Correction: the last distance is printed as 5.544. The table gives 5.643, so 5.644 is taken, the
   number of the first embodiment.
 - EX in the patent works as K = -EX.
-- The index of calcium fluoride is not printed. 1.5589 at 157.63 nm is used, and the table works
-  best with it.
-- The spaces are filled with helium. It is taken as air with the index 1.
+- The index of calcium fluoride, 1.55841, is printed in the text (22), measured against nitrogen.
+  The spaces are filled with helium. Its index against nitrogen, 0.99971, is not printed; it is the
+  value of other patents of the time, and the image is sharp with both.
 - The numbers 28 and 32 are missing in the list of surfaces. The distances fit only with two planes
   there, one in front of each mirror pass, at 189.734 mm. They are filled in.
 - Aperture: the numerical aperture 0.8 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the patent gives the image diameter, 22.8 mm.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
-  differences of about 0.09 wavelength. A wrong digit would give much more.
+  differences of about 0.04 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.

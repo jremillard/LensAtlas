@@ -100,7 +100,8 @@ front of it.
 ## Notes
 
 - Look again: 4.4 wavelengths of path difference are left on the axis. One number probably has a
-  small misprint, but which one could not be found.
+  small misprint, but which one could not be found. Away from the axis it is worse: the blur grows
+  from 9 micrometers there to 43 at the edge of the field.
 - The index 1.56 of calcium fluoride (fluorite) is the one printed in the table.
 - Aperture: the numerical aperture 0.6 at the image is printed. The one at the object is this times
   the magnification.

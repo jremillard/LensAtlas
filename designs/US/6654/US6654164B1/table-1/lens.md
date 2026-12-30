@@ -94,6 +94,10 @@ of it.
 
 ## Notes
 
+- Look again: the image is not as sharp as it must be: the blur grows from 5 micrometers to 8 at the
+  edge of the field. A number must have a misprint; it could not be found from the text. Most likely
+  it is the term R6 of surface 23 (surface 19 here), printed as 3.3135025 E-13: with about 7.9e-14
+  the blur would be 0.2 micrometer.
 - Correction: the term R4 of the first mirror is printed as -2.6020123 E-12. Only E-10 works: 1.6
   instead of 260 wavelengths.
 - The table gives a "nominal" index of 1.550000, and the image is at the printed place with it. A

@@ -76,9 +76,13 @@ There is no glass.
 
 ## Notes
 
+- Look again: the image is sharp on the axis, but in the ring that is used the blur is 10 to 35
+  micrometers. A number that acts only there must have a misprint; it could not be found from the
+  text. Most likely it is the term C (A8) of the third mirror, printed as 2.9169E-17: with about
+  8.1e-18 the blur would be 1.4 micrometers.
 - Aperture: the numerical aperture 0.2 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives a ring 2 mm wide with the mean radius 30 mm in the image.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
-  differences of about 0.9 wavelength. A wrong digit would give much more.
+  differences of about 0.9 wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.

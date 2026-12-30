@@ -90,7 +90,7 @@ CaF2 is calcium fluoride with the index 1.5593067.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 2 | 0 | -2.27515E-07 | 9.94921E-12 | -4.927E-16 | 5.54636E-20 | -2.11035E-24 | 3.99019E-28 |
+| 2 | 0 | -2.27515E-07 | 9.94921E-12 | -4.927E-16 | 5.54636E-20 | 2.11035E-24 | 3.99019E-28 |
 | 5 | 0 | -8.03956E-10 | 3.19003E-13 | 2.22399E-17 | 5.84971E-21 | -3.73576E-25 | 7.97949E-29 |
 | 14 | 0 | 2.25598E-08 | -2.34895E-13 | 6.24176E-18 | 3.3346E-22 | -1.10294E-26 | 9.31768E-31 |
 | 19 | 0 | 2.76204E-08 | 3.44284E-12 | 2.8845E-16 | 2.69641E-20 | 2.97751E-24 | 1.90637E-28 |
@@ -112,6 +112,9 @@ CaF2 is calcium fluoride with the index 1.5593067.
 
 ## Notes
 
+- Misprint: the term C12 of surface 2 is printed as -2.11035e-24. 2.11035e-24 is used. Light from
+  the edge of the field shows it: as printed the blur in the image is 8 micrometers there, with this
+  value below 0.05 micrometer.
 - Correction: two aspheric terms are misprinted. The term C4 of surface 22 has the exponent e-8 and
   not e-9, and the term C12 of surface 39 is positive. Then the path difference is about 0.01
   wavelength instead of more than 3000.

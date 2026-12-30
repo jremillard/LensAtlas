@@ -108,7 +108,7 @@ with the index 0.999712.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 2 | 0 | 6.13378195E-08 | -1.21093962E-12 | 4.03974995E-15 | -9.55444255E-19 | 1.47785598E-22 | -1.63598785E-26 | 8.81916303E-31 |
-| 4 | 0 | 2.40106346E-07 | -1.01253531E-11 | -3.29559355E-15 | 7.33617239E-19 | -8.72083684E-23 | 6.00312066E-27 | -1.30286882E-31 |
+| 4 | 0 | 2.40106346E-07 | -1.01253531E-11 | -3.29559355E-15 | 7.33617239E-19 | -8.72083684E-23 | 6.00312066E-27 | -1.80286882E-31 |
 | 7 | 0 | 4.1800937E-08 | -2.90287476E-12 | -6.63126937E-17 | -1.02006062E-20 | 1.19401776E-24 | -3.86272749E-29 | 1.07942556E-33 |
 | 10 | 0 | 1.02570958E-08 | 1.91710967E-13 | -2.01472753E-17 | -9.85838048E-22 | 8.93935503E-26 | -2.25592871E-30 | 6.58672348E-36 |
 | 23 | 0 | 1.54526224E-07 | 5.83194952E-12 | 3.45258425E-16 | 3.91617672E-20 | 4.12332466E-25 | 3.60449958E-28 | 5.30220523E-32 |
@@ -135,6 +135,9 @@ with the index 0.999712.
 
 ## Notes
 
+- Misprint: the term C7 (A16) of surface 4 is printed as -1.30286882e-31. -1.80286882e-31 is used.
+  Light from the edge of the field shows it: as printed the blur in the image is 13 micrometers
+  there, with this value 0.6 micrometer.
 - Stop: the table does not name it. The separate plane in the wide part near the wafer is taken.
 - The whole length from reticle to wafer is 1321.62 mm.
 - Aperture: the numerical aperture 0.95 at the image is printed. The one at the object is this times

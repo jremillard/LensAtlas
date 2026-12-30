@@ -90,7 +90,7 @@ front of it.
 | 14 | 0 | -2.178001E-09 | 4.103517E-13 | -1.817801E-17 | 5.715837E-22 | -1.027112E-26 | 8.042716E-32 |
 | 15 | 0 | 4.46348E-09 | 3.163776E-14 | 7.085203E-19 | 0 | 3.066558E-28 | 0 |
 | 17 | 0 | -1.282492E-08 | 3.641378E-13 | -2.566752E-17 | 6.095086E-22 | -8.993226E-27 | -1.018383E-31 |
-| 20 | 0 | 2.891714E-08 | 3.794681E-12 | 1.766293E-16 | -1.533138E-20 | 6.283744E-24 | -5.389611E-28 |
+| 20 | 0 | 2.691714E-08 | 3.794681E-12 | 1.766293E-16 | -1.533138E-20 | 6.283744E-24 | -5.389611E-28 |
 | 21 | 0 | -2.046926E-07 | 8.688717E-12 | 4.769864E-16 | -8.554569E-20 | 5.836557E-24 | -1.386454E-27 |
 | 24 | 0 | 1.946135E-08 | 5.791056E-12 | -3.912959E-16 | 4.417233E-20 | -3.35901E-24 | 9.801933E-29 |
 | 26 | 0 | 2.141413E-09 | -8.073433E-13 | -6.990201E-16 | 6.444734E-20 | -3.453019E-24 | 7.077619E-29 |
@@ -111,6 +111,9 @@ front of it.
 
 ## Notes
 
+- Misprint: the term A (A4) of surface 20 is printed as 2.891714e-08. 2.691714e-08 is used. Light
+  from the edge of the field shows it: as printed the blur in the image is 9 micrometers there, with
+  this value below 0.1 micrometer.
 - Correction: five numbers of the table are misprinted. The lens at the first mirror is 16.000 thick
   on the way there and 15.000 on the way back, and 15 is taken. Its term C is e-016 and e-018, and
   e-016 is taken. The second term C of the surface with radius -2026.523 differs in the third digit,

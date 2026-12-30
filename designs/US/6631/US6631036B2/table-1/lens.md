@@ -26,7 +26,7 @@ the beam is lost at the holes. All lenses are of quartz glass.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z. It is negative after an odd number of
   mirrors.
-- The index at 193.38 nm, the wavelength of the patent: SiO2 1.56028895.
+- The index at 193.38 nm, the wavelength of the patent: SiO2 1.56006.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -104,7 +104,7 @@ the beam is lost at the holes. All lenses are of quartz glass.
 | 60 | sphere | 604.7733 | 8.6625 | air |  |
 | 61 | sphere | infinity |  |  | image |
 
-SiO2 is fused silica with the index 1.56028895. A mirror sends the light back into the material in
+SiO2 is fused silica with the index 1.56006. A mirror sends the light back into the material in
 front of it.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
@@ -132,11 +132,12 @@ front of it.
 - Correction: the last distance is printed as .6625. The table gives 8.661, so the first digit is
   lost and 8.6625 is taken.
 - The mirrors follow the formula h²/(2R) + c1 h⁴ + ..., a parabola with extra terms, so K is -1.
-- The index of quartz glass is not printed. 1.56028895 at 193.4 nm is used, as in other patents of
-  the time.
+- The index of quartz glass is not printed. 1.56006 at 193.38 nm, measured against the gas between
+  the lenses, is used, because the image is sharpest with it: a blur of 0.1 micrometer everywhere in
+  the field. With 1.56029, the usual value at 193.30 nm, it would be up to 2 micrometers.
 - Aperture: the numerical aperture 0.7 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the patent gives the image diameter, 27 mm.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
-  differences of about 0.2 wavelength. A wrong digit would give much more.
+  differences of about 0.06 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.

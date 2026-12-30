@@ -123,6 +123,8 @@ front of it.
 - The exponent of the term C of surface 28 is cut off, "0.123240E-1". E-16 fits best and is taken.
 - Look again: 3.6 wavelengths of path difference are left, so one more number, perhaps in a radius
   near the end of the first group, has a small misprint. Which one could not be found from the text.
+  Away from the axis it is worse: the blur grows from 3 micrometers there to 30 at the edge of the
+  field.
 - The surfaces 21, 23 and 24 are curved in the listing but have air on both sides. They only help
   the drawing and are plane here.
 - The aspheric terms A, B, C, D of the listing are A4, A6, A8, A10.
