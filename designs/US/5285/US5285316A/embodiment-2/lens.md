@@ -29,18 +29,18 @@ aspheric surfaces. The focal length is 5.563 to 42.751 mm. The table gives 5 pos
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 11. No expected value depends on it.
+- Stop: surface 11. It moves with the zoom.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: image heights up to 3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | d5 | d10 | d12 | d18 | d20 |
-|---|---|---|---|---|---|---|
-| 1 | 5.563 | 0.5 | 13.5 | 7.5 | 0 | 6.030704 |
-| 2 | 8.153 | 3.5 | 10.5 | 6.25 | 1.25 | 6.03006 |
-| 3 | 13.102 | 6.5 | 7.5 | 4.8 | 2.7 | 6.03693 |
-| 4 | 28.694 | 10.5 | 3.5 | 3.86 | 3.64 | 6.032888 |
-| 5 | 42.751 | 12.5 | 1.5 | 6.51 | 0.99 | 6.035276 |
+| position | focal length | d5 | d10 | d13 | d19 | d21 | d11 |
+|---|---|---|---|---|---|---|---|
+| 1 | 5.563 | 0.5 | 7 | 7.5 | 0 | 6.030704 | 6.5 |
+| 2 | 8.153 | 3.5 | 4 | 6.25 | 1.25 | 6.03006 | 6.5 |
+| 3 | 13.102 | 6.5 | 3 | 4.8 | 2.7 | 6.03693 | 4.5 |
+| 4 | 28.694 | 10.5 | 2 | 3.86 | 3.64 | 6.032888 | 1.5 |
+| 5 | 42.751 | 12.5 | 1 | 6.51 | 0.99 | 6.035276 | 0.5 |
 
 ## Prescription
 
@@ -56,23 +56,24 @@ aspheric surfaces. The focal length is 5.563 to 42.751 mm. The table gives 5 pos
 | 8 | -7.952 | 0.72 | 1.7762 | element 5 |
 | 9 | 5.84 | 2.24 | 1.81264 | element 6 |
 | 10 | -149.759 | d10 | air |  |
-| 11 | 13.97624 | 2.5 | 1.59143 | element 7, asphere |
-| 12 | -84.969 | d12 | air |  |
-| 13 | 10.786 | 3 | 1.67341 | element 8 |
-| 14 | -17.149 | 0.5 | air |  |
-| 15 | -16.579 | 0.72 | 1.81264 | element 9 |
-| 16 | 12.562 | 0.48 | air |  |
-| 17 | 13.327647 | 2.9 | 1.59143 | element 10, asphere |
-| 18 | -17.889 | d18 | air |  |
-| 19 | infinity | 6.4 | 1.51825 | element 11 |
-| 20 | infinity | d20 | air | to the image |
+| 11 | infinity | d11 | air | stop |
+| 12 | 13.97624 | 2.5 | 1.59143 | element 7, asphere |
+| 13 | -84.969 | d13 | air |  |
+| 14 | 10.786 | 3 | 1.67341 | element 8 |
+| 15 | -17.149 | 0.5 | air |  |
+| 16 | -16.579 | 0.72 | 1.81264 | element 9 |
+| 17 | 12.562 | 0.48 | air |  |
+| 18 | 13.327647 | 2.9 | 1.59143 | element 10, asphere |
+| 19 | -17.889 | d19 | air |  |
+| 20 | infinity | 6.4 | 1.51825 | element 11 |
+| 21 | infinity | d21 | air | to the image |
 
 Materials are the refractive index. The patent prints no Abbe numbers.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 11 | -0.00294 | -7.3863E-05 | -1.5729E-06 | 7.2735E-09 |
-| 17 | 0.2764 | -3.5839E-04 | -1.5152E-06 | -2.0539E-08 |
+| 12 | -0.00294 | -7.3863E-05 | -1.5729E-06 | 7.2735E-09 |
+| 18 | 0.2764 | -3.5839E-04 | -1.5152E-06 | -2.0539E-08 |
 
 ## Expected results
 
@@ -93,6 +94,7 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 - The patent calls K the eccentricity; its formula is only printed as a picture. The rays come
   together if the root in it is 1 - K C² Y², so a sphere has K = 1. The conic constants here are the
   printed ones minus 1.
-- The stop moves between surfaces 10 and 11; the text gives several ways.
 - Position 4 of the table (f = 19.100) repeats the spaces of position 3, a misprint. It is left out.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The stop distances are column B_o' of a table in the text: 6.5, 6.5, 4.5, 2.5, 1.5 and 0.5 mm in
+  front of the third group for its six positions (the fourth is left out here).

@@ -32,7 +32,7 @@ and 1 aspheric surface. The focal length is 20.5998 to 33.9996 mm at f/2.89, wit
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 2. No expected value depends on it.
+- Stop: not given. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -100,3 +100,5 @@ Materials are index / Abbe number.
 - The surface with the aspheric terms also has a term with h^2 (0.006879), so its radius on the axis
   differs from the printed one.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The text puts the diaphragm between the second and the third lens group (surfaces 11 and 12),
+  without a distance.

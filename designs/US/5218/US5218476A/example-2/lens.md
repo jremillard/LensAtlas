@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 28.9 to 77.37 mm at f/4 to 8.9, with a ha
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 6. No expected value depends on it.
+- Stop: not given. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -97,3 +97,5 @@ Materials are index / Abbe number.
 - The A6 of surface 10 is printed as 17308280 x 10^-7, without "0." in front. The other examples
   have 0.17308280 x 10^-7.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The text says that the stop moves with the second lens group (surfaces 7 to 16) and lies inside it
+  or behind it; the place is only drawn.

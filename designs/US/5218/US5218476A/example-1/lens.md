@@ -32,7 +32,7 @@ to 15.2 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 6. No expected value depends on it.
+- Stop: not given. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The text says that the stop moves with the second lens group (surfaces 7 to 16) and lies inside it
+  or behind it; the place is only drawn.
