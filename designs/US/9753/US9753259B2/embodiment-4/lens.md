@@ -28,7 +28,6 @@ with a half field of 70 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -62,14 +61,14 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -3.895753 | -6.872493E-04 | -5.713381E-05 | -4.922138E-07 | 4.37928E-08 |
-| 4 | -1.5305419 | -5.196963E-04 | -9.126514E-05 | 7.401893E-06 | -1.324272E-06 |
-| 8 | 0.287252 | 4.118629E-04 | -1.136292E-05 | -2.276806E-06 | 9.598033E-08 |
-| 9 | -1.07238133 | 8.346616E-05 | 3.769059E-06 | -9.982125E-07 | 7.401288E-08 |
-| 10 | -2.102549 | -3.694356E-04 | -6.297694E-05 | 2.259523E-06 | -4.631574E-07 |
-| 11 | -1.03507269 | 3.892551E-04 | 4.799095E-05 | 8.167494E-06 | -3.644669E-07 |
-| 12 | -0.91842196 | 0.002276216 | 1.211605E-04 | -4.236754E-07 | 3.715526E-07 |
-| 13 | -17.79229 | 0.001527674 | 6.710888E-05 | -4.237391E-06 | 4.259586E-08 |
+| 3 | -2.895753 | -6.872493E-04 | -5.713381E-05 | -4.922138E-07 | 4.37928E-08 |
+| 4 | -0.5305419 | -5.196963E-04 | -9.126514E-05 | 7.401893E-06 | -1.324272E-06 |
+| 8 | 1.287252 | 4.118629E-04 | -1.136292E-05 | -2.276806E-06 | 9.598033E-08 |
+| 9 | -0.07238133 | 8.346616E-05 | 3.769059E-06 | -9.982125E-07 | 7.401288E-08 |
+| 10 | -1.102549 | -3.694356E-04 | -6.297694E-05 | 2.259523E-06 | -4.631574E-07 |
+| 11 | -0.03507269 | -3.892551E-04 | 4.799095E-05 | 8.167494E-06 | -3.644669E-07 |
+| 12 | 0.08157804 | 0.002276216 | 1.211605E-04 | -4.236754E-07 | 3.715526E-07 |
+| 13 | -16.79229 | 0.001527674 | 6.710888E-05 | -4.237391E-06 | 4.259586E-08 |
 
 ## Expected results
 
@@ -105,5 +104,6 @@ Materials are index / Abbe number.
   prescription puts the chief ray at 70 degrees at 2.22.
 - The focus on the axis is not sharp with the printed numbers and F-number. A number may be
   misprinted in the patent.
-- A4 of surface 11: the patent prints -0.000389255. With that number rays don't focus. With the
-  opposite sign they do, so the printed number is a misprint and 0.000389255 is used.
+- K is used as printed. The formula of the patent has (1 + K), and the other embodiments prove it.
+  Rays don't focus well on the axis with the printed table, so one or two of its aspheric numbers
+  must be misprinted. Which ones could not be proven.

@@ -5,7 +5,7 @@
 - example: Table 1, in text.md
 - type: projection lens
 - elements: 7
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -17,8 +17,8 @@
 
 ## Description
 
-A projection lens by Young Optics Inc. from the patent "Fixed-focus lens". It has 7 elements with
-spherical surfaces only. The focal length is 5.193 mm.
+A projection lens by Young Optics Inc. from the patent "Fixed-focus lens". It has 7 elements and 2
+aspheric surfaces. The focal length is 5.193 mm.
 
 ## Conventions
 
@@ -38,8 +38,8 @@ spherical surfaces only. The focal length is 5.193 mm.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 72.065 | 5.52 | 1.49 / 57.4 | element 1 |
-| 2 | 22.487 | 20.3 | air |  |
+| 1 | 72.065 | 5.52 | 1.49 / 57.4 | element 1, asphere |
+| 2 | 22.487 | 20.3 | air | asphere |
 | 3 | -381.932 | 1.84 | 1.74 / 49.3 | element 2 |
 | 4 | 14.974 | 56.12 | air |  |
 | 5 | 30.988 | 3.54 | 1.72 / 38 | element 3 |
@@ -58,6 +58,11 @@ spherical surfaces only. The focal length is 5.193 mm.
 
 Materials are index / Abbe number.
 
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | -78.2722 | 2.707137E-05 | -2.742295E-08 | 1.452793E-11 | -8.520586E-16 |
+| 2 | -7.20955 | 6.415367E-05 | -4.696068E-08 | -8.261424E-11 | 7.961801E-14 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -73,3 +78,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The aspheric table was missing here and was added from the text of the patent.
