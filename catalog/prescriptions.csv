@@ -36988,7 +36988,7 @@ US/8786/US8786958B2/embodiment-1,2014-07-22,even asphere,even asphere,8,14,6,4 6
 US/8786/US8786958B2/embodiment-2,2014-07-22,even asphere,even asphere,12,10,4,4 6 8 10,
 US/8786/US8786958B2/embodiment-4,2014-07-22,even asphere,even asphere,8,14,6,4 6 8 10 12 14,
 US/8786/US8786958B2/embodiment-5,2014-07-22,even asphere,even asphere,8,14,6,4 6 8 10 12 14,
-US/8786/US8786960B2/projection-lens,2014-07-22,even asphere,"conic, even asphere",3,10,4,4 6 8 10,-0.869414
+US/8786/US8786960B2/projection-lens,2014-07-22,even asphere,"conic, even asphere",6,10,4,4 6 8 10,78.1466
 US/8786/US8786961B2/example-3,2014-07-22,even asphere,"conic, even asphere",12,16,7,4 6 8 10 12 14 16,-50
 US/8786/US8786961B2/example-4,2014-07-22,even asphere,"conic, even asphere",12,16,7,4 6 8 10 12 14 16,-50
 US/8786/US8786961B2/example-7,2014-07-22,even asphere,"conic, even asphere",12,16,7,4 6 8 10 12 14 16,-30
@@ -37835,9 +37835,9 @@ US/8947/US8947790B2/embodiment-8,2015-02-03,even asphere,"conic, even asphere",1
 US/8947/US8947790B2/embodiment-9,2015-02-03,even asphere,"conic, even asphere",10,16,7,4 6 8 10 12 14 16,-30
 US/8947/US8947791B2/table-1,2015-02-03,spheres only,sphere,0,,,,
 US/8947/US8947791B2/table-6,2015-02-03,spheres only,sphere,0,,,,
-US/8947/US8947792B2/example-1,2015-02-03,odd asphere,"even asphere, odd asphere",1,10,6,4 6 7 8 9 10,
-US/8947/US8947792B2/example-2,2015-02-03,even asphere,even asphere,1,10,4,4 6 8 10,
-US/8947/US8947792B2/example-3,2015-02-03,even asphere,even asphere,1,10,4,4 6 8 10,
+US/8947/US8947792B2/example-1,2015-02-03,odd asphere,"even asphere, odd asphere",4,12,9,4 5 6 7 8 9 10 11 12,
+US/8947/US8947792B2/example-2,2015-02-03,odd asphere,"even asphere, odd asphere",4,12,8,4 6 7 8 9 10 11 12,
+US/8947/US8947792B2/example-3,2015-02-03,even asphere,even asphere,4,10,4,4 6 8 10,
 US/895/US895045A/library-a,1908-08-04,spheres only,sphere,0,,,,
 US/895/US895045A/library-b,1908-08-04,spheres only,sphere,0,,,,
 US/8953/US8953093B2/embodiment-1,2015-02-10,even asphere,"conic, even asphere",2,10,4,4 6 8 10,-1.0388

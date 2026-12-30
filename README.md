@@ -70,8 +70,8 @@ There are **42,518 lenses** from 9,715 sources.
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 27,411 |
-| odd aspheres | 1,576 |
+| even aspheres | 27,353 |
+| odd aspheres | 1,634 |
 | conics | 762 |
 | Forbes polynomials | 27 |
 | freeform polynomials | 884 |
