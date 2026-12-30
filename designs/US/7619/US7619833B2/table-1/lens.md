@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 - Surface 16: the patent prints the radius -1006.2. With that the focal length would be 16.19 mm.
   With 1006.2 it is the printed 16.00 mm and the image falls in the same place as in the sister
   tables, so the minus sign is a misprint.
-- Surface 14 is where the chief rays cross the axis at the when the light falls on the display as
+- Surface 14 is where the chief rays cross the axis when the light falls on the display as
   the lens needs it for a sharp picture.
 - The rows are numbered in order. The patent also prints group numbers such as 111.
 - Focal lengths are printed for 550 nm, indices for the d line; the difference is usually below 0.1
