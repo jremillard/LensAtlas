@@ -1,25 +1,27 @@
-# Zoom lens, 10 elements, 36 to 36.91 mm, f/3.6 to 4
+# Lens with several focus positions, 10 elements, 36 to 36.91 mm, f/3.6 to 4
 
 - lens: US6490101B2/embodiment-3
 - source: US6490101B2
 - example: Embodiment 3, in text.md
-- type: zoom lens
+- type: lens with several focus positions
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 36 to 36.91
 - f_number: 3.6 to 4
 - half_field_deg: 44.8
+- magnification: 0 to -0.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Wide-angle lens system". It has
-10 elements and 2 aspheric surfaces. The focal length is 36 to 36.91 mm at f/3.6 to 4, with a half
-field of 44.8 degrees. The table gives 3 positions.
+A lens with several focus positions by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent
+"Wide-angle lens system". It has 10 elements and 2 aspheric surfaces. The focal length is 36 to
+36.91 mm at f/3.6 to 4, with a half field of 44.8 degrees. It is used at a magnification of 0 to
+-0.2. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,17 +33,17 @@ field of 44.8 degrees. The table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
-| position | focal length | F-number | half field (deg) | d11 | d19 |
-|---|---|---|---|---|---|
-| 1 | 36 | 3.6 | 44.8 | 13.534 | 57.798278 |
-| 2 | 36.11 | 3.65 | not given | 12.588 | 57.841333 |
-| 3 | 36.91 | 4 | not given | 5.792 | 58.158437 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d11 | d19 |
+|---|---|---|---|---|---|---|---|
+| 1 | 36 | 3.6 | 44.8 | infinity | 0 | 13.534 | 57.79828 |
+| 2 | 36.11 | 3.65 | 44.8 | 1435.908 | -0.025 | 12.588 | 58.74405 |
+| 3 | 36.91 | 4 | 44.8 | 178.1176 | -0.2 | 5.792 | 65.54002 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,7 +85,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 3 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 57.8 | mm | 0.231 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 36.11 | mm | 0.144 | printed | lens table of Embodiment 3 in text.md |
+| bf_2 | paraxial image from the last surface | position 2 | 58.75 | mm | 0.23 | printed | lens table of Embodiment 3 in text.md |
 | f_3 | focal length | position 3 | 36.91 | mm | 0.148 | printed | lens table of Embodiment 3 in text.md |
+| bf_3 | paraxial image from the last surface | position 3 | 65.54 | mm | 0.23 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -91,6 +95,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints "W = 44.8" without explaining it. It is the half field: the text names a half
+  angle of view of about 44 degrees.
+- The patent prints the magnification 0, -0.025, -0.2 but no object distance. The object distance
+  and the last thickness are calculated from it. The printed focal lengths are those for an object
+  at infinity.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
@@ -98,7 +107,3 @@ Materials are index / Abbe number.
   printed, the focal length does not follow from the table. A program tried every single wrong
   digit, lost sign and shifted decimal point. This is the change that gives the printed focal length
   at every position and the sharpest picture.
-- Object: the second and third position are the settings for a close object, at the magnifications
-  -0.025 and -0.2. The file gives them with the object at infinity, as the printed focal lengths
-  are. The printed back focus, 58.75 and 65.54, belongs to the close object: it is the calculated
-  one plus 0.025 and 0.2 times the focal length.

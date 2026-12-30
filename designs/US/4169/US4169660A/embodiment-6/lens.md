@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 100 to 190.975
 - f_number: 3.5
+- half_field_deg: 31
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Nippon Kogaku K.K. from the patent "Wide-angle zoom lens system". It has 10 elements
-with spherical surfaces only. The focal length is 100 to 190.975 mm at f/3.5. The table gives 3
-positions.
+with spherical surfaces only. The focal length is 100 to 190.975 mm at f/3.5, with a half field of
+31 degrees at the shortest focal length. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +32,14 @@ positions.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d8 | d19 |
-|---|---|---|---|---|
-| 1 | 100 | 3.5 | 91.158 | 118.757 |
-| 2 | 137.404 | 3.5 | 39.1274 | 144.577 |
-| 3 | 190.975 | 3.5 | 0.1063 | 181.577 |
+| position | focal length | F-number | half field (deg) | d8 | d19 |
+|---|---|---|---|---|---|
+| 1 | 100 | 3.5 | 31 | 91.158 | 118.757 |
+| 2 | 137.404 | 3.5 | not given | 39.1274 | 144.577 |
+| 3 | 190.975 | 3.5 | not given | 0.1063 | 181.577 |
 
 ## Prescription
 

@@ -86,9 +86,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36 | mm | 0.144 | printed | lens table of Embodiment 4 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 57.8 | mm | 0.231 | printed | lens table of Embodiment 4 in text.md |
 | f_2 | focal length | position 2 | 36.11 | mm | 0.144 | printed | lens table of Embodiment 4 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 58.75 | mm | 0.235 | printed | lens table of Embodiment 4 in text.md |
+| bf_2 | paraxial image from the last surface | position 2 | 58.75 | mm | 0.235 | printed | lens table of Embodiment 4 in text.md |
 | f_3 | focal length | position 3 | 36.94 | mm | 0.148 | printed | lens table of Embodiment 4 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 65.61 | mm | 0.262 | printed | lens table of Embodiment 4 in text.md |
+| bf_3 | paraxial image from the last surface | position 3 | 65.61 | mm | 0.262 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -101,5 +101,3 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The patent prints the magnification 0, -0.025, -0.2 but no object distance. The object distance
   and the last thickness are calculated from it.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 57.8505),
-  `bf_3` (calculated 58.2217). The patent prints spaces for this position that do not give them.
