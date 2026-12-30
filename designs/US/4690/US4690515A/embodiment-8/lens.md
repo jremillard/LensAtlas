@@ -75,8 +75,7 @@ Materials are index / Abbe number.
   magnification.
 - The patent prints the magnification as 8, from the tube to the screen. Here the light comes from
   the screen.
-- Wavelength: the patent does not say it. The indices are those of the same makers' patent
-  US4704009A for 546 nm.
+- Wavelength: the text says that the indices are those for the e line, 546 nm.
 - With this magnification the paraxial image lies 12.28 behind the last surface. The table ends at
   11.3. The magnification is printed with few digits, and the best focus of such a fast lens is not
   the paraxial one.

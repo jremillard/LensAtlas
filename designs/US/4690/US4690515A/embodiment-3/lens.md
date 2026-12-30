@@ -75,8 +75,7 @@ Materials are index / Abbe number.
   magnification.
 - The patent prints the magnification as 8, from the tube to the screen. Here the light comes from
   the screen.
-- Wavelength: the patent does not say it. The indices are those of the same makers' patent
-  US4704009A for 546 nm.
+- Wavelength: the text says that the indices are those for the e line, 546 nm.
 - Aspheres: the description of the patent has +1.59536 x 10^-11 for A6 of surface 1 and +2.43279 x
   10^-14 for A8 of surface 2, its claim has both with a minus. Only with the minus does the light on
   the axis meet in one point (blur 0.1 mm instead of 12 mm).

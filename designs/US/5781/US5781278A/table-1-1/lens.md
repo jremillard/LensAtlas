@@ -29,7 +29,7 @@ of lenses, telecentric on both sides.
 ## System
 
 - Object at a distance of 83.64 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 36. No expected value depends on it.
 - Numerical aperture at the object 0.15.
 - Field: image heights up to 13.35.
 - Image plane at the printed distance, the last thickness.
@@ -111,13 +111,13 @@ The number in the material column is the index at 365 nm.
 
 ## Notes
 
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 36 the middle rays reach the image nearly straight, so that is the best guess.
 - Aperture: the patent gives the numerical aperture at the image, 0.6. The one at the object is
   calculated with the magnification.
 - Misprint: the patent prints 128677.136 for the radius of surface 1. The magnification is then
   0.2491 and the image lies 0.02 mm too far. With 12677.136 both agree with the print and the light
   on the axis meets much better in one point. 12677.136 is used.
-- Stop: the text says it lies between the first and the second positive lens of the fifth group,
-  without a distance.
 - Field: 26.7 mm is the diameter on the wafer. The height is half of it.
 - With this correction the path difference on the axis at NA 0.6 is 0.011 of a wavelength, so the
   rest of the table is right.

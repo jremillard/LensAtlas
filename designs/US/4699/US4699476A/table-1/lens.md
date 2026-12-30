@@ -33,7 +33,7 @@ the tube that flattens the field. Three surfaces are aspheric.
 ## System
 
 - Object at a distance of 750 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 2. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -73,6 +73,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text only says that it lies close to the weak first lens. The space behind that lens,
+  surface 2, is taken.
 - The patent prints the magnification as 8.3, from the tube to the screen. Here the light comes from
   the screen.
 - The object is the screen. Its distance is the printed throw. The patent does not say from where it

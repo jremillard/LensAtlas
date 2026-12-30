@@ -30,7 +30,7 @@ A reduction lens for wafer steppers with ultraviolet light of 193 nm, by Carl Ze
 ## System
 
 - Object at a distance of 55.106 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 40.
 - Numerical aperture at the object 0.18125.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -117,6 +117,8 @@ The number in the material column is the index at 193.3 nm.
 
 ## Notes
 
+- Stop: the text puts it between the negative lens at the end of the doublet D1 and the first lens
+  of the doublet D2. That is the space of 0.75 behind surface 40.
 - Aperture: the patent gives the numerical aperture at the image, 0.725. The one at the object is
   calculated with the magnification.
 - Misprint: the patent prints +6.387609e-22 for C4 of the asphere on lens L24. Then the path
