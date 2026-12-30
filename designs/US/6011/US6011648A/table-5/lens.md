@@ -32,7 +32,7 @@ resin". It has 2 elements and 4 aspheric surfaces. The focal length is 31 to 48.
 ## System
 
 - Object at infinity.
-- Stop: surface 1.
+- Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -49,8 +49,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | d1 | air | stop |
-| 2 | infinity | 0.736 | air |  |
+| 1 | infinity | d1 | air |  |
+| 2 | infinity | 0.736 | air | stop |
 | 3 | -14.496 | 5.381 | 1.51728 / 69.43 | element 1, asphere |
 | 4 | -7.345 | d4 | air | asphere |
 | 5 | -21.277 | 6.133 | 1.62017 / 24.01 | element 2, asphere |
@@ -82,5 +82,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent shows two diaphragms, S1 at surface 1 and S2 at surface 2. The first is taken as the
-  stop.
+- The patent shows two diaphragms, S1 at surface 1 and S2 at surface 2, and does not say which one
+  sets the F-number. S2 is taken: with it the oblique beams at positions 2 and 3 are about 15 times
+  sharper than with S1.
