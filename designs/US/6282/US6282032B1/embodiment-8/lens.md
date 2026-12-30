@@ -98,7 +98,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 17 | 0 | 4.466E-04 | 4.166E-06 | 6.631E-07 | -2.89E-08 |
-| 24 | 0 | -2.876E-04 | -3.022E-07 | -2.319E-07 | 6.13E-09 |
+| 24 | 0 | -2.876E-05 | -3.022E-07 | -2.319E-07 | 6.13E-09 |
 
 ## Expected results
 
@@ -114,4 +114,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: the term B (r^4) of surface 24 is printed -2.876 x 10^-4 and taken as -2.876 x
+  10^-5. With the printed power the rays of the edge of the pupil miss the focus by 0.017 mm at the
+  wide-angle end (focal length 1) and by 0.07 mm at the other end; with 10^-5 they meet within
+  0.0005 and 0.003 mm, as in the other embodiments. No other change of one sign or power helps.
 - The table was read by an AI from the text of the patent and traced before it was taken.

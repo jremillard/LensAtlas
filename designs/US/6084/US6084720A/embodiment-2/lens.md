@@ -9,6 +9,7 @@
 - materials: index and Abbe number
 - configurations: 3
 - object: infinity
+- half_field_deg: 26 to 9.25
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -29,14 +30,14 @@ upright are listed as plane blocks of plastic, so the light path is unfolded.
 
 - Object at infinity.
 - Stop: surface 13, the pupil of the eye, diameter 4.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.431 | 7.47 | 2.6 | 1.97 |
-| 2 | 0.621 | 4.07 | 3.73 | 4.24 |
-| 3 | 1.145 | 0.45 | 0.45 | 11.14 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.431 | 26 | 7.47 | 2.6 | 1.97 |
+| 2 | 0.621 | not given | 4.07 | 3.73 | 4.24 |
+| 3 | 1.145 | 9.25 | 0.45 | 0.45 | 11.14 |
 
 ## Prescription
 

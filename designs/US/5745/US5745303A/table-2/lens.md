@@ -35,7 +35,7 @@ and 2 aspheric surfaces. The focal length is 26 to 35.01 mm at f/9.6 to 11.3, wi
 - Stop: 0.7 behind surface 4, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane at the printed distance, the last thickness.
+- Image: a sphere with the radius -100, its vertex at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d2 | d4 |
 |---|---|---|---|---|---|
@@ -78,6 +78,8 @@ Materials are index / Abbe number.
 
 - Misprint corrected: radius 3 is printed 3.821 and taken as 5.821. The printed curvature 0.17179 is
   its reciprocal, and the focal length of the lens is then 15.79 as printed.
-- At the edge of the picture the light is spread over 0.3 to 0.9 mm with the aspheric terms as
-  printed.
+- The film is curved: the text gives the image surface a radius of 100 mm. With the center of
+  curvature on the side of the lens the light at 0.9 of the field of the wide-angle end is spread
+  over 0.04 mm instead of 0.17 mm on a flat film, and the picture reaches 21 to 21.5 mm at all
+  positions, the half diagonal of the printed frame (43.267 mm).
 - The table was read by an AI from the text of the patent and traced before it was taken.
