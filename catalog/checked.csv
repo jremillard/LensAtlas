@@ -38650,3 +38650,401 @@ US/9151/US9151932B2/embodiment-2,ok,,
 US/9151/US9151932B2/embodiment-3,ok,,
 US/9151/US9151932B2/embodiment-4,ok,,
 US/9658/US9658056B2/embodiment-1,ok,,
+US/11971/US11971608B2/table-13,corrected,"stop, field, focal length, aspheric terms",
+US/11982/US11982792B2/example-6,corrected,"F-number, field",
+US/12019/US12019214B2/embodiment-2,corrected,"stop, field, focal length",
+US/12019/US12019219B2/embodiment-7,corrected,field,
+US/12025/US12025778B2/example-4,corrected,stop,
+US/12032/US12032127B2/embodiment-2,corrected,"stop, field, focal length",
+US/12032/US12032127B2/embodiment-3,corrected,"stop, field, focal length",
+US/12044/US12044826B2/embodiment-3,corrected,"F-number, focal length, aspheric terms",
+US/12044/US12044826B2/embodiment-4,corrected,"F-number, focal length",
+US/12044/US12044826B2/embodiment-9,corrected,"F-number, focal length, aspheric terms",
+US/12061/US12061316B2/table-7,corrected,"F-number, field",terms printed with three decimals
+US/12066/US12066603B2/example-10,corrected,"F-number, focal length, object distance, aspheric terms, surface table",far and near setting
+US/12066/US12066603B2/example-12,corrected,"F-number, focal length, object distance, aspheric terms, surface table",far and near setting
+US/12066/US12066603B2/example-14,corrected,"F-number, focal length, object distance, aspheric terms, surface table",far and near setting
+US/12072/US12072554B2/table-5,ok,,
+US/12092/US12092796B2/embodiment-1,corrected,"F-number, field",
+US/12092/US12092796B2/embodiment-10,corrected,"F-number, field",
+US/12092/US12092796B2/embodiment-11,corrected,"F-number, field",
+US/12092/US12092796B2/embodiment-2,corrected,"F-number, field",
+US/12092/US12092796B2/embodiment-4,corrected,"F-number, field",
+US/12092/US12092796B2/embodiment-5,corrected,"F-number, field",
+US/12092/US12092796B2/embodiment-6,corrected,"F-number, field",
+US/12092/US12092796B2/embodiment-8,corrected,"F-number, field",
+US/12092/US12092796B2/embodiment-9,corrected,"F-number, field",
+US/12097/US12097805B2/example-1,corrected,stop,
+US/12097/US12097805B2/example-2,corrected,stop,
+US/12097/US12097805B2/example-3,corrected,stop,
+US/12111/US12111448B2/embodiment-1,ok,,
+US/12111/US12111448B2/embodiment-2,corrected,notes,renamed from embodiment-1-lens-table-2
+US/12111/US12111448B2/embodiment-4,corrected,aspheric terms,renamed from embodiment-1-lens-table-4
+US/12117/US12117602B2/example-10,corrected,"F-number, focal length, object distance, surface table",far and near setting
+US/12117/US12117602B2/example-6,corrected,"F-number, focal length, object distance, surface table",far and near setting
+US/12117/US12117602B2/example-8,corrected,"F-number, focal length, object distance, surface table",far and near setting
+US/12117/US12117669B2/example-1,corrected,"F-number, object distance",
+US/12124/US12124006B2/example-1,corrected,"stop, F-number, aspheric terms",
+US/12124/US12124006B2/example-2,corrected,"stop, F-number, field, focal length, aspheric terms",
+US/12124/US12124006B2/example-5,corrected,"stop, F-number, field, focal length, aspheric terms",
+US/12140/US12140738B2/table-5,corrected,"stop, F-number, field, focal length, aspheric terms",edge of the field not sharp
+US/12140/US12140739B2/example-1,ok,,
+US/12140/US12140739B2/example-3,ok,,
+US/12140/US12140739B2/example-4,ok,,
+US/12140/US12140739B2/example-5,ok,,
+US/12140/US12140739B2/table-2,ok,,
+US/12147/US12147017B2/embodiment-4,corrected,F-number,
+US/12147/US12147017B2/embodiment-5,corrected,F-number,edge of the field not sharp
+US/12164/US12164082B2/embodiment-1,corrected,"stop, F-number, field, aspheric terms",
+US/12164/US12164082B2/embodiment-2,corrected,"stop, F-number, field, aspheric terms",
+US/12164/US12164082B2/embodiment-4,corrected,"stop, F-number, field, focal length, aspheric terms",
+US/12164/US12164082B2/embodiment-5,corrected,"stop, F-number, field, focal length, aspheric terms",terms of surfaces 11 to 14 printed as 0
+US/12164/US12164083B2/table-13,corrected,stop,
+US/12164/US12164090B2/table-6,corrected,"stop, F-number, field, aspheric terms",
+US/12181/US12181634B2/example-12,corrected,"stop, field, aspheric terms",
+US/12189/US12189090B2/table-1,unclear,"F-number, aspheric terms","aspheric terms seem to be normalized, radius not told; rays do not meet"
+US/12210/US12210215B2/table-23,corrected,"stop, F-number, field, focal length, aspheric terms",
+US/12216/US12216336B2/embodiment-8,corrected,"stop, field, focal length, aspheric terms",
+US/12235/US12235419B2/table-19,corrected,"F-number, focal length, aspheric terms",
+US/12235/US12235419B2/table-22,corrected,"F-number, aspheric terms",
+US/12235/US12235419B2/table-4,corrected,"F-number, field, aspheric terms",
+US/12235/US12235419B2/table-7,corrected,"F-number, field, aspheric terms",
+US/12235/US12235517B2/embodiment-1,corrected,"stop, F-number, field, focal length",
+US/12242/US12242032B2/example-10,corrected,"stop, F-number, field, focal length",terms printed with few decimals; edge of the field not sharp
+US/12242/US12242032B2/example-11,corrected,"stop, F-number, field, focal length",terms printed with few decimals; edge of the field not sharp
+US/12242/US12242032B2/example-12,corrected,"stop, F-number, field, focal length",terms printed with few decimals; edge of the field not sharp
+US/12242/US12242032B2/example-13,corrected,"stop, F-number, field, focal length",terms printed with few decimals; edge of the field not sharp
+US/12242/US12242032B2/example-14,corrected,"stop, F-number, field, focal length",terms printed with few decimals; edge of the field not sharp
+US/12242/US12242032B2/example-15,corrected,"stop, F-number, field, focal length",terms printed with few decimals; edge of the field not sharp
+US/12242/US12242032B2/example-17,corrected,"stop, F-number, field, focal length",terms printed with few decimals; edge of the field not sharp
+US/12242/US12242032B2/example-5,corrected,"stop, F-number, field, focal length",terms printed with few decimals; edge of the field not sharp
+US/12242/US12242032B2/example-8,corrected,"stop, F-number, field, focal length, aspheric terms",terms printed with few decimals; edge of the field not sharp
+US/12259/US12259528B2/embodiment-2,corrected,"stop, field",edge of the field not sharp
+US/12270/US12270986B1/embodiment-3,corrected,stop,
+US/12287/US12287461B2/example-3,corrected,"stop, F-number, field, aspheric terms",
+US/12287/US12287461B2/example-4,corrected,"stop, F-number, field, aspheric terms",
+US/12287/US12287461B2/example-9,corrected,"stop, F-number, field, aspheric terms",
+US/12298/US12298593B2/example-1,corrected,stop,
+US/12298/US12298593B2/example-11,ok,,
+US/12298/US12298593B2/example-2,corrected,stop,
+US/12298/US12298593B2/example-3,corrected,stop,
+US/12298/US12298593B2/example-4,corrected,stop,
+US/12298/US12298593B2/example-5,corrected,stop,
+US/12298/US12298593B2/example-6,corrected,stop,
+US/12298/US12298593B2/example-8,ok,,
+US/12313/US12313906B2/example-2,corrected,surface table,
+US/12320/US12320958B2/table-1,corrected,F-number,
+US/12320/US12320958B2/table-3,corrected,"F-number, field",
+US/12320/US12320958B2/table-7,corrected,"F-number, field, focal length",
+US/12332/US12332501B2/embodiment-1,corrected,stop,
+US/12332/US12332501B2/embodiment-2,corrected,stop,
+US/12332/US12332501B2/embodiment-3,corrected,stop,
+US/12332/US12332501B2/embodiment-5,corrected,stop,
+US/12375/US12375816B2/example-4,corrected,"stop, F-number, field",
+US/12379/US12379574B2/table-3,unclear,"F-number, field, object distance","aspheric terms seem to be normalized, radius not told; rays do not meet"
+US/12399/US12399348B2/example-6,corrected,"F-number, field, focal length",
+US/12399/US12399348B2/example-7,corrected,"F-number, field, focal length",
+US/12422/US12422649B2/table-1,ok,,
+US/12422/US12422649B2/table-10,ok,,
+US/12422/US12422649B2/table-13,ok,,
+US/12422/US12422649B2/table-7,ok,,
+US/12461/US12461338B2/table-3,ok,,
+US/12461/US12461338B2/table-5,ok,,
+US/12487/US12487435B2/embodiment-1,ok,,
+US/12487/US12487435B2/embodiment-2,ok,,
+US/12487/US12487435B2/embodiment-3,ok,,
+US/12487/US12487435B2/embodiment-4,ok,,
+US/12487/US12487435B2/embodiment-5,ok,,
+US/12487/US12487435B2/embodiment-6,ok,,
+US/12493/US12493167B2/embodiment-3,unclear,"F-number, field, focal length",not sharp at full aperture; a high aspheric term is probably misprinted
+US/12493/US12493167B2/embodiment-5,corrected,"F-number, field, focal length",edge of the field not sharp
+US/12493/US12493167B2/table-1,corrected,"F-number, field",edge of the field not sharp
+US/12504/US12504606B2/embodiment-4,corrected,"stop, F-number, field",
+US/12504/US12504606B2/embodiment-6,corrected,"stop, F-number, field",
+US/12510/US12510736B2/table-1,corrected,notes,"terms printed with three digits, blur at full aperture"
+US/12517/US12517419B2/table-11,corrected,stop,
+US/12517/US12517419B2/table-21,corrected,stop,
+US/12517/US12517419B2/table-5,ok,,
+US/12517/US12517419B2/table-7,corrected,stop,
+US/12517/US12517419B2/table-9,corrected,stop,
+US/12535/US12535659B2/example-4,corrected,"stop, focal length, aspheric terms",
+US/12535/US12535659B2/example-5,corrected,"stop, focal length, aspheric terms",
+US/12566/US12566317B2/example-1,ok,,
+US/12566/US12566317B2/example-5,corrected,F-number,
+US/12571/US12571992B2/lens-table-1,corrected,"F-number, aspheric terms","terms printed with four digits, blur at full aperture"
+US/12571/US12571992B2/lens-table-2,corrected,"F-number, aspheric terms","terms printed with four digits, blur at full aperture"
+US/12571/US12571992B2/lens-table-4,corrected,"F-number, aspheric terms","terms printed with four digits, blur at full aperture"
+US/12571/US12571992B2/lens-table-6,corrected,"F-number, aspheric terms","terms printed with four digits, blur at full aperture"
+US/12585/US12585085B2/table-4,corrected,"F-number, field, focal length",
+US/12585/US12585085B2/table-7,corrected,"F-number, field, focal length, aspheric terms",
+US/12631/US12631854B2/comparative-embodiment,corrected,"stop, field",renamed from embodiment-1
+US/12631/US12631854B2/embodiment-2,corrected,"stop, field, aspheric terms",
+US/12631/US12631854B2/embodiment-4,corrected,"stop, field",
+US/12631/US12631854B2/embodiment-1,corrected,"stop, field, aspheric terms",renamed from table-1
+US/12638/US12638661B2/embodiment-2,corrected,stop,"edge of the field not sharp, as printed"
+US/12638/US12638661B2/embodiment-3,corrected,stop,"edge of the field not sharp, as printed"
+US/12638/US12638661B2/embodiment-4,corrected,stop,"edge of the field not sharp, as printed"
+US/12638/US12638661B2/embodiment-5,corrected,stop,"edge of the field not sharp, as printed"
+US/12638/US12638661B2/table-21,corrected,"stop, F-number, field","edge of the field not sharp, as printed"
+US/12663/US12663615B2/example-1,ok,,
+US/12663/US12663615B2/example-2,ok,,
+US/12674/US12674962B2/embodiment-4,ok,,
+US/12754/US12754395B2/table-11,ok,,
+US/12754/US12754395B2/table-13,corrected,"F-number, aspheric terms",F 7.06 was a piece of an aspheric term
+US/12754/US12754395B2/table-7,corrected,aspheric terms,
+US/12754/US12754399B2/example-3,corrected,stop,
+US/12754/US12754403B2/example-7,corrected,stop,
+US/12754/US12754404B2/example-1,ok,,
+US/12754/US12754404B2/example-3,ok,,
+US/12754/US12754404B2/example-5,corrected,aspheric terms,
+US/12754/US12754404B2/example-6,ok,,
+US/12754/US12754404B2/example-7,ok,,
+US/12761/US12761449B2/example-4,corrected,"focal length, aspheric terms",aspheric terms printed too coarsely for real rays
+US/12761/US12761449B2/example-5,corrected,"focal length, aspheric terms",aspheric terms printed too coarsely for real rays
+US/12761/US12761449B2/example-6,corrected,"focal length, aspheric terms",aspheric terms printed too coarsely for real rays
+US/12791/US12791850B2/example-4,corrected,stop,
+US/12809/US12809124B2/example-2,ok,,
+US/12823/US12823948B2/embodiment-10,corrected,"F-number, aspheric terms",stop not told
+US/12823/US12823948B2/embodiment-11,corrected,"F-number, field, aspheric terms",stop not told
+US/12823/US12823948B2/embodiment-12,corrected,"F-number, field, aspheric terms",stop not told
+US/12823/US12823948B2/embodiment-13,corrected,"F-number, field, aspheric terms",stop not told
+US/12823/US12823948B2/embodiment-16,corrected,"F-number, field",stop not told
+US/12823/US12823948B2/embodiment-17,corrected,"F-number, field",stop not told
+US/12831/US12831099B2/example-1,corrected,"stop, field, aspheric terms",
+US/12831/US12831099B2/example-2,corrected,stop,
+US/12831/US12831099B2/example-3,corrected,stop,
+US/12838/US12838443B2/table-1,ok,,
+US/8116/US8116010B2/example-1,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.2 is printed for the first position
+US/8116/US8116010B2/example-10,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.1 is printed for the first position
+US/8116/US8116010B2/example-11,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.2 is printed for the first position
+US/8116/US8116010B2/example-12,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.2 is printed for the first position
+US/8116/US8116010B2/example-13,corrected,F-number for drawings,F/2.2 is printed for the first position
+US/8116/US8116010B2/example-14,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.2 is printed for the first position
+US/8116/US8116010B2/example-15,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2 is printed for the first position
+US/8116/US8116010B2/example-16,corrected,F-number for drawings,F/2.1 is printed for the first position
+US/8116/US8116010B2/example-2,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.2 is printed for the first position
+US/8116/US8116010B2/example-3,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2 is printed for the first position
+US/8116/US8116010B2/example-4,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.2 is printed for the first position
+US/8116/US8116010B2/example-5,corrected,F-number for drawings,F/2.2 is printed for the first position
+US/8116/US8116010B2/example-6,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.2 is printed for the first position
+US/8116/US8116010B2/example-7,corrected,F-number for drawings,F/2.2 is printed for the first position
+US/8116/US8116010B2/example-8,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.2 is printed for the first position
+US/8116/US8116010B2/example-9,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2 is printed for the first position
+US/8179/US8179606B2/example-5,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8179/US8179606B2/example-6,ok,,
+US/8179/US8179606B2/example-7,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8179/US8179606B2/example-8,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8179/US8179607B2/example-1,corrected,note,printed stop diameter is the radius
+US/8179/US8179607B2/example-2,corrected,note,printed stop diameter is the radius
+US/8179/US8179607B2/example-3,corrected,"stop, F-number",F/2.6 is printed in the text; the plane surface in air is the stop
+US/8199/US8199419B2/example-1,corrected,F-number for drawings,F/2.04 is printed for the first position
+US/8199/US8199419B2/example-2,corrected,F-number for drawings,F/2.05 is printed for the first position
+US/8199/US8199419B2/example-3,corrected,F-number for drawings,F/2.05 is printed for the first position
+US/8199/US8199419B2/example-4,corrected,F-number for drawings,F/2.42 is printed for the first position
+US/8199/US8199419B2/example-5,corrected,F-number for drawings,F/2.06 is printed for the first position
+US/8213/US8213091B2/example-2,corrected,F-number for drawings,F/1.63 is printed for the first position
+US/8213/US8213091B2/example-4,corrected,F-number for drawings,F/1.65 is printed for the first position
+US/8218/US8218252B2/example-1,ok,,
+US/8223/US8223435B2/example-1,ok,,
+US/8223/US8223435B2/example-2,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8223/US8223435B2/example-3,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8223/US8223435B2/example-4,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8223/US8223435B2/example-5,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8223/US8223435B2/example-6,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8228/US8228613B2/example-1,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8228/US8228613B2/example-2,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8228/US8228613B2/example-3,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8228/US8228613B2/example-4,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8270/US8270074B2/example-1,corrected,half field in the head,was only in the system part
+US/8270/US8270074B2/example-2,corrected,half field in the head,was only in the system part
+US/8270/US8270091B2/example-1,corrected,F-number for drawings,F/2.1 is printed for the first position
+US/8270/US8270091B2/example-2,corrected,F-number for drawings,F/2.04 is printed for the first position
+US/8270/US8270091B2/example-3,corrected,F-number for drawings,F/2.05 is printed for the first position
+US/8270/US8270091B2/example-4,corrected,F-number for drawings,F/2.06 is printed for the first position
+US/8270/US8270092B2/example-1,corrected,F-number for drawings,F/1.71 is printed for the first position
+US/8270/US8270092B2/example-10,corrected,F-number for drawings,F/1.62 is printed for the first position
+US/8270/US8270092B2/example-11,corrected,F-number for drawings,F/1.71 is printed for the first position
+US/8270/US8270092B2/example-12,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8270/US8270092B2/example-13,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8270/US8270092B2/example-14,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8270/US8270092B2/example-15,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8270/US8270092B2/example-16,corrected,F-number for drawings,F/1.61 is printed for the first position
+US/8270/US8270092B2/example-17,corrected,F-number for drawings,F/1.56 is printed for the first position
+US/8270/US8270092B2/example-2,corrected,F-number for drawings,F/1.71 is printed for the first position
+US/8270/US8270092B2/example-3,corrected,F-number for drawings,F/1.71 is printed for the first position
+US/8270/US8270092B2/example-4,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8270/US8270092B2/example-5,corrected,F-number for drawings,F/1.54 is printed for the first position
+US/8270/US8270092B2/example-6,corrected,F-number for drawings,F/1.66 is printed for the first position
+US/8270/US8270092B2/example-7,corrected,F-number for drawings,F/1.63 is printed for the first position
+US/8270/US8270092B2/example-8,corrected,F-number for drawings,F/1.61 is printed for the first position
+US/8270/US8270092B2/example-9,corrected,F-number for drawings,F/1.62 is printed for the first position
+US/8320/US8320048B2/example-1,ok,,
+US/8320/US8320048B2/example-2,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8320/US8320048B2/example-3,ok,,
+US/8320/US8320048B2/example-4,ok,,
+US/8320/US8320048B2/example-5,ok,,
+US/8320/US8320048B2/example-6,ok,,
+US/8328/US8328369B2/example-1,corrected,note,printed diaphragm diameters compared with the F-number
+US/8328/US8328369B2/example-2,corrected,note,printed diaphragm diameters compared with the F-number
+US/8328/US8328369B2/example-3,corrected,note,printed diaphragm diameters compared with the F-number
+US/8328/US8328369B2/example-4,corrected,note,printed diaphragm diameters compared with the F-number
+US/8328/US8328369B2/example-5,corrected,note,printed diaphragm diameters compared with the F-number
+US/8328/US8328369B2/example-6,corrected,note,printed diaphragm diameters compared with the F-number
+US/8328/US8328369B2/example-7,corrected,note,printed diaphragm diameters compared with the F-number
+US/8345/US8345354B2/example-1,ok,,
+US/8345/US8345354B2/example-2,ok,,
+US/8345/US8345354B2/example-3,ok,,
+US/8345/US8345354B2/example-4,ok,,
+US/8345/US8345354B2/example-5,ok,,
+US/8345/US8345357B2/comparison-example-1,ok,,
+US/8345/US8345357B2/comparison-example-3,ok,,
+US/8345/US8345357B2/example-1,ok,,
+US/8345/US8345357B2/example-2,ok,,
+US/8345/US8345357B2/example-3,ok,,
+US/8345/US8345357B2/example-4,ok,,
+US/8345/US8345357B2/example-5,ok,,
+US/8345/US8345357B2/example-6,ok,,
+US/8345/US8345357B2/example-7,ok,,
+US/8363/US8363327B2/example-1,ok,,
+US/8363/US8363327B2/example-3,ok,,
+US/8363/US8363327B2/example-4,ok,,
+US/8400/US8400720B2/example-2,ok,,
+US/8400/US8400720B2/example-3,ok,,
+US/8400/US8400720B2/example-4,ok,,
+US/8400/US8400720B2/example-5,ok,,
+US/8441/US8441736B2/comparative-example-1,ok,,
+US/8441/US8441736B2/comparative-example-2,ok,,
+US/8441/US8441736B2/comparative-example-3,ok,,
+US/8441/US8441736B2/comparative-example-4,ok,,
+US/8441/US8441736B2/example-1-1,ok,,
+US/8441/US8441736B2/example-1-2,ok,,
+US/8441/US8441736B2/example-1-3,ok,,
+US/8456/US8456764B2/example-1,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8462/US8462438B2/example-1,ok,,
+US/8462/US8462438B2/example-2,ok,,
+US/8462/US8462438B2/example-3,ok,,
+US/8462/US8462438B2/example-4,ok,,
+US/8462/US8462438B2/example-5,ok,,
+US/8462/US8462438B2/example-6,ok,,
+US/8462/US8462438B2/example-7,ok,,
+US/8462/US8462438B2/example-8,ok,,
+US/8482/US8482851B2/example-1,ok,,
+US/8482/US8482851B2/example-2,ok,,
+US/8482/US8482851B2/example-3,ok,,
+US/8482/US8482851B2/example-4,ok,,
+US/8482/US8482851B2/example-5,ok,,
+US/8482/US8482851B2/example-6,ok,,
+US/8482/US8482851B2/example-7,ok,,
+US/8482/US8482851B2/example-8,ok,,
+US/8482/US8482851B2/example-9,ok,,
+US/8498/US8498066B2/example-1,ok,,
+US/8498/US8498066B2/example-2,ok,,
+US/8503/US8503098B2/example-1,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8503/US8503098B2/example-2,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8503/US8503098B2/example-3,corrected,F-number for drawings,F/1.7 is printed for the first position
+US/8508/US8508853B2/example-1,ok,,
+US/8508/US8508853B2/example-2,ok,,
+US/8508/US8508853B2/example-3,ok,,
+US/8508/US8508853B2/example-4,ok,,
+US/8520/US8520315B2/example-1,corrected,stop,the text says where the stop is; surface 1 was used
+US/8520/US8520315B2/example-2,corrected,stop,the text says where the stop is; surface 1 was used
+US/8573/US8573788B2/example-1,ok,,
+US/8573/US8573788B2/example-3,corrected,stop,the lone plane surface in air is the stop; surface 14 was used
+US/8605/US8605369B2/example-1,corrected,description,name of the company was missing
+US/8605/US8605369B2/example-2,corrected,description,name of the company was missing
+US/8662/US8662679B2/example-1,ok,,
+US/8699/US8699152B2/example-1,corrected,"F-number for drawings, note",printed aperture diameters examined
+US/8699/US8699152B2/example-2,corrected,"F-number for drawings, note",printed aperture diameters examined
+US/8699/US8699152B2/example-3,corrected,"F-number for drawings, note",printed aperture diameters examined
+US/8699/US8699152B2/example-4,corrected,"F-number for drawings, note",printed aperture diameters examined
+US/8760/US8760772B2/example-1,corrected,note,"the text does not say that the display side is telecentric, as the note claimed"
+US/8820/US8820946B2/example-1,ok,,
+US/8820/US8820946B2/example-2,ok,,
+US/8820/US8820946B2/example-3,ok,,
+US/8820/US8820946B2/example-4,ok,,
+US/8820/US8820946B2/example-5,ok,,
+US/8820/US8820946B2/example-6,ok,,
+US/8820/US8820946B2/example-7,ok,,
+US/8820/US8820946B2/example-8,ok,,
+US/8820/US8820946B2/example-9,ok,,
+US/8891/US8891174B2/example-1,ok,,
+US/8891/US8891174B2/example-2,ok,,
+US/8891/US8891174B2/example-3,ok,,
+US/8891/US8891174B2/example-4,ok,,
+US/8891/US8891174B2/example-5,ok,,
+US/8891/US8891174B2/example-6,ok,,
+US/8976/US8976457B2/example-1,ok,,
+US/8976/US8976457B2/example-10,ok,,
+US/8976/US8976457B2/example-11,ok,,
+US/8976/US8976457B2/example-2,ok,,
+US/8976/US8976457B2/example-3,ok,,
+US/8976/US8976457B2/example-4,ok,,
+US/8976/US8976457B2/example-5,ok,,
+US/8976/US8976457B2/example-6,ok,,
+US/8976/US8976457B2/example-7,ok,,
+US/8976/US8976457B2/example-8,ok,,
+US/8976/US8976457B2/example-9,ok,,
+US/8985/US8985776B2/example-1,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8985/US8985776B2/example-2,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/8985/US8985776B2/example-3,ok,,
+US/9013/US9013798B2/example-1,ok,,
+US/9041/US9041848B2/example-1,corrected,note,"the text does not say that the display side is telecentric, as the note claimed"
+US/9041/US9041848B2/example-3,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/9041/US9041848B2/example-4,corrected,note,"the text does not say that the display side is telecentric, as the note claimed"
+US/9041/US9041848B2/example-5,corrected,note,"the text does not say that the display side is telecentric, as the note claimed"
+US/9069/US9069157B2/example-1,corrected,"stop, field",pupil distance and image height are printed below the lens table
+US/9069/US9069157B2/example-2,corrected,"stop, field",pupil distance and image height are printed below the lens table
+US/9069/US9069157B2/example-3,corrected,"stop, field",pupil distance and image height are printed below the lens table
+US/9069/US9069157B2/example-6,corrected,"stop, field",pupil distance and image height are printed below the lens table
+US/9069/US9069157B2/example-7,corrected,"stop, field",pupil distance and image height are printed below the lens table
+US/9069/US9069157B2/example-8,corrected,"stop, field",pupil distance and image height are printed below the lens table
+US/9110/US9110277B2/example-1,ok,,
+US/9110/US9110277B2/example-2,ok,,
+US/9110/US9110277B2/example-3,ok,,
+US/9110/US9110277B2/example-4,ok,,
+US/9110/US9110277B2/example-5,ok,,
+US/9110/US9110277B2/example-6,ok,,
+US/9110/US9110277B2/example-7,ok,,
+US/9122/US9122043B2/example-1,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.4 is printed for the first position
+US/9122/US9122043B2/example-2,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.4 is printed for the first position
+US/9122/US9122043B2/example-3,corrected,stop; F-number for drawings,with the old place of the stop the traced picture was blurred at the edge; F/2.4 is printed for the first position
+US/9134/US9134513B2/example-1,ok,,
+US/9134/US9134513B2/example-2,ok,,
+US/9134/US9134513B2/example-3,ok,,
+US/9164/US9164264B2/example-1,corrected,F-number,printed in the text
+US/9164/US9164264B2/example-2,corrected,F-number,printed in the text
+US/9164/US9164264B2/example-3,corrected,stop; F-number,with the old place of the stop the traced picture was blurred at the edge; printed in the text
+US/9164/US9164264B2/example-4,corrected,F-number,printed in the text
+US/9195/US9195037B2/example-1,ok,,
+US/9195/US9195037B2/example-2,ok,,
+US/9244/US9244257B2/embodiment-1,ok,,
+US/9244/US9244257B2/embodiment-2,ok,,
+US/9244/US9244257B2/embodiment-3,ok,,
+US/9244/US9244257B2/embodiment-4,ok,,
+US/9244/US9244257B2/embodiment-5,ok,,
+US/9256/US9256057B2/example-1,ok,,
+US/9256/US9256057B2/example-2,ok,,
+US/9285/US9285564B2/example-2,ok,,
+US/9285/US9285564B2/example-3,ok,,
+US/9285/US9285574B2/example-1,ok,,
+US/9285/US9285574B2/example-2,ok,,
+US/9285/US9285574B2/example-3,ok,,
+US/9285/US9285574B2/example-4,ok,,
+US/9285/US9285574B2/example-5,ok,,
+US/9285/US9285574B2/example-6,ok,,
+US/9323/US9323032B2/example-1,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/9323/US9323032B2/example-2,ok,,
+US/9323/US9323032B2/example-3,ok,,
+US/9323/US9323032B2/example-4,corrected,stop,with the old place of the stop the traced picture was blurred at the edge
+US/9348/US9348122B2/example-1,corrected,note,"the text does not say that the display side is telecentric, as the note claimed"
+US/9523/US9523842B2/embodiment-1-example-1,ok,,
+US/9523/US9523842B2/embodiment-1-example-2,ok,,
+US/9523/US9523842B2/embodiment-2-example-2,ok,,
+US/9523/US9523907B2/example-1,ok,,
+US/9523/US9523907B2/example-2,ok,,
+US/9523/US9523907B2/example-3,ok,,
+US/9746/US9746652B2/example-11,corrected,F-number for drawings,F/2.56 is printed for the first position
+US/9746/US9746652B2/example-12,corrected,F-number for drawings,F/2.56 is printed for the first position
+US/9746/US9746652B2/example-7,corrected,F-number for drawings,F/2.56 is printed for the first position
+US/9746/US9746652B2/example-8,corrected,F-number for drawings,F/2.56 is printed for the first position
+US/9746/US9746652B2/example-9,corrected,F-number for drawings,F/2.56 is printed for the first position
