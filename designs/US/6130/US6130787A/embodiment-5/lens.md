@@ -59,4 +59,5 @@ Materials are index / Abbe number.
 ## Notes
 
 - The image lies on or very near the last plane surface, where the patent cements the image sensor.
+- The patent says that this lens forms its best image of an object 280 mm away on the last surface.
 - The table was read by an AI from the text of the patent and traced before it was taken.
