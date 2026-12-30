@@ -9,6 +9,8 @@
 - materials: catalog glass
 - configurations: 1
 - object: infinity
+- f_number: 1.79
+- half_field_deg: 60
 - wavelength_um: 0.46
 - reading: AI
 
@@ -29,8 +31,8 @@ all directions alike and the image lies on a sphere.
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the text.
+- F-number 1.79 (focal length divided by entrance pupil diameter).
+- Half field: 60 degrees.
 - Image: surface 8, sphere with the radius -12.04828.
 
 ## Prescription
@@ -67,6 +69,7 @@ Materials are the glass names of the patent.
 
 ## Notes
 
+- F/1.79 on the image side and a full field of 120 degrees are printed in the text above the table.
 - The table gives glass names, not indices. The indices here are those at 0.46 µm from the catalogs
   (TAFD30: Hoya, N-LAF21: Schott, LASF35: Schott, K-GIR79: Sumita).
 - The water in front of the lens is taken with an index of 1.3438.

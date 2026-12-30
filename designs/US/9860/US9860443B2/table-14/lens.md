@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 16
 - f_number: 1.2
+- half_field_deg: 60
 - wavelength_um: 0.7
 - reading: AI
 
@@ -33,7 +34,7 @@ a sphere.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 60 degrees.
 - Image: surface 8, sphere with the radius -15.972.
 
 ## Prescription
@@ -70,6 +71,7 @@ Materials are the glass names of the patent.
 
 ## Notes
 
+- A full field of 120 degrees is printed in the text.
 - The table gives glass names, not indices. The indices here are those at 0.7 µm from the catalogs
   (K-PSFN173: Sumita, K-GIR79: Sumita, KZFS12: Schott).
 - With the catalog indices the focus of the middle rays lies 0.07 mm before the printed image

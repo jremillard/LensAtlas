@@ -76,8 +76,8 @@ makes the image 1.4 times larger.
 | 32 | 24.761 | 6.317 | 1.7847 / 26.3 |  |
 | 33 | 244.995 | 0.1 | air |  |
 | 34 | 71.305 | 8.732 | 1.48749 / 70.4 |  |
-| 35 | -34.15 | 0.1 | air | asphere |
-| 36 | -52.661 | 1.4 | 1.88202 / 37.2 |  |
+| 35 | -34.15 | 0.1 | air |  |
+| 36 | -52.661 | 1.4 | 1.88202 / 37.2 | asphere |
 | 37 | -71.304 | 20.249 | air |  |
 | 38 | infinity | 2 | 1.5168 / 64.2 | plane plate |
 | 39 | infinity | 1 | air |  |
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 35 | -1 | 2.87992E-06 | 8.89594E-10 | 9.50189E-12 |
+| 36 | -1 | 2.87992E-06 | 8.89594E-10 | 9.50189E-12 |
 
 ## Expected results
 
@@ -100,4 +100,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the aspheric terms for surface S7 of the converter (35 here). With them there
+  the image height at the edge is 25.5 mm and the image is blurred by more than 1 mm. On the next
+  surface, S8 (36 here), the edge is sharp and the image height is 21.6 mm, as in the other examples
+  of the patent. So the surface number is a misprint, and the terms stand at 36.
 - The table was read by an AI from the text of the patent and traced before it was taken.
