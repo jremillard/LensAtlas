@@ -35,7 +35,7 @@ and 2 aspheric surfaces. The focal length is 24 to 32 mm at f/9.6 to 11.04, with
 - Stop: 0.7 behind surface 4, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image: a sphere with the radius -100, its vertex at the paraxial focus, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d2 | d4 |
 |---|---|---|---|---|---|
@@ -85,3 +85,7 @@ Materials are index / Abbe number.
 - The focal length of position 2 is a misprint in the patent, 37.62 for about 27.62.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 27.6125). The
   patent means something else, or the number was misread.
+- The film is curved: the text gives the image surface a radius of approximately -100 mm. With it
+  the light at 0.9 of the field of the wide-angle end is spread over 0.04 mm instead of 0.17 mm on a
+  flat film, and the picture reaches 21.6 to 21.8 mm at both ends, the half diagonal of the printed
+  frame (43.267 mm).

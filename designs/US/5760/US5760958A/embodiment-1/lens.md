@@ -85,4 +85,7 @@ Materials are index / Abbe number.
 
 - Misprint corrected: radius 9 is printed -34.746 and taken as -37.746. With it the three focal
   lengths and image distances agree with the printed ones within 0.01 %.
+- The patent writes the asphere with 1 - k (h/r)², where k = 0 would be a parabola (K = -1), and
+  prints k = 0. K = 0, a sphere, is kept: the light on the axis is sharper with it at all three
+  positions. The difference is small.
 - The table was read by an AI from the text of the patent and traced before it was taken.

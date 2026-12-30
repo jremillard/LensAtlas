@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 100.01
 - f_number: 2.8
-- half_field_deg: 41
+- half_field_deg: 42
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -19,7 +19,7 @@
 
 A camera lens by Samsung Aerospace Industries, Ltd. from the patent "Wide-angle photographic lens
 system". It has 8 elements with spherical surfaces only. The focal length is 100.01 mm at f/2.8,
-with a half field of 41 degrees.
+with a half field of 42 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ with a half field of 41 degrees.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 41 degrees.
+- Half field: 42 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

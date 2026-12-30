@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.97 to 11.37
 - f_number: 2.93 to 4.22
+- half_field_deg: 30.15 to 16.05
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,21 +34,21 @@ surfaces. The focal length is 5.97 to 11.37 mm at f/2.93 to 4.22. The table give
 - Object at infinity.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d3 | d9 | d11 | d13 |
-|---|---|---|---|---|---|---|
-| 1 | 5.97 | 2.93 | 13.617 | 4.424 | 1.206 | 0.9901651 |
-| 2 | 8.7 | 3.54 | 8.688 | 6.973 | 1.406 | 0.9795603 |
-| 3 | 11.37 | 4.22 | 6.544 | 9.921 | 1.206 | 0.9652186 |
+| position | focal length | F-number | half field (deg) | d3 | d9 | d11 | d13 |
+|---|---|---|---|---|---|---|---|
+| 1 | 5.97 | 2.93 | 30.15 | 13.617 | 4.424 | 1.206 | 1 |
+| 2 | 8.7 | 3.54 | 20.9 | 8.688 | 6.973 | 1.406 | 1 |
+| 3 | 11.37 | 4.22 | 16.05 | 6.544 | 9.921 | 1.206 | 1 |
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 61.519 | 2 | 1.84666 / 23.8 | element 1 |
-| 2 | -31.975 | 0.7 | 1.7433 / 49.2 | element 2 |
+| 2 | -34.975 | 0.7 | 1.7433 / 49.2 | element 2 |
 | 3 | 8.239 | d3 | air |  |
 | 4 | infinity | 0.6 | air | stop |
 | 5 | 45.508 | 1.5 | 1.60602 / 57.4 | element 3, asphere |
@@ -76,6 +77,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 5.97 | mm | 0.0239 | printed | Table 2 in text.md |
 | f_2 | focal length | position 2 | 8.7 | mm | 0.0348 | printed | Table 2 in text.md |
 | f_3 | focal length | position 3 | 11.37 | mm | 0.0455 | printed | Table 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.006 | printed | Table 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.006 | printed | Table 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.006 | printed | Table 2 in text.md |
 
 ## Printed but not compared
 
@@ -83,8 +87,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The patent prints an image distance of 1.00 behind the plate; the table gives 0.99, 0.98 and 0.97.
-  The ratio of the focal lengths of the second and the first group is 0.679 by the table and 0.682
-  as printed, the ratio of the third group to the whole lens is right (1.971). So one number of the
-  first group is probably printed with a small error that could not be located.
+- Misprint corrected: radius 2 is printed -31.975 and taken as -34.975. The first group then has the
+  printed focal length of -13.968 (-14.023 with the printed radius), the focal lengths are as
+  printed and the image lies 1.00 behind the plate at all three positions, as printed (0.99, 0.98
+  and 0.97 before). The second embodiment has -34.975 at the same place.
+- Field: the field angles 60.3, 41.8 and 32.1 degrees and the group focal lengths are printed in
+  Table 1, which belongs to the same embodiment.
 - The table was read by an AI from the text of the patent and traced before it was taken.

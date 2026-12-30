@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | 0 | 1.3141E-01 | 3.0019E-01 | -5.4953E-01 | 1.4001E+00 |
+| 3 | -1 | 1.3141E-01 | 3.0019E-01 | -5.4953E-01 | 1.4001E+00 |
 
 ## Expected results
 
@@ -90,4 +90,7 @@ Materials are index / Abbe number.
 - Misprint corrected: radius 4 is printed 0.6736 and taken as 0.8736. With it all three focal
   lengths and image distances are as printed.
 - The lengths are printed for a wide-angle focal length of 1.
+- The patent writes the asphere as (y²/R)/(1 + sqrt(1 - k y²/R²)), so its k is 1 + K. It prints k =
+  0, which is K = -1 here. The light at the long end is then seven times as sharp on the axis as
+  with K = 0.
 - The table was read by an AI from the text of the patent and traced before it was taken.
