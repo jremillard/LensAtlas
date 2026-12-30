@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 14.4 to 27.4
 - f_number: 2.9 to 2.91
-- half_field_deg: not given
+- half_field_deg: 57.5 to 37.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by NIKON CORPORATION from the patent "Zoom optical system, optical apparatus and method
 for manufacturing the zoom optical system". It has 19 elements and 3 aspheric surfaces. The focal
-length is 14.4 to 27.4 mm at f/2.9 to 2.91. The table gives 3 positions.
+length is 14.4 to 27.4 mm at f/2.9 to 2.91, with a half field of 57.5 to 37.5 degrees. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +36,14 @@ length is 14.4 to 27.4 mm at f/2.9 to 2.91. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 19.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d11 | d18 | d19 | d24 | d33 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 14.4 | 2.9 | not given | 35.243 | 2 | 2.445 | 17.965 | 38.131371 |
-| 2 | 17 | 2.91 | not given | 24.867 | 5.397 | 4.222 | 13.782 | 40.53652 |
-| 3 | 27.4 | 2.91 | not given | 1.7 | 15.138 | 2.415 | 1.9 | 54.226804 |
+| 1 | 14.4 | 2.9 | 57.5 | 35.243 | 2 | 2.445 | 17.965 | 38.131371 |
+| 2 | 17 | 2.91 | 51.9 | 24.867 | 5.397 | 4.222 | 13.782 | 40.53652 |
+| 3 | 27.4 | 2.91 | 37.5 | 1.7 | 15.138 | 2.415 | 1.9 | 54.226804 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,20 +87,22 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 4 | -0.9527 | 2.13716E-06 |
-| 7 | -1.5149 | 6.13782E-06 |
-| 33 | -4 | 1.14512E-05 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 4 | -0.9527 | 2.13716E-06 | 1.80496E-09 | 2.3569E-12 |
+| 7 | -1.5149 | 6.13782E-06 | -1.61401E-09 | 0 |
+| 33 | -4 | 1.14512E-05 | 1.10533E-08 | 0 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 14.4 | mm | 0.0576 | printed | lens table of Example 3 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.131 | mm | 0.153 | printed | lens table of Example 3 in text.md |
-| f_2 | focal length | position 2 | 17 | mm | 0.068 | printed | lens table of Example 3 in text.md |
+| f_2 | focal length | position 2 | 17 | mm | 0.5 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 27.4 | mm | 0.11 | printed | lens table of Example 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.131 | mm | 0.152524 | printed | lens table of Example 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 40.536 | mm | 0.162144 | printed | lens table of Example 3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 54.226 | mm | 0.216904 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -110,3 +113,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The terms A6 and A8 were missing in the file. The heading of the table reads "A4 AB AB A10" in the
+  text; "AB" stands for A6 and A8.

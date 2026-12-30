@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 2 mm
+# Wide-angle lens, 6 elements, 2 mm, f/2
 
-- lens: US10564398B2/table-1
+- lens: US10564398B2/embodiment-1
 - source: US10564398B2
-- example: Table 1, in text.md
-- type: miniature camera lens
+- example: Embodiment 1, in text.md
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 70
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Rays Optics Inc. from the patent "Lens and manufacturing method thereof".
-It has 6 elements and 10 aspheric surfaces. The focal length is 2 mm.
+A wide-angle lens by Rays Optics Inc. from the patent "Lens and manufacturing method thereof". It
+has 6 elements and 10 aspheric surfaces. The focal length is 2 mm at f/2, with a half field of 70
+degrees.
 
 ## Conventions
 
@@ -32,9 +33,9 @@ It has 6 elements and 10 aspheric surfaces. The focal length is 2 mm.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 70 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -57,7 +58,7 @@ It has 6 elements and 10 aspheric surfaces. The focal length is 2 mm.
 | 15 | infinity | 3.2 | air |  |
 | 16 | infinity | 0.4 | 1.52 / 64.1 |  |
 | 17 | infinity | 0.1 | air |  |
-| 18 | infinity | -0.045668 | air | to the image |
+| 18 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -78,7 +79,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2 | mm | 0.051 | printed | lens table of Table 1 in text.md |
+| f | focal length |  | 2 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

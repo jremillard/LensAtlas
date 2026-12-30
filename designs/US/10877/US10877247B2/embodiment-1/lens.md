@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.312 mm
+# Miniature camera lens, 6 elements, 4.312 mm, f/2
 
 - lens: US10877247B2/embodiment-1
 - source: US10877247B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.312
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 39.16
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 4.312 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 4.312 mm at f/2, with a half field of
+39.16 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 6 elements and 12 aspheric surfaces. The focal length is 4.312 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.247 behind surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.16 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,3 +88,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful: A4 of surface 11.** The patent prints the same A4 for surfaces 10 and 11
+  (-0.092340556), so one of the two was probably copied by mistake. With the printed numbers rays
+  off the axis do not meet in a sharp point. The other lenses of this applicant from the same time
+  have the same fault. The number is as printed.

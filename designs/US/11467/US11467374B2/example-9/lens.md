@@ -1,9 +1,9 @@
-# Telephoto lens, 7 elements, 1.158 mm, f/2.06
+# Wide-angle lens, 7 elements, 1.158 mm, f/2.06
 
 - lens: US11467374B2/example-9
 - source: US11467374B2
 - example: Example 9, in text.md
-- type: telephoto lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.158
 - f_number: 2.06
-- half_field_deg: 5
+- half_field_deg: 53.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Fixed
+A wide-angle lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Fixed
 focal length lens system and camera". It has 7 elements and 10 aspheric surfaces. The focal length
-is 1.158 mm at f/2.06, with a half field of 5 degrees.
+is 1.158 mm at f/2.06, with a half field of 53.5 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ is 1.158 mm at f/2.06, with a half field of 5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 5.0 degrees.
+- Half field: 53.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

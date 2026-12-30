@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 3.57 mm, f/1.799
+# Miniature camera lens, 7 elements, 3.57 mm, f/1.799
 
 - lens: US10558017B2/embodiment-1
 - source: US10558017B2
 - example: Embodiment 1, in text.md
-- type: camera lens
+- type: miniature camera lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
@@ -11,27 +11,30 @@
 - object: infinity
 - focal_length_mm: 3.57
 - f_number: 1.799
-- half_field_deg: not given
+- half_field_deg: 38.92
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has 7 elements
-and 14 aspheric surfaces. The focal length is 3.57 mm at f/1.799.
+A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
+7 elements and 14 aspheric surfaces. The focal length is 3.57 mm at f/1.799, with a half field of
+38.92 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.3 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.92 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,6 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
-- The aspheric table was missing here and was added from the text of the patent. Rays don't focus
-  well with the printed numbers. The numbers are as in the text.
+- **Doubtful: the aspheric terms.** With the printed numbers rays do not meet in a sharp point at
+  the printed F-number. One of the terms is probably misprinted, but no single change was proven.
+  The numbers are as printed.

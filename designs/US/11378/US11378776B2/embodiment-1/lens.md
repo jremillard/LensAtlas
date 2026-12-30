@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.069
 - f_number: 2.04
-- half_field_deg: not given
+- half_field_deg: 39.45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 5 elements and 9 aspheric surfaces. The focal length is 3.069 mm at f/2.04.
+has 5 elements and 9 aspheric surfaces. The focal length is 3.069 mm at f/2.04, with a half field of
+39.45 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 5 elements and 9 aspheric surfaces. The focal length is 3.069 mm at f/2.04.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.042 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.45 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,29 +56,17 @@ has 5 elements and 9 aspheric surfaces. The focal length is 3.069 mm at f/2.04.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | -0.17586 | -3.1117E-02 | 8.9672E-01 | -9.6753E+00 | 5.3995E+01 | -1.7572E+02 | 3.408E+02 | -3.8436E+02 |
-| 2 | 38.516 | -1.7897E-01 | 7.9642E-01 | -5.1654E+00 | 2.4786E+01 | -8.1338E+01 | 1.5554E+02 | -1.5416E+02 |
-| 3 | 93.598 | -2.1693E-01 | 8.1005E-01 | -2.7412E-02 | -9.122E+00 | 2.9518E+01 | -4.9135E+01 | 5.9893E+01 |
-| 4 | 11.167 | -2.0887E-01 | 9.3117E-01 | -3.2792E+00 | 1.6564E+01 | -7.7916E+01 | 2.2423E+02 | -3.6595E+02 |
-| 5 | -12.762 | -3.6379E-01 | 1.4111E+00 | -1.2929E+01 | 7.4409E+01 | -2.6665E+02 | 5.9423E+02 | -8.1253E+02 |
-| 6 | -97.648 | -2.0504E-01 | 3.3605E-01 | -3.9348E+00 | 1.9589E+01 | -5.6427E+01 | 9.8802E+01 | -1.0509E+02 |
-| 7 | 12.447 | 3.6615E-02 | -8.331E-01 | 3.45E+00 | -1.3536E+01 | 3.5039E+01 | -5.4209E+01 | 4.8295E+01 |
-| 9 | -37.613 | -5.4775E-01 | 3.2667E-01 | 7.7335E-02 | -2.1367E-01 | 1.3343E-01 | -4.2995E-02 | 7.608E-03 |
-| 10 | -4.6127 | -3.4555E-01 | 3.5519E-01 | -2.5945E-01 | 1.3424E-01 | -4.9058E-02 | 1.231E-02 | -2.0134E-03 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 1 | 2.2738E+02 | -5.2546E+01 |
-| 2 | 5.7276E+01 | 5.2691E+00 |
-| 3 | -5.6334E+01 | 2.7019E+01 |
-| 4 | 3.1621E+02 | -1.1188E+02 |
-| 5 | 6.2632E+02 | -2.0599E+02 |
-| 6 | 6.2566E+01 | -1.5824E+01 |
-| 7 | -2.2735E+01 | 4.3608E+00 |
-| 9 | -6.7684E-04 | 2.1816E-05 |
-| 10 | 1.9301E-04 | -8.1927E-06 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | -0.17586 | -3.1117E-02 | 8.9672E-01 | -9.6753E+00 | 5.3995E+01 | -1.7572E+02 | 3.408E+02 | -3.8436E+02 | 2.2738E+02 | -5.2546E+01 |
+| 2 | 38.516 | -1.7897E-01 | 7.9642E-01 | -5.1654E+00 | 2.4786E+01 | -8.1338E+01 | 1.5554E+02 | -1.5416E+02 | 5.7276E+01 | 5.2691E+00 |
+| 3 | 93.598 | -2.1693E-01 | 8.1005E-01 | -2.7412E-02 | -9.122E+00 | 2.9518E+01 | -4.9135E+01 | 5.9893E+01 | -5.6334E+01 | 2.7019E+01 |
+| 4 | 11.167 | -2.0887E-01 | 9.3117E-01 | -3.2792E+00 | 1.6564E+01 | -7.7916E+01 | 2.2423E+02 | -3.6595E+02 | 3.1621E+02 | -1.1188E+02 |
+| 5 | -12.762 | -3.6379E-01 | 1.4111E+00 | -1.2929E+01 | 7.4409E+01 | -2.6665E+02 | 5.9423E+02 | -8.1253E+02 | 6.2632E+02 | -2.0599E+02 |
+| 6 | -97.648 | -2.0504E-01 | 3.3605E-01 | -3.9348E+00 | 1.9589E+01 | -5.6427E+01 | 9.8802E+01 | -1.0509E+02 | 6.2566E+01 | -1.5824E+01 |
+| 7 | 12.447 | 3.6615E-02 | -8.331E-01 | 3.45E+00 | -1.3536E+01 | 3.5039E+01 | -5.4209E+01 | 4.8295E+01 | -2.2735E+01 | 4.3608E+00 |
+| 9 | -37.613 | -5.4775E-01 | 3.2667E-01 | 7.7335E-02 | -2.1367E-01 | 1.3343E-01 | -4.2995E-02 | 7.608E-03 | -6.7684E-04 | 2.1816E-05 |
+| 10 | -4.6127 | -3.4555E-01 | 3.5519E-01 | -2.5945E-01 | 1.3424E-01 | -4.9058E-02 | 1.231E-02 | -2.0134E-03 | 1.9301E-04 | -8.1927E-06 |
 
 ## Expected results
 
@@ -94,4 +83,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- **Doubtful: the aspheric terms.** With the printed numbers rays do not meet in a sharp point at
+  the printed F-number. One of the terms is probably misprinted, but no single change was proven.
+  The numbers are as printed.

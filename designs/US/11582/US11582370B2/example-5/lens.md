@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 12.468 to 57.782 mm, f/2.93 to 4.14
+# Zoom lens, 14 elements, 12.468 to 57.7825 mm, f/2.92725 to 4.14033
 
 - lens: US11582370B2/example-5
 - source: US11582370B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 12.468 to 57.782
-- f_number: 2.93 to 4.14
-- half_field_deg: 20.81 to 5.19
+- focal_length_mm: 12.468 to 57.7825
+- f_number: 2.92725 to 4.14033
+- half_field_deg: 20.8124 to 5.1898
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Imaging optical
 system, and imaging device and camera system provided with same". It has 14 elements and 8 aspheric
-surfaces. The focal length is 12.468 to 57.782 mm at f/2.93 to 4.14, with a half field of 20.81 to
-5.19 degrees. The table gives 3 positions.
+surfaces. The focal length is 12.468 to 57.7825 mm at f/2.92725 to 4.14033, with a half field of
+20.8124 to 5.1898 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,16 @@ surfaces. The focal length is 12.468 to 57.782 mm at f/2.93 to 4.14, with a half
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d3 | d11 | d21 | d23 | d25 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 12.468 | 2.92725 | 20.8124 | 0.5 | 31.8886 | 3.0172 | 3.5057 | 2.4622 |
-| 2 | 26.8474 | 3.57203 | 10.8465 | 15.3503 | 10.7749 | 5.5567 | 5.2825 | 7.1401 |
-| 3 | 57.7825 | 4.14033 | 5.1898 | 37.7357 | 1.6792 | 5.0638 | 6.6779 | 18.084 |
+| position | focal length | F-number | half field (deg) | d3 | d11 | d21 | d23 | d25 | d29 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 12.468 | 2.92725 | 20.8124 | 0.5 | 31.8886 | 3.0172 | 3.5057 | 2.4622 | 1.0002 |
+| 2 | 26.8474 | 3.57203 | 10.8465 | 15.3503 | 10.7749 | 5.5567 | 5.2825 | 7.1401 | 1.04282 |
+| 3 | 57.7825 | 4.14033 | 5.1898 | 37.7357 | 1.6792 | 5.0638 | 6.6779 | 18.084 | 0.98032 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,7 +78,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 26 | -40.5108 | 1.5 | 1.72916 / 54.7 | element 14 |
 | 27 | -82.7772 | 11.7 | air |  |
 | 28 | infinity | 4.2 | 1.5168 / 64.2 |  |
-| 29 | infinity | 1 | air | to the image |
+| 29 | infinity | d29 | air | to the image |
 
 Materials are index / Abbe number.
 

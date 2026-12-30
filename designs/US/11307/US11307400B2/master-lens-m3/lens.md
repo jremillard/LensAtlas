@@ -1,8 +1,8 @@
-# Zoom lens, 26 elements, 8.6 to 601.79 mm, f/4.5 to 6.91
+# Zoom lens, 26 elements, 8.6 to 601.79 mm, f/1.8 to 3.11
 
-- lens: US11307400B2/lens-table-3
+- lens: US11307400B2/master-lens-m3
 - source: US11307400B2
-- example: Lens table 3, in text.md
+- example: Master lens M3, in text.md
 - type: zoom lens
 - elements: 26
 - surfaces: sphere, odd asphere
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 8.6 to 601.79
-- f_number: 4.5 to 6.91
-- half_field_deg: not given
+- f_number: 1.8 to 3.11
+- half_field_deg: 32.6 to 0.52
 - wavelength_um: 0.4358
 - reading: program
 
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus". It has
-26 elements and 3 aspheric surfaces. The focal length is 8.6 to 601.79 mm at f/4.5 to 6.91. The
-table gives 3 positions.
+26 elements and 3 aspheric surfaces. The focal length is 8.6 to 601.79 mm at f/1.8 to 3.11, with a
+half field of 32.6 to 0.52 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,17 +32,16 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 27 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: surface 27.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d17 | d26 | d51 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8.6 | 4.5 | not given | 3.03 | 279.71 | 3 | 17.997282 |
-| 2 | 341.65 | not given | not given | 178.18 | 41.91 | 65.65 | 17.999885 |
-| 3 | 601.79 | 6.91 | not given | 184.56 | 15.69 | 85.49 | 18.024619 |
+| 1 | 8.6 | 1.8 | 32.6 | 3.03 | 279.71 | 3 | 17.997282 |
+| 2 | 341.65 | 1.8 | 0.92 | 178.18 | 41.91 | 65.65 | 17.999885 |
+| 3 | 601.79 | 3.11 | 0.52 | 184.56 | 15.69 | 85.49 | 18.024619 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -102,28 +101,24 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 50 | infinity | 13.2 | 1.51633 / 64.15 |  |
 | 51 | infinity | d51 | air | to the image |
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 11 | -2611290 | -7.41007E-07 | 1.14924E-06 | -2.86209E-08 | -4.20242E-10 | 4.68402E-11 | 7.0605E-12 | -6.67517E-13 |
-| 19 | -8091.96 | -1.02923E-07 | 2.7061E-07 | -2.58308E-08 | 1.07566E-09 | -1.15844E-11 | -3.82716E-14 | 3.14187E-15 |
-| 25 | 69.2275 | 7.06566E-07 | -4.53959E-07 | -1.77804E-08 | -6.59771E-11 | 3.13155E-11 | -3.55842E-13 | 8.81552E-16 |
+Materials are index / Abbe number.
 
-| surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
-|---|---|---|---|---|---|---|---|
-| 11 | 1.71748E-14 | -2.87644E-16 | -3.95143E-18 | 1.44174E-18 | -2.50492E-20 | -1.26241E-21 | 2.74832E-23 |
-| 19 | -1.89869E-16 | 2.64931E-18 | 1.74435E-20 | 8.56747E-22 | -2.31461E-23 | -2.81713E-25 | 5.87253E-27 |
-| 25 | -1.48669E-16 | -1.46851E-17 | 8.98957E-20 | 1.62371E-21 | 6.50522E-22 | -1.37737E-23 | 1.24233E-26 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 11 | -2611290 | -7.41007E-07 | 1.14924E-06 | -2.86209E-08 | -4.20242E-10 | 4.68402E-11 | 7.0605E-12 | -6.67517E-13 | 1.71748E-14 | -2.87644E-16 | -3.95143E-18 | 1.44174E-18 | -2.50492E-20 | -1.26241E-21 | 2.74832E-23 |
+| 19 | -8091.96 | -1.02923E-07 | 2.7061E-07 | -2.58308E-08 | 1.07566E-09 | -1.15844E-11 | -3.82716E-14 | 3.14187E-15 | -1.89869E-16 | 2.64931E-18 | 1.74435E-20 | 8.56747E-22 | -2.31461E-23 | -2.81713E-25 | 5.87253E-27 |
+| 25 | 69.2275 | 7.06566E-07 | -4.53959E-07 | -1.77804E-08 | -6.59771E-11 | 3.13155E-11 | -3.55842E-13 | 8.81552E-16 | -1.48669E-16 | -1.46851E-17 | 8.98957E-20 | 1.62371E-21 | 6.50522E-22 | -1.37737E-23 | 1.24233E-26 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 8.6 | mm | 0.051 | printed | lens table of Lens table 3 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 52 | mm | 0.208 | printed | lens table of Lens table 3 in text.md |
-| f_2 | focal length | position 2 | 341.65 | mm | 1.37 | printed | lens table of Lens table 3 in text.md |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 52 | mm | 0.208 | printed | lens table of Lens table 3 in text.md |
-| f_3 | focal length | position 3 | 601.79 | mm | 2.41 | printed | lens table of Lens table 3 in text.md |
-| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 52 | mm | 0.301 | printed | lens table of Lens table 3 in text.md |
+| f_1 | focal length | position 1 | 8.6 | mm | 0.05 | printed | lens table of Master lens M3 in text.md |
+| f_2 | focal length | position 2 | 341.65 | mm | 1.37 | printed | lens table of Master lens M3 in text.md |
+| f_3 | focal length | position 3 | 601.79 | mm | 2.41 | printed | lens table of Master lens M3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 18 | mm | 0.072 | printed | lens table of Master lens M3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 18 | mm | 0.072 | printed | lens table of Master lens M3 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 18 | mm | 0.072 | printed | lens table of Master lens M3 in text.md |
 
 ## Printed but not compared
 
@@ -134,5 +129,4 @@ The spaces d change between the positions. Their numbers are those of the surfac
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 52.2174),
-  `bf_2` (calculated 52.22). The patent means something else, or the number was misread.
+- The F-numbers in the file were those of another master lens of the patent.

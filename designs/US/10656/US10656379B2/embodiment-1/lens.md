@@ -5,20 +5,21 @@
 - example: Embodiment 1, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.183
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 40.015
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
-6 elements and 12 aspheric surfaces. The focal length is 4.183 mm at f/2.
+6 elements and 12 aspheric surfaces. The focal length is 4.183 mm at f/2, with a half field of
+40.015 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.3 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.015 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,18 +60,18 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0.50693 | -1.1225967E-02 | 8.275544E-03 | -1.1638098E-02 | 1.3597078E-02 | -9.959411E-03 | 3.211763E-03 | -2.28566E-04 |
-| 2 | 1.1965 | -1.7917688E-02 | -6.93927E-04 | 2.010762E-03 | 8.97599E-05 | -9.677745E-03 | 7.01961E-03 | -2.500364E-03 |
-| 3 | -17.36 | 3.542657E-03 | -4.8329598E-02 | -2.882794E-03 | 3.3672524E-02 | -6.6939491E-02 | 3.1855171E-02 | -2.905604E-03 |
-| 4 | 8.1405 | -6.266171E-02 | -3.2962073E-02 | -3.5914999E-02 | 5.6165886E-02 | -6.5600252E-02 | 3.3496522E-02 | -4.012621E-03 |
-| 5 | -3882700000000000000000000000000000000000 | -7.3173783E-02 | -4.8310214E-02 | -4.8471481E-02 | -7.110659E-03 | 2.4158409E-02 | 2.714519E-03 | -2.530861E-03 |
-| 6 | -73967000 | -3.2490115E-02 | 5.0352434E-02 | -1.4868942E-01 | 1.6068409E-01 | -9.5065845E-02 | 2.2768551E-02 | 5.57078E-04 |
-| 7 | 4.3773 | -3.4664225E-02 | 4.4423806E-02 | 6.3383247E-02 | -5.4839959E-02 | -1.0786422E-02 | 2.2454412E-02 | -4.861871E-03 |
-| 8 | -0.3598 | 8.732878E-03 | -4.0930683E-02 | 5.9748774E-02 | -3.640046E-02 | 1.6734178E-02 | -2.851292E-03 | 1.19633E-04 |
-| 9 | -7.1048 | 3.29086E-04 | -1.8704355E-01 | 3.7058621E-01 | -4.3324906E-01 | 2.9995841E-01 | -1.1032396E-01 | 1.631166E-02 |
-| 10 | 0.15105 | -1.5593672E-01 | 2.4229187E-01 | -2.5813956E-01 | 1.7175779E-01 | -6.4025755E-02 | 1.23E-02 | -9.6E-04 |
-| 11 | -10.947 | -1.5593672E-01 | 2.8249781E-02 | -1.905793E-03 | -2.37234E-04 | 0 | 0 | 0 |
-| 12 | -5.3218 | -1.0511044E-01 | 1.6127567E-02 | -2.901687E-03 | 3.13051E-04 | 0 | 0 | 0 |
+| 1 | 5.0693E-01 | -0.011225967 | 0.008275544 | -0.011638098 | 0.013597078 | -0.009959411 | 0.003211763 | -0.000228566 |
+| 2 | 1.1965E+00 | -0.017917688 | -0.000693927 | 0.002010762 | 8.97599E-05 | -0.009677745 | 0.00701961 | -0.002500364 |
+| 3 | -1.7360E+01 | 0.003542657 | -0.048329598 | -0.002882794 | 0.033672524 | -0.066939491 | 0.031855171 | -0.002905604 |
+| 4 | 8.1405E+00 | -0.06266171 | -0.032962073 | -0.035914999 | 0.056165886 | -0.065600252 | 0.033496522 | -0.004012621 |
+| 5 | -3.8827E+39 | -0.073173783 | -0.048310214 | -0.048471481 | -0.007110659 | 0.024158409 | 0.002714519 | -0.002530861 |
+| 6 | -7.3967E+07 | -0.032490115 | 0.050352434 | -0.14868942 | 0.16068409 | -0.095065845 | 0.022768551 | 0.000557078 |
+| 7 | 4.3773E+00 | -0.034664225 | 0.044423806 | 0.063383247 | -0.054839959 | -0.010786422 | 0.022454412 | -0.004861871 |
+| 8 | -3.5980E-01 | 0.008732878 | -0.040930683 | 0.059748774 | -0.03640046 | 0.016734178 | -0.002851292 | 0.000119633 |
+| 9 | -7.1048E+00 | 0.000329086 | -0.18704355 | 0.37058621 | -0.43324906 | 0.29995841 | -0.11032396 | 0.01631166 |
+| 10 | 1.5105E-01 | -0.15593672 | 0.24229187 | -0.25813956 | 0.17175779 | -0.064025755 | 1.23E-02 | -9.60E-04 |
+| 11 | -1.0947E+01 | -0.15593672 | 0.028249781 | -0.001905793 | -0.000237234 | 1.57E-05 | 5.14E-06 | -5.04E-07 |
+| 12 | -5.3218E+00 | -0.10511044 | 0.016127567 | -0.002901687 | 0.000313051 | -1.81E-05 | 4.82E-07 | -7.03E-09 |
 
 ## Expected results
 
@@ -87,4 +88,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- The file had the table of inflection points as aspheric terms. The terms are now those of the
+  coefficient table.
+- **Doubtful: A4 of surface 11.** The patent prints the same A4 for surfaces 10 and 11
+  (-0.15593672), so one of the two was probably copied by mistake. With the printed numbers rays off
+  the axis do not meet in a sharp point. The other lenses of this applicant from the same time have
+  the same fault. The number is as printed.

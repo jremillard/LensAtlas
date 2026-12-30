@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 4.847 mm, f/1.55
+# Miniature camera lens, 7 elements, 4.847 mm, f/1.55
 
 - lens: US11435558B2/embodiment-1
 - source: US11435558B2
 - example: Embodiment 1, in text.md
-- type: camera lens
+- type: miniature camera lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,27 +11,30 @@
 - object: infinity
 - focal_length_mm: 4.847
 - f_number: 1.55
-- half_field_deg: not given
+- half_field_deg: 40.275
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It has 7
-elements and 14 aspheric surfaces. The focal length is 4.847 mm at f/1.55.
+A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
+has 7 elements and 14 aspheric surfaces. The focal length is 4.847 mm at f/1.55, with a half field
+of 40.275 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.45 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.275 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -89,4 +92,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.

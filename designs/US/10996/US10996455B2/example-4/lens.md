@@ -1,4 +1,4 @@
-# Endoscope objective, 9 elements, 1.075 to 1.318 mm, f/3.45 to 3.75
+# Endoscope objective, 9 elements, 1.075 to 1.318 mm, f/3.454 to 3.752
 
 - lens: US10996455B2/example-4
 - source: US10996455B2
@@ -8,9 +8,9 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 1.075 to 1.318
-- f_number: 3.45 to 3.75
+- f_number: 3.454 to 3.752
 - half_field_deg: 79.85
 - wavelength_um: 0.5461
 - reading: program
@@ -19,27 +19,27 @@
 
 An endoscope objective by OLYMPUS CORPORATION from the patent "Objective optical system, image
 pickup apparatus, and endoscope". It has 9 elements with spherical surfaces only. The focal length
-is 1.075 to 1.318 mm at f/3.45 to 3.75, with a half field of 79.85 degrees. The table gives 2
+is 1.075 to 1.318 mm at f/3.454 to 3.752, with a half field of 79.85 degrees. The table gives 2
 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the e line (546.1 nm).
+- Refractive index is at the e line (546.1 nm), the Abbe number at the d line (587.6 nm).
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 1.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d7 | d9 | d10 | d12 | d22 |
+| position | focal length | F-number | half field (deg) | object distance | d7 | d9 | d10 | d12 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1.075 | 3.454 | 79.85 | 0.772 | 0.1884 | 0.4165 | 0.6307 | -0.042522 |
-| 2 | 1.318 | 3.752 | not given | 0.0706 | 0.8898 | 0.7444 | 0.3028 | -0.439449 |
+| 1 | 1.075 | 3.454 | 79.85 | 26.3 | 0.772 | 0.1884 | 0.4165 | 0.6307 |
+| 2 | 1.318 | 3.752 | not given | 2.66 | 0.0706 | 0.8898 | 0.7444 | 0.3028 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,7 +68,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 19 | infinity | 0.5 | air |  |
 | 20 | infinity | 0.48 | 1.51825 / 64.14 |  |
 | 21 | infinity | 0.4 | 1.51825 / 64.14 |  |
-| 22 | infinity | d22 | air | to the image |
+| 22 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -76,9 +76,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 1.075 | mm | 0.006 | printed | lens table of Example 4 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 79.85 deg, position 1 | 1 | mm | 0.051 | printed | lens table of Example 4 in text.md |
-| f_2 | focal length | position 2 | 1.318 | mm | 0.006 | printed | lens table of Example 4 in text.md |
+| f_1 | focal length | position 1 | 1.075 | mm | 0.0043 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 1.318 | mm | 0.00527 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -89,5 +88,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 0.675694). The
-  patent means something else, or the number was misread.
