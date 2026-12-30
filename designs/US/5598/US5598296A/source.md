@@ -18,3 +18,8 @@
 ## Lenses in this file
 
 - [embodiment-2](embodiment-2/lens.md)
+- [embodiment-1-fig-3](embodiment-1-fig-3/lens.md)
+- [embodiment-1-fig-5](embodiment-1-fig-5/lens.md)
+- [embodiment-2-fig-9](embodiment-2-fig-9/lens.md)
+- [embodiment-3-fig-11](embodiment-3-fig-11/lens.md)
+- [embodiment-3-fig-13](embodiment-3-fig-13/lens.md)
