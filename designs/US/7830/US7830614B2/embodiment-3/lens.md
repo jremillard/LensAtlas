@@ -32,16 +32,16 @@ f/2.6 to 6.1, with a half field of 42 to 11.5 degrees. The table gives 3 positio
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 6, at the distance s6 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d11 | d13 | d17 |
-|---|---|---|---|---|---|---|---|
-| 1 | 5 | 2.6 | 42 | 17.01 | 4 | 2.74 | 0.590778 |
-| 2 | 9.8 | 3.7 | 22.9 | 7.31 | 10.06 | 2.28 | 0.588221 |
-| 3 | 20 | 6.1 | 11.5 | 2.11 | 21.62 | 1.4 | 0.58213 |
+| position | focal length | F-number | half field (deg) | d6 | s6 | d11 | d13 | d17 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 5 | 2.6 | 42 | 17.01 | 16.41 | 4 | 2.74 | 0.590778 |
+| 2 | 9.8 | 3.7 | 22.9 | 7.31 | 6.71 | 10.06 | 2.28 | 0.588221 |
+| 3 | 20 | 6.1 | 11.5 | 2.11 | 1.51 | 21.62 | 1.4 | 0.58213 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,14 +69,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 3 | -1 | -1.2323E-03 | 4.8364E-05 | -6.0286E-07 |
-| 4 | -1 | -1.3532E-03 | 5.2526E-05 | -7.7701E-07 |
-| 7 | -1 | 4.6934E-05 | 1.1922E-05 | -1.5609E-06 |
-| 8 | -1 | 1.1327E-04 | 1.1977E-05 | -1.9142E-06 |
-| 12 | -1 | -5.7587E-05 | 5.38E-05 | -1.6353E-06 |
-| 13 | -1 | 2.2116E-04 | 2.9557E-05 | 0 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | -1 | -1.2323E-03 | 4.8364E-05 | -6.0286E-07 | 0 |
+| 4 | -1 | -1.3532E-03 | 5.2526E-05 | -7.7701E-07 | 5.6087E-10 |
+| 7 | -1 | 4.6934E-05 | 1.1922E-05 | -1.5609E-06 | 0 |
+| 8 | -1 | 1.1327E-04 | 1.1977E-05 | -1.9142E-06 | 0 |
+| 12 | -1 | -5.7587E-05 | 5.38E-05 | -1.6353E-06 | 3.4332E-08 |
+| 13 | -1 | 2.2116E-04 | 2.9557E-05 | 0 | 0 |
 
 ## Expected results
 
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent puts it 0.6 mm in front of surface 7, so s6 is d6 less 0.6.

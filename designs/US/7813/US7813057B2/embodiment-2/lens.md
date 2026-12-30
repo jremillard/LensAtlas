@@ -1,9 +1,9 @@
-# Telephoto lens, 4 elements, 3.22 mm, f/2.45
+# Miniature camera lens, 4 elements, 3.22 mm, f/2.45
 
 - lens: US7813057B2/embodiment-2
 - source: US7813057B2
 - example: Embodiment 2, in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.22
 - f_number: 2.45
-- half_field_deg: 6
+- half_field_deg: 34.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Largan Precision Co., Ltd. from the patent "Optical lens system for taking
+A miniature camera lens by Largan Precision Co., Ltd. from the patent "Optical lens system for taking
 image". It has 4 elements and 8 aspheric surfaces. The focal length is 3.22 mm at f/2.45, with a
-half field of 6 degrees.
+half field of 34.5 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ half field of 6 degrees.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.0 degrees.
+- Half field: 34.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

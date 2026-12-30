@@ -30,7 +30,7 @@ has 5 elements with spherical surfaces only. The focal length is 7.8 mm at f/2, 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.6 degrees.
 - Image plane at the printed distance, the last thickness.

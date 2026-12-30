@@ -33,7 +33,7 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -66,17 +66,17 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 1 | 0 | 1.59E-03 | -2.27E-05 | -6.39E-07 |
-| 3 | 0 | -8.05E-04 | -2.84E-04 | 8.24E-08 |
-| 4 | 0 | 7.26E-05 | -4.27E-04 | 2.03E-05 |
-| 6 | 0 | -3.78E-03 | -6.65E-04 | -8.12E-05 |
-| 7 | 0 | 1.04E-02 | -3.47E-03 | 3.74E-04 |
-| 8 | 0 | 1.62E-04 | -9.24E-04 | 1.22E-04 |
-| 9 | 0 | -6.97E-03 | 3.03E-03 | -5.57E-04 |
-| 10 | 0 | 2.55E-03 | 7.64E-05 | -8.03E-06 |
-| 11 | 0 | 2.77E-03 | 1.86E-04 | -2.56E-05 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 1.59E-03 | -2.27E-05 | -6.39E-07 | 2.58E-08 |
+| 3 | 0 | -8.05E-04 | -2.84E-04 | 8.24E-08 | 2.48E-07 |
+| 4 | 0 | 7.26E-05 | -4.27E-04 | 2.03E-05 | -4.13E-07 |
+| 6 | 0 | -3.78E-03 | -6.65E-04 | -8.12E-05 | -3.08E-05 |
+| 7 | 0 | 1.04E-02 | -3.47E-03 | 3.74E-04 | -2.49E-05 |
+| 8 | 0 | 1.62E-04 | -9.24E-04 | 1.22E-04 | 7.93E-05 |
+| 9 | 0 | -6.97E-03 | 3.03E-03 | -5.57E-04 | 2.3E-04 |
+| 10 | 0 | 2.55E-03 | 7.64E-05 | -8.03E-06 | 6.51E-07 |
+| 11 | 0 | 2.77E-03 | 1.86E-04 | -2.56E-05 | 1.94E-06 |
 
 ## Expected results
 

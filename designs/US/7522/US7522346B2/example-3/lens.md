@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.5 to 12.9
 - f_number: 2.1 to 3.7
-- half_field_deg: 3
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Minolta Co., Ltd. from the patent "Imaging device and digital camera using the
 imaging device". It has 8 elements and 5 aspheric surfaces. The focal length is 4.5 to 12.9 mm at
-f/2.1 to 3.7, with a half field of 3 degrees. The table gives 3 positions.
+f/2.1 to 3.7. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ f/2.1 to 3.7, with a half field of 3 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d13 | d15 | d19 |

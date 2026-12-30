@@ -32,7 +32,7 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -64,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | -20.746 | 0.2 | air |  |
 | 14 | -4476.075 | 0.6 | 1.8727 / 34.13 | element 7 |
 | 15 | 11210.762 | d15 | air |  |
-| 16 | infinity | 0.5 | air |  |
+| 16 | infinity | 0.5 | air | stop |
 | 17 | 7.985 | 4 | 1.56625 / 40.95 | element 8, asphere |
 | 18 | 41.008 | 2.257 | air |  |
 | 19 | 9.071 | 3.54 | 1.497 / 81.61 | element 9 |

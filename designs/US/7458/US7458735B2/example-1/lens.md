@@ -32,7 +32,7 @@ half field of 30.37 to 10.125 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -76,8 +76,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0 | -1.30553E-04 | -8.92741E-07 | 0 | -1.71335E-09 |
-| 14 | 0 | -1.03887E-03 | -8.27444E-05 | 0 | 0 |
+| 2 | 0 | -1.30553E-04 | -8.92741E-07 | 1.90687E-08 | -1.71335E-09 |
+| 14 | 0 | -1.03887E-03 | -8.27444E-05 | -3.59425E-06 | 0 |
 | 15 | 0 | 9.61382E-04 | -1.00606E-04 | 0 | 0 |
 | 19 | 0 | 1.0868E-03 | -6.85269E-06 | 2.96434E-08 | 0 |
 | 20 | 0 | 2.62317E-03 | -5.1711E-05 | 0 | 0 |
@@ -101,3 +101,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The positions were added in the second check: the printed focal length follows from the spaces at
   each of them.
+- The patent prints two values of A8 for the surfaces 2, 14 and 15 and one for 19 and 20, without
+  saying for which. Only with those at 2 and 14 is the picture sharp. Whether the last one is for 19
+  or 20 makes no visible difference; it was put at 19.
