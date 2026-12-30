@@ -18,3 +18,4 @@
 ## Lenses in this file
 
 - [embodiment-1](embodiment-1/lens.md)
+- [table-2](table-2/lens.md)
