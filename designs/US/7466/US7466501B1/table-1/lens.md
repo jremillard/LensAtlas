@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf | paraxial focus from the last surface of the table |  | 1.1 | mm | 2 | printed | lens table of first embodiment, tables 1 and 2 in text.md; the wide tolerance is for the rounded indices |
+| bf | paraxial focus from the last surface of the table |  | 1.1 | mm | 0.4 | printed | lens table of first embodiment, tables 1 and 2 in text.md; the wide tolerance is for the rounded indices |
 
 ## Printed but not compared
 

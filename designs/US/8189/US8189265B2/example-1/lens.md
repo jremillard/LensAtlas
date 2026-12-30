@@ -35,7 +35,7 @@ Such a part corrects color errors that normal glass leaves.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 4.21 degrees.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the last thickness is calculated, see the notes.
 
 ## Prescription
 

@@ -5,7 +5,7 @@
 - example: Example 6, table 16, in text.md
 - type: copier or scanner lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: finite

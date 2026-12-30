@@ -5,7 +5,7 @@
 - example: second embodiment, tables 3 and 4, in text.md
 - type: projection lens
 - elements: 15
-- surfaces: sphere, even asphere
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf | paraxial focus from the last surface of the table |  | 1.1 | mm | 2 | printed | lens table of second embodiment, tables 3 and 4 in text.md; the wide tolerance is for the rounded indices |
+| bf | paraxial focus from the last surface of the table |  | 1.1 | mm | 0.4 | printed | lens table of second embodiment, tables 3 and 4 in text.md; the wide tolerance is for the rounded indices |
 
 ## Printed but not compared
 

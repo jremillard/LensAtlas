@@ -32,7 +32,7 @@ system using the same". The patent tests its extenders with it. It has 14 elemen
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 4.13 degrees.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the last thickness is calculated, see the notes.
 
 ## Prescription
 

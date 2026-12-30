@@ -37,7 +37,7 @@ each with a diffractive face, correct the color errors.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the last thickness is calculated, see the notes.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d13 | d19 | d20 | d24 |
 |---|---|---|---|---|---|---|---|---|---|
