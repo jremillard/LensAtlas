@@ -12,6 +12,7 @@
 - focal_length_mm: not given
 - f_number: 1.8
 - half_field_deg: not given
+- numerical_aperture: 0.2778
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -36,7 +37,7 @@ distances of the screen.
 
 - Object at a distance of -0.0348 from surface 1.
 - Stop: surface 14.
-- F-number at the display 1.8: the numerical aperture there is 1/(2 F).
+- Numerical aperture at the object 0.278.
 - Field: not given in the text. The display lies between about 2 and 12 mm from the axis, judged by
   the ray paths.
 - Image: the screen, at the last thickness behind the mirror.
@@ -106,6 +107,7 @@ Materials are index / Abbe number.
 - The table of conditional values prints this value for the corner of the display that is farthest
   from the axis, but not the height of the corner. 11 mm is an estimate; between 10 and 12 mm the
   value changes by about 5 % at most.
+- The F-number is that on the side of the display, so the numerical aperture there is 1/(2 F).
 - The patent writes K where 1+K stands in the usual formula (1 is a sphere). Here 1 is subtracted.
   Only so is the picture sharp.
 - The patent does not print where the display lies. Its distance was calculated from the paraxial
