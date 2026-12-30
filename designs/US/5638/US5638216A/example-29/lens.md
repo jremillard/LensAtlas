@@ -72,7 +72,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 |
+| surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 13 | -0.002521 | -3.515E-02 | -8.875E-04 | 8.008E-04 |
 | 17 | 0.1254 | 1.253E-02 | 1.413E-02 | -1.56E-02 |
@@ -94,3 +94,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The list of aspheric coefficients repeats the radius of surface 13 as 2.450. With 2.539 of the
+  lens table the printed focal lengths follow, so 2.539 is taken.
+- The coefficients B, C and D are taken for the powers 4, 6 and 8, as the equation and the other
+  examples of the patent have them. With the powers 4, 5 and 6 the picture would be a little
+  sharper.

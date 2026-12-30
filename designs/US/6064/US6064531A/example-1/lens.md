@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 36.119 | mm | 0.144 | printed | lens table of Example 1 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 11.86 | mm | 0.0474 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 67.454 | mm | 0.27 | printed | lens table of Example 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 6.829 | mm | 0.0337 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 36.829 | mm | 0.147 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -84,5 +84,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 36.8285). The
-  patent means something else, or the number was misread.
+- The heading prints fB = 11.860 to 6.829. The second number has lost a digit: the table gives
+  36.829.
