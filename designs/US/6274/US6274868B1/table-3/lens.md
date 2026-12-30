@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
+- half_field_deg: 6.2
 - wavelength_um: 10.0
 - reading: AI
 
@@ -32,7 +33,7 @@ to the scan mirror behind it.
 - Object at infinity.
 - Stop: surface 1.
 - Aperture: 44.45 mm diameter at the stop.
-- Field: not given in the text.
+- Half field: 6.2 degrees.
 - Image plane: none, the light leaves nearly parallel.
 
 ## Prescription
@@ -76,4 +77,5 @@ Materials are index / Abbe number.
 - The exponents -04 and -02 of three aspheric terms lost their minus sign in the text ("-3.44728E
   04"), and one digit of A(1) is printed as "S". With the values used here the light leaves parallel
   to better than 0.0002 rad over the whole pupil.
+- Field: the text gives a field of view of at least +-6.2 degrees on the side of the object.
 - The table was read by an AI from the text of the patent and traced before it was taken.

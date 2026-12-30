@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: finite
+- f_number: 10
 - half_field_deg: 41
 - wavelength_um: 0.5876
 - reading: AI
@@ -29,7 +30,7 @@ the two inner groups move together so that the picture stays flat.
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 9.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- F-number 10 (focal length divided by entrance pupil diameter).
 - Half field: 41 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -89,4 +90,7 @@ Materials are index / Abbe number.
 - Field: the text gives a half field of 41 degrees at the magnification 1.
 - The text has two values for the largest magnification, 1.523 and 1.55. The reverse of 0.653 is
   1.531 and is used here.
+- Aperture: the text says that the lens is used at f/10 at the magnification 1. The focal lengths
+  are not in the table: it gives 154.0 at the magnification 1 and 146.9 at the two others. The
+  text names 145.792 to 145.559 for a small shift of the groups.
 - The table was read by an AI from the text of the patent and traced before it was taken.

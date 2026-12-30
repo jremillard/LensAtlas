@@ -81,4 +81,6 @@ Materials are index / Abbe number.
   dioptres in all three zoom positions, which also proves the table.
 - The angular magnification is not printed. The table gives 0.427, 0.587, 0.746.
 - Half field: printed only for both ends.
+- Stop: surface 3 is the movable stop of the patent. At the wide end it cuts only the edge of the
+  light on the axis. The pupil of the eye is taken as the stop.
 - The table was read by an AI from the text of the patent and traced before it was taken.

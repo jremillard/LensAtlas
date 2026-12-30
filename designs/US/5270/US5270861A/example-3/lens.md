@@ -32,7 +32,7 @@ longer focal length.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | A |
@@ -78,4 +78,6 @@ Materials are index / Abbe number.
   remarks have the codes. The focal lengths follow with the indexes of the e line, which are
   calculated here from the code. With the d line they are 0.3 to 0.5 percent longer.
 - The front focus of the rear group is printed as -29.29; the table gives -16.96.
+- Field: the text says that the lens is for a 35 mm camera. 21.6 mm is half the diagonal of its
+  picture of 24 x 36 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

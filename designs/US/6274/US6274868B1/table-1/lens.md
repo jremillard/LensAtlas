@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
+- f_number: 1.65
 - wavelength_um: 10.0
 - reading: AI
 
@@ -31,7 +32,7 @@ lenses and a cold stop send it to the cooled detector. Different telescopes can 
 
 - Object at infinity.
 - Stop: surface 13.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -85,4 +86,5 @@ Materials are index / Abbe number.
   inches. Divided by 0.62 this is 1.984 inches; the table gives 1.980.
 - The aspheric terms are proved by tracing: without them the picture is not sharp beside the axis,
   with them the spots are smaller than 0.01 mm.
+- Aperture: F/1.65 is printed as the fastest one. The text also shows results for F/3.16.
 - The table was read by an AI from the text of the patent and traced before it was taken.
