@@ -31,7 +31,7 @@ front, a positive one behind it, and the stop at the back. From the patent "Came
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter 1.545.
-- Field: not given in the text.
+- Half field: 52.5 degrees.
 - Image plane: the last thickness is the paraxial image distance, because no distance is printed.
 
 ## Prescription
@@ -48,9 +48,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 1 | 0.885 | -4.5E-05 | 3.01E-08 |
-| 2 | 0.175 | 3.91E-05 | -2.98E-08 |
-| 3 | 0.0914 | 2.51E-05 | -3E-08 |
+| 1 | -0.115 | -4.5E-05 | 3.01E-08 |
+| 2 | -0.825 | 3.91E-05 | -2.98E-08 |
+| 3 | -0.9086 | 2.51E-05 | -3E-08 |
 
 ## Expected results
 
@@ -73,6 +73,10 @@ Materials are index / Abbe number.
   55.9 and 58.1 are used here. In another place the text says that the lens is made of PMMA, which
   does not fit the indexes.
 - The stop is taken at d4 = 1.5 behind the last surface: the drawing has a diaphragm there.
-- The coefficient K of surface 1 is printed as "1=8.85 x 10^-1". Letter k is meant, as in the lists
+- The printed k (0.885, 0.175 and 0.0914) is 1 + K of the usual form: so the light of the axis meets in
+  0.005 mm, with k taken as K only in 0.05 mm. US5508848A prints the same lens as embodiment 3.
+- The coefficient k of surface 1 is printed as "1=8.85 x 10^-1". Letter k is meant, as in the lists
   of the other surfaces.
+- Half field: the text describes a camera with "the above lens": angle of view 105 degrees, picture
+  36 x 24 mm. Its fixed F-number there is 13.5; the F-number 11 of the lens data is used here.
 - The table was read by an AI from the text of the patent and traced before it was taken.

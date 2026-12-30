@@ -77,7 +77,9 @@ Materials are index / Abbe number.
 ## Notes
 
 - The image height is printed too: 3 mm.
-- The focal length calculated from the table is 4.556, 5 % above the printed 4.34. The lens is sharp
-  over the whole field at the printed image distance, so the table is taken as right. The radii have
+- The focal length calculated from the table is 4.556, 5 % above the printed 4.34. The radii have
   only two or three digits.
+- **Doubtful values:** at the full aperture the rays spread over 0.08 mm on the axis and 0.15 mm at the
+  edge of the field, more than in the first and third embodiments. With the focal length 5 % off,
+  one number of the table is probably misprinted. No single change was found that repairs both.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -78,8 +78,13 @@ Materials are index / Abbe number.
 
 - The image height is printed too: 3 mm.
 - **Misprint corrected:** A4 of surface 2 is printed as -6.1688 x 10^-3 here and as -6.1688 x 10^-2
-  in the first embodiment. The two powers of ten are changed over: so both lenses are sharp to about
-  0.01 mm over the field, as printed neither is.
+  in the first embodiment. The two powers of ten are changed over: that makes the
+  first embodiment sharp to about 0.01 mm, and this one much better than as printed.
+- **Doubtful values:** the lens is still not sharp: the rays spread over 0.06 mm on the axis and 1 mm
+  at the edge of the field, at the full aperture. Two causes are possible. Surface 2 has the same
+  digits as in the first embodiment, so its values may belong to that lens. And A4 of surface 4 is
+  negative here and positive in the other three; with +4.7936 x 10^-2 and K = -7.8059 the spread is
+  0.03 to 0.07 mm. Neither is proven, so both surfaces are kept.
 - The table prints "x 11^-3" for A4 of surface 9. Read as 10^-3.
 - The focal length calculated from the table is 4.927, 0.6 % above the printed 4.90. The radii have
   only two or three digits.
