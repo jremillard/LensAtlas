@@ -122,7 +122,7 @@ def term(name):
         return None
     if match := re.fullmatch(r"[XY]A(O?)([D-G])", name):
         return "twisted toroid", 4 + 2 * "DEFG".index(match[2]) - (1 if match[1] else 0)
-    if re.fullmatch(r"BO?[C-G]|Q[C-E]|main curve", name):
+    if re.fullmatch(r"BO?[C-G]|Q[C-E]|main curve|AS\d+", name):
         return None
     raise ValueError(f"unknown term {name!r}")
 
