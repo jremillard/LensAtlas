@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | x^4 y^0 | -1.383600E-06 | 2.049100E-05 |
 | x^2 y^2 | -3.431500E-06 | -5.503500E-04 |
 | x^0 y^4 | -2.148100E-06 | -1.849900E-04 |
-| x^4 y^1 | 3.561500E-08 |  |
+| x^4 y^1 | 3.561500E-08 | 1.578200E-06 |
 | x^2 y^3 | 6.670300E-08 | -3.615100E-05 |
 | x^0 y^5 | -4.148300E-08 |  |
 | x^6 y^0 | 2.648400E-10 |  |
@@ -108,6 +108,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The coefficient C_21 of surface 9 (x^4 y^1) was added after a second look at the text. The light
+  is a little sharper with it.
 - Check: rays were traced to the image for all fields with the printed pupil. They meet within
   0.030 to 0.084 mm (rms diameter).
 - The coefficients C_17 (-4.1483) and C_21 (3.5615) of the large mirror face have the power 10^-6

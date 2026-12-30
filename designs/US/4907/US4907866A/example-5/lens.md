@@ -73,21 +73,23 @@ is scaled to a focal length of 100 at the wide end. From Canon.
 
 Materials are index / Abbe number, or a gradient glass of the table below.
 
-| gradient | wavelength (um) | N0 | N1 | N2 |
-|---|---|---|---|---|
-| 1 | 0.5876 | 1.60311 | 3.21212E-06 | -3.17685E-09 |
-| 1 | 0.4358 | 1.61539 | 1.20257E-06 | -2.07249E-09 |
+| gradient | wavelength (um) | N0 | N1 | N2 | N3 | N4 |
+|---|---|---|---|---|---|---|
+| 1 | 0.5876 | 1.60311 | 3.21212E-06 | -3.17685E-09 | 3.9189E-13 | -2.59985E-17 |
+| 1 | 0.4358 | 1.61539 | 1.20257E-06 | -2.07249E-09 | 8.60312E-14 | 2.56331E-18 |
 
 | gradient | wavelength (um) | term | value |
 |---|---|---|---|
 | 2 | 0.5876 | N00 | 1.762 |
 | 2 | 0.5876 | N01 | 8.48492E-05 |
 | 2 | 0.5876 | N02 | 1.98427E-07 |
-| 2 | 0.5876 | N03 | 3.9189E-13 |
-| 2 | 0.5876 | N04 | -2.59985E-17 |
+| 2 | 0.5876 | N03 | 5.47972E-10 |
+| 2 | 0.5876 | N04 | 4.88103E-12 |
 | 2 | 0.4358 | N00 | 1.78633 |
 | 2 | 0.4358 | N01 | -1.18722E-03 |
 | 2 | 0.4358 | N02 | -1.1089E-06 |
+| 2 | 0.4358 | N03 | -6.26883E-09 |
+| 2 | 0.4358 | N04 | 8.38526E-12 |
 
 ## Expected results
 
@@ -103,6 +105,8 @@ Materials are index / Abbe number, or a gradient glass of the table below.
 
 ## Notes
 
+- Corrected after a second look at the text: N3 and N4 of gradient 1 had been filed as terms of
+  gradient 2, and the own terms N03 and N04 of gradient 2 were missing.
 - Lengths are for a focal length of 100 at the short end, as in the patent.
 - For the lens graded along the axis the distance counts from its front vertex, as in the patent.
 - The table was read by an AI from the text of the patent and traced before it was taken.

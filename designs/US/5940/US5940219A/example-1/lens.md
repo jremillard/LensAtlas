@@ -51,8 +51,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | -2.622199E-03 | -1.17223E-05 | -2.432723E-09 | -1.155888E-11 |
-| 2 | 0 | -1.710719E-03 | 5.536147E-06 | -1.319E-09 | -1.157214E-11 |
+| 1 | 0 | -1.796741E-03 | -1.628679E-06 | -2.884838E-09 | -1.783263E-11 |
+| 2 | 0 | 4.58525E-04 | 3.061548E-08 | -2.75653E-09 | -1.7826E-11 |
 | 3 | 0 | -1.139527E-03 | -1.040482E-06 | -2.819457E-09 | -1.782867E-11 |
 | 4 | 0 | 7.39666E-03 | 7.396606E-07 | -2.722668E-09 | -1.782451E-11 |
 
@@ -68,6 +68,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Corrected after a second look at the text: surfaces 1 and 2 had the aspheric terms of example 2
+  (Table 4). The terms of Table 2 belong to this example, and the light is sharper with them.
 - The conic factor K is printed as 1.00000, which means a sphere here (1 + the usual conic
   constant).
 - The table was read by an AI from the text of the patent and traced before it was taken.

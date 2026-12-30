@@ -23,7 +23,7 @@ A flat plate that focuses only by its gradient index, from the patent "Lens syst
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z.
-- Gradient index: n(r) = N0 + N1 r² + N2 r⁴ at the d line, with r the distance from the axis.
+- Gradient index: n(r) = N0 + N1 r² + N2 r⁴, with r the distance from the axis.
 
 ## System
 
@@ -31,7 +31,7 @@ A flat plate that focuses only by its gradient index, from the patent "Lens syst
 - Stop: surface 1.
 - Entrance pupil diameter 10.
 - Fields, field angle in deg, in y: 0.
-- Wavelengths: 0.5875618 um. The main one is 0.5875618 um.
+- Wavelengths: 0.5875618, 0.6562725, 0.4861327 um. The main one is 0.5875618 um.
 - Image: surface 4, plane.
 
 ## Prescription
@@ -46,6 +46,8 @@ A flat plate that focuses only by its gradient index, from the patent "Lens syst
 | gradient | wavelength (um) | N0 | N1 | N2 |
 |---|---|---|---|---|
 | 1 | 0.5875618 | 1.72151 | -2.6321E-03 | 1.9674E-06 |
+| 1 | 0.6562725 | 1.71436 | -2.5882E-03 | 1.9674E-06 |
+| 1 | 0.4861327 | 1.73904 | -2.7345E-03 | 1.9674E-06 |
 
 ## Expected results
 
@@ -59,6 +61,7 @@ A flat plate that focuses only by its gradient index, from the patent "Lens syst
 
 ## Notes
 
+- The gradient terms at the lines C and F were added after a second look at the text.
 - The patent does not print the focus or an aperture stop. The image is at the paraxial focus, and
   the stop is at the front surface.
 - The numbers were typed in by an AI from the patent's tables and checked by tracing rays.

@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 5 | 1.35582 | 1.88966E-04 | -6.89852E-06 | 5.65782E-07 | -1.40667E-08 |
-| 8 | -0.0293 | -6.33333E-06 | -1.22896E-05 | -2.94688E-08 | 0 |
+| 8 | -0.6293 | -6.33333E-06 | 1.22896E-06 | -2.94688E-08 | 0 |
 
 ## Expected results
 
@@ -92,7 +92,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Misprint corrected: B (A6) of surface 8 is printed as 1.22896 x 10^-6 and taken as -1.22896 x
-  10^-5; the examples with similar terms (5 and 7) have about -3 x 10^-5. The light is then six
-  times as sharp at all positions, on the axis and in the field.
+- Misprint corrected: K of surface 8 is printed as -0.0293 and taken as -0.6293. The rms radius of
+  the light spot is then 0.005 mm or less at all positions, on the axis and in the field, instead of
+  0.02 to 0.03. B (A6) of this surface stands as printed (1.22896 x 10^-6); an earlier version of
+  this file had changed it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

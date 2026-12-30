@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 10 | 0 | 8.3865E-05 | -1.2016E-08 | 3.0902E-08 | -9.5688E-10 |
-| 13 | 0 | 5.2462E-05 | 2.947E-07 | -1.6378E-09 | 0 |
+| 13 | 0 | 5.2462E-05 | 2.947E-07 | -1.6378E-09 | 5.539E-12 |
 
 ## Expected results
 
@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  13: A10).
 - A, B, C and D are the aspheric terms of 4th, 6th, 8th and 10th order.
 - The Abbe number of the first lens is printed as 234.48; glass with the index 1.63980 has 34.48.
 - The table was read by an AI from the text of the patent and traced before it was taken.

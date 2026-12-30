@@ -94,7 +94,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 2 | 0 | 1.6949E-07 | 0 | 0 |
+| 2 | 0 | 1.6949E-07 | -7.4565E-12 | 8.9183E-15 |
 | 11 | 0 | 8.0949E-06 | -4.4929E-08 | 4.6469E-10 |
 
 ## Expected results
@@ -114,6 +114,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  2: A6, A8).
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

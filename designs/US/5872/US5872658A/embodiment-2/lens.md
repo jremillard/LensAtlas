@@ -55,7 +55,7 @@ of resin with fine rings (a diffractive surface) that takes away color fringes.
 | 6 | 21.894 | 0.375 | 1.883 / 40.8 | element 4 |
 | 7 | 4.176 | 1.909 | air |  |
 | 8 | -4.673 | 0.3 | 1.51742 / 52.2 | element 5 |
-| 9 | -10.56 | d9 | air | diffractive |
+| 9 | -10.56 | d9 | air | diffractive, asphere |
 | 10 | infinity | 0.9 | air | stop |
 | 11 | 7.385 | 1.832 | 1.58913 / 61.3 | element 6, asphere |
 | 12 | -63.847 | d12 | air |  |
@@ -70,6 +70,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
+| 9 | 0 | -1.2232E-03 | 2.4689E-05 | -7.5723E-06 | 0 |
 | 11 | 0 | -7.34653E-04 | 1.11807E-05 | 2.62261E-07 | -6.2121E-08 |
 | 16 | 0 | -2.17943E-04 | 9.27535E-05 | -1.44048E-05 | 5.34841E-07 |
 
@@ -93,4 +94,6 @@ Diffractive surface:
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  9, which also carries the diffractive structure: A4, A6, A8).
 - The table was read by an AI from the text of the patent and traced before it was taken.

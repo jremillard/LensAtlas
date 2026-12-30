@@ -75,10 +75,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 5 | 2.34112 | 2.0408E-04 | 0 | 0 |
-| 8 | -0.87529 | -9.21866E-06 | 2.11793E-06 | -9.4283E-08 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | 2.34112 | 2.0408E-04 | -7.44541E-06 | 6.31926E-07 | -1.63835E-08 |
+| 8 | -0.87529 | 9.21866E-06 | 2.11793E-06 | -9.4283E-08 | 0 |
 
 ## Expected results
 
@@ -94,6 +94,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  5: A6, A8, A10). Misprint corrected: A (A4) of surface 8 is printed as -9.21866 x 10^-6 and taken
+  as +9.21866 x 10^-6. The rms radius of the light spot is then 0.002 mm or less at all positions,
+  on the axis and in the field, instead of about 0.010.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
