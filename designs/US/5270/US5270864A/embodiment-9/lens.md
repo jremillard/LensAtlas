@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 189.7 to 199.7
 - f_number: 8
 - wavelength_um: 0.5876
@@ -28,11 +28,12 @@ copying apparatus". It has 5 elements with spherical surfaces only. The focal le
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | magnification | object distance | d2 | d8 | d10 |
 |---|---|---|---|---|---|---|

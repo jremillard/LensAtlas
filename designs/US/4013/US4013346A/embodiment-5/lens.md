@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 11.203 behind surface 9, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -74,4 +74,6 @@ Materials are index / Abbe number.
 
 - The table of embodiment 5 has lost the index n6 of surface 10. Claim 6 repeats the table and
   prints 1.7495. The focal lengths of the lens and of its two halves then follow.
+- Stop: the text says that it is between the front and the rear lens group. The middle of the space
+  is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

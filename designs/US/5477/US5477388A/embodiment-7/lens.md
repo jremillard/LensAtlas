@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 8.1965 behind surface 7, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 50 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -81,5 +81,6 @@ Materials are index / Abbe number.
 - Asphere: the text says that surface 2 is a paraboloid (kappa = 0, that is K = -1).
 - The printed total length, 637.6 mm from surface 1 to the image, is the sum of all spaces.
 - Stop: the text puts the diaphragm between the front and the rear lens group, in the space behind
-  surface 7. The lens table does not mark the place.
+  surface 7. The lens table does not mark the place;
+  the middle of the space is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

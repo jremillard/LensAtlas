@@ -40,7 +40,7 @@ at f/2.32 to 4, with a half field of 38.1 to 13.9 degrees. The table gives 3 pos
 | position | focal length | F-number | half field (deg) | d8 | d16 | d18 |
 |---|---|---|---|---|---|---|
 | 1 | 4.371 | 2.32 | 38.1 | 18.99 | 0.5 | 4.377641 |
-| 2 | 4.898 | 2.42 | 24.8 | 15.85 | 1.25 | 4.319412 |
+| 2 | 4.898 | 2.42 | 34.8 | 15.85 | 1.25 | 4.319412 |
 | 3 | 12.622 | 4 | 13.9 | 1 | 11.73 | 2.467048 |
 
 ## Prescription
@@ -91,4 +91,7 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 - The table prints one space between surface 18 and the image, 4.35. It fits the first position
   within 0.03. At the other positions the calculated image is nearer, so the last lens has to move
   as well. The printed focal lengths follow at all three positions and do not depend on this space.
+- Misprint corrected: the half field of the second position is printed as 24.8 degrees and taken as
+  34.8. Then real rays reach the same image height as at the other two positions, 3.32 mm, the height
+  that the text prints; with 24.8 degrees it is 2.23 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

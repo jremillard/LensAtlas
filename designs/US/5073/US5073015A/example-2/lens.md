@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 23.4 to 44.8
 - f_number: 7 to 4.9
 - wavelength_um: 0.5876
@@ -28,11 +28,12 @@ film. The focal length is 23.4 to 44.8 mm at f/4.9 to f/7.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: 4 behind surface 12, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | object distance | F-number | d4 | d14 | d16 |
 |---|---|---|---|---|---|---|
