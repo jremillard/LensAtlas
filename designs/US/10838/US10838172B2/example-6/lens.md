@@ -88,3 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Conic constants such as -4.61E+25 are kept as printed. With such a number the conic part of the
+  surface is practically a plane.

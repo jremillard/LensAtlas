@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | 8 | -0.055814 | 1.4907E-02 | 1.1162E-03 | 6.5121E-04 | -2.7243E-04 | -3.9159E-05 | 2.8576E-05 | 0 |
 | 9 | -3.09 | -4.2743E-02 | 1.8426E-02 | -2.2844E-03 | 1.1276E-04 | -1.3921E-05 | 4.8328E-06 | 0 |
 | 10 | 22.413 | -4.6008E-02 | 7.2016E-03 | -1.5438E-04 | -1.1167E-04 | 2.4325E-05 | -1.589E-06 | 0 |
-| 11 | -7.4294 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 11 | -7.4294 | -3.4065E-02 | 6.2038E-03 | -9.1923E-04 | 7.4308E-05 | -3.1095E-06 | 6.1432E-08 | 0 |
 
 ## Expected results
 
@@ -86,3 +86,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints A4 of surface 11 as "-3.40656-002". All other numbers have four digits after the
+  point, so it is read as -3.4065e-002.

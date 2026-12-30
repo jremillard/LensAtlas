@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 2.972 mm follows from the table.
+- The empty cells of A12 in the table of aspheric terms are not marked. The numbers are placed on
+  the surfaces where the lens is sharpest; other places are nearly as sharp.

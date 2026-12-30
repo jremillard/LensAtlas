@@ -56,8 +56,10 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | -0.426164 | 2.71019E-02 | -1.48482E-01 | 5.87979E-01 | -1.35082E+00 | 6.70213E-01 | 2E+00 |
-| 3 | -0.907546 | 6.33457E-02 | -6.06635E-01 | 1.74126E-01 | 9.13539E-01 | -4.04908E-01 | 4E+00 |
+| 1 | -0.426164 | 2.71019E-02 | -1.48482E-01 | 5.87979E-01 | -1.35082E+00 | 6.70213E-01 | 0 |
+| 2 | -184.241 | -2.95355E-02 | -4.86392E-01 | 3.56905E-01 | -4.15418E-01 | 3.15168E-01 | 0 |
+| 3 | -0.907546 | 6.33457E-02 | -6.06635E-01 | 1.74126E-01 | 9.13539E-01 | -4.04908E-01 | 0 |
+| 4 | 7.02391 | 1.20785E-01 | -3.21712E-01 | 2.62573E-01 | 1.83983E-01 | 6.01569E-03 | 0 |
 | 5 | -0.361652 | -4.60603E-01 | 8.54993E-01 | -2.42953E+00 | 2.97221E+00 | -1.40118E+00 | -6.08163E-01 |
 | 6 | -2.92191 | -1.42944E-01 | -2.36581E-02 | -3.28798E-02 | 4.59023E-02 | -3.86645E-02 | 4.48264E-02 |
 | 7 | -1188.23 | -2.18041E-01 | 2.71431E-02 | 9.37981E-02 | -5.65543E-02 | 1.28967E-02 | -1.07528E-03 |
@@ -77,3 +79,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent prints A8 of surface 2 as 3.56905E+01. With 3.56905E-01 the lens is sharp on the axis
+  within a few um per mm of focal length; with the printed number it is several hundred um off, so
+  it is a misprint. The table has the corrected number. Rays at the edge of the field are still not
+  sharp.

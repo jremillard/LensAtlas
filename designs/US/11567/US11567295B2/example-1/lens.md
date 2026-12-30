@@ -32,7 +32,7 @@ field of 75.14 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.1001 behind surface 6, the middle of the space.
+- Stop: 0.1103 behind surface 6, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 75.14 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -46,7 +46,7 @@ field of 75.14 degrees.
 | 3 | 8.0081 | 0.6 | 1.55 / 56.11 | element 2, asphere |
 | 4 | 4.3774 | 0.2113 | air | asphere |
 | 5 | 6.0446 | 2.4525 | 1.84 / 42.73 | element 3 |
-| 6 | -6.0446 | 0.2002 | air | conic |
+| 6 | -6.0446 | 0.2002 | air |  |
 | 7 | 3.036 | 0.8373 | 1.55 / 56.11 | element 4, asphere |
 | 8 | -2.592 | 0.035 | air | asphere |
 | 9 | -49.1867 | 0.4 | 1.67 / 20.37 | element 5, asphere |
@@ -64,7 +64,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|---|
 | 3 | -23.2094 | -1.2263E-03 | -2.3126E-03 | -1.0594E-03 | 6.7679E-04 | -1.557E-04 | 1.7636E-05 | -7.5313E-07 |
 | 4 | -33.0533 | 5.5978E-02 | -3.9373E-02 | 2.7506E-02 | -1.5167E-02 | 5.7062E-03 | -1.2376E-03 | 1.1729E-04 |
-| 6 | 0.0899 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 7 | 3.541 | -6.7404E-03 | -4.7812E-02 | 1.5534E-01 | -3.7991E-01 | 4.8242E-01 | -3.291E-01 | 9.0173E-02 |
 | 8 | -12.8428 | -2.6023E-02 | 4.0654E-02 | -2.5468E-01 | 4.3676E-01 | -4.4107E-01 | 2.4144E-01 | -5.4829E-02 |
 | 9 | 30 | -6.4992E-02 | 1.6239E-01 | -5.0125E-01 | 7.8749E-01 | -7.4766E-01 | 3.9658E-01 | -8.6817E-02 |

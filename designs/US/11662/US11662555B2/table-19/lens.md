@@ -32,7 +32,7 @@ including eight lenses of +−++−+−−, +−++−−+−, +−++−−−−
 ## System
 
 - Object at infinity.
-- Stop: 0.0148 behind surface 2, the middle of the space.
+- Stop: 0.0654 behind surface 2, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | -0.0963 | 2.8528E-04 | 8.705E-03 | -2.623E-02 | 4.2286E-02 | -3.836E-02 | 1.5553E-02 | 6.51E-04 |
-| 2 | -0.0358 | -6.8325E-04 | -6.512E-02 | 2.8558E-01 | -6.3496E-01 | 8.6875E-01 | -7.5778E-01 | 4.079E-01 |
+| 2 | 99 | -6.8325E-04 | -6.512E-02 | 2.8558E-01 | -6.3496E-01 | 8.6875E-01 | -7.5778E-01 | 4.079E-01 |
 | 3 | -93.5372 | -2.4675E-02 | -6.314E-02 | 3.2717E-01 | -7.0349E-01 | 9.6142E-01 | -8.4496E-01 | 4.5991E-01 |
 | 4 | 4.0844 | -6.4174E-02 | -1.68E-02 | 1.0927E-01 | -1.9236E-01 | 1.8632E-01 | -2.513E-02 | -1.2589E-01 |
 | 5 | -35.428 | -3.48E-02 | -8.079E-02 | 1.09E-04 | 3.1157E-01 | -1.0141E+00 | 1.7354E+00 | -1.6508E+00 |

@@ -33,7 +33,7 @@ focal length is 4.45 mm.
 ## System
 
 - Object at infinity.
-- Stop: 0.02465 behind surface 2, the middle of the space.
+- Stop: 0.1257 behind surface 2, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | -0.1207 | -4.193E-03 | 2.5567E-02 | -7.572E-02 | 1.261E-01 | -1.2937E-01 | 8.16E-02 | -3.089E-02 |
-| 2 | -0.0764 | 3.4855E-02 | -1.4622E-01 | 3.0283E-01 | -3.9921E-01 | 3.4262E-01 | -1.9153E-01 | 6.6938E-02 |
+| 2 | -99 | 3.4855E-02 | -1.4622E-01 | 3.0283E-01 | -3.9921E-01 | 3.4262E-01 | -1.9153E-01 | 6.6938E-02 |
 | 3 | -85.2855 | 3.0922E-02 | -2.046E-01 | 4.5796E-01 | -6.4463E-01 | 6.3514E-01 | -4.3135E-01 | 1.9186E-01 |
 | 4 | 3.1466 | -4.8383E-02 | -8.366E-02 | 2.0808E-01 | -2.3472E-01 | 4.7685E-02 | 2.4421E-01 | -3.2894E-01 |
 | 5 | 95.7339 | -2.9159E-02 | 1.2919E-02 | -2.8218E-01 | 9.2141E-01 | -1.731E+00 | 2.0289E+00 | -1.4509E+00 |
