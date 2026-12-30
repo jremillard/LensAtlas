@@ -33,7 +33,7 @@ calcium fluoride.
 ## System
 
 - Object at a distance of 49.9981 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 15. No expected value depends on it.
 - Numerical aperture at the object 0.125.
 - Field: not given in the text.
 - Image: surface 31, plane.
@@ -100,7 +100,9 @@ mirror sends the light back into the material in front of it.
 
 ## Notes
 
-- Stop: the text puts it in the second part of the lens, near the pupil, and gives no distance.
+- Stop: the text puts it in the second part of the lens, near the pupil, and says that the image
+  side is telecentric. With the stop at surface 15 the middle rays reach the image nearly straight,
+  so that is the best guess.
 - The distance from the mask to the first lens is not printed, and the last distance of the table,
   9.37957 mm, is not where the image lies. With 8 mm behind the last lens and the length of 1339.26
   mm that the patent uses for its condition (1), image, reduction and the printed magnification of

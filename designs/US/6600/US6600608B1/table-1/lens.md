@@ -33,7 +33,7 @@ it on the wafer. Everything stands on one axis. All lenses are of calcium fluori
 ## System
 
 - Object at a distance of 41.365 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 9. No expected value depends on it.
 - Numerical aperture at the object 0.125.
 - Field: image heights up to 9.2.
 - Image: surface 66, plane.
@@ -136,8 +136,8 @@ front of it.
   of the field. A number that acts only there must have a misprint; it could not be found from the
   text. Most likely it is the distance behind surface 8, printed as 102.963: with about 103.72 the
   blur would be below 1 micrometer.
-- Stop: the text says that a mask for the lost middle of the beam should stand at the pupil in front
-  of surface 9.
+- Stop: the text says that a mask for the lost middle of the beam should stand at the pupil (the
+  aperture plane) just in front of surface 9. So this surface is taken.
 - The distance from the last lens in front of the mirror M1 to surface 29 is missing. With 44.1656
   mm the image is at the printed 16.341, the magnification is 1/6 and the path difference is below
   half a wavelength. So it is taken.

@@ -105,6 +105,8 @@ material in front of it.
 
 ## Notes
 
+- Look again: the blur is 3 to 5 um over the field. A10 of surface 16 is printed with three digits
+  only, which may be the reason.
 - Aperture: the patent gives the numerical aperture at the image, 0.75. The one at the object is
   calculated with the magnification.
 - Magnification: the head of the table prints 1/4. The table gives 1/5.

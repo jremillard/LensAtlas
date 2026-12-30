@@ -31,7 +31,7 @@ correct the rest, so 26 lenses are enough.
 ## System
 
 - Object at a distance of 90.538 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 22. No expected value depends on it.
 - Numerical aperture at the object 0.125.
 - Field: image heights up to 42.5.
 - Image plane at the printed distance, the last thickness.
@@ -113,6 +113,8 @@ The number in the material column is the index at 435.8 nm.
 
 ## Notes
 
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 22 the middle rays reach the image nearly straight, so that is the best guess.
 - The text also gives the indices at 404.7 nm: 1.607780, 1.600939 and 1.483290.
 - The last thickness is not printed. It is the printed length of 1250 mm from mask to wafer minus
   all other distances.

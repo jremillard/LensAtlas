@@ -30,7 +30,7 @@ are of fused silica and have spherical surfaces.
 ## System
 
 - Object at a distance of 593.9491 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 12. No expected value depends on it.
 - Numerical aperture at the object 0.06.
 - Field: image heights up to 9.9.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
@@ -77,10 +77,11 @@ SiO2 is fused silica with the index 1.521130 at 248.5 nm.
 
 ## Notes
 
+- Stop: the text says that the opening that sets the beam does not have to be a real one and gives
+  no place in the table. With the stop at surface 12, inside the second lens group as drawn, the
+  middle rays reach the image nearly straight, so that is the best guess.
 - Object: its distance is not printed. It is calculated from the printed magnification.
 - Field: the patent prints a picture area of 14 x 14 mm. Half of its diagonal is given above.
-- Stop: a stop is drawn inside the second lens group. The table does not have it, and the text says
-  that it need not be a real one.
 - Check of the table: with the full aperture the light on the axis meets in one point with path
   differences of about 0.1 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.

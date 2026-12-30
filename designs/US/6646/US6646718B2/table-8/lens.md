@@ -32,7 +32,7 @@ light to a concave mirror and back. All lenses are of calcium fluoride.
 ## System
 
 - Object at a distance of 34 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 35. No expected value depends on it.
 - Numerical aperture at the object 0.16.
 - Field: image heights up to 11.54.
 - Image: surface 48, plane.
@@ -118,6 +118,9 @@ material in front of it.
 
 ## Notes
 
+- Stop: the text does not say where it is. Lenses of this kind have parallel middle rays on the
+  image side. With the stop at surface 35 they reach the image nearly straight, so that is the best
+  guess.
 - Aperture: the patent gives the numerical aperture at the image, 0.8. The one at the object is
   calculated with the magnification.
 - Field: 7 mm x 22 mm on the wafer. Half the diagonal is 11.54 mm.

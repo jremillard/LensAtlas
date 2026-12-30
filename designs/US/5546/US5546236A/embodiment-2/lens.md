@@ -54,9 +54,9 @@ has 5 elements and one aspheric surface. The focal length is 35 mm at f/2.9, wit
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 2 | 0 | 9.7649E-07 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 2 | 0 | 9.7649E-07 | -6.3052E-08 | -6.6268E-10 |
 
 ## Expected results
 

@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 | 3 | 0 | -1.8878E-06 | -1.3878E-08 | 8.3605E-12 | 0 | 0 |
 | 4 | 0 | -6.535E-07 | 4.0395E-09 | 2.1922E-11 | 0 | 0 |
 | 5 | 0 | 1.2076E-05 | -1.0788E-07 | 1.9551E-10 | 0 | 0 |
-| 7 | 0 | -4.2889E-05 | 1.3451E-07 | 9.6534E-10 | -7.7077E-78 | 0 |
+| 7 | 0 | -4.2889E-05 | 1.3451E-07 | 9.6534E-10 | -7.7077E-12 | 0 |
 | 8 | 0 | -6.1065E-05 | 1.0665E-07 | -9.8517E-10 | -2.6664E-12 | 0 |
 | 10 | 0 | -1.0323E-05 | 8.0193E-08 | -3.0957E-09 | 2.4281E-11 | 9.5055E-15 |
 | 13 | 0 | 4.1021E-05 | -4.1253E-08 | -1.5615E-09 | 0 | 0 |
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Misprint corrected: A10 of surface 7 is printed as -0.77077 x 10^-77. -0.77077 x 10^-11 is taken,
+  as printed in Embodiment 21.

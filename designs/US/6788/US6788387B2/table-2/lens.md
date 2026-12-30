@@ -98,7 +98,7 @@ The number in the material column is the index at 193.3 nm.
 |---|---|---|---|---|---|---|---|
 | 1 | 0 | 9.8184588E-08 | -3.4154428E-12 | 1.5764865E-16 | 2.223252E-20 | -7.9813714E-24 | 7.1685766E-28 |
 | 5 | 0 | 2.6561042E-08 | 7.8262804E-13 | -2.4383904E-16 | -2.4860738E-20 | 8.20928858E-24 | -8.5904366E-28 |
-| 20 | 0 | 2.0181058E-08 | -7.3832637E-13 | 3.2441071E-18 | -1.0806428E-22 | -4.8624119E-26 | 1.071849E-31 |
+| 20 | 0 | 2.0181058E-08 | -7.3832637E-13 | 3.2441071E-18 | -1.0806428E-22 | -4.8624119E-26 | 1.071849E-30 |
 
 ## Expected results
 
@@ -122,3 +122,6 @@ The number in the material column is the index at 193.3 nm.
 - With this correction the path difference on the axis at NA 0.8 is 0.011 of a wavelength, so the
   rest of the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: A14 of surface 20 is printed as 1.071849E-31. With E-30 the blur (rms, at the
+  best common focus) at field 0, 0.5, 0.8 and 1 is 0.07, 0.15, 0.12 and 0.09 um; as printed it is
+  0.15, 1.3, 5.7 and 13.8 um.

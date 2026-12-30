@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 12 | -1.801946 | 4.98881E-07 | 7.41598E-18 | -2.3447E-09 | 2.25125E-111 |
+| 12 | -1.801946 | 4.98881E-07 | 7.41598E-18 | -2.3447E-09 | 2.25125E-11 |
 
 ## Expected results
 
@@ -93,3 +93,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
+- Misprint corrected: A10 of surface 12 is printed as 2.25125 x 10^-111. With 10^-11 the picture on
+  the axis is sharper (40 in place of 260 um at the rim of a wide beam). A6, 7.41598 x 10^-18, is
+  unusually small too, but no better number was found.

@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 3 | 0 | -4.958E-05 | 2.762E-07 | -9.759E-09 | 5.499E-11 |
-| 8 | 0 | 6.367E-05 | 8.47E-08 | 0 | 1.735E-11 |
+| 8 | 0 | 6.367E-05 | 8.47E-08 | 2.768E-09 | 1.735E-11 |
 
 ## Expected results
 
@@ -83,3 +83,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A8 of surface 8: the patent prints C6 twice; the second one is C8. The picture on the axis at the
+  shortest focal length is ten times sharper with it.

@@ -104,7 +104,7 @@ silica.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 0.965373 | 4.69769E-09 | -1.90197E-13 | 1.12631E-17 | 3.55099E-21 | 7.09289E-25 | -9.16514E-29 | 5.86833E-33 |
+| 3 | 0.965373 | 4.69769E-09 | -1.90197E-13 | 1.12631E-17 | -3.55099E-21 | 7.09289E-25 | -9.16514E-29 | 5.86833E-33 |
 | 16 | -2.033092 | -1.53014E-09 | -5.74525E-13 | -1.70686E-17 | 6.50293E-22 | 0 | 0 | 0 |
 | 30 | -0.023006 | -1.04624E-11 | 1.52933E-15 | 5.81088E-19 | -5.50392E-23 | 1.24756E-27 | 0 | 0 |
 | 34 | 0.135728 | -7.15391E-09 | -6.07874E-13 | -3.50272E-17 | 2.34373E-22 | 0 | 0 | 0 |
@@ -127,3 +127,6 @@ silica.
 - The patent prints the numerical aperture at the image, 0.75. The one at the object is this times
   the magnification.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: the term D of surface 3 is printed as .355099E-20. With a minus sign the blur
+  (rms, at the best common focus) at field 0, 0.5, 0.8 and 1 is 0.39, 0.09, 0.08 and 0.06 um; as
+  printed it is 0.39, 0.26, 4.8 and 28 um.

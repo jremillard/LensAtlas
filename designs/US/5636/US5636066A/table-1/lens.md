@@ -30,7 +30,7 @@ hole once and is turned aside by the mirror the other time, so no beam splitter 
 ## System
 
 - Object at a distance of 2.2 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 22. No expected value depends on it.
 - Numerical aperture at the object 0.1.
 - Field: object heights up to 20.
 - Image: surface 42, plane.
@@ -99,6 +99,8 @@ of it.
 
 ## Notes
 
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 22 the middle rays reach the image nearly straight, so that is the best guess.
 - The table of the patent is unfolded: behind each concave mirror the light goes on in the same
   direction, and a row with an infinite radius stands for the mirror. Here the light really turns
   back, so the signs behind a mirror are changed and the extra row is left out.

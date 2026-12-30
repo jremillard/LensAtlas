@@ -29,7 +29,7 @@ patent "Optical reduction system". Lens groups and a concave mirror form the ima
 ## System
 
 - Object at a distance of 17.9079 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 14. No expected value depends on it.
 - Numerical aperture at the object 0.1125.
 - Field: image heights up to 15.
 - Image: surface 31, plane.
@@ -85,6 +85,8 @@ material in front of it.
 
 ## Notes
 
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 14 the middle rays reach the image nearly straight, so that is the best guess.
 - Aperture: the patent gives the numerical aperture at the image, 0.45. The one at the object is
   calculated with the magnification.
 - Field: the image field has a diameter of 30 mm.

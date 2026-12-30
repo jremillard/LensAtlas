@@ -104,7 +104,7 @@ material in front of it.
 |---|---|---|---|---|---|---|
 | 9 | 0 | 1.04640884E-08 | -2.57475601E-13 | 3.06797772E-18 | 1.94870443E-23 | -7.46385558E-27 |
 | 15 | 0 | 1.04640884E-08 | -2.57475601E-13 | 3.06797772E-18 | 1.94870443E-23 | -7.46385558E-27 |
-| 24 | 0 | -7.13990574E-09 | -1.35264655E-14 | 6.48624293E-19 | -5.62509028E-231 | 2.5965246E-27 |
+| 24 | 0 | -7.13990574E-09 | -1.35264655E-14 | 6.48624293E-19 | -5.62509028E-23 | 2.5965246E-27 |
 | 28 | 0 | -7.95254514E-09 | -7.80452867E-14 | -2.43223099E-18 | 4.92409344E-23 | -4.19810623E-27 |
 | 31 | 0 | 4.10975771E-09 | -2.73153196E-13 | 7.14198196E-18 | -1.61807189E-22 | 9.86703826E-27 |
 | 35 | 0 | 7.00310825E-09 | 1.20244435E-13 | -3.51580138E-18 | 3.42245084E-22 | -3.11947273E-26 |
@@ -130,3 +130,5 @@ material in front of it.
   drawn straight, so they are plane mirror rows without the angle.
 - With NA 0.85 the path difference on the axis is 0.021 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: A10 of surface 24 is printed as -5.62509028E-231. With E-23 the blur at the
+  edge of the field is 0.17 um, without the term 2.7 um.

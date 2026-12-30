@@ -106,7 +106,7 @@ The number in the material column is the index at 193.3 nm.
 |---|---|---|---|---|---|---|---|---|
 | 2 | 0 | 1.52757338E-07 | -1.39394902E-11 | 7.41376692E-16 | -3.46945761E-19 | 8.95992656E-23 | -1.64136955E-26 | 1.18641735E-30 |
 | 4 | 0 | 4.00562871E-08 | 4.60196624E-12 | -3.47640954E-16 | 1.6950758E-19 | -3.89922208E-23 | 7.79027536E-27 | -5.53241761E-31 |
-| 15 | 0 | 5.47524591E-08 | 5.05793043E-13 | 3.05008775E-17 | 1.98253574E-21 | 7.84443491E-25 | 1.27239733E-28 | 6.73733553E-33 |
+| 15 | 0 | 5.47524591E-08 | 5.05793043E-13 | 3.05008775E-17 | -1.98253574E-21 | 7.84443491E-25 | -1.27239733E-28 | 6.73733553E-33 |
 | 17 | 0 | -9.99718876E-08 | -8.52059462E-12 | -5.86845398E-16 | -6.64124324E-20 | -4.60657771E-24 | -5.51712065E-28 | 0 |
 | 21 | 0 | -1.7739089E-08 | 1.86160395E-12 | 2.5769793E-16 | 2.73779514E-20 | 4.36917581E-24 | -1.21030389E-28 | 7.05508252E-32 |
 | 30 | 0 | -2.92222111E-09 | 6.98720386E-13 | 9.60282132E-18 | 4.51192034E-22 | -8.63764902E-26 | 2.79307913E-30 | -4.28143587E-35 |
@@ -137,3 +137,6 @@ The number in the material column is the index at 193.3 nm.
   gives its index, a little above 1.
 - With NA 0.85 the path difference on the axis is 0.045 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: A10 and A14 of surface 15 are printed without a minus sign. With both signs
+  the blur at the edge of the field is 0.09 um, as printed 56 um. One sign alone, or any other pair,
+  leaves 1.2 um or more.

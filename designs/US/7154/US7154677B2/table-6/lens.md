@@ -126,6 +126,8 @@ SiO2 is fused silica with the index 1.6590812; CaF2 is calcium fluoride with the
 
 ## Notes
 
+- Look again: the blur grows from 28 um on the axis to 61 um at the edge of the field. No single
+  misprint was found that explains it. The best one leaves 9.5 um.
 - Three exponents of aspheric constants are corrected. For surface 10 the patent prints C2 =
   0.56257E+10, and E-10 is used. For surface 26 it prints C2 = -0.9747553E-11, and E-12 is used. For
   surface 57 it prints C4 = 0.29943791E-17, and E-18 is used. With the last two as printed, the path

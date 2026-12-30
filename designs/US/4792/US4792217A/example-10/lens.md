@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 | 4 | 0 | 7.405E-06 | -4.443E-09 | 1.42E-12 | -2.374E-16 |
 | 7 | 0 | -2.356E-06 | 2.064E-10 | -2.734E-12 | 1.421E-15 |
 | 8 | 0 | -1.427E-06 | 3.364E-10 | -2.284E-12 | 1.258E-15 |
-| 9 | -1 | 5.507E-07 | -6.47E-10 | 4.777E-13 | 0 |
+| 9 | -1 | 5.507E-07 | -6.47E-10 | 4.777E-13 | -9.715E-17 |
 
 ## Expected results
 
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
 - The printed focal length is the one with a flat inside of the tube glass (89.615 mm calculated).
 - The distance of the screen is not printed. It is calculated from the printed magnification.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- A10 of surface 9: the text of the patent labels it Z10.

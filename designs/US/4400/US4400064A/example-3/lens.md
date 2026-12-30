@@ -90,3 +90,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - Field: the text gives 84 to 46 degrees for Examples 1 to 5 together.
+- The patent also prints a term D' = 1.1162 x 10^-18. The formula is a picture, so its power is not
+  known; probably it is 9. It is missing here. It would move the surface by less than 0.001 mm.

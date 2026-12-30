@@ -32,7 +32,7 @@ smaller picture on the wafer. Only a ring beside the axis is used.
 ## System
 
 - Object at a distance of 326.189 from surface 1.
-- Stop: not given in the text. Use surface 22. No expected value depends on it.
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
 - Numerical aperture at the object 0.1125.
 - Field: image heights up to 20.
 - Image: surface 37, plane.
@@ -96,12 +96,16 @@ material in front of it.
 
 ## Notes
 
+- Look again: even with the best place for the stop the blur grows from 15 um on the axis to over
+  100 um in the ring that is used. No single misprint was found that explains it.
+- Stop: the text does not name one. It says that the first lens group keeps the light telecentric.
+  With the stop at surface 7 the middle rays reach the image nearly straight and the ring that is
+  used stays sharp, so that is the best guess.
 - Surface 22: the patent prints the distance 800.5. With 780.5 the magnification is 0.2501, the
   image lies at 26.46 mm (printed 26.439) and the light on the axis meets within 0.5 waves. As
   printed, there are 7 waves and the magnification is 0.254. So 780.5 is used here. It is a guess
   that fits, not a printed number.
 - The light on the axis meets within 0.4 waves at the best focus.
 - Field: a ring on one side of the axis. Its middle is 20 mm from the axis, on the wafer.
-- Stop: the text does not name one.
 - The flat mirrors that turn the light are left out in the table of the patent too.
 - The table was read by an AI from the text of the patent and traced before it was taken.

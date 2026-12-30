@@ -70,14 +70,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 19 | -13.6 | 0 | air |  |
 | 20 | 20.299 | 3 | 1.6968 / 55.5 | element 11 |
 | 21 | -86.82 | 10.66 | air |  |
-| 22 | 12.131 | 2 | 1.49176 / 57.4 | element 12 |
+| 22 | 12.131 | 2 | 1.49176 / 57.4 | element 12, asphere |
 | 23 | 11.433 | d23 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 23 | -0.2358 | -4.6588125E-04 | -1.9610156E-05 | 2.2914219E-07 | -2.0033789E-08 |
+| 22 | -2.358 | -4.6588125E-04 | -1.9610156E-05 | 2.2914219E-07 | -2.0033789E-08 |
+| 23 | -0.8667 | -5.349825E-04 | -1.4864906E-05 | -7.6494844E-07 | 9.8121094E-09 |
 
 ## Expected results
 

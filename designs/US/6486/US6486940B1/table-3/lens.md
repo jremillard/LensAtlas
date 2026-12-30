@@ -33,7 +33,7 @@ it on the wafer. Lenses of fused silica, those near the wafer of calcium fluorid
 ## System
 
 - Object at a distance of 71.0257 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 28. No expected value depends on it.
 - Numerical aperture at the object 0.18747.
 - Field: image heights up to 13.24.
 - Image: surface 45, plane.
@@ -112,6 +112,9 @@ mirror sends the light back into the material in front of it.
 
 ## Notes
 
+- Stop: the text does not say where it is. Lenses of this kind have parallel middle rays on the
+  image side. With the stop at surface 28 they reach the image nearly straight, so that is the best
+  guess.
 - The distance between surface 12 and the flat mirror is missing in the table, both in the text and
   in the claims. With 100.073 the image lies at the printed -2.3, the magnification is 0.2500 and
   the path difference is far below one wavelength. So this value is taken.

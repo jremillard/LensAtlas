@@ -88,6 +88,8 @@ Refractive index at each wavelength, from the Zemax report of the LensLibrary. U
 
 ## Notes
 
+- Look again: rays at the edge of the field are lost. A6 of surface 6, -0.204, looks too large, but
+  no better number was found.
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/Liang2006e.zmx` and
   `prescription_files/Liang2006e.txt`. They were converted by a script.

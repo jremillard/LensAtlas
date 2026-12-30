@@ -31,7 +31,7 @@ splitter is needed.
 ## System
 
 - Object at a distance of 121.4 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 29. No expected value depends on it.
 - Numerical aperture at the object 0.09.
 - Field: object heights up to 25.
 - Image: surface 47, plane.
@@ -104,6 +104,8 @@ mirror sends the light back into the material in front of it.
 
 ## Notes
 
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 29 the middle rays reach the image nearly straight, so that is the best guess.
 - The table of the patent is unfolded: behind each concave mirror the light goes on in the same
   direction, and a row with an infinite radius stands for the mirror. Here the light really turns
   back, so the signs behind a mirror are changed and the extra row is left out.

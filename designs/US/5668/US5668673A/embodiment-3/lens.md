@@ -33,7 +33,7 @@ smaller picture on the wafer. Only a ring beside the axis is used.
 ## System
 
 - Object at a distance of 179.407 from surface 1.
-- Stop: not given in the text. Use surface 18. No expected value depends on it.
+- Stop: not given in the text. Use surface 9. No expected value depends on it.
 - Numerical aperture at the object 0.1125.
 - Field: image heights up to 25.
 - Image: surface 33, plane.
@@ -93,6 +93,9 @@ front of it.
 
 ## Notes
 
+- Stop: the text does not name one. It says that the first lens group keeps the light telecentric.
+  With the stop at surface 9 the middle rays reach the image nearly straight and the ring that is
+  used stays sharp, so that is the best guess.
 - Surface 22: the patent prints the distance 20.5. With 0.5 the magnification is 0.2501, the image
   lies at 15.109 mm (printed 15.1) and the light on the axis meets within 0.1 waves. As printed, the
   magnification is 0.268 and there are 54 waves. So 0.5 is used here.
@@ -100,7 +103,6 @@ front of it.
   right.
 - Field: a ring on one side of the axis. Its middle is 25 mm from the axis. That is taken as the
   height on the wafer.
-- Stop: the text does not name one.
 - The flat mirrors that turn the light are left out in the table of the patent too.
 - The patent prints the index with only three decimals and does not name the glass or the wavelength
   of this example. 248 nm is taken from the other examples and changes nothing in the calculation.

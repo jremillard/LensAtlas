@@ -30,7 +30,7 @@ A reduction lens for wafer scanners with ultraviolet light of 193 nm, by Nikon, 
 ## System
 
 - Object at a distance of 58.02355731 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 30. No expected value depends on it.
 - Numerical aperture at the object 0.2125.
 - Field: image heights up to 11.7.
 - Image plane at the printed distance, the last thickness.
@@ -106,6 +106,8 @@ The number in the material column is the index at 193.3 nm.
 
 ## Notes
 
+- Stop: the text does not say where it is. It says that the image side is telecentric. With the stop
+  at surface 30 the middle rays reach the image nearly straight, so that is the best guess.
 - Aperture: the patent gives the numerical aperture at the image, 0.85. The one at the object is
   calculated with the magnification.
 - Field: B = 23.4 mm is printed, the diameter of the image field.

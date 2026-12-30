@@ -110,7 +110,7 @@ material in front of it.
 | 32 | 0 | 2.23694733E-09 | -1.121118E-12 | 4.82955102E-17 | -8.78536507E-22 | 2.21694481E-26 |
 | 36 | 0 | 1.28171825E-08 | 3.67590616E-13 | -2.33985769E-17 | -2.02129247E-22 | -3.59444322E-26 |
 | 43 | 0 | 2.72386542E-08 | -2.06072032E-12 | 1.1275627E-16 | -3.57576742E-21 | 8.75972852E-26 |
-| 51 | 0 | 5.29485036E-08 | 2.55632939E-12 | -7.84971549E-16 | 8.73094078E-20 | 3.83247032E-24 |
+| 51 | 0 | 5.29485036E-08 | 2.55632939E-12 | -7.84971549E-16 | 8.73094078E-20 | -3.83247032E-24 |
 
 ## Expected results
 
@@ -133,3 +133,5 @@ material in front of it.
   print the aperture stop.
 - With NA 0.85 the path difference on the axis is 0.34 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: A12 of surface 51 is printed as 3.8324703E-24. With a minus sign the blur at
+  the edge of the field is 0.06 um, as printed 15 um.

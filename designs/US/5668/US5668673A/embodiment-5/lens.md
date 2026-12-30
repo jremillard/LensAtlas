@@ -32,7 +32,7 @@ smaller picture on the wafer. Only a ring beside the axis is used.
 ## System
 
 - Object at a distance of 256.414 from surface 1.
-- Stop: not given in the text. Use surface 16. No expected value depends on it.
+- Stop: not given in the text. Use surface 19. No expected value depends on it.
 - Numerical aperture at the object 0.09.
 - Field: image heights up to 20.
 - Image: surface 33, plane.
@@ -92,9 +92,11 @@ material in front of it.
 
 ## Notes
 
+- Stop: the text does not name one. It says that the first lens group keeps the light telecentric.
+  With the stop at surface 19 the middle rays reach the image nearly straight and the ring that is
+  used stays sharp, so that is the best guess.
 - The light on the axis meets within 0.5 waves at the best focus.
 - Field: a ring on one side of the axis. Its middle is 20 mm from the axis. That is taken as the
   height on the wafer.
-- Stop: the text does not name one.
 - The flat mirrors that turn the light are left out in the table of the patent too.
 - The table was read by an AI from the text of the patent and traced before it was taken.
