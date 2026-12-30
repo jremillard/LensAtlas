@@ -22,7 +22,7 @@ cancel this. The window as a whole has no power, so distant things stay sharp.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 550 nm.
 
 ## System
 

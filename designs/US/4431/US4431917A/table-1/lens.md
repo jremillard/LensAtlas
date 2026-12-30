@@ -25,14 +25,14 @@ sees no warm parts, and it balances the change with temperature.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z. It is negative after an odd number of
   mirrors.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 10 µm (the text names infrared light).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - Aperture: not given in the text. No expected value depends on it.
 - Field: not given in the text.
 - Image: surface 15, plane.
@@ -76,6 +76,7 @@ Materials are given by their refractive index.
 
 ## Notes
 
+- Stop: the text says that the first mirror is the aperture stop. Its size is not printed.
 - The table gives no unit. Inches are taken here because in mm the whole lens would be only 2.4 mm
   long, too small for the missile seekers and thermal viewers that the text names. All lengths were
   multiplied by 25.4.

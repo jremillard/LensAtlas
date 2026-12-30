@@ -25,7 +25,7 @@ polarization to cancel the double refraction of calcium fluoride.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface along z. It is negative after an odd number of
   mirrors.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 157.63 nm.
 
 ## System
 

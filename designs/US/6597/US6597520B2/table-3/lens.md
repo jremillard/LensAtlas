@@ -29,7 +29,7 @@ a ring-shaped picture on a chip.
 
 - Object at infinity.
 - Stop: surface 13.
-- Aperture: not given in the text. No expected value depends on it.
+- Aperture: 0.974 mm diameter at the stop.
 - Half field: 110 degrees.
 - Image plane at the printed distance, the last thickness.
 

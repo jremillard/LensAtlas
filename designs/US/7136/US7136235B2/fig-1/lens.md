@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
+- f_number: 3.5
 - wavelength_um: 4.5
 - reading: AI
 
@@ -23,7 +24,7 @@ length is 100 mm in the center and 50 mm at the edge.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 4.5 µm.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -31,7 +32,7 @@ length is 100 mm in the center and 50 mm at the edge.
 
 - Object at infinity.
 - Stop: surface 17.
-- Entrance pupil diameter: not given. Use 28. No expected value depends on it.
+- F-number 3.5 (focal length divided by entrance pupil diameter).
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
