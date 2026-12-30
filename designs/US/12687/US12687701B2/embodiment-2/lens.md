@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 6.234 mm
+# Camera lens, 7 elements, 6.234 mm, f/1.646
 
 - lens: US12687701B2/embodiment-2
 - source: US12687701B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.234
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.646
+- half_field_deg: 54.105
 - wavelength_um: 0.555
 - reading: program
 
 ## Description
 
 A camera lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens". It has 7
-elements and 6 aspheric surfaces. The focal length is 6.234 mm.
+elements and 6 aspheric surfaces. The focal length is 6.234 mm at f/1.646, with a half field of
+54.105 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements and 6 aspheric surfaces. The focal length is 6.234 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.722 behind surface 4, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 54.105 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,6 +79,9 @@ elements and 6 aspheric surfaces. The focal length is 6.234 mm.
 
 ## Notes
 
+- The patent prints d0 = -6.232 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

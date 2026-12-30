@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 6.662 mm
+# Miniature camera lens, 6 elements, 6.662 mm, f/2.22
 
 - lens: US11803038B2/embodiment-2
 - source: US11803038B2
 - example: Embodiment 2, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.662
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.22
+- half_field_deg: 16
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens".
-It has 6 elements and 12 aspheric surfaces. The focal length is 6.662 mm.
+It has 6 elements and 12 aspheric surfaces. The focal length is 6.662 mm at f/2.22, with a half
+field of 16 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 6 elements and 12 aspheric surfaces. The focal length is 6.662 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.471 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 16 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,7 +67,7 @@ Materials are index / Abbe number.
 | 5 | -99 | 4.9621E-02 | 8.2344E-03 | -2.7699E-02 | 1.9104E-02 | -9.305E-03 | -1.0789E-02 | 1.8866E-02 |
 | 6 | 99 | 2.8345E-02 | 1.3174E-02 | -4.0831E-02 | 1.327E-02 | 1.4343E-03 | -2.4333E-02 | 2.5502E-02 |
 | 7 | 2.0396 | -1.7379E-01 | 3.938E-02 | 5.2202E-02 | -4.2267E-01 | 9.7689E-01 | -1.2556E+00 | 9.2308E-01 |
-| 8 | -63.84 | 0 | 0 | 0 | 0 | 0 | -5.6339E-01 | 3.0561E-01 |
+| 8 | -63.84 | -5.255E-02 | -1.0318E-01 | 2.5849E-01 | -4.8695E-01 | 6.4836E-01 | -5.6339E-01 | 3.0561E-01 |
 | 9 | 4.0972 | -4.0986E-02 | 4.7208E-02 | -2.0965E-02 | -6.2965E-02 | 5.2466E-02 | 1.2466E-02 | -3.7663E-02 |
 | 10 | -0.55648 | 9.6023E-02 | -2.7786E-01 | 4.9935E-01 | -6.3845E-01 | 5.1876E-01 | -2.6001E-01 | 7.666E-02 |
 | 11 | -0.40416 | 1.9602E-01 | -6.5778E-01 | 9.1959E-01 | -8.5953E-01 | 5.859E-01 | -2.7617E-01 | 8.21E-02 |

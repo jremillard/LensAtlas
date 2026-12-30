@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 5.649 mm
+# Miniature camera lens, 7 elements, 5.649 mm, f/1.617
 
 - lens: US12687703B2/embodiment-2
 - source: US12687703B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.649
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.617
+- half_field_deg: 41.49
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens".
-It has 7 elements and 14 aspheric surfaces. The focal length is 5.649 mm.
+It has 7 elements and 14 aspheric surfaces. The focal length is 5.649 mm at f/1.617, with a half
+field of 41.49 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 5.649 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.797 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 41.49 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

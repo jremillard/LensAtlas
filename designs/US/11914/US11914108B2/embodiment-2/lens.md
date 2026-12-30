@@ -1,4 +1,4 @@
-# Miniature camera lens, 9 elements, 2.194 mm
+# Miniature camera lens, 9 elements, 2.194 mm, f/1.8
 
 - lens: US11914108B2/embodiment-2
 - source: US11914108B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.194
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 62.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd from the patent "Camera optical
-lens". It has 9 elements and 18 aspheric surfaces. The focal length is 2.194 mm.
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 2.194 mm at f/1.8, with a
+half field of 62.5 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 9 elements and 18 aspheric surfaces. The focal length is 2.194 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.746 behind surface 4, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 62.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -117,6 +118,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints d0 = -2.884 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

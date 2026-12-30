@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.218 mm
+# Miniature camera lens, 5 elements, 3.218 mm, f/2.35
 
 - lens: US11892598B2/embodiment-1
 - source: US11892598B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.218
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.35
+- half_field_deg: 44.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by CHANGZHOU RAYTECH OPTRONICS CO., LTD. from the patent "Camera optical
-lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.218 mm.
+lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.218 mm at f/2.35, with a
+half field of 44.9 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.218 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.141 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 44.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 2.924 mm
+# Miniature camera lens, 7 elements, 2.924 mm, f/1.894
 
 - lens: US12687702B2/embodiment-2
 - source: US12687702B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.924
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.894
+- half_field_deg: 90
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC OPTICS ( CHANGZHOU ) CO., LTD. from the patent "Camera optical lens".
-It has 7 elements and 10 aspheric surfaces. The focal length is 2.924 mm.
+It has 7 elements and 10 aspheric surfaces. The focal length is 2.924 mm at f/1.894, with a half
+field of 90 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 7 elements and 10 aspheric surfaces. The focal length is 2.924 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.039 behind surface 8, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -95,6 +96,9 @@ It has 7 elements and 10 aspheric surfaces. The focal length is 2.924 mm.
 
 ## Notes
 
+- The patent prints d0 = -14.305 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

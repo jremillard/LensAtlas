@@ -1,24 +1,25 @@
-# Miniature camera lens, 9 elements, 5.264 mm
+# Miniature camera lens, 9 elements, 5.264 mm, f/1.58
 
 - lens: US11885934B2/embodiment-3
 - source: US11885934B2
 - example: Embodiment 3, in text.md
 - type: miniature camera lens
 - elements: 9
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.264
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.58
+- half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd. from the patent "Camera optical
-lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.264 mm.
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.264 mm at f/1.58, with a
+half field of 40 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.264 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.67 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,7 +92,7 @@ Materials are index / Abbe number.
 | 3 | -2.1733E-03 | 1.8818E-04 |
 | 4 | 5.5438E-04 | -1.2839E-05 |
 | 5 | 1.4964E-03 | -1.0929E-04 |
-| 6 | 2.8454E-03 | -4.262E+00 |
+| 6 | 2.8454E-03 | -4.2621E-04 |
 | 7 | -7.3524E-03 | 8.4357E-04 |
 | 8 | 2.3858E-03 | -1.8449E-04 |
 | 9 | 3.7189E-03 | -3.8578E-04 |
@@ -117,6 +118,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Damaged numbers of the aspheric table in the text, read as they must be: surface 6, "-4.262IE-04"
+  as -0.00042621.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

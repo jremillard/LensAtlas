@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 7.231 mm
+# Miniature camera lens, 6 elements, 7.231 mm, f/1.89
 
 - lens: US12061318B2/embodiment-2
 - source: US12061318B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.231
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.89
+- half_field_deg: 24.05
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC OPTICS (CHANGZHOU) CO., LTD. from the patent "Camera optical lens
 including six lenses of +−+−−+ refractive powers". It has 6 elements and 12 aspheric surfaces. The
-focal length is 7.231 mm.
+focal length is 7.231 mm at f/1.89, with a half field of 24.05 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ focal length is 7.231 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.736 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 24.05 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

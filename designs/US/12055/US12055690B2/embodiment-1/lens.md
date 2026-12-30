@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 3.384 mm
+# Miniature camera lens, 6 elements, 3.384 mm, f/2.75
 
 - lens: US12055690B2/embodiment-1
 - source: US12055690B2
 - example: Embodiment 1, in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: constant index
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.384
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.75
+- half_field_deg: 37.995
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC OPTICS (SUZHOU) CO., LTD. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 3.384 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 3.384 mm at f/2.75, with a half field
+of 37.995 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.384 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.027 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 37.995 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,11 +65,11 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.384 mm.
 | 5 | 0 | -1.2274E-01 | -4.1027E-01 | 1.145E+00 | -7.692E-01 | 4.3001E+00 | -4.6859E+00 | 2.6492E+00 |
 | 6 | 0 | 6.3506E-02 | -4.692E-01 | 6.4554E-01 | 4.6594E-01 | 9.6786E-01 | -1.0567E+00 | 7.898E-01 |
 | 7 | 0 | 1.6687E-01 | -2.9756E-02 | -4.7422E-01 | 1.2388E+00 | 3.7906E-01 | -8.5713E-01 | 5.4892E-01 |
-| 8 | 0 | -3.2687E-01 | 6.4225E-01 | -1.0544E+00 | 3.5597E-01 | -1.1126E+00 | 8.03E-01 | -4E+00 |
-| 9 | 0 | 1.4766E-02 | -5.8591E-04 | -2.6992E-01 | -7.9088E-01 | -2.5511E-01 | 0 | 0 |
-| 10 | 0 | 7.4176E-01 | -1.1823E+00 | 1.1327E+00 | -7.9088E-01 | 4.0193E-01 | 0 | 0 |
-| 11 | -1.2042 | -3.2779E-01 | -4.8574E-02 | 2.4186E-01 | -1.6615E-01 | 5.5076E-02 | 0 | 0 |
-| 12 | -2.972 | -3.0343E-01 | 2.2082E-01 | -1.0357E-01 | 3.1307E-02 | -5.0332E-03 | 0 | 0 |
+| 8 | 0 | -3.2687E-01 | 6.4225E-01 | -1.0544E+00 | 3.5597E-01 | -1.1126E+00 | 8.03E-01 | -4.1882E-01 |
+| 9 | 0 | 1.4766E-02 | -5.8591E-04 | -2.6992E-01 | -7.9088E-01 | -2.5511E-01 | 1.1254E-01 | -2.9883E-02 |
+| 10 | 0 | 7.4176E-01 | -1.1823E+00 | 1.1327E+00 | -7.9088E-01 | 4.0193E-01 | -1.431E-01 | 3.3287E-02 |
+| 11 | -1.2042 | -3.2779E-01 | -4.8574E-02 | 2.4186E-01 | -1.6615E-01 | 5.5076E-02 | -9.718E-03 | 8.5492E-04 |
+| 12 | -2.972 | -3.0343E-01 | 2.2082E-01 | -1.0357E-01 | 3.1307E-02 | -5.0332E-03 | 2.248E-05 | 1.4002E-04 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -79,11 +80,11 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.384 mm.
 | 5 | -2.8752E-01 | -1.8907E-01 |
 | 6 | -3.2561E-01 | 5.4697E-02 |
 | 7 | -1.481E-01 | 1.2351E-02 |
-| 8 | 0 | 0 |
-| 9 | 0 | 0 |
-| 10 | 0 | 0 |
-| 11 | 0 | 0 |
-| 12 | 0 | 0 |
+| 8 | 1.3395E-01 | -1.9155E-02 |
+| 9 | 4.3699E-03 | -2.7136E-04 |
+| 10 | -4.4741E-03 | 2.6038E-04 |
+| 11 | -2.3696E-05 | -1.2583E-06 |
+| 12 | -2.1904E-05 | 1.1054E-06 |
 
 ## Expected results
 

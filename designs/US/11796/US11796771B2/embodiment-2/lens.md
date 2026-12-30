@@ -1,24 +1,25 @@
-# Miniature camera lens, 9 elements, 5.219 mm
+# Miniature camera lens, 9 elements, 5.219 mm, f/2.2
 
 - lens: US11796771B2/embodiment-2
 - source: US11796771B2
 - example: Embodiment 2, in text.md
 - type: miniature camera lens
 - elements: 9
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.219
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.2
+- half_field_deg: 39.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd. from the patent "Camera optical
-lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.219 mm.
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.219 mm at f/2.2, with a
+half field of 39.1 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.219 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.012 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -79,8 +80,8 @@ Materials are index / Abbe number.
 | 12 | 99 | -3.6386E-02 | -5.8122E-03 | 9.5069E-03 | -7.5663E-03 | 4.4887E-03 | -2.0375E-03 | 6.0961E-04 |
 | 13 | -18.535 | -4.4269E-02 | 6.7217E-03 | 8.1493E-04 | -2.9121E-04 | 1.4413E-05 | 0 | 0 |
 | 14 | -4.6593 | -7.3356E-02 | 3.0795E-02 | -9.1613E-03 | 1.8919E-03 | -1.5459E-04 | 0 | 0 |
-| 15 | -2.821 | -1.1977E-01 | 8.226E-02 | -3.5104E-02 | 9.6201E-03 | -1.7597E-03 | 2.1351E-04 | 0 |
-| 16 | -4.6469 | -8.0778E-03 | -9.8825E-03 | 1.0345E-02 | -5.0224E-03 | 1.3376E-03 | -2.0996E-04 | 0 |
+| 15 | -2.821 | -1.1977E-01 | 8.226E-02 | -3.5104E-02 | 9.6201E-03 | -1.7597E-03 | 2.1351E-04 | -1.6372E-05 |
+| 16 | -4.6469 | -8.0778E-03 | -9.8825E-03 | 1.0345E-02 | -5.0224E-03 | 1.3376E-03 | -2.0996E-04 | 1.9416E-05 |
 | 17 | -3.755 | 4.8676E-02 | -5.6084E-02 | 2.8952E-02 | -9.3897E-03 | 1.9698E-03 | -2.6542E-04 | 2.2089E-05 |
 | 18 | -0.99322 | -4.2008E-02 | 2.7612E-03 | 7.8308E-04 | -2.4604E-04 | 3.21E-05 | -2.3846E-06 | 1.0511E-07 |
 
@@ -100,8 +101,8 @@ Materials are index / Abbe number.
 | 12 | -1.0199E-04 | 7.3903E-06 |
 | 13 | 0 | 0 |
 | 14 | 0 | 0 |
-| 15 | 0 | 0 |
-| 16 | 0 | 0 |
+| 15 | 7.1443E-07 | -1.3493E-08 |
+| 16 | -9.7728E-07 | 2.063E-08 |
 | 17 | -1.0309E-06 | 2.0619E-08 |
 | 18 | -2.5826E-09 | 2.7504E-11 |
 
@@ -117,6 +118,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Damaged numbers of the aspheric table in the text, read as they must be: surface 3, "-1.6494-01"
+  as -0.16494; surface 15, "-E6372E-05" as -1.6372e-05; surface 16, "E9416E-05" as 1.9416e-05.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

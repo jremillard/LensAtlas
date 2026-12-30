@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 7.48 mm
+# Miniature camera lens, 5 elements, 7.48 mm, f/1.66
 
 - lens: US12235414B2/table-1
 - source: US12235414B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.48
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.66
+- half_field_deg: 15.07
 - wavelength_um: 0.55
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens".
-It has 5 elements and 10 aspheric surfaces. The focal length is 7.48 mm.
+It has 5 elements and 10 aspheric surfaces. The focal length is 7.48 mm at f/1.66, with a half field
+of 15.07 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 7.48 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -1 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 15.07 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

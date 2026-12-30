@@ -1,4 +1,4 @@
-# Miniature camera lens, 9 elements, 5.326 mm
+# Miniature camera lens, 9 elements, 5.326 mm, f/1.58
 
 - lens: US11966020B2/embodiment-2
 - source: US11966020B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.326
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.58
+- half_field_deg: 40.88
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd from the patent "Camera optical
-lens". It has 9 elements and 17 aspheric surfaces. The focal length is 5.326 mm.
+lens". It has 9 elements and 17 aspheric surfaces. The focal length is 5.326 mm at f/1.58, with a
+half field of 40.88 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 9 elements and 17 aspheric surfaces. The focal length is 5.326 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.154 behind surface 2, calculated.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 40.88 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -49,7 +50,7 @@ lens". It has 9 elements and 17 aspheric surfaces. The focal length is 5.326 mm.
 | 7 | 5.798 | 0.641 | 1.5444 / 55.82 | element 4, asphere |
 | 8 | 21.79 | 0.184 | air | asphere |
 | 9 | 10.806 | 0.261 | 1.67 / 19.39 | element 5, asphere |
-| 10 | -172.104 | 0.13 | air |  |
+| 10 | -172.104 | 0.13 | air | asphere |
 | 11 | -9.209 | 0.42 | 1.661 / 20.53 | element 6, asphere |
 | 12 | -53.429 | 0.258 | air | asphere |
 | 13 | 11.052 | 0.323 | 1.67 / 19.39 | element 7, asphere |
@@ -74,6 +75,7 @@ Materials are index / Abbe number.
 | 7 | 11.61 | 2.1973E-03 | 3.073E-03 | -2.7066E-02 | 3.0156E-02 | -2.0526E-02 | 7.6348E-03 | -1.2126E-03 |
 | 8 | 97.961 | -4.1617E-02 | 4.4692E-02 | -7.772E-02 | 7.9396E-02 | -4.9185E-02 | 1.671E-02 | -2.3875E-03 |
 | 9 | -29.447 | -5.5817E-02 | 3.8428E-02 | -7.3704E-02 | 6.8865E-02 | -3.8281E-02 | 1.0846E-02 | -1.2042E-03 |
+| 10 | -3.6376e+16 | -7.5442E-03 | -8.9621E-05 | -4.7279E-04 | -3.3038E-04 | -1.3481E-04 | -3.7655E-05 | -1.1678E-06 |
 | 11 | -58.165 | 2.6672E-03 | -8.1707E-04 | -3.0644E-04 | 2.4177E-04 | -2.8536E-04 | -1.5439E-04 | 1.3993E-05 |
 | 12 | -18921 | -3.3815E-02 | 3.8219E-02 | -4.1765E-02 | 2.4151E-02 | -8.3431E-03 | 1.5234E-03 | -1.1042E-04 |
 | 13 | -6.9259 | -9.9224E-02 | 8.5226E-02 | -5.7789E-02 | 2.1832E-02 | -4.7834E-03 | 5.127E-04 | -2.0254E-05 |
@@ -94,6 +96,7 @@ Materials are index / Abbe number.
 | 7 | 2.8752E-05 | 9.0779E-06 |
 | 8 | -7.4766E-05 | 3.9133E-05 |
 | 9 | 1.2919E-05 | -1.3158E-05 |
+| 10 | 6.3881E-06 | 2.9632E-06 |
 | 11 | 2.9053E-05 | -4.5432E-06 |
 | 12 | -1.7194E-06 | 3.4622E-07 |
 | 13 | 1.2877E-08 | 2.5671E-07 |
@@ -115,6 +118,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints d0 = -0.882 mm from the aperture S1 to the front of the first lens. The stop is
+  this far behind the vertex of surface 1; the place behind the nearer surface is calculated from
+  it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

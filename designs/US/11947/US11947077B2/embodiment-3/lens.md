@@ -1,4 +1,4 @@
-# Miniature camera lens, 9 elements, 5.637 mm
+# Miniature camera lens, 9 elements, 5.637 mm, f/1.9
 
 - lens: US11947077B2/embodiment-3
 - source: US11947077B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.637
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.9
+- half_field_deg: 39.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Changzhou Raytech Optronics Co., Ltd. from the patent "Camera optical
-lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.637 mm.
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.637 mm at f/1.9, with a
+half field of 39.1 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.637 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: -0.386 in front of surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
