@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **34,406 lenses** from 8,148 sources.
+There are **34,428 lenses** from 8,150 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -66,11 +66,11 @@ There are **34,406 lenses** from 8,148 sources.
 | **Spectrometers** | 20 | 13 | 7 | 1 to 8 | 160 |
 | **Eyepieces and headset displays** | 670 | 251 | 419 | 1 to 12 | 0.98 to 614 |
 | **Laser scanning** | 820 | 551 | 269 | 1 to 9 | 1 to 1,176 |
-| **Other** | 4,344 | 1,820 | 2,524 | 1 to 42 | 0.2 to 64,433 |
+| **Other** | 4,366 | 1,832 | 2,534 | 1 to 42 | 0.2 to 64,433 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 21,364 |
+| even aspheres | 21,374 |
 | odd aspheres | 1,344 |
 | conics | 605 |
 | Forbes polynomials | 27 |
@@ -81,12 +81,12 @@ There are **34,406 lenses** from 8,148 sources.
 | gradient index | 700 |
 | mirrors | 1,459 |
 | tilted or decentered parts | 878 |
-| several zoom or focus positions | 13,022 |
-| object at a finite distance | 5,524 |
+| several zoom or focus positions | 13,032 |
+| object at a finite distance | 5,536 |
 | infrared, beyond 2 um | 149 |
 | extreme ultraviolet | 114 |
 
-How they were read: 22,930 by a program from patent tables, 77 from the LensLibrary, 11399 by an AI from the source.
+How they were read: 22,930 by a program from patent tables, 77 from the LensLibrary, 11421 by an AI from the source.
 
 <!-- end of lenses -->
 
