@@ -11,6 +11,7 @@
 - object: finite
 - focal_length_mm: 1.66
 - f_number: 2.8
+- half_field_deg: 27.9
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,7 +33,7 @@ Optics Co., Ltd., from the patent "Projection lens".
 - Object at a distance of 467 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 27.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -75,4 +76,6 @@ Materials are index / Abbe number.
   focal length is 2 to 4 % shorter.
 - The mirror at 45 degrees behind the first lens is left out here and the path unfolded: 1.9 mm to
   the mirror and 0.57 mm behind it make 2.47 mm.
+- The half field follows from the printed ratio ImgH/D = 0.53: half the diagonal of the screen
+  divided by its distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.

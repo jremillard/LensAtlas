@@ -32,7 +32,8 @@ nm. By Fujinon Corporation, from the patent "Image scanning lens and image reade
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 24.55 degrees.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 ## Prescription
 

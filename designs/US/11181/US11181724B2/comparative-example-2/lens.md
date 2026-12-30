@@ -5,7 +5,7 @@
 - example: Tables 11 and 12 in text.md
 - type: projection lens with mirror
 - elements: 13
-- surfaces: sphere, even asphere, mirror
+- surfaces: sphere, odd asphere, mirror
 - materials: model glass
 - configurations: 1
 - object: finite

@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 300
+- f_number: 10.3
 - half_field_deg: 14
 - wavelength_um: 0.5876
 - reading: AI
@@ -29,7 +30,7 @@ Center Incorporated, from the patent "Ultra-short pulse scanning optical system"
 
 - Object at infinity.
 - Stop: 50 in front of surface 1.
-- F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
+- F-number 10.3 (focal length divided by entrance pupil diameter).
 - Half field: 14 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -67,4 +68,6 @@ Materials are index / Abbe number.
   length is 300.9 mm and the focus 321.4 mm; with the glasses at 800 nm about 298.7 and 318.9 mm.
 - The stop is the facet of the polygon mirror. The laser beam of 2.5 mm (1/e2) is 29.2 mm wide
   behind the beam expander, so the lens works at about f/10.
+- The F-number is calculated from the printed beam: 2.5 mm times 11.67 is 29.2 mm, for a focal
+  length of 300 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

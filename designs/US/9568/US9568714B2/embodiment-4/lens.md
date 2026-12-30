@@ -11,6 +11,7 @@
 - object: finite
 - focal_length_mm: 1.27
 - f_number: 2.8
+- half_field_deg: 24.7
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,7 +33,7 @@ Zhejiang Sunny Optics Co., Ltd., from the patent "Projection lens".
 - Object at a distance of 467 from surface 1.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 24.7 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,4 +77,6 @@ Materials are index / Abbe number.
   with the print, and the image falls near the printed place; with the indices at the d line the
   focal length is 2 to 4 % shorter.
 - The table gives the reflecting prism unfolded, as a plane plate.
+- The half field follows from the printed ratio ImgH/D = 0.46: half the diagonal of the screen
+  divided by its distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.

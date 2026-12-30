@@ -32,7 +32,7 @@ the lens".
 - Object at a distance of 650 from surface 1.
 - Stop: surface 3.
 - F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
-- Field: image heights up to 2.6.
+- Field: image heights up to 3.64.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -40,14 +40,14 @@ the lens".
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 11.4 | 2.85 | 1.6318 / 23.2 | element 1, asphere |
-| 2 | -12.16 | 0.69 | air |  |
+| 2 | -12.16 | 0.69 | air | asphere |
 | 3 | infinity | 1 | air | stop |
 | 4 | -2.23 | 0.6 | 1.8467 / 23.8 | element 2 |
 | 5 | -255.53 | 0.1 | air |  |
 | 6 | -39.84 | 3.26 | 1.713 / 53.9 | element 3 |
 | 7 | -4.02 | 0.1 | air |  |
-| 8 | 7.13 | 3.8 | 1.5101 / 56.2 | element 4 |
-| 9 | -12.28 | 2.18 | air |  |
+| 8 | 7.13 | 3.8 | 1.5101 / 56.2 | element 4, asphere |
+| 9 | -12.28 | 2.18 | air | asphere |
 | 10 | infinity | 6.65 | 1.5163 / 64.1 | element 5 |
 | 11 | infinity | 0 | air | to the image |
 
@@ -56,6 +56,9 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | 0 | 9.9869E-04 | -8.9242E-04 | 1.8278E-04 | -1.9134E-05 |
+| 2 | 0 | -3.4793E-03 | -1.3030E-03 | 4.6712E-04 | -8.2445E-05 |
+| 8 | 0 | -3.5810E-04 | -2.7165E-05 | 1.1229E-06 | -3.3501E-08 |
+| 9 | 0 | 9.0945E-04 | -3.4104E-05 | 8.1759E-07 | -2.0735E-08 |
 
 ## Expected results
 
@@ -71,7 +74,5 @@ Materials are index / Abbe number.
 ## Notes
 
 - K = 1.0000 in the patent means a sphere (Fujifilm counts 1 + K); here K = 0.
-- Field: the printed picture diagonal (about 30.7 inches for one meter of distance) divided by the
-  magnification of about 90. The patent also prints 3.64 as the greatest height IH; rays from there
-  do not pass the lens near the telecentric direction.
+- Field: 3.64 mm is the printed greatest height IH of the picture on the display side.
 - The table was read by an AI from the text of the patent and traced before it was taken.

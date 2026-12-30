@@ -31,7 +31,8 @@ the patent "Projection zoom lens and projector".
 - Stop: surface 20.
 - F-number: not given in the text. No expected value depends on it. Use F/2.5 for drawings.
 - Field: image heights up to 11.7.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
+  the object.
 
 | position | focal length | d6 | d13 | d15 | d20 | d27 | d29 |
 |---|---|---|---|---|---|---|---|
