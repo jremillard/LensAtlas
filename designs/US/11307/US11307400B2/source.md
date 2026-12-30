@@ -18,3 +18,4 @@
 ## Lenses in this file
 
 - [lens-table-1](lens-table-1/lens.md)
+- [lens-table-3](lens-table-3/lens.md)

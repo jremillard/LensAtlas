@@ -1,0 +1,80 @@
+# Camera lens, 7 elements, 4.069 mm
+
+- lens: US12366731B2/embodiment-2
+- source: US12366731B2
+- example: Embodiment 2, in text.md
+- type: camera lens
+- elements: 7
+- surfaces: sphere, even asphere
+- materials: constant index
+- configurations: 1
+- object: infinity
+- focal_length_mm: 4.069
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.55
+- reading: program
+
+## Description
+
+A camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 7
+elements and one aspheric surface. The focal length is 4.069 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Materials are the refractive index at 0.55 um (the Abbe numbers are at the d line).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 24.318 | 0.8 | 1.6511 / 55.89 | element 1 |
+| 2 | 4.396 | 5.334 | air | asphere |
+| 3 | -7.296 | 4.457 | 1.7504 / 44.94 | element 2 |
+| 4 | -11.995 | 0.05 | air |  |
+| 5 | 7.404 | 2.752 | 1.744 / 44.9 | element 3 |
+| 6 | -84.809 | 1.105 | air |  |
+| 7 | 9.784 | 0.859 | 1.4378 / 94.52 | element 4 |
+| 8 | -30.568 | 0.05 | air |  |
+| 9 | 8.913 | 1.772 | 1.6204 / 60.37 | element 5 |
+| 10 | -4.703 | 0 | air |  |
+| 11 | -4.703 | 0.5 | 1.7552 / 27.53 | element 6 |
+| 12 | 7.532 | 1.044 | air |  |
+| 13 | 11.264 | 5.467 | 1.5267 / 76.6 | element 7 |
+| 14 | -83.294 | 0.5 | air |  |
+| 15 | infinity | 0.4 | 1.5233 / 54.52 |  |
+| 16 | infinity | 0.4 | air |  |
+| 17 | infinity | 0.3 | 1.5168 / 64.17 |  |
+| 18 | infinity | 0.166 | air | to the image |
+
+| surface | K | A14 |
+|---|---|---|
+| 2 | 3.875 | 3.915E+00 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 4.069 | mm | 0.0163 | printed | lens table of Embodiment 2 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.

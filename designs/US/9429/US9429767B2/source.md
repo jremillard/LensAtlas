@@ -25,3 +25,4 @@
 - [table-26](table-26/lens.md)
 - [table-31](table-31/lens.md)
 - [table-41](table-41/lens.md)
+- [table-36](table-36/lens.md)
