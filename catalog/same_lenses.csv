@@ -676,8 +676,8 @@ US/12724/US12724242B2/embodiment-2,US/12724/US12724242B2/table-5,,left out
 US/12724/US12724242B2/embodiment-3,US/12724/US12724242B2/table-9,,left out
 US/12724/US12724242B2/embodiment-4,US/12724/US12724242B2/table-13,,left out
 US/12782/US12782690B2/embodiment-1,US/12782/US12782690B2/table-1,aspheric terms differ,kept
-US/12782/US12782690B2/embodiment-2,US/12782/US12782690B2/table-5,aspheric terms differ,kept
-US/12782/US12782690B2/embodiment-4,US/12782/US12782690B2/table-13,aspheric terms differ,kept
+US/12782/US12782690B2/embodiment-2,US/12782/US12782690B2/table-5,,left out
+US/12782/US12782690B2/embodiment-4,US/12782/US12782690B2/table-13,,left out
 US/12782/US12782692B2/embodiment-1,US/12782/US12782692B2/table-1,aspheric terms differ,kept
 US/12782/US12782692B2/embodiment-2,US/12782/US12782692B2/table-5,aspheric terms differ,kept
 US/12782/US12782692B2/embodiment-3,US/12782/US12782692B2/table-9,,left out
@@ -687,7 +687,7 @@ US/12800/US12800883B2/embodiment-1,US/12800/US12800883B2/table-1,,left out
 US/12800/US12800883B2/embodiment-3,US/12800/US12800883B2/table-5,,left out
 US/12831/US12831098B2/example-1,US/12831/US12831098B2/table-1,aspheric terms differ,kept
 US/12831/US12831098B2/example-2,US/12831/US12831098B2/table-3,,left out
-US/12831/US12831098B2/example-3,US/12831/US12831098B2/table-5,aspheric terms differ,kept
+US/12831/US12831098B2/example-3,US/12831/US12831098B2/table-5,,left out
 US/12831/US12831098B2/example-4,US/12831/US12831098B2/table-7,,left out
 US/7256/US7256949B2/example-9,US/6721/US6721105B2/example-9,,left out
 US/8508/US8508865B2/embodiment-1,US/8508/US8508865B2/table-1,,left out
@@ -709,3 +709,4 @@ US/5721/US5721642A/embodiment-6,US/5668/US5668668A/embodiment-6,,left out
 US/6246/US6246529B1/embodiment-5,US/6327/US6327098B1/embodiment-5,air spaces differ,kept
 US/5721/US5721986A/table-1,US/5751/US5751498A/embodiment-3,nearly all numbers are the same,left out
 US/5748/US5748384A/embodiment-1,US/5786/US5786942A/embodiment-1,nearly all numbers are the same,left out
+US/12771/US12771918B2/lens-table-8,US/12771/US12771918B2/lens-table-7,the same lens printed for 85 degrees Celsius,left out
