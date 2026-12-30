@@ -42817,3 +42817,36 @@ US/12775/US12775154B2/table-19,ok,,"Forbes terms proven by the image height at 5
 US/12775/US12775154B2/table-3,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
 US/12775/US12775154B2/table-7,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
 US/12775/US12775154B2/table-9,ok,,"Forbes terms proven by the image height at 50.75 degrees, which was added"
+US/5450/US5450244A/example,ok,,
+US/5757/US5757464A/example-1,ok,,
+US/5757/US5757464A/example-2,ok,,
+US/5757/US5757464A/example-3,ok,,
+US/5757/US5757535A/conventional-1,ok,,
+US/5757/US5757535A/conventional-2,ok,,
+US/5757/US5757535A/embodiment-1,ok,,
+US/5757/US5757535A/embodiment-2,ok,,
+US/5757/US5757535A/embodiment-3,corrected,"beam is 16 mm wide (printed), not 20; note on the wave error follows",
+US/5757/US5757535A/scanning-optics,corrected,"entrance pupil 2.4, from the printed face width of 7.5 mm (was 2.7, no reason given). Same patent also prints the plain f-theta lens for one pass (FIG. 17), not in LensAtlas",
+US/5815/US5815310A/embodiment-1,ok,,"all numbers, fields, NA, spaces compared"
+US/5815/US5815310A/embodiment-2,ok,,"all numbers, fields, NA, spaces compared"
+US/5815/US5815310A/embodiment-3,ok,,"all numbers, fields, NA, spaces compared"
+US/5936/US5936755A/embodiment-1,ok,,
+US/5936/US5936755A/embodiment-2,ok,,
+US/6089/US6089711A/eye-model,ok,,
+US/6170/US6170952B1/curved-2,ok,,table 4 curved version rightly left out
+US/6170/US6170952B1/curved-3,ok,,table 4 curved version rightly left out
+US/6170/US6170952B1/plano-2-5,ok,,table 4 curved version rightly left out
+US/6170/US6170952B1/plano-2,ok,,table 4 curved version rightly left out
+US/6170/US6170952B1/plano-3,ok,,table 4 curved version rightly left out
+US/6317/US6317246B1/example,ok,,
+US/6609/US6609793B2/example-2-start,ok,,
+US/6609/US6609793B2/example-2,ok,,
+US/6830/US6830332B2/example-1,ok,,
+US/6830/US6830332B2/example-2,ok,,
+US/6855/US6855164B2/eye-model,corrected,pupil of 1.5 mm is printed in the text,
+US/6855/US6855164B2/fluid-lens-s10,corrected,pupil of 1.5 mm is printed in the text,
+US/6855/US6855164B2/fluid-lens-s11,corrected,pupil of 1.5 mm is printed in the text,
+US/6855/US6855164B2/fluid-lens-s12,corrected,pupil of 1.5 mm is printed in the text,
+US/6855/US6855164B2/fluid-lens-s7,corrected,pupil of 1.5 mm is printed in the text,
+US/6855/US6855164B2/fluid-lens-s8,corrected,pupil of 1.5 mm is printed in the text,
+US/6855/US6855164B2/fluid-lens-s9,corrected,pupil of 1.5 mm is printed in the text,
