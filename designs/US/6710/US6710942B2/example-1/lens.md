@@ -35,16 +35,15 @@ at f/1.439, with a half field of 47.26 degrees. The table gives 5 positions.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial image of
-  the object.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | object distance | F-number | half field (deg) | d5 | d21 | d23 |
 |---|---|---|---|---|---|---|---|
 | 1 | 20.6 | infinity | 1.439 | 47.26 | 4.78062 | 0.78582 | 37.99456 |
-| 2 | 20.787 | 813.8674 | not given | not given | 3.93155 | 1.08299 | 38.54632 |
-| 3 | 20.756 | 812.6091 | not given | not given | 4.04436 | 0.96989 | 38.54663 |
-| 4 | 20.739 | 811.9113 | not given | not given | 4.10699 | 0.90707 | 38.5468 |
-| 5 | 21.252 | 177.189 | not given | not given | 1.46722 | 1.61417 | 40.47947 |
+| 2 | 20.787 | 813.8674 | not given | not given | 3.93155 | 1.08299 | 38.54646 |
+| 3 | 20.756 | 812.6091 | not given | not given | 4.04436 | 0.96989 | 38.54676 |
+| 4 | 20.739 | 811.9113 | not given | not given | 4.10699 | 0.90707 | 38.54694 |
+| 5 | 21.252 | 177.189 | not given | not given | 1.46722 | 1.61417 | 40.47961 |
 
 ## Prescription
 

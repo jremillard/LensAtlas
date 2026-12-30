@@ -97,4 +97,7 @@ Materials are index / Abbe number.
   comes out; as printed they are 4 to 6 % off and the ratio is 0.504.
 - Lost minus sign: A8 of surface 8 is printed as 4.62E-08. With the minus sign the light focuses at
   full aperture at all positions; as printed it misses the focus by 1 mm at the long end.
+- Away from the axis the picture is less sharp than in the third embodiment. `A8` of surface 14
+  (printed as -0.733020e-6) is probably too large by a power of ten or more, but which one can't be
+  told, so it was left as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

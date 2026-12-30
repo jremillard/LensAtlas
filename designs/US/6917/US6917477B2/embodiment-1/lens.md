@@ -88,4 +88,6 @@ Materials are index / Abbe number.
 - K in the patent stands in 1 - K c² r²; here it is the usual conic constant, the printed number
   minus 1.
 - The last glass block is the cover glass of the sensor.
+- Stop: the text says that the diaphragm stands between the two lens groups. Its place is only in
+  the drawing.
 - The table was read by an AI from the text of the patent and traced before it was taken.
