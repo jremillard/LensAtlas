@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 34.782 mm, f/1.3
+# Camera lens, 6 elements, 35.218 mm, f/1.3
 
 - lens: US12724239B2/table-5
 - source: US12724239B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 34.782
+- focal_length_mm: 35.218
 - f_number: 1.3
-- half_field_deg: 15.48
+- half_field_deg: 15.12
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 6
-elements and 4 aspheric surfaces. The focal length is 34.782 mm at f/1.3, with a half field of 15.48
+elements and 4 aspheric surfaces. The focal length is 35.218 mm at f/1.3, with a half field of 15.12
 degrees.
 
 ## Conventions
@@ -34,7 +34,7 @@ degrees.
 - Object at infinity.
 - Stop: 2.6 behind surface 1, as printed in the patent.
 - F-number 1.3 (focal length divided by entrance pupil diameter).
-- Half field: 15.48 degrees.
+- Half field: 15.12 degrees.
 - Image: surface 15, plane.
 
 ## Prescription
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 34.782 | mm | 0.209 | printed | TABLE-US-00005 or the text next to it |
+| f | focal length |  | 35.218 | mm | 0.793 | printed | TABLE-US-00005 or the text next to it |
 | ih | image height of the chief ray, magnitude | 15.48 deg | 9.62 | mm | 0.192 | printed | TABLE-US-00005 or the text next to it |
 
 ## Printed but not compared

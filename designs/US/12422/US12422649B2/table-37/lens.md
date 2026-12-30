@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 15.833 mm
+# Camera lens, 5 elements, 15.908 mm
 
 - lens: US12422649B2/table-37
 - source: US12422649B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 15.833
+- focal_length_mm: 15.908
 - half_field_deg: 15
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly and
 imaging device including five lenses of −++−+, +++−+, −++−− or −+−+− refractive powers". It has 5
-elements and 4 aspheric surfaces. The focal length is 15.833 mm, with a half field of 15 degrees.
+elements and 4 aspheric surfaces. The focal length is 15.908 mm, with a half field of 15 degrees.
 
 ## Conventions
 
@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 15.833 | mm | 0.0633 | printed | TABLE-US-00037 or the text next to it |
+| f | focal length |  | 15.908 | mm | 0.389 | printed | TABLE-US-00037 or the text next to it |
 
 ## Printed but not compared
 
@@ -77,5 +77,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.21 the focal length is
-  15.82 mm and the rays meet; with the printed ones it is 15.82 mm. These finer indices are those of
+  16.22 mm and the rays meet; with the printed ones it is 16.22 mm. These finer indices are those of
   common plastics and glasses with the same Abbe number, our choice.

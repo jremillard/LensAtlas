@@ -1,23 +1,24 @@
-# Miniature camera lens, 7 elements, 1.517 mm
+# Wide-angle lens, 7 elements, 1.517 mm
 
 - lens: US12443010B2/table-1
 - source: US12443010B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.517
+- half_field_deg: 98
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD. from the patent "Optical lens
-assembly and imaging device including seven lenses of −−−++−+ or −−−+−++ refractive powers". It has
-7 elements and 7 aspheric surfaces. The focal length is 1.517 mm.
+A wide-angle lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD. from the patent "Optical lens assembly
+and imaging device including seven lenses of −−−++−+ or −−−+−++ refractive powers". It has 7
+elements and 7 aspheric surfaces. The focal length is 1.517 mm, with a half field of 98 degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ assembly and imaging device including seven lenses of −−−++−+ or −−�
 - Object at infinity.
 - Stop: surface 9.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Half field: 98 degrees.
 - Image: surface 19, plane.
 
 ## Prescription

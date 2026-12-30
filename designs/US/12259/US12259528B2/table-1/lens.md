@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.694
 - f_number: 1.95
+- half_field_deg: 42.495
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
-has 7 elements and 14 aspheric surfaces. The focal length is 6.694 mm at f/1.95.
+has 7 elements and 14 aspheric surfaces. The focal length is 6.694 mm at f/1.95, with a half field
+of 42.495 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ has 7 elements and 14 aspheric surfaces. The focal length is 6.694 mm at f/1.95.
 - Object at infinity.
 - Stop: 0.742 behind surface 1, as printed in the patent.
 - F-number 1.95 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 6.347.
+- Half field: 42.495 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,7 +69,7 @@ Materials are index / Abbe number.
 | 5 | 0 | -1.3823E-02 | -3.7298E-02 | 9.4431E-02 | -1.4973E-01 | 1.5024E-01 | -9.6578E-02 | 3.8315E-02 | -8.5241E-03 | 8.1709E-04 |
 | 6 | 0 | -9.3581E-02 | 5.3395E-02 | 4.462E-02 | -1.3885E-01 | 1.5012E-01 | -9.2406E-02 | 3.3414E-02 | -6.5649E-03 | 5.3963E-04 |
 | 7 | 0 | -9.9271E-02 | 7.3169E-02 | -5.9744E-02 | 5.533E-02 | -4.9155E-02 | 3.0136E-02 | -1.1535E-02 | 2.4885E-03 | -2.3048E-04 |
-| 8 | 0 | -2.838E-02 | -7.1678E-03 | 1.1256E-02 | -7.7945E-03 | 3.1351E-03 | -8.8307E-04 | 1.8121E-04 | -2.3116E-05 | 1.4444E-04 |
+| 8 | 0 | -2.838E-02 | -7.1678E-03 | 1.1256E-02 | -7.7945E-03 | 3.1351E-03 | -8.8307E-04 | 1.8121E-04 | -2.3116E-05 | 1.4444E-06 |
 | 9 | 0 | -3.6364E-03 | -3.0421E-03 | 8.3788E-04 | 6.5205E-04 | -7.1671E-04 | 2.755E-04 | -5.5474E-05 | 5.7771E-06 | -2.4172E-07 |
 | 10 | 0 | -3.5983E-02 | 9.4685E-03 | -8.2798E-04 | -1.5598E-04 | 5.6917E-05 | -8.6645E-06 | 8.2594E-07 | -4.8166E-08 | 1.2746E-09 |
 | 11 | -0.75821 | -2.7128E-02 | -3.6297E-03 | 1.2341E-03 | -2.6618E-04 | 4.8361E-05 | -5.4516E-06 | 3.4633E-07 | -1.1488E-08 | 1.5535E-10 |
@@ -92,3 +94,6 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 8.1 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- Misprint in the table of the aspheres: A20 of surface 8 is printed as 1.4444E-04, here it is
+  1.4444E-06. The terms before it are 1.8E-04 and -2.3E-05, and only with it do the rays of the
+  whole field meet.

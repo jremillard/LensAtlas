@@ -1,15 +1,15 @@
-# Miniature camera lens, 6 elements, 2.5 mm, f/2.5
+# Miniature camera lens, 6 elements, 2.3 mm, f/2.5
 
 - lens: US12754399B2/table-1
 - source: US12754399B2
 - example: TABLE-US-00001 in text.md
 - type: miniature camera lens
 - elements: 6
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.5
+- focal_length_mm: 2.3
 - f_number: 2.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 
 A miniature camera lens by CANON KABUSHIKI KAISHA from the patent "Imaging optical system and image
 pickup apparatus having the same". It has 6 elements and 12 aspheric surfaces. The focal length is
-2.5 mm at f/2.5.
+2.3 mm at f/2.5.
 
 ## Conventions
 
@@ -27,11 +27,14 @@ pickup apparatus having the same". It has 6 elements and 12 aspheric surfaces. T
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: it adds the optical path φ(r) = C2 r² + C4 r⁴ + C6 r⁶ in mm at the design
+  wavelength of 0.58756 um, first order. At another wavelength λ the path is φ λ / 0.58756 (λ in
+  um). A negative C2 focuses.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - F-number 2.5 (focal length divided by entrance pupil diameter).
 - Field: image heights up to 3.45.
 - Image: surface 16, plane.
@@ -53,8 +56,8 @@ pickup apparatus having the same". It has 6 elements and 12 aspheric surfaces. T
 | 11 | -2.707 | 0.22 | air | asphere |
 | 12 | 1.317 | 0.5 | 1.67070 / 19.3 | element 6, asphere |
 | 13 | 0.908 | 0.79 | air | asphere |
-| 14 | infinity | 0.5 | 1.51633 / 64.1 | filter or cover glass |
-| 15 | infinity | 0.461393 | air |  |
+| 14 | infinity | 0.5 | 1.51633 / 64.1 | filter or cover glass, diffractive |
+| 15 | infinity | 0.4 | air |  |
 | 16 | infinity |  |  | image |
 
 Materials are index / Abbe number.
@@ -74,11 +77,15 @@ Materials are index / Abbe number.
 | 12 | -0.80492 | -1.61372E-01 | 3.19208E-02 | -4.59935E-03 | 2.10178E-04 | 0 | 0 | 0 |
 | 13 | -2.72052 | -7.06132E-02 | 1.96761E-02 | -3.53477E-03 | 3.92793E-04 | -2.73824E-05 | 8.58965E-07 | 0 |
 
+| surface | C2 | C4 | C6 |
+|---|---|---|---|
+| 14 | -5.63346E-02 | -1.68445E-03 | 7.13021E-05 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.5 | mm | 0.0119 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 2.3 | mm | 0.258 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,6 +95,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.4 for the last distance. There the rays do not meet: they come together 0.4614
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.

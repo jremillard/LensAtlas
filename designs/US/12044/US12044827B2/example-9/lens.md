@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.25
 - f_number: 1.95
+- half_field_deg: 22.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 6.25 mm at f/1.95.
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 6.25 mm at f/1.95, with a
+half field of 22.5 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 6.25 
 - Object at infinity.
 - Stop: 0.7532 behind surface 1, as printed in the patent.
 - F-number 1.95 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 2.6.
+- Half field: 22.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

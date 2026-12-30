@@ -1,4 +1,4 @@
-# Wide-angle lens, 9 elements, 3.32 mm
+# Wide-angle lens, 9 elements, 3.31 mm
 
 - lens: US12216336B2/table-1
 - source: US12216336B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.32
+- focal_length_mm: 3.31
 - half_field_deg: 60
 - wavelength_um: 0.5876
 - reading: program
@@ -17,7 +17,7 @@
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 9 elements and 18 aspheric surfaces. The focal length is 3.32 mm, with a half
+assembly". It has 9 elements and 18 aspheric surfaces. The focal length is 3.31 mm, with a half
 field of 60 degrees.
 
 ## Conventions
@@ -89,7 +89,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.32 | mm | 0.0709 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 3.31 | mm | 0.0909 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 

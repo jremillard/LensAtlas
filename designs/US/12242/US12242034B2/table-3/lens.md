@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6.332 mm, f/1.89
+# Miniature camera lens, 7 elements, 6.324 mm, f/1.89
 
 - lens: US12242034B2/table-3
 - source: US12242034B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 6.332
+- focal_length_mm: 6.324
 - f_number: 1.89
 - half_field_deg: 42.65
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Imaging lens
-system". It has 7 elements and 14 aspheric surfaces. The focal length is 6.332 mm at f/1.89, with a
+system". It has 7 elements and 14 aspheric surfaces. The focal length is 6.324 mm at f/1.89, with a
 half field of 42.65 degrees.
 
 ## Conventions
@@ -32,7 +32,7 @@ half field of 42.65 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 5. No expected value depends on it.
 - F-number 1.89 (focal length divided by entrance pupil diameter).
 - Half field: 42.65 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.332 | mm | 0.0253 | printed | TABLE-US-00003 or the text next to it |
+| f | focal length |  | 6.324 | mm | 0.0253 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -94,3 +94,8 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 6.2 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- The text only says that the stop is between the second and the third lens, as an example. Surface
+  5 is our choice.
+- The patent prints the high aspheric terms with few digits. Changing them within their last digit
+  moves the rays of the outer field by more than 0.1 mm, so the blur there says nothing about the
+  lens.

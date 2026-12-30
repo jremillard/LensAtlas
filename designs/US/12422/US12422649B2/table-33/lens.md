@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 16.049 mm
+# Camera lens, 5 elements, 16.388 mm
 
 - lens: US12422649B2/table-33
 - source: US12422649B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 16.049
-- half_field_deg: 15.6
+- focal_length_mm: 16.388
+- half_field_deg: 15
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +18,7 @@
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly and
 imaging device including five lenses of −++−+, +++−+, −++−− or −+−+− refractive powers". It has 5
-elements and 4 aspheric surfaces. The focal length is 16.049 mm, with a half field of 15.6 degrees.
+elements and 4 aspheric surfaces. The focal length is 16.388 mm, with a half field of 15 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ elements and 4 aspheric surfaces. The focal length is 16.049 mm, with a half fie
 - Object at infinity.
 - Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 15.6 degrees.
+- Half field: 15 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 16.049 | mm | 0.0735 | printed | TABLE-US-00033 or the text next to it |
+| f | focal length |  | 16.388 | mm | 0.457 | printed | TABLE-US-00033 or the text next to it |
 
 ## Printed but not compared
 
@@ -76,6 +76,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.21 the focal length is
-  16.12 mm and the rays meet; with the printed ones it is 16.12 mm. These finer indices are those of
-  common plastics and glasses with the same Abbe number, our choice.

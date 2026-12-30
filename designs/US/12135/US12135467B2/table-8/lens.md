@@ -31,7 +31,7 @@ half field of 38.12 degrees.
 
 ## System
 
-- Object at a distance of 2.809 from surface 1.
+- Object at a distance of 2.819 from surface 1.
 - Stop: 0.01 in front of surface 1.
 - F-number 1.63 (focal length divided by entrance pupil diameter).
 - Half field: 38.12 degrees.
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
   1.667 for 1.67 / 20.4 the focal length is 1.235 mm and the rays meet; with the printed ones it is
   1.225 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- The patent counts the object distance 2.809 from the stop, which is 0.01 in front of surface 1.

@@ -1,9 +1,9 @@
-# Miniature camera lens, 6 elements, 3.514 mm, f/2.4
+# Wide-angle lens, 6 elements, 3.514 mm, f/2.4
 
 - lens: US12681275B2/table-5
 - source: US12681275B2
 - example: Table 5, TABLE-US-00005 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.514
 - f_number: 2.4
+- half_field_deg: 60.94
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It
-has 6 elements and 10 aspheric surfaces. The focal length is 3.514 mm at f/2.4.
+A wide-angle lens by AAC Optics (Suzhou) Co., Ltd. from the patent "Camera optical lens". It has 6
+elements and 10 aspheric surfaces. The focal length is 3.514 mm at f/2.4, with a half field of 60.94
+degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ has 6 elements and 10 aspheric surfaces. The focal length is 3.514 mm at f/2.4.
 - Object at infinity.
 - Stop: 5.948 behind surface 1, as printed in the patent.
 - F-number 2.4 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.93.
+- Half field: 60.94 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -83,3 +85,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent puts a flat cover glass in front of the lens, 1 mm thick with a space of 0.5 mm behind
+  it. It is left out here; for an object at infinity it changes nothing but the size of the front.

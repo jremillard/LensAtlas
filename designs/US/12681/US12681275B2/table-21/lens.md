@@ -85,3 +85,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent puts a flat cover glass in front of the lens, 1 mm thick with a space of 0.5 mm behind
+  it. It is left out here; for an object at infinity it changes nothing but the size of the front.

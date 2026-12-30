@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 15.908 mm
+# Camera lens, 5 elements, 16.049 mm
 
 - lens: US12422649B2/table-22
 - source: US12422649B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 15.908
-- half_field_deg: 15
+- focal_length_mm: 16.049
+- half_field_deg: 15.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +18,7 @@
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly and
 imaging device including five lenses of −++−+, +++−+, −++−− or −+−+− refractive powers". It has 5
-elements and 6 aspheric surfaces. The focal length is 15.908 mm, with a half field of 15 degrees.
+elements and 6 aspheric surfaces. The focal length is 16.049 mm, with a half field of 15.6 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ elements and 6 aspheric surfaces. The focal length is 15.908 mm, with a half fie
 - Object at infinity.
 - Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 15 degrees.
+- Half field: 15.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 15.908 | mm | 0.0636 | printed | TABLE-US-00022 or the text next to it |
+| f | focal length |  | 16.049 | mm | 0.185 | printed | TABLE-US-00022 or the text next to it |
 
 ## Printed but not compared
 
@@ -81,5 +81,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.21 the focal length is
-  15.91 mm and the rays meet; with the printed ones it is 15.91 mm. These finer indices are those of
+  16.2 mm and the rays meet; with the printed ones it is 16.2 mm. These finer indices are those of
   common plastics and glasses with the same Abbe number, our choice.

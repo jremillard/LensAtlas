@@ -99,3 +99,6 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+- The rays near the axis meet, but toward the edge of the image they do not, in all examples of this
+  patent alike. The table was compared with the text and no single term explains it. The patent may
+  leave out terms above A20.

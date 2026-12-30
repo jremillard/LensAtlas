@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 30.9 mm, f/4.4
+# Telephoto lens, 5 elements, 30.9 mm, f/4.4
 
 - lens: US12504606B2/table-3
 - source: US12504606B2
 - example: Table 3, TABLE-US-00003 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 30.9
 - f_number: 4.4
+- half_field_deg: 5.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electronics Co., Ltd. from the patent "Lens assembly and electronic
+A telephoto lens by Samsung Electronics Co., Ltd. from the patent "Lens assembly and electronic
 apparatus including the same". It has 5 elements and 5 aspheric surfaces. The focal length is 30.9
-mm at f/4.4.
+mm at f/4.4, with a half field of 5.1 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ mm at f/4.4.
 - Object at infinity.
 - Stop: surface 1.
 - F-number 4.4 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 5.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

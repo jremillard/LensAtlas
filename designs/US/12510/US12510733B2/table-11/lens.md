@@ -90,3 +90,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent prints the high aspheric terms with few digits. Changing them within their last digit
+  moves the rays of the outer field by more than 0.1 mm, so the blur there says nothing about the
+  lens.

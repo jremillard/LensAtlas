@@ -1,9 +1,9 @@
-# Camera lens, 5 elements, 40 mm, f/5.7
+# Telephoto lens, 5 elements, 40 mm, f/5.7
 
 - lens: US12504606B2/table-9
 - source: US12504606B2
 - example: Table 9, TABLE-US-00009 in text.md
-- type: camera lens
+- type: telephoto lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 40
 - f_number: 5.7
+- half_field_deg: 4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Samsung Electronics Co., Ltd. from the patent "Lens assembly and electronic
+A telephoto lens by Samsung Electronics Co., Ltd. from the patent "Lens assembly and electronic
 apparatus including the same". It has 5 elements and 4 aspheric surfaces. The focal length is 40 mm
-at f/5.7.
+at f/5.7, with a half field of 4 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ at f/5.7.
 - Object at infinity.
 - Stop: surface 1.
 - F-number 5.7 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 8. No expected value depends on it.
 - F-number 3 (focal length divided by entrance pupil diameter).
 - Half field: 10.9 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
 - Rays in the inner 85 percent of the aperture meet within 25 micrometers (rms). Rays at the edge of
   the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
   smaller in use.
+- The text only says that the stop is inside the second lens group. Surface 8 is our choice. Rays
+  from the whole field come together best with it.

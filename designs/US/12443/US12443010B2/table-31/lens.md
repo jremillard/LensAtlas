@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.2959
+- half_field_deg: 105.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +18,7 @@
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD. from the patent "Optical lens assembly and
 imaging device including seven lenses of −−−++−+ or −−−+−++ refractive powers". It has 7 elements
-and 6 aspheric surfaces. The focal length is 2.2959 mm.
+and 6 aspheric surfaces. The focal length is 2.2959 mm, with a half field of 105.5 degrees.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ and 6 aspheric surfaces. The focal length is 2.2959 mm.
 - Object at infinity.
 - Stop: surface 9.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Half field: 105.5 degrees.
 - Image: surface 17, plane.
 
 ## Prescription

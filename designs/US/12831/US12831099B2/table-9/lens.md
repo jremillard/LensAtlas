@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.855
 - f_number: 1.88
+- half_field_deg: 38.475
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by Changzhou AAC Raytech Optronics Co., Ltd. from the patent "Camera optical
 lens comprising first to fifth lenses". It has 5 elements and 10 aspheric surfaces. The focal length
-is 4.855 mm at f/1.88.
+is 4.855 mm at f/1.88, with a half field of 38.475 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ is 4.855 mm at f/1.88.
 - Object at infinity.
 - Stop: 0.381 behind surface 1, as printed in the patent.
 - F-number 1.88 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 4.091.
+- Half field: 38.475 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

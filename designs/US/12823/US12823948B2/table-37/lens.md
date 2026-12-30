@@ -1,4 +1,4 @@
-# Camera lens, 8 elements, 17 mm
+# Camera lens, 8 elements, 16.567 mm, f/2.3
 
 - lens: US12823948B2/table-37
 - source: US12823948B2
@@ -9,14 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 17
+- focal_length_mm: 16.567
+- f_number: 2.3
+- half_field_deg: 12.02
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 8 elements and 12 aspheric surfaces. The focal length is 17 mm.
+has 8 elements and 12 aspheric surfaces. The focal length is 16.567 mm at f/2.3, with a half field
+of 12.02 degrees.
 
 ## Conventions
 
@@ -29,9 +32,9 @@ has 8 elements and 12 aspheric surfaces. The focal length is 17 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
+- F-number 2.3 (focal length divided by entrance pupil diameter).
+- Half field: 12.02 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 17 | mm | 1.05 | printed | TABLE-US-00037 or the text next to it |
+| f | focal length |  | 16.567 | mm | 0.113 | printed | TABLE-US-00037 or the text next to it |
 
 ## Printed but not compared
 
@@ -88,3 +91,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The text only says that the stop is inside the second lens group. Surface 7 is our choice. Rays
+  from the whole field come together best with it.

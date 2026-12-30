@@ -29,7 +29,7 @@ has 6 elements and 10 aspheric surfaces. The focal length is 17 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given.
 - Image plane at the printed distance, the last thickness.

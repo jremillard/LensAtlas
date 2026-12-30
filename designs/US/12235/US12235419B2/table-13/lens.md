@@ -1,9 +1,9 @@
-# Miniature camera lens, 8 elements, 1.63 mm, f/2
+# Wide-angle lens, 8 elements, 1.63 mm, f/2
 
 - lens: US12235419B2/table-13
 - source: US12235419B2
 - example: Table 13, TABLE-US-00013 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.63
 - f_number: 2
+- half_field_deg: 65
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging lens
-group". It has 8 elements and 16 aspheric surfaces. The focal length is 1.63 mm at f/2.
+A wide-angle lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging lens group". It
+has 8 elements and 16 aspheric surfaces. The focal length is 1.63 mm at f/2, with a half field of 65
+degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ group". It has 8 elements and 16 aspheric surfaces. The focal length is 1.63 mm 
 - Object at infinity.
 - Stop: surface 7.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 3.5.
+- Half field: 65 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

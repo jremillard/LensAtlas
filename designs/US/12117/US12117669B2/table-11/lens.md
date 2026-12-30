@@ -83,3 +83,6 @@ Materials are index / Abbe number.
   1.639 for 1.64 / 23.5 the focal length is 1.715 mm and the rays meet; with the printed ones it is
   1.695 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- The aspheric terms fall off so slowly with the power that they seem to be meant for a height
+  divided by a normalization radius, or for another form of polynomial. The patent does not tell a
+  radius. With the terms as printed the rays near the axis meet, but not those of the field.

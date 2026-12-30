@@ -31,7 +31,7 @@ of 42.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 42.5 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 | 4 | -4.698 | 1.901E-02 | 4.148E-03 | -1.156E-04 | -9.511E-04 | 4.637E-05 | 4.221E-05 | 1.292E-04 | -5.206E-05 | 2.067E-05 | -2.094E-05 | 1.254E-05 | -5.789E-06 | 5.448E-07 | 3.287E-07 |
 | 5 | 0 | 2.18E-02 | 1.793E-02 | 5.894E-04 | -2.824E-04 | -2.134E-04 | 7.72E-05 | 8.884E-06 | 2.246E-05 | -1.823E-05 | 1.074E-05 | -4.728E-06 | 4.719E-06 | -3.136E-06 | 6.343E-07 |
 | 6 | 0 | 3.613E-02 | 1.151E-02 | 1.188E-03 | 4.936E-04 | -6.169E-05 | 8.482E-05 | -5.462E-05 | 4.319E-05 | -2.242E-05 | 1.237E-05 | -1.168E-05 | 4.219E-06 | -3.034E-07 | 2.05E-07 |
-| 7 | 0 | -1.284E-01 | -8.042E-03 | -1.888E-03 | -3.182E-03 | -2.073E-03 | -1.872E-03 | -9.71E+00 | -7.691E-04 | -3.407E-04 | -2.927E-04 | -1.286E-04 | -1.059E-04 | -3.119E-05 | -2.051E-05 |
+| 7 | 0 | -1.284E-01 | -8.042E-03 | -1.888E-03 | -3.182E-03 | -2.073E-03 | -1.872E-03 | -9.711E-04 | -7.691E-04 | -3.407E-04 | -2.927E-04 | -1.286E-04 | -1.059E-04 | -3.119E-05 | -2.051E-05 |
 | 8 | 0 | -2.014E-01 | 1.33E-02 | 6.226E-03 | 4.225E-04 | -2.033E-03 | -1.021E-03 | -3.263E-04 | 1.028E-04 | 9.832E-05 | 7.072E-05 | 5.697E-07 | -8.13E-06 | -8.439E-06 | 2.942E-07 |
 | 9 | 0 | -5.81E-01 | -7.437E-03 | 2.931E-02 | 2.088E-02 | -1.219E-03 | -5.621E-03 | -1.934E-03 | -8.058E-05 | 7.087E-04 | 2.604E-04 | 1.74E-04 | -1.62E-05 | -3.225E-05 | -4.885E-05 |
 | 10 | 0 | -1.027E+00 | 1.137E-01 | 6.481E-03 | 4.822E-03 | -6.05E-03 | 4.319E-03 | 2.654E-03 | -3.372E-03 | -3.891E-03 | -2.169E-03 | -9.023E-04 | -9.251E-04 | -7.481E-04 | -3.42E-04 |
@@ -90,3 +90,8 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- A16 of surface 7 is "-9.71 IE-04" in the patent text, with a letter for the last digit:
+  -9.711E-04.
+- The aspheric terms fall off so slowly with the power that they seem to be meant for a height
+  divided by a normalization radius, or for another form of polynomial. The patent does not tell a
+  radius. With the terms as printed the rays near the axis meet, but not those of the field.

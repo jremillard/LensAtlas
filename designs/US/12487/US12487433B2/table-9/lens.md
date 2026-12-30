@@ -36,7 +36,7 @@ field of 57.4999 degrees.
 - Stop: surface 5.
 - F-number 2.4 (focal length divided by entrance pupil diameter).
 - Half field: 57.4999 degrees.
-- Image: surface 16, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -56,8 +56,9 @@ field of 57.4999 degrees.
 | 12 | -4.134 | 0.6 | 1.5334 / 56.5333 | element 6, asphere |
 | 13 | -0.916 | 0.13 | air | asphere |
 | 14 | 1.781 | 0.389 | 1.6199 / 25.5912 | element 7, asphere |
-| 15 | 0.683 | 0.767159 | air | asphere |
-| 16 | infinity |  |  | image |
+| 15 | 0.683 | 0.295 | air | asphere |
+| 16 | infinity | 0.11 | 1.517 / 64.2 | filter |
+| 17 | infinity | 0.4 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -92,9 +93,8 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.295 for the last distance. There the rays do not meet: they come together
-  0.7672 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, none,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+- The patent prints no glass for the filter; the index 1.517 of common filter glass is our choice.
+  With it the rays meet at the printed distance, 0.397 + 0.003.

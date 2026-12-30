@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 5.07 mm, f/2.99
+# Wide-angle lens, 6 elements, 5.05 mm, f/2.99
 
 - lens: US12164084B2/table-7
 - source: US12164084B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.07
+- focal_length_mm: 5.05
 - f_number: 2.99
-- half_field_deg: 77.52
+- half_field_deg: 74.43
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.07 mm at f/2.99, with a
-half field of 77.52 degrees.
+assembly". It has 6 elements and 12 aspheric surfaces. The focal length is 5.05 mm at f/2.99, with a
+half field of 74.43 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ half field of 77.52 degrees.
 - Object at infinity.
 - Stop: surface 7.
 - F-number 2.99 (focal length divided by entrance pupil diameter).
-- Half field: 77.52 degrees.
+- Half field: 74.43 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.07 | mm | 0.0642 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 5.05 | mm | 0.0455 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 

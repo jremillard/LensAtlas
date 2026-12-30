@@ -1,24 +1,25 @@
-# Miniature camera lens, 6 elements, 3.77 mm, f/2.18
+# Wide-angle lens, 6 elements, 3.83 mm, f/2.35
 
 - lens: US12566317B2/table-3
 - source: US12566317B2
 - example: Table 3, TABLE-US-00003 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.77
-- f_number: 2.18
+- focal_length_mm: 3.83
+- f_number: 2.35
+- half_field_deg: 48.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens assembly
-including six lenses of −+−++−, ++−−+− and ++−++− refractive powers". It has 6 elements and 12
-aspheric surfaces. The focal length is 3.77 mm at f/2.18.
+A wide-angle lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens assembly including
+six lenses of −+−++−, ++−−+− and ++−++− refractive powers". It has 6 elements and 12 aspheric
+surfaces. The focal length is 3.83 mm at f/2.35, with a half field of 48.95 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ aspheric surfaces. The focal length is 3.77 mm at f/2.18.
 
 - Object at infinity.
 - Stop: 0.0133 behind surface 1, as printed in the patent.
-- F-number 2.18 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 4.2.
+- F-number 2.35 (focal length divided by entrance pupil diameter).
+- Half field: 48.95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.77 | mm | 0.032 | printed | TABLE-US-00003 or the text next to it |
+| f | focal length |  | 3.83 | mm | 0.107 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 
@@ -93,3 +94,6 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 5.5 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.
+- The rays near the axis meet, but toward the edge of the image they do not, in all examples of this
+  patent alike. The table was compared with the text and no single term explains it. The patent may
+  leave out terms above A20.

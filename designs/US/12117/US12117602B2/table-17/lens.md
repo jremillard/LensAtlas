@@ -1,4 +1,4 @@
-# Camera lens, 11 elements, 0.75029 mm, f/3.6486
+# Camera lens, 11 elements, 0.71645 mm, f/3.6623
 
 - lens: US12117602B2/table-17
 - source: US12117602B2
@@ -8,17 +8,17 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
-- focal_length_mm: 0.75029
-- f_number: 3.6486
+- object: finite
+- focal_length_mm: 0.71645
+- f_number: 3.6623
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by OLYMPUS CORPORATION from the patent "Wide-angle optical system and image pickup
-apparatus using the same". It has 11 elements and 5 aspheric surfaces. The focal length is 0.75029
-mm at f/3.6486.
+apparatus using the same". It has 11 elements and 5 aspheric surfaces. The focal length is 0.71645
+mm at f/3.6623.
 
 ## Conventions
 
@@ -30,10 +30,10 @@ mm at f/3.6486.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 18 from surface 1.
 - Stop: surface 9.
-- F-number 3.6486 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- F-number 3.6623 (focal length divided by entrance pupil diameter).
+- Field: image heights up to 0.812.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -43,9 +43,9 @@ mm at f/3.6486.
 | 1 | infinity | 0.25 | 1.88300 / 40.76 | element 1 |
 | 2 | 1.0490 | 0.9609 | air | asphere |
 | 3 | infinity | 0.25 | 1.83400 / 37.16 | element 2 |
-| 4 | 2.9201 | 0.691 | air |  |
+| 4 | 2.9201 | 0.39 | air |  |
 | 5 | 1.8022 | 0.4386 | 1.49700 / 81.54 | element 3, asphere |
-| 6 | 2.4247 | 0.604 | air | asphere |
+| 6 | 2.4247 | 1.03852 | air | asphere |
 | 7 | infinity | 1 | 1.49400 / 75.01 | element 4 |
 | 8 | infinity | 0.2338 | air |  |
 | 9 | infinity | 0.1 | air | stop |
@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 2 | -4.6518 | 3.5553E-01 | -3.7848E-01 | 4.1948E-01 | -3.1048E-01 | 1.06E+00 |
+| 2 | -4.6518 | 3.5553E-01 | -3.7848E-01 | 4.1948E-01 | -3.1048E-01 | 1.06E-01 |
 | 5 | 0 | -1.1803E-01 | -3.8081E-02 | 0 | 0 | 0 |
 | 6 | 0 | -1.0644E-01 | -4.1513E-02 | 0 | 0 | 0 |
 | 19 | 0 | -2.5373E-02 | 0 | 0 | 0 | 0 |
@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 0.75029 | mm | 0.003 | printed | TABLE-US-00017 or the text next to it |
+| f | focal length |  | 0.71645 | mm | 0.00287 | printed | TABLE-US-00017 or the text next to it |
 
 ## Printed but not compared
 
@@ -90,3 +90,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The table has d4 and d6 for the two moving spaces; 0.39 and 1.03852 are the values for the far
+  object, 18 mm away (TABLE-US-00018). For the near object at 2.5 mm they are 0.94593 and 0.48259.
+- A12 of surface 2 is printed as "1.06/4E-01": one digit is not readable, so 1.06E-01 is used.

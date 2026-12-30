@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5.04 mm, f/2.03
+# Miniature camera lens, 5 elements, 5.04 mm, f/2.02
 
 - lens: US12044826B2/table-19
 - source: US12044826B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.04
-- f_number: 2.03
-- half_field_deg: 41.4
+- f_number: 2.02
+- half_field_deg: 42
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
 assembly having specified relationship of focal length to field of view". It has 5 elements and 10
-aspheric surfaces. The focal length is 5.04 mm at f/2.03, with a half field of 41.4 degrees.
+aspheric surfaces. The focal length is 5.04 mm at f/2.02, with a half field of 42 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ aspheric surfaces. The focal length is 5.04 mm at f/2.03, with a half field of 4
 
 - Object at infinity.
 - Stop: 0.4246 behind surface 1, as printed in the patent.
-- F-number 2.03 (focal length divided by entrance pupil diameter).
-- Half field: 41.4 degrees.
+- F-number 2.02 (focal length divided by entrance pupil diameter).
+- Half field: 42 degrees.
 - Image: surface 13, plane.
 
 ## Prescription

@@ -77,5 +77,5 @@ Materials are index / Abbe number.
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.21, 1.589 for 1.59 / 61.16
-  the focal length is 15.6 mm and the rays meet; with the printed ones it is 15.6 mm. These finer
+  the focal length is 15.62 mm and the rays meet; with the printed ones it is 15.62 mm. These finer
   indices are those of common plastics and glasses with the same Abbe number, our choice.

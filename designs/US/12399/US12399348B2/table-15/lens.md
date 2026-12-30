@@ -1,4 +1,4 @@
-# Wide-angle lens, 5 elements, 1.96 mm, f/2.5
+# Wide-angle lens, 5 elements, 2.02 mm, f/2.5
 
 - lens: US12399348B2/table-15
 - source: US12399348B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1.96
+- focal_length_mm: 2.02
 - f_number: 2.5
 - half_field_deg: 55
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Zhejiang Sunny Optics Co., Ltd from the patent "Camera lens group". It has 5
-elements and 10 aspheric surfaces. The focal length is 1.96 mm at f/2.5, with a half field of 55
+elements and 10 aspheric surfaces. The focal length is 2.02 mm at f/2.5, with a half field of 55
 degrees.
 
 ## Conventions
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.96 | mm | 0.00784 | printed | TABLE-US-00015 or the text next to it |
+| f | focal length |  | 2.02 | mm | 0.0771 | printed | TABLE-US-00015 or the text next to it |
 
 ## Printed but not compared
 
