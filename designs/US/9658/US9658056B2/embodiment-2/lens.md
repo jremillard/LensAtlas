@@ -11,6 +11,7 @@
 - object: finite
 - focal_length_mm: 25.0
 - f_number: 2.4
+- half_field_deg: 18
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,7 +33,7 @@ pinhole model used for measuring fits well.
 - Object at a distance of 1000 from surface 1.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 18 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -34,8 +34,7 @@ there.
 
 - Object at a distance of 50 from surface 1.
 - Stop: surface 23.
-- F-number: not given in the text. No expected value depends on it. Use an entrance pupil of 0.4 mm
-  for drawings.
+- Entrance pupil diameter 0.782.
 - Half field: 44.9 degrees.
 - No image: the light leaves nearly parallel. The last thickness is the distance to the pupil of the
   eye.
@@ -136,4 +135,7 @@ Materials are index / Abbe number.
   41, 53.
 - The patent also prints 23.27 for the focal length of the eyepiece and 3.06 for the whole. The
   eyepiece in the table has 24.25. The light leaves it as expected, so the table is right.
+- The patent prints NA 0.13 for the whole endoscope. This is the aperture at the image of the
+  objective and in the relays. It gives an entrance pupil of 0.782 mm and a beam of 3.7 mm radius at
+  the stop, which agrees with the printed 7.4 mm of the diffractive surface.
 - The table was read by an AI from the text of the patent and traced before it was taken.

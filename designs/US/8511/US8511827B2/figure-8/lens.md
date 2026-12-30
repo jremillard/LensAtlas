@@ -34,8 +34,7 @@ five glass lenses; the final lens (figure 10) has the same task with plastic len
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the text. No expected value depends on it. Use an entrance pupil of 8 mm
-  for drawings.
+- Entrance pupil diameter 10.
 - Half field: 27.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -80,6 +79,6 @@ Materials are index / Abbe number.
   confirms them.
 - The glasses are printed as code numbers: 772499.496 is n = 1.772499, v = 49.6; 846660.238 is
   1.84666 / 23.8; 677900.553 is 1.6779 / 55.3.
-- The text says F/2.5 for the lens from which this one was developed, and gives no F-number for this
-  one.
+- The entrance pupil of 10 mm is the design target of table 2, for which this lens was made (F/2.1).
+  The text says F/2.5 for the lens from which this one was developed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
