@@ -23,7 +23,7 @@ one point. The next lens can then use all of it.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Toroid: the first radius is in the YZ plane (along the scan line), the second in the XZ plane.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 405 nm.
 - Anamorphic asphere: z = (cx x² + cy y²) / (1 + sqrt(1 - (1+Kx) cx² x² - (1+Ky) cy² y²)) + AR
   ((1-AP) x² + (1+AP) y²)² + BR ((1-BP) x² + (1+BP) y²)³, with cx and cy one over the radii.
 

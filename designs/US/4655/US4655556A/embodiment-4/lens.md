@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
+- half_field_deg: 1.245
 - numerical_aperture: 0.45
 - wavelength_um: 0.8
 - reading: AI
@@ -25,7 +26,7 @@ for a focal length of 1; the real lens has 4 to 5 mm.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface. The lengths are for a focal length of 1. Multiply
   by 4.6 for a cover layer of 1.2 mm.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 800 nm.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -34,7 +35,7 @@ for a focal length of 1; the real lens has 4 to 5 mm.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: 2 × focal length × numerical aperture = 0.9.
-- Field: not given in the text.
+- Half field: 1.245 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

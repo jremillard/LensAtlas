@@ -69,6 +69,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the diaphragm in the middle space, beside the filter. Its place is not
+  printed.
 - The table is given in parts of the focal length. All lengths were multiplied by 280 mm.
 - The description and the claims differ twice. The fourth radius is 0.177267 in the description and
   1.77267 in the claim; the fifth thickness is 0.260289 in the description and 0.0260289 in the

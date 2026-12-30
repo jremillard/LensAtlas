@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.5
 - f_number: 2.6
+- half_field_deg: 25
 - wavelength_um: 0.55
 - reading: AI
 
@@ -23,7 +24,7 @@ only in the middle. With a wavy extra surface and a computer the picture gets sh
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 550 nm.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -32,7 +33,7 @@ only in the middle. With a wavy extra surface and a computer the picture gets sh
 - Object at infinity.
 - Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 25 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -64,6 +65,7 @@ Materials are given by their refractive index.
 
 ## Notes
 
+- Field: 25 degrees is the largest half field angle of the plots.
 - The patent adds a wavy cubic surface that blurs the picture evenly, and a computer sharpens it
   again. That extra surface is left out here; this is the lens without it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

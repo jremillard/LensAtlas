@@ -3,7 +3,7 @@
 - lens: US4765725A/embodiment-2
 - source: US4765725A
 - example: Embodiment 2, in text.md
-- type: camera lens
+- type: optical disc lens or collimator
 - elements: 1
 - surfaces: sphere, even asphere
 - materials: refractive index
@@ -24,7 +24,7 @@ removes the rest.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 780 nm, a common laser diode. The patent names only a laser.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 

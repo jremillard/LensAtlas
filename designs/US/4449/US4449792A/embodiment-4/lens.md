@@ -23,7 +23,7 @@ It takes the place of objectives with three or four lenses.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at 780 nm.
+- Refractive index is at 780 nm, a common laser diode. The patent names no wavelength.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
