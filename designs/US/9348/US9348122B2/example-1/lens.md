@@ -87,6 +87,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| image | distance of the paraxial image behind the last surface | screen at the printed distance | 1.1 | mm | 0.2 | printed | Table 1 |
 
 ## Printed but not compared
 

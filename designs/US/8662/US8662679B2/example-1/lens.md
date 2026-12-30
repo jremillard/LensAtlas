@@ -30,7 +30,7 @@ display: they stretch the picture, so the focal length is 28.094 mm in height an
 
 - Object at infinity.
 - Stop: surface 17.
-- F-number: 4.09 in the YZ plane, 3.10 in the XZ plane. Use F/4.09.
+- F-number 4.09 (focal length divided by entrance pupil diameter).
 - Field: not given in the text.
 - Image: surface 39, plane.
 
@@ -100,4 +100,5 @@ Materials are index / Abbe number.
   planes at once for a screen about 2.2 m away. So 10.92 is used here.
 - Surfaces 24 to 29 are cylinders: the first radius is in the YZ plane, the vertical one, the second
   in the XZ plane. They make the focal length 28.094 in the YZ plane and 21.348 in the XZ plane.
+- Aperture: the patent prints F/4.09 in the YZ plane and F/3.10 in the XZ plane.
 - The table was read by an AI from the text of the patent and traced before it was taken.

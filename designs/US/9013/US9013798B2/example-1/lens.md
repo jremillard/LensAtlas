@@ -69,6 +69,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| image | distance of the paraxial image behind the last surface | object at infinity | 0.303 | mm | 0.2 | printed | Table 1, distance of S17 |
 
 ## Printed but not compared
 
@@ -78,4 +79,6 @@ Materials are index / Abbe number.
 
 - Tables 7 and 8 give the same lens at working temperature: every value differs by a few
   ten-thousandths.
+- Image distance: the patent prints a distance for the display and not for the screen. The screen is at
+  a finite distance, so the image of an object at infinity lies a little in front of the display.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -90,6 +90,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| image_1 | distance of the paraxial image behind the last surface | position 1, screen at the printed distance | 1.24 | mm | 0.2 | printed | last distance of the table |
+| image_2 | distance of the paraxial image behind the last surface | position 2, screen at the printed distance | 1.24 | mm | 0.2 | printed | last distance of the table |
+| image_3 | distance of the paraxial image behind the last surface | position 3, screen at the printed distance | 1.24 | mm | 0.2 | printed | last distance of the table |
 
 ## Printed but not compared
 
@@ -99,6 +102,7 @@ Materials are index / Abbe number.
 
 - The patent prints the focal lengths 53.5995, 75.2824 and 105.6409. The focal lengths calculated
   from the table are about 2 mm longer at every position. At the printed screen distances the
-  picture is sharp and lies at the printed place, so the table is taken as right. The printed values
-  are the image height divided by the tangent of half the viewing angle.
+  picture is sharp and lies at the printed place, so the table is taken as right.
+- The table is for a screen a few meters away. US8958161B2/example-1 is the same lens set for a far screen (space 5 is
+  20.35 instead of 23.38 at the first position), and there the printed focal lengths come out.
 - The table was read by an AI from the text of the patent and traced before it was taken.
