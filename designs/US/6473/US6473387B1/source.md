@@ -21,3 +21,5 @@
 - [embodiment-2-cd](embodiment-2-cd/lens.md)
 - [embodiment-3-dvd](embodiment-3-dvd/lens.md)
 - [embodiment-3-cd](embodiment-3-cd/lens.md)
+- [embodiment-1-dvd](embodiment-1-dvd/lens.md)
+- [embodiment-1-cd](embodiment-1-cd/lens.md)

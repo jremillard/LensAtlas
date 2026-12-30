@@ -22,3 +22,4 @@
 - [coupling-lens-3](coupling-lens-3/lens.md)
 - [coupling-lens-4](coupling-lens-4/lens.md)
 - [objective-206](objective-206/lens.md)
+- [objective-6-example-5](objective-6-example-5/lens.md)

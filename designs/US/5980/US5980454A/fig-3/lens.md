@@ -4,7 +4,7 @@
 - source: US5980454A
 - example: The objective of FIG. 3 in text.md
 - type: endoscope objective
-- elements: 4
+- elements: 2
 - surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 1

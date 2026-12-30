@@ -1,4 +1,4 @@
-# Objective with diffractive rings for DVD and CD, DVD, 3.36 mm, NA 0.63
+# Objective with diffractive rings for DVD and CD, DVD, 3.36 mm, NA 0.53
 
 - lens: US6710939B2/example-3-dvd
 - source: US6710939B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.36
-- numerical_aperture: 0.63
+- numerical_aperture: 0.53
 - wavelength_um: 0.655
 - reading: AI
 
@@ -72,6 +72,8 @@ Diffractive terms, in mm of light path at 0.655 µm:
 
 ## Notes
 
+- The printed numerical aperture with the DVD is 0.63. It needs the outer zone too; the inner zone
+  of the table gives 0.53.
 - Surface 1 has 3 zones. The table here has the inner one, which works for DVD and CD, up to 1.79 mm
   from the axis. The others are only for the DVD. Zone 2 (up to 1.9 mm): radius 2.06659, thickness
   2.18768, K -0.35921, A4 -0.0018478, A6 -0.0017288, A8 0.00012746, A10 -4.9017e-05; path of the
