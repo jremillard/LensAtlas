@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **21,503 lenses** from 5,500 sources.
+There are **21,513 lenses** from 5,501 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -45,15 +45,15 @@ There are **21,503 lenses** from 5,500 sources.
 | &emsp;f/2 to f/4 | 329 | 175 | 154 | 3 to 26 | 0.6 to 588 |
 | &emsp;slower than f/4 | 218 | 177 | 41 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 211 | 10 | 201 | 2 to 14 | 0.43 to 190 |
-| **Microscopes and stereo microscopes** | 747 | 692 | 55 | 1 to 28 | 0.37 to 1,320 |
+| **Microscopes and stereo microscopes** | 752 | 697 | 55 | 1 to 28 | 0.37 to 1,320 |
 | &emsp;objectives, NA below 0.2 | 78 | 71 | 7 | 2 to 18 | 0.84 to 190 |
 | &emsp;objectives, NA 0.2 to 0.5 | 97 | 82 | 15 | 2 to 15 | 0.78 to 57 |
 | &emsp;objectives, NA 0.5 to 0.8 | 96 | 86 | 10 | 2 to 24 | 0.37 to 20 |
-| &emsp;objectives, NA 0.8 to 1 | 104 | 98 | 6 | 4 to 21 | 0.38 to 20 |
+| &emsp;objectives, NA 0.8 to 1 | 108 | 102 | 6 | 4 to 21 | 0.38 to 20 |
 | &emsp;objectives, NA 1 or more (immersion) | 116 | 107 | 9 | 4 to 27 | 1 to 17 |
 | &emsp;objectives, NA not given | 43 | 41 | 2 | 1 to 20 | 1 to 100 |
 | &emsp;stereo microscope objectives | 34 | 34 | 0 | 4 to 12 | 30 to 300 |
-| &emsp;tube lenses | 58 | 58 | 0 | 2 to 8 | 100 to 556 |
+| &emsp;tube lenses | 59 | 59 | 0 | 2 to 8 | 100 to 556 |
 | &emsp;whole microscopes, objective with tube lens | 11 | 11 | 0 | 9 to 28 | 1.6 to 7.3 |
 | &emsp;relay, scan and condenser lenses | 57 | 56 | 1 | 2 to 16 | 10 to 90 |
 | &emsp;zoom lenses and zoom objectives | 53 | 48 | 5 | 5 to 24 | 1 to 1,320 |
@@ -64,13 +64,13 @@ There are **21,503 lenses** from 5,500 sources.
 | **Lithography** | 561 | 220 | 341 | 2 to 64 | 30 to 5,198 |
 | **Inspection and measuring** | 13 | 13 | 0 | 8 to 34 | 25 |
 | **Spectrometers** | 18 | 13 | 5 | 1 to 7 | 160 |
-| **Eyepieces and headset displays** | 262 | 71 | 191 | 1 to 11 | 1 to 100 |
+| **Eyepieces and headset displays** | 266 | 71 | 195 | 1 to 11 | 1 to 100 |
 | **Laser scanning** | 46 | 36 | 10 | 1 to 9 | 1 to 380 |
-| **Other** | 736 | 343 | 393 | 1 to 16 | 1 to 15,602 |
+| **Other** | 737 | 343 | 394 | 1 to 16 | 1 to 15,602 |
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 14,182 |
+| even aspheres | 14,183 |
 | odd aspheres | 1,215 |
 | conics | 266 |
 | Forbes polynomials | 27 |
@@ -79,14 +79,14 @@ There are **21,503 lenses** from 5,500 sources.
 | diffractive surfaces or gratings | 82 |
 | splines and superconics | 3 |
 | gradient index | 34 |
-| mirrors | 940 |
-| tilted or decentered parts | 549 |
-| several zoom or focus positions | 7,382 |
-| object at a finite distance | 2,526 |
+| mirrors | 944 |
+| tilted or decentered parts | 553 |
+| several zoom or focus positions | 7,383 |
+| object at a finite distance | 2,527 |
 | infrared, beyond 2 um | 27 |
 | extreme ultraviolet | 104 |
 
-How they were read: 18,659 by a program from patent tables, 77 from the LensLibrary, 2767 by an AI from the source.
+How they were read: 18,659 by a program from patent tables, 77 from the LensLibrary, 2777 by an AI from the source.
 
 <!-- end of lenses -->
 

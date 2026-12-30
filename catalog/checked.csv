@@ -20788,3 +20788,100 @@ US/6452/US6452728B2/embodiment-2,ok,,note added: printed back focal length compa
 US/6452/US6452728B2/embodiment-3,ok,,note added: printed back focal length compared
 US/6452/US6452728B2/embodiment-4,ok,,note added: printed back focal length compared
 US/6452/US6452728B2/embodiment-5,ok,,note added: printed back focal length compared
+US/3994/US3994573A/example-1,ok,,
+US/3994/US3994573A/example-2,ok,,
+US/4027/US4027944A/table-2,corrected,conic,"the claim prints k = -1, note corrected"
+US/4033/US4033666A/transmitted-light,corrected,"expected results,notes",images counted from surface 16; the left out first collector is now a lens of its own
+US/4033/US4033666A/vertical-light,ok,,
+US/4598/US4598981A/table-1,ok,,
+US/5363/US5363235A/narrow-field,ok,,
+US/5363/US5363235A/wide-field,ok,,
+US/5471/US5471346A/table-1,ok,,
+US/5471/US5471346A/table-3,corrected,field,half field 0.688 degrees from the chief ray of Table IV
+US/5471/US5471346A/table-5,ok,,
+US/6008/US6008884A/example-1,corrected,type,"type written as lithography, lenses; numbers fine"
+US/6008/US6008884A/example-2,corrected,type,"type written as lithography, lenses; numbers fine"
+US/6008/US6008884A/example-3,corrected,type,"type written as lithography, lenses; numbers fine"
+US/6008/US6008884A/example-4,corrected,type,"type written as lithography, lenses; numbers fine"
+US/6008/US6008884A/example-5,corrected,type,"type written as lithography, lenses; numbers fine"
+US/6008/US6008884A/example-6,corrected,type,"type written as lithography, lenses; numbers fine"
+US/6008/US6008884A/example-7,corrected,type,"type written as lithography, lenses; numbers fine"
+US/6008/US6008884A/example-8,corrected,type,"type written as lithography, lenses; numbers fine"
+US/6034/US6034824A/table-1,corrected,wavelength,the text gives the index for the d line
+US/6034/US6034824A/table-2,corrected,wavelength,the text gives the index for the d line
+US/6034/US6034824A/table-3,corrected,wavelength,the text gives the index for the d line
+US/6038/US6038068A/example-1,ok,,
+US/6038/US6038068A/example-2,ok,,
+US/6038/US6038068A/example-3,ok,,
+US/6299/US6299313B1/table-9,ok,,
+US/6509/US6509937B1/table-1,ok,,
+US/6509/US6509937B1/table-2,ok,,
+US/6509/US6509937B1/table-3,ok,,
+US/6509/US6509937B1/table-4,ok,,
+US/6509/US6509937B1/table-5,ok,,
+US/6509/US6509937B1/table-6,ok,,
+US/6791/US6791629B2/table-1,ok,,
+US/6791/US6791629B2/table-1b,corrected,notes,the patent names 480 and 644 nm with the drawings
+US/6791/US6791629B2/table-1r,corrected,notes,the patent names 480 and 644 nm with the drawings
+US/6791/US6791629B2/table-2,ok,,
+US/6791/US6791629B2/table-3,ok,,
+US/6791/US6791629B2/table-4,ok,,
+US/6791/US6791629B2/table-5,ok,,
+US/6791/US6791629B2/table-6,ok,,
+US/6791/US6791629B2/table-7,ok,,
+US/6791/US6791629B2/table-8,ok,,
+US/6791/US6791629B2/table-8b,corrected,notes,the patent names 480 and 644 nm with the drawings
+US/6791/US6791629B2/table-8r,corrected,notes,the patent names 480 and 644 nm with the drawings
+US/6903/US6903343B2/laser-spot,corrected,aspheres,"terms belong to r^4, r^6, r^8, r^10, not 4 to 7: blur on the axis 0.25 to 0.02 mm"
+US/6903/US6903343B2/narrow-field,corrected,"aspheres,indexes","terms belong to r^4, r^6, r^8, r^10, not 4 to 7: blur on the axis 0.4 to 0.004 mm; printed indexes of the other wavelengths added"
+US/6903/US6903343B2/range-finder,corrected,"aspheres,indexes","terms belong to r^4, r^6, r^8, r^10, not 4 to 7: blur on the axis 0.4 to 0.004 mm; printed indexes of the other wavelengths added"
+US/6903/US6903343B2/wide-field,corrected,"aspheres,indexes","terms belong to r^4, r^6, r^8, r^10, not 4 to 7: blur on the axis 0.4 to 0.004 mm; printed indexes of the other wavelengths added"
+US/5659/US5659430A/example-10,ok,no,
+US/5745/US5745295A/example-4,ok,no,
+US/5745/US5745295A/example-5,ok,no,
+US/5748/US5748378A/example-1,ok,no,
+US/5748/US5748378A/example-2,ok,no,
+US/5748/US5748378A/example-3,ok,no,
+US/5748/US5748378A/example-4,ok,no,
+US/5793/US5793339A/example-1,ok,no,
+US/5793/US5793339A/example-10,corrected,yes,note added: decimal point of -43477 lost in the text; numbers unchanged
+US/5793/US5793339A/example-11,ok,no,
+US/5793/US5793339A/example-2,ok,no,
+US/5793/US5793339A/example-3,ok,no,angle 46.0 confirmed: my own search over all numbers finds only this one (46.18)
+US/5793/US5793339A/example-4,ok,no,
+US/5793/US5793339A/example-5,corrected,yes,K_x of surface 4 (8.516905) was missing: its name is lost in the text; with it the spots are half as large
+US/5793/US5793339A/example-9,ok,no,
+US/5820/US5820240A/table-1,ok,no,
+US/5820/US5820240A/table-5,ok,no,
+US/5820/US5820240A/table-8,ok,no,
+US/6008/US6008948A/example-1,corrected,yes,note added: 16621 x 10^-6 read as 1.6621E-06; numbers unchanged
+US/6008/US6008948A/example-2,ok,no,
+US/6008/US6008948A/example-5,corrected,yes,"note added: exponent ""-z"" read as -2; numbers unchanged"
+US/6008/US6008948A/example-6,ok,no,
+US/6008/US6008948A/example-7,ok,no,
+US/6008/US6008948A/example-8,ok,no,
+US/6447/US6447122B1/example-1,ok,no,
+US/6447/US6447122B1/example-3,ok,no,
+US/6646/US6646811B2/table-1,ok,no,
+US/6646/US6646812B2/example-1,ok,no,
+US/6646/US6646812B2/example-2,ok,no,
+US/6760/US6760169B2/example-9,ok,no,
+US/6771/US6771427B1/embodiment-1,ok,no,
+US/6771/US6771427B1/embodiment-2,ok,no,e line confirmed: angles and focal lengths as printed
+US/6771/US6771427B1/embodiment-3,ok,no,sign of the last distance confirmed
+US/6771/US6771427B1/embodiment-4,ok,no,
+US/6771/US6771427B1/embodiment-5,ok,no,
+US/6771/US6771427B1/embodiment-6,corrected,yes,"Abbe number of the changed glass 58.6 as in embodiment 1 (was 56, against its own note); index 1.61272 confirmed: 1.608 and 1.617 already give spots of 50 mm"
+US/6771/US6771427B1/embodiment-7,ok,no,"A18 = 3.5555E-42 confirmed: 9 mm at the edge, with E-41, E-43 or 0 over 140 mm"
+US/6771/US6771427B1/embodiment-8,ok,no,
+US/6929/US6929373B2/example-2,corrected,yes,only the formula: the odd terms of the cross curve (YAOD v3 and so on) were missing in the description; without them nothing is sharp
+US/6929/US6929373B2/example-3,corrected,yes,only the formula: the odd terms of the cross curve (YAOD v3 and so on) were missing in the description; without them nothing is sharp
+US/6929/US6929373B2/example-4,corrected,yes,only the formula: the odd terms of the cross curve (YAOD v3 and so on) were missing in the description; without them nothing is sharp
+US/6929/US6929373B2/example-5,corrected,yes,only the formula: the odd terms of the cross curve (YAOD v3 and so on) were missing in the description; without them nothing is sharp
+US/6929/US6929373B2/example-6,corrected,yes,only the formula: the odd terms of the cross curve (YAOD v3 and so on) were missing in the description; without them nothing is sharp
+US/7086/US7086742B2/embodiment-1,ok,no,
+US/7086/US7086742B2/embodiment-3,ok,no,
+US/7086/US7086742B2/embodiment-4,ok,no,
+US/7086/US7086742B2/embodiment-5,ok,no,
+US/7145/US7145706B2/embodiment-2-eyepiece,ok,no,
+US/7145/US7145706B2/embodiment-3-whole,ok,no,

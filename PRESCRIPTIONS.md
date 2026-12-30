@@ -43,10 +43,10 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 5,531 | 26% | 1,907 | 1894 to 2026 |
-| Conic constant, on any surface | 11,342 | 53% | 2,861 | 1976 to 2026 |
-| Even powers of r | 15,405 | 72% | 3,697 | 1977 to 2026 |
-| Odd powers of r | 1,232 | 6% | 315 | 1986 to 2026 |
+| Spheres and planes, nothing else | 5,536 | 26% | 1,908 | 1894 to 2026 |
+| Conic constant, on any surface | 11,347 | 53% | 2,861 | 1976 to 2026 |
+| Even powers of r | 15,406 | 72% | 3,697 | 1977 to 2026 |
+| Odd powers of r | 1,228 | 6% | 314 | 1986 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
 | XY polynomial | 544 | 3% | 135 | 1999 to 2026 |
@@ -56,14 +56,14 @@ of curvature and c = 1/R.
 | Toroid whose cross curve changes and twists along the main curve | 5 | under 1% | 1 | 2005 |
 | Cubic spline, given point by point | 2 | under 1% | 2 | 1976 to 2001 |
 | Superconic | 1 | under 1% | 1 | 2014 |
-| Anamorphic asphere, two radii and aspheric terms | 79 | under 1% | 15 | 1997 to 2024 |
+| Anamorphic asphere, two radii and aspheric terms | 83 | under 1% | 15 | 1997 to 2024 |
 | Cylinder or toroid | 33 | under 1% | 13 | 1992 to 2024 |
 | Diffractive surface | 69 | under 1% | 18 | 1994 to 2021 |
 | Grating | 13 | under 1% | 10 | 2023 |
 | Gradient index | 38 | under 1% | 4 | 1993 to 2003 |
 | Ideal lens (stands for unknown optics) | 15 | under 1% | 11 | 1936 to 2001 |
 
-A lens counts in every form it has, so the shares add up to more than 100%. 20,705 of 21,503 lenses need nothing but spheres, conics, even powers and odd powers.
+A lens counts in every form it has, so the shares add up to more than 100%. 20,711 of 21,513 lenses need nothing but spheres, conics, even powers and odd powers.
 
 <!-- end of forms -->
 
@@ -80,12 +80,12 @@ polynomials, Zernike terms and off-axis conics.
 | published | spheres only | conic only | even asphere | odd asphere | other | Forbes Q | freeform | lenses |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | before 1970 | 226 | 0 | 0 | 0 | 1 | 0 | 0 | 227 |
-| 1970 to 1979 | 300 | 5 | 11 | 0 | 1 | 0 | 0 | 317 |
+| 1970 to 1979 | 300 | 5 | 12 | 0 | 1 | 0 | 0 | 318 |
 | 1980 to 1989 | 1,150 | 5 | 364 | 11 | 0 | 0 | 0 | 1,530 |
-| 1990 to 1994 | 578 | 11 | 532 | 7 | 7 | 0 | 0 | 1,135 |
-| 1995 to 1999 | 813 | 7 | 782 | 16 | 65 | 0 | 28 | 1,711 |
+| 1990 to 1994 | 583 | 11 | 532 | 7 | 7 | 0 | 0 | 1,140 |
+| 1995 to 1999 | 813 | 7 | 782 | 16 | 69 | 0 | 28 | 1,715 |
 | 2000 to 2004 | 468 | 3 | 976 | 4 | 82 | 0 | 230 | 1,763 |
-| 2005 to 2009 | 260 | 0 | 655 | 30 | 6 | 0 | 81 | 1,032 |
+| 2005 to 2009 | 260 | 0 | 659 | 26 | 6 | 0 | 81 | 1,032 |
 | 2010 to 2014 | 422 | 5 | 2,479 | 146 | 9 | 0 | 10 | 3,071 |
 | 2015 to 2019 | 614 | 1 | 3,889 | 644 | 19 | 0 | 59 | 5,226 |
 | 2020 to 2024 | 467 | 1 | 3,026 | 242 | 11 | 3 | 114 | 3,864 |
@@ -104,12 +104,12 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 
 | published | up to r<sup>8</sup> | r<sup>10</sup> | r<sup>12</sup>, r<sup>14</sup> | r<sup>16</sup> | r<sup>18</sup>, r<sup>20</sup> | above r<sup>20</sup> | middle lens | highest | aspheric surfaces, middle lens |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1970 to 1979 | 3 | 7 | 0 | 0 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 3 |
+| 1970 to 1979 | 3 | 8 | 0 | 0 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
 | 1980 to 1989 | 103 | 208 | 42 | 21 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 3 |
 | 1990 to 1994 | 160 | 265 | 114 | 2 | 0 | 0 | r<sup>10</sup> | r<sup>16</sup> | 2 |
-| 1995 to 1999 | 237 | 455 | 159 | 20 | 2 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
+| 1995 to 1999 | 241 | 455 | 159 | 20 | 2 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
 | 2000 to 2004 | 491 | 481 | 267 | 22 | 9 | 2 | r<sup>10</sup> | r<sup>26</sup> | 3 |
-| 2005 to 2009 | 173 | 382 | 179 | 27 | 9 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
+| 2005 to 2009 | 169 | 386 | 179 | 27 | 9 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 326 | 976 | 752 | 549 | 39 | 1 | r<sup>12</sup> | r<sup>40</sup> | 6 |
 | 2015 to 2019 | 536 | 894 | 1,077 | 1,748 | 355 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
 | 2020 to 2024 | 189 | 371 | 324 | 1,072 | 1,334 | 105 | r<sup>16</sup> | r<sup>30</sup> | 12 |
@@ -141,7 +141,7 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 |---|---:|---:|---:|---:|---:|
 | Largan | 3,367 | r<sup>16</sup> | 332 | 5 | 99% |
 | Canon | 2,081 | r<sup>10</sup> | 0 | 152 | 57% |
-| Olympus | 1,985 | r<sup>10</sup> | 0 | 2 | 43% |
+| Olympus | 1,989 | r<sup>10</sup> | 0 | 2 | 43% |
 | Fujifilm and Fujinon | 1,334 | r<sup>16</sup> | 2 | 975 | 60% |
 | AAC and Raytech | 1,302 | r<sup>18</sup> | 28 | 0 | 100% |
 | Nikon | 774 | r<sup>10</sup> | 0 | 10 | 57% |
@@ -154,7 +154,7 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | Ricoh | 188 | r<sup>10</sup> | 0 | 0 | 27% |
 | Zeiss | 164 | r<sup>14</sup> | 5 | 0 | 46% |
 | Sunny | 117 | r<sup>20</sup> | 3 | 0 | 98% |
-| others | 2,245 | r<sup>12</sup> | 18 | 45 | 78% |
+| others | 2,246 | r<sup>12</sup> | 18 | 41 | 78% |
 
 <!-- end of owners -->
 
@@ -175,7 +175,7 @@ Forms that are rare here. They are the best tests for a package that says it sup
 | Toroid whose cross curve changes and twists along the main curve | [US6929373B2](designs/US/6929/US6929373B2/source.md) (5 lenses) |
 | Cubic spline, given point by point | [US3953111A](designs/US/3953/US3953111A/source.md), [US6295168B1](designs/US/6295/US6295168B1/source.md) |
 | Superconic | [US8717413B2](designs/US/8717/US8717413B2/source.md) |
-| Anamorphic asphere, two radii and aspheric terms | [US5699194A](designs/US/5699/US5699194A/source.md), [US5745295A](designs/US/5745/US5745295A/source.md) (9 lenses), [US5748378A](designs/US/5748/US5748378A/source.md) (2 lenses), [US5768025A](designs/US/5768/US5768025A/source.md) (13 lenses), [US5793339A](designs/US/5793/US5793339A/source.md) (8 lenses), [US5886824A](designs/US/5886/US5886824A/source.md) (3 lenses), [US5940218A](designs/US/5940/US5940218A/source.md) (7 lenses), [US6014261A](designs/US/6014/US6014261A/source.md) (14 lenses), [US6018423A](designs/US/6018/US6018423A/source.md) (10 lenses), [US6097542A](designs/US/6097/US6097542A/source.md), [US6447122B1](designs/US/6447/US6447122B1/source.md), [US6760169B2](designs/US/6760/US6760169B2/source.md) (4 lenses), [US6926409B2](designs/US/6926/US6926409B2/source.md), [US7457044B2](designs/US/7457/US7457044B2/source.md) (3 lenses), [US12181673B2](designs/US/12181/US12181673B2/source.md) (2 lenses) |
+| Anamorphic asphere, two radii and aspheric terms | [US5699194A](designs/US/5699/US5699194A/source.md), [US5745295A](designs/US/5745/US5745295A/source.md) (9 lenses), [US5748378A](designs/US/5748/US5748378A/source.md) (2 lenses), [US5768025A](designs/US/5768/US5768025A/source.md) (13 lenses), [US5793339A](designs/US/5793/US5793339A/source.md) (12 lenses), [US5886824A](designs/US/5886/US5886824A/source.md) (3 lenses), [US5940218A](designs/US/5940/US5940218A/source.md) (7 lenses), [US6014261A](designs/US/6014/US6014261A/source.md) (14 lenses), [US6018423A](designs/US/6018/US6018423A/source.md) (10 lenses), [US6097542A](designs/US/6097/US6097542A/source.md), [US6447122B1](designs/US/6447/US6447122B1/source.md), [US6760169B2](designs/US/6760/US6760169B2/source.md) (4 lenses), [US6926409B2](designs/US/6926/US6926409B2/source.md), [US7457044B2](designs/US/7457/US7457044B2/source.md) (3 lenses), [US12181673B2](designs/US/12181/US12181673B2/source.md) (2 lenses) |
 | Cylinder or toroid | [US5146360A](designs/US/5146/US5146360A/source.md) (3 lenses), [US5764399A](designs/US/5764/US5764399A/source.md) (2 lenses), [US6310731B1](designs/US/6310/US6310731B1/source.md) (2 lenses), [US6512636B2](designs/US/6512/US6512636B2/source.md) (2 lenses), [US6670980B1](designs/US/6670/US6670980B1/source.md) (4 lenses), [US6831764B2](designs/US/6831/US6831764B2/source.md) (5 lenses), [US7457044B2](designs/US/7457/US7457044B2/source.md) (2 lenses), [US8717413B2](designs/US/8717/US8717413B2/source.md), [US10175486B2](designs/US/10175/US10175486B2/source.md), [czt_spectCC](designs/collections/LensLibrary/czt_spectCC/lens.md), [US10928720B2](designs/US/10928/US10928720B2/source.md) (6 lenses), [US11187968B2](designs/US/11187/US11187968B2/source.md) (3 lenses), [US12181673B2](designs/US/12181/US12181673B2/source.md) |
 | Diffractive surface | [US5363235A](designs/US/5363/US5363235A/source.md) (2 lenses), [US5636000A](designs/US/5636/US5636000A/source.md), [US5768025A](designs/US/5768/US5768025A/source.md) (9 lenses), [US5841586A](designs/US/5841/US5841586A/source.md) (2 lenses), [US5880879A](designs/US/5880/US5880879A/source.md), [US6069743A](designs/US/6069/US6069743A/source.md) (6 lenses), [US6081389A](designs/US/6081/US6081389A/source.md) (2 lenses), [US6181481B1](designs/US/6181/US6181481B1/source.md) (3 lenses), [US6785054B1](designs/US/6785/US6785054B1/source.md) (4 lenses), [US6829099B2](designs/US/6829/US6829099B2/source.md) (2 lenses), [US6903803B2](designs/US/6903/US6903803B2/source.md) (2 lenses), [US7848027B2](designs/US/7848/US7848027B2/source.md) (3 lenses), [US8451546B2](designs/US/8451/US8451546B2/source.md) (5 lenses), [US9030750B2](designs/US/9030/US9030750B2/source.md) (5 lenses), [US9134520B2](designs/US/9134/US9134520B2/source.md) (8 lenses), [US9341832B2](designs/US/9341/US9341832B2/source.md) (2 lenses), [US9366850B2](designs/US/9366/US9366850B2/source.md) (4 lenses), [US11119298B2](designs/US/11119/US11119298B2/source.md) (8 lenses) |
 | Grating | [Montero-Orille2011](designs/collections/LensLibrary/Montero-Orille2011/lens.md), [czt_spect](designs/collections/LensLibrary/czt_spect/lens.md), [czt_spectCC](designs/collections/LensLibrary/czt_spectCC/lens.md), [echelle_spect_amici1](designs/collections/LensLibrary/echelle_spect_amici1/lens.md), [echelle_spect_amici2](designs/collections/LensLibrary/echelle_spect_amici2/lens.md), [echelle_spect_prism](designs/collections/LensLibrary/echelle_spect_prism/lens.md), [echelle_spect_startpoint](designs/collections/LensLibrary/echelle_spect_startpoint/lens.md), [spherical_grating_spectrometer](designs/collections/LensLibrary/spherical_grating_spectrometer/lens.md), [toroidal_grating_spectrometer](designs/collections/LensLibrary/toroidal_grating_spectrometer/lens.md), [US11788958B2](designs/US/11788/US11788958B2/source.md) (4 lenses) |
