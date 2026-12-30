@@ -1,0 +1,378 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Miniature camera lens, 5 elements, 3.81 mm, f/1.82
+NOTE 0 US11561377B2, Table 3, TABLE-US-00003
+NOTE 0 Lens data from LensAtlas, designs/US/11561/US11561377B2/table-3/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 A plane is added for the stop, so surface numbers behind it are one higher than in lens.md.
+NOTE 0 Object heights: from there the chief ray leaves at 0, 0.7 and 1 times the printed half field (40.8
+NOTE 0 degrees).
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 2.0934065934065935 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT SCHOTT
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 1 0 3 3 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 201.525537 319.569861 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.4861327 1
+WAVM 2 0.5875618 1
+WAVM 3 0.6562725 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 2
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 370
+  DIAM 319.57 0 0 0 1 ""
+SURF 1
+  COMM element 1
+  TYPE XOSPHERE
+  CURV 7.4498994263577434E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.0019225 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 0.0961 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 -0.65147 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 2.9133 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 -8.1496 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 14.283 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 -15.251 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 9.0501 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 -2.3073 0 0 1 0 0 ""
+  DISZ 0.3521
+  GLAS ___BLANK 1 0 1.55 56.1 0 0 0 0 0 0
+  DIAM 1.04721 0 0 0 1 ""
+SURF 2
+  STOP
+  COMM stop, 0.3521 behind surface 1
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.2615
+  GLAS ___BLANK 1 0 1.55 56.1 0 0 0 0 0 0
+  DIAM 1.02782 0 0 0 1 ""
+SURF 3
+  TYPE XOSPHERE
+  CURV 1.6662778684973506E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.10111 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 0.028899 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 0.5736 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -2.972 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 8.511 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 -14.841 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 14.539 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 -6.6946 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 0.79843 0 0 1 0 0 ""
+  DISZ 0.0774
+  DIAM 1.03569 0 0 0 1 ""
+SURF 4
+  COMM element 2
+  TYPE XOSPHERE
+  CURV -4.5454545454545456E-02 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.10687 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 0.35211 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 -0.77509 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 4.3468 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 -18.981 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 48.636 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 -72.094 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 57.879 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 -19.456 0 0 1 0 0 ""
+  DISZ 0.23
+  GLAS ___BLANK 1 0 1.67 20.4 0 0 0 0 0 0
+  DIAM 0.227359 0 0 0 1 ""
+SURF 5
+  TYPE XOSPHERE
+  CURV 1.6075619715140019E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.010104 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 0.24482 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 0.19775 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -1.6052 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 3.0935 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 -0.73927 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 -5.2952 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 6.8315 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 -1.7226 0 0 1 0 0 ""
+  DISZ 0.3025
+  DIAM 0.351879 0 0 0 1 ""
+SURF 6
+  COMM element 3
+  TYPE XOSPHERE
+  CURV -1.1505096757863732E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.239 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 -0.20075 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 2.2185 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -18.528 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 86.986 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 -248.21 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 420.81 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 -391.26 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 154.07 0 0 1 0 0 ""
+  DISZ 0.3905
+  GLAS ___BLANK 1 0 1.55 56.1 0 0 0 0 0 0
+  DIAM 0.659505 0 0 0 1 ""
+SURF 7
+  TYPE XOSPHERE
+  CURV -1.6785282664160064E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.17926 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 -0.04287 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 -0.24032 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 1.6511 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 -5.5808 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 10.609 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 -11.513 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 6.6088 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 -1.5145 0 0 1 0 0 ""
+  DISZ 0.5587
+  DIAM 0.903941 0 0 0 1 ""
+SURF 8
+  COMM element 4
+  TYPE XOSPHERE
+  CURV -3.9714531944383770E-02 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 0.014255 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 -0.077922 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 0.0073126 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 0.1062 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 -0.18695 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 0.15727 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 -0.073109 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 0.018058 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 -0.0018381 0 0 1 0 0 ""
+  DISZ 0.4651
+  GLAS ___BLANK 1 0 1.55 56.1 0 0 0 0 0 0
+  DIAM 1.42175 0 0 0 1 ""
+SURF 9
+  TYPE XOSPHERE
+  CURV -5.6303136084679917E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 0.10623 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 -0.12868 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 0.1123 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -0.039647 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 -0.0030414 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 0.0065632 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 -0.0019826 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 0.00024718 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 -1.0545E-05 0 0 1 0 0 ""
+  DISZ 0.5078
+  CONI -2.1004
+  DIAM 1.76284 0 0 0 1 ""
+SURF 10
+  COMM element 5
+  TYPE XOSPHERE
+  CURV -4.1045848212453306E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.1107 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 -0.013466 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 0.1171 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 -0.083871 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 0.031013 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 -0.0069438 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 0.00095519 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 -7.4806E-05 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 2.5696E-06 0 0 1 0 0 ""
+  DISZ 0.306
+  GLAS ___BLANK 1 0 1.54 55.9 0 0 0 0 0 0
+  DIAM 2.308 0 0 0 1 ""
+SURF 11
+  TYPE XOSPHERE
+  CURV 4.2112355765181503E-01 0 0 0 0 ""
+  XDAT 1 20 0 0 1 0 0 ""
+  XDAT 2 1 0 0 1 0 0 ""
+  XDAT 3 0 0 0 1 0 0 ""
+  XDAT 4 0 0 0 1 0 0 ""
+  XDAT 5 0 0 0 1 0 0 ""
+  XDAT 6 -0.24665 0 0 1 0 0 ""
+  XDAT 7 0 0 0 1 0 0 ""
+  XDAT 8 0.16521 0 0 1 0 0 ""
+  XDAT 9 0 0 0 1 0 0 ""
+  XDAT 10 -0.088878 0 0 1 0 0 ""
+  XDAT 11 0 0 0 1 0 0 ""
+  XDAT 12 0.035916 0 0 1 0 0 ""
+  XDAT 13 0 0 0 1 0 0 ""
+  XDAT 14 -0.010477 0 0 1 0 0 ""
+  XDAT 15 0 0 0 1 0 0 ""
+  XDAT 16 0.0020875 0 0 1 0 0 ""
+  XDAT 17 0 0 0 1 0 0 ""
+  XDAT 18 -0.00026761 0 0 1 0 0 ""
+  XDAT 19 0 0 0 1 0 0 ""
+  XDAT 20 1.9929E-05 0 0 1 0 0 ""
+  XDAT 21 0 0 0 1 0 0 ""
+  XDAT 22 -6.5536E-07 0 0 1 0 0 ""
+  DISZ 0.312
+  CONI -1
+  DIAM 2.50996 0 0 0 1 ""
+SURF 12
+  COMM filter or cover glass
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.21
+  GLAS ___BLANK 1 0 1.52 64.2 0 0 0 0 0 0
+  DIAM 3.04565 0 0 0 1 ""
+SURF 13
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.3864
+  DIAM 3.12078 0 0 0 1 ""
+SURF 14
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 3.3511 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 1 1
+MOFF   0   1 "" 0 0 0 1 1 0 0.0 "" 0

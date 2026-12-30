@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,object heights 208 to 214,,0.25,0.004,printed,0.250058,5.85e-05,pass

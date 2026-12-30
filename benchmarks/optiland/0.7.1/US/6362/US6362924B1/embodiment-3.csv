@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+gamma_1,"angular magnification, absolute value","position 1, small angles, seen from the pupil of the eye",,0.414,0.01,printed,,,not calculated
+gamma_2,"angular magnification, absolute value","position 2, small angles, seen from the pupil of the eye",,0.804,0.02,printed,,,not calculated
+gamma_3,"angular magnification, absolute value","position 3, small angles, seen from the pupil of the eye",,1.489,0.035,printed,,,not calculated
+fo_1,focal length of surfaces 1 to 6,position 1,mm,6.84,0.03,printed,6.83518,-0.00482,pass
+fo_2,focal length of surfaces 1 to 6,position 2,mm,13.28,0.0531,printed,13.2782,-0.00182,pass
+fo_3,focal length of surfaces 1 to 6,position 3,mm,24.62,0.0985,printed,24.618,-0.00201,pass

@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1,0.002,printed,0.999934,-6.58e-05,pass
+focal_first,"focal length of the first group, surfaces 1 to 2",,mm,3.897,0.004,printed,3.89712,0.000121,pass
+focal_front,"focal length of the first two groups, surfaces 1 to 4",,mm,-7.093,0.01,printed,-7.09311,-0.000112,pass
+focal_last,"focal length of the last group, surfaces 5 to 10",,mm,0.861,0.002,printed,0.861086,8.64e-05,pass
+focus_without_disc,"distance from the last lens surface to the paraxial focus, without the cover of the disc",,mm,0.609,0.002,printed,,,not calculated

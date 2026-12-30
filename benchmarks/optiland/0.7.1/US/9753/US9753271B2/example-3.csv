@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,70.4,0.282,printed,70.3677,-0.0323,pass
+f_2,focal length,position 2,mm,72.9,0.292,printed,72.9421,0.0421,pass
+f_3,focal length,position 3,mm,75.9,0.304,printed,75.9144,0.0144,pass
+image_1,distance of the focal plane plate from the last surface,"position 1, light from the object distance given above",mm,2.1,0.743,printed,,,not calculated
+image_2,distance of the focal plane plate from the last surface,"position 2, light from the object distance given above",mm,2.1,0.798,printed,,,not calculated
+image_3,distance of the focal plane plate from the last surface,"position 3, light from the object distance given above",mm,2.1,0.864,printed,,,not calculated

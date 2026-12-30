@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,image distance,,mm,19.119,0.08,printed,19.1441,0.0251,pass

@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length of the first lens,surfaces 1 to 2,mm,-35.128,0.28,printed,-35.1277,0.000349,pass

@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,260.076,1.04,printed,260.075,-0.00126,pass
+f_element4,focal length of element 4 in air,,mm,350.273,2.8,printed,350.271,-0.00203,pass
+f_element5,focal length of element 5 in air,,mm,440.981,3.53,printed,440.981,0.000109,pass
+m,"magnification, absolute value, object at the given distance",,,0.055556,0.000556,printed,0.0555556,-4.44e-07,pass

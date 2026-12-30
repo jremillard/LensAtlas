@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,,,-1,0.002,printed,-1,-5.54e-12,pass
+image_distance,distance of the picture behind the last surface,,mm,9.116,0.005,printed,,,not calculated

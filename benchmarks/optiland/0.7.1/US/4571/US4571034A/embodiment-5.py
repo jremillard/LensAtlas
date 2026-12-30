@@ -1,0 +1,71 @@
+"""Disc lens with two aspheric surfaces, NA 0.47. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.8  # um
+STOP = 1  # not given in the patent
+EPD = 0.05  # no value depends on it
+
+ASPHERES = {  # surface: K, A4, A6
+    1: (-0.85, 0.17919, 0.29948),
+    2: (-0.03, 0.4089, -0.41237),
+}  # fmt: skip
+
+ROWS = [  # radius, thickness, index
+    (0.5826, 0.4239, 1.48224),  # 1
+    (-2.1367, 0.5884, None),
+    (INF, 0.2609, 1.48821),  # 3
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US4571034A/embodiment-5")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    """1 / power, so that it does not depend on the last medium and direction."""
+    y, u = lens.paraxial.marginal_ray()
+    index = value(lens.surfaces.n(WAVELENGTH)[-2])
+    return -value(y[1]) / (value(u[-2]) * index)
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+print(json.dumps(out))

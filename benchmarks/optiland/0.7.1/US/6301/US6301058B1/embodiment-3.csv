@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m_2,magnification,position 2,,-0.013,6.5e-05,printed,-0.0130001,-5.98e-08,pass
+f_group1,focal length of group 1 divided by the focal length of the lens,surfaces 1 to 8,,-0.94,0.012,printed,,,not calculated
+f_group4,focal length of group 4 divided by the focal length of the lens,"surfaces 16 to 25, position 1",,1.87,0.02,printed,,,not calculated

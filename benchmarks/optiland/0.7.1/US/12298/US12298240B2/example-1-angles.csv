@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f1,focal length of the first lens group (surfaces 1 to 6),alone in air,mm,12.658,0.01,printed,12.6568,-0.00121,pass
+fB1,back focus of the first lens group,light from infinity,mm,18.14,0.03,printed,,,not calculated

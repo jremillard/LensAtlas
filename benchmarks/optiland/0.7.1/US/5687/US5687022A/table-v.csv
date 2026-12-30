@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,image distance from the last surface,light from infinity,mm,24.9082,0.199,printed,25.0863,0.178,pass

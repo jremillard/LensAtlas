@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,paraxial image behind the last surface,object at the distance above,mm,0,0.05,printed,7.17756e-05,7.18e-05,pass
+ratio_1,focal length of the whole lens divided by that of surfaces 5 to 6,,,-1.66,0.01,printed,,,not calculated
+ratio_2,focal length of the whole lens divided by that of surfaces 14 to 17,,,0.83,0.01,printed,,,not calculated

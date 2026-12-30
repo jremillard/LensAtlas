@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,paraxial image inside the immersion lens,,mm,38.1,0.1,printed,38.1131,0.0131,pass

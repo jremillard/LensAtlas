@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,11.02,0.0441,printed,11.03,0.01,pass
+f_2,focal length,position 2,mm,33.07,0.132,printed,33.0668,-0.00317,pass
+fg2,"focal length of lens group 2, surfaces 6 to 10, divided by the root of the shortest times the longest focal length",,,-0.66,0.0053,printed,,,not calculated
+fg3,"focal length of lens group 3, surfaces 12 to 15, divided by the root of the shortest times the longest focal length",,,2.03,0.016,printed,,,not calculated
+fg4,"focal length of lens group 4, surfaces 16 to 20, divided by the root of the shortest times the longest focal length",,,1.18,0.0094,printed,,,not calculated

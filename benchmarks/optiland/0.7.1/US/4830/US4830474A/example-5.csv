@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,36.26,0.145,printed,36.23,-0.03,pass
+f_front,"focal length of surfaces 1 to 6, the lens without its auxiliary lens",,mm,82.4,0.4,printed,82.2736,-0.126,pass

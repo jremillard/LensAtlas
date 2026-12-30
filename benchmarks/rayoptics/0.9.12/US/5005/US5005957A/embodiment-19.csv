@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_objective,"focal length of the objective, surfaces 1 to 14",,mm,1,0.004,printed,0.999929,-7.12e-05,pass

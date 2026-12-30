@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fA,focal length of the eyepiece (surfaces 25 to 31) at -1 diopter,,mm,26.82,0.05,printed,26.8197,-0.000311,pass
+diopter_1,"vergence of the light at the eye, 1000 divided by the distance of the virtual picture from the pupil in mm",position 1,diopter,-1,0.05,printed,,,not calculated
+diopter_2,"vergence of the light at the eye, 1000 divided by the distance of the virtual picture from the pupil in mm",position 2,diopter,-3,0.05,printed,,,not calculated
+diopter_3,"vergence of the light at the eye, 1000 divided by the distance of the virtual picture from the pupil in mm",position 3,diopter,1,0.05,printed,,,not calculated

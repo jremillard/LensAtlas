@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,paraxial,,0.2857,0.006,printed,0.289608,0.00391,pass
+bf,image from the last mirror,,mm,1116.173808,0.01,printed,,,not calculated
+na_image,numerical aperture at the image,axis,,0.25,0.002,printed,,,not calculated

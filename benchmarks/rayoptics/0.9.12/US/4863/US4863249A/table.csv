@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m,magnification,absolute value,,0.5,0.004,printed,0.497482,-0.00252,pass
+na,numerical aperture at the image,ray with NA 0.3 at the diodes,,0.6,0.006,printed,,,not calculated

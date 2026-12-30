@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,3,0.012,printed,3.00002,1.58e-05,pass
+bf_lens,back focal length without the disc cover,,mm,1.88,0.012,printed,0.600024,-1.28,fail

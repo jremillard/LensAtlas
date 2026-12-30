@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,93.8,0.38,printed,94.046,0.246,pass
+magnification,"magnification, image on the tube",object at the distance above,,-0.107,0.001,printed,-0.106994,5.75e-06,pass

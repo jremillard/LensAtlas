@@ -1,0 +1,10 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification_1,lateral magnification,position 1,,-1.5,0.006,printed,-1.50143,-0.00143,pass
+magnification_2,lateral magnification,position 2,,-1,0.004,printed,-1.00048,-0.000477,pass
+magnification_3,lateral magnification,position 3,,-0.8571,0.00343,printed,-0.855975,0.00112,pass
+bf_1,paraxial image distance from the last surface,position 1,mm,115.82,0.6,printed,115.87,0.0496,pass
+bf_2,paraxial image distance from the last surface,position 2,mm,115.82,0.6,printed,115.847,0.0267,pass
+bf_3,paraxial image distance from the last surface,position 3,mm,115.82,0.6,printed,115.849,0.0291,pass
+pupil_1,"distance from the object to the pupil, all spaces added",position 1,mm,213.52,0.05,printed,,,not calculated
+pupil_2,"distance from the object to the pupil, all spaces added",position 2,mm,213.52,0.05,printed,,,not calculated
+pupil_3,"distance from the object to the pupil, all spaces added",position 3,mm,213.52,0.05,printed,,,not calculated

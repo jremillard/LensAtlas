@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+dioptre,convergence of the light behind the last surface,at the pupil of the eye,1/m,-1,0.12,printed,-0.999411,0.000589,pass

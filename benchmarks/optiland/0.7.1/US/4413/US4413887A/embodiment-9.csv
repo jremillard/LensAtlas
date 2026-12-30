@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,28.09,0.1,printed,28.1227,0.0327,pass
+f_2,focal length,position 2,mm,47.5,0.1,printed,47.484,-0.016,pass
+f_F,focal length of the front group,surfaces 1 to 8,mm,-46.498,0.1,printed,-46.4899,0.00813,pass
+f_R,focal length of the rear group,surfaces 9 to 16,mm,34.168,0.1,printed,34.1669,-0.00114,pass

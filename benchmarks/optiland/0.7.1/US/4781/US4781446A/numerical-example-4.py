@@ -1,0 +1,99 @@
+"""Zoom lens, 11 elements, 35.57 to 79.26 mm. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 13
+EPD = 1.0  # no value depends on it
+
+POSITIONS = {  # d6, d8, d19, d23
+    1: (2.486, 29.279, 3.072, 38.59),
+    2: (2.611, 11.654, 3.634, 54.04),
+    3: (2.986, 0.779, 10.71, 62.95),
+}
+
+
+def rows(d6, d8, d19, d23):
+    """Surfaces 1 to 23: radius, thickness, index."""
+    return [
+        (54.33, 1.92, 1.804),  # 1
+        (22.51, 6.15, None),
+        (357.45, 3.35, 1.63636),
+        (-70.03, 2.43, None),
+        (-61.72, 1.4, 1.804),  # 5
+        (85.32, d6, None),
+        (39.18, 2.55, 1.80518),
+        (75.54, d8, None),
+        (42.18, 3.0, 1.6968),
+        (-239.15, 0.13, None),  # 10
+        (26.9, 3.37, 1.7725),
+        (51.84, 2.15, None),
+        (INF, 1.0, None),
+        (25.67, 2.78, 1.6516),
+        (50.42, 1.29, None),  # 15
+        (475.33, 2.16, 1.84666),
+        (17.28, 2.64, None),
+        (94.05, 2.53, 1.72342),
+        (-45.24, d19, None),
+        (-77.25, 3.22, 1.8061),  # 20
+        (76.7, 2.99, None),
+        (72.39, 2.89, 1.6668),
+        (-92.35, d23, None),  # 23
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US4781446A/numerical-example-4")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+def focus(lens):
+    """Paraxial, from the last row of the table."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
+out = {}
+table = rows(*POSITIONS[1])
+lens = build(table)
+out["f_1"] = focal_length(lens)
+out["bf_1"] = focus(lens)
+table = rows(*POSITIONS[2])
+lens = build(table)
+out["f_2"] = focal_length(lens)
+out["bf_2"] = focus(lens)
+table = rows(*POSITIONS[3])
+lens = build(table)
+out["f_3"] = focal_length(lens)
+out["bf_3"] = focus(lens)
+print(json.dumps(out))

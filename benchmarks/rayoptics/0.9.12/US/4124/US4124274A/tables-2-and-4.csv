@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_a,focal length of the first moving group,surfaces 1 to 6,mm,-57.12,0.2,printed,-57.2808,-0.161,pass
+f_b,focal length of the second moving group,surfaces 7 to 8,mm,153.67,0.3,printed,153.67,0.000183,pass
+f_c,focal length of the fixed front group,surfaces 9 to 14,mm,62.85,0.1,printed,62.8472,-0.00284,pass

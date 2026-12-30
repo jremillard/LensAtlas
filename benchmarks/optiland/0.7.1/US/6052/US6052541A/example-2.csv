@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,319.2,6.4,printed,317.42,-1.78,pass
+f2_over_f1,focal length of surfaces 4 and 5 divided by that of surfaces 1 and 2,,,-0.71,0.01,printed,,,not calculated
+D_over_f1,air space between the two front lenses (spaces 2 and 3) divided by the focal length of surfaces 1 and 2,,,-0.76,0.01,printed,,,not calculated
+fe_over_R7,focal length of the eyepiece divided by radius 7,,,-0.93,0.01,printed,,,not calculated

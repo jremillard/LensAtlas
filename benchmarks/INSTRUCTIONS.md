@@ -8,6 +8,7 @@ These are the instructions for whoever writes the models, usually an AI assistan
 benchmarks/<package>/<version>/
     RUN.md                              how to install and run this version
     SUMMARY.md                          totals and faults of the package, written by run.py
+    bugs.md                             faults of the package that these lenses show, copied into SUMMARY.md
     misses.csv                          every value that misses, with its cause, written by run.py
     causes.csv                          why values miss, written by the author of the models
     issues.csv                          faults reported to the authors of the package, if any
@@ -24,15 +25,19 @@ files of a package.
 
 ## Which lenses
 
-Every lens has a model for Optiland 0.7.1 and RayOptics 0.9.12, except the newest ones with XY and Forbes surfaces.
+37,875 of the 42,851 lenses have a model for Optiland 0.7.1 and RayOptics 0.9.12.
+[missing_models.csv](missing_models.csv) lists the others with the reason: mostly tilted parts, freeform, toroidal,
+diffractive and gradient-index surfaces, for which a model has to be written by hand, and lenses whose only printed
+values are of another kind, such as the magnification of a viewfinder.
 
-- The **core set** of 250 lenses has models written by hand by an AI: at least one lens of every
+- The **core set** of 246 lenses has models written by hand by an AI: at least one lens of every
   use, surface type and era, and all lenses with special surfaces or tilted parts. Start a new
   package or version with these.
 - The other models were written by a throwaway program from the `lens.md` files. They say so at the
   top. The program was tested on the core lenses first: it gave the same results as the models
   written by hand. All of these lenses are of the same simple kind: centered, with spherical, conic
-  or aspheric surfaces. For anything else write the model by hand.
+  or aspheric surfaces, or mirrors in line. For anything else write the model by hand. The models added on 2026-12-30 use
+  the printed index at the main wavelength and no dispersion, because no compared value needs it.
 
 To list the core set:
 
@@ -80,6 +85,8 @@ version than the one in the path. The status of a value is
 - `fail`: outside of it, or the package returned no number
 - `unsupported`: the package cannot represent the lens
 - `error`: the model stopped or left out the value
+- `not calculated`: the model gives `null`, because the program that wrote it does not know this kind of value.
+  The package may well be able to calculate it.
 
 ## When a value misses
 
@@ -91,8 +98,8 @@ program. Write one line per value into `causes.csv` (lens, id, cause, reason) wi
 - **package**: the package is wrong
 - **unknown**: not found, or not clear who is to blame
 
-A model error is fixed and does not appear there. When a fault is reported to the authors of the
-package, add the problem and the address of the issue to `issues.csv`. Then run `run.py` again, which
+A model error is fixed and does not appear there. Describe a fault of the
+package once in `bugs.md`, with the best example. When it is reported to the authors of the package, add the problem and the address of the issue to `issues.csv`. Then run `run.py` again, which
 copies the causes and issues into `SUMMARY.md`, and `python tools/update_readme.py` for the numbers in the README.
 
 ## A new version of a package

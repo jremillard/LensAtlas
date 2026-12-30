@@ -1,0 +1,114 @@
+"""Microscope objective for a close object, 10 elements, 9.49 mm, magnification 1.05, NA 0.14. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 12
+EPD = 0.47  # no value depends on it
+DISTANCE = 23.9926  # of the object
+
+ASPHERES = {  # surface: K, A4
+    2: (-6.782, 0.0),
+    3: (0.0, -0.000106326),
+    4: (0.0, -0.000480995),
+    5: (-1.297, -0.000289846),
+    15: (-0.579, -2.76313e-06),
+    16: (0.0, 4.96403e-06),
+    17: (1.161, -1.96685e-05),
+    18: (0.0, 9.87207e-06),
+    19: (0.0, 8.51271e-06),
+    20: (0.0, -2.32962e-05),
+}  # fmt: skip
+
+ROWS = [  # radius (0 is flat), thickness, index
+    (47.85, 2.59, 1.84666),  # 1
+    (-22.343, 0.3, None),
+    (-42.136, 0.5, 1.58364),
+    (8.363, 0.45, None),
+    (8.022, 4.21, 1.497),  # 5
+    (-27.821, 0.1, None),
+    (12.314, 3.81, 1.497),
+    (-15.006, 0.3, None),
+    (15.82, 2.48, 1.618),
+    (-16.606, 0.86, 1.72047),  # 10
+    (5.917, 1.11, None),
+    (0.0, 0.3, None),
+    (19.831, 1.5, 1.59542),
+    (8.704, 3.25, None),
+    (30.113, 2.2, 1.497),  # 15
+    (-129.45, 1.44, None),
+    (11.178, 3.22, 1.6349),
+    (69.854, 2.52, None),
+    (-11.756, 1.72, 1.53368),
+    (28.321, 2.45, None),  # 20
+    (0.0, 0.38, 1.5164),
+    (0.0, 0.3, None),  # 22
+]
+
+
+def build(table, distance=1e10, first=1):
+    """first: number of the first row in the lens."""
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+        if first + i - 1 in ASPHERES:
+            conic, *terms = ASPHERES[first + i - 1]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def focal_length(opm):
+    """1 / power, also if the last medium is not air."""
+    return float(opm["analysis_results"]["parax_data"].fod.fl_obj)
+
+
+def magnification(opm):
+    return float(opm["analysis_results"]["parax_data"].fod.m)
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+lens = build(ROWS, distance=DISTANCE)
+out["m"] = magnification(lens)
+radius, thickness, index = ROWS[0]
+out["f_element1"] = focal_length(build([(radius, thickness, index), (ROWS[1][0], 0.0, None)], first=1))
+radius, thickness, index = ROWS[2]
+out["f_element2"] = focal_length(build([(radius, thickness, index), (ROWS[3][0], 0.0, None)], first=3))
+radius, thickness, index = ROWS[4]
+out["f_element3"] = focal_length(build([(radius, thickness, index), (ROWS[5][0], 0.0, None)], first=5))
+radius, thickness, index = ROWS[6]
+out["f_element4"] = focal_length(build([(radius, thickness, index), (ROWS[7][0], 0.0, None)], first=7))
+radius, thickness, index = ROWS[8]
+out["f_element5"] = focal_length(build([(radius, thickness, index), (ROWS[9][0], 0.0, None)], first=9))
+radius, thickness, index = ROWS[9]
+out["f_element6"] = focal_length(build([(radius, thickness, index), (ROWS[10][0], 0.0, None)], first=10))
+radius, thickness, index = ROWS[12]
+out["f_element7"] = focal_length(build([(radius, thickness, index), (ROWS[13][0], 0.0, None)], first=13))
+radius, thickness, index = ROWS[14]
+out["f_element8"] = focal_length(build([(radius, thickness, index), (ROWS[15][0], 0.0, None)], first=15))
+radius, thickness, index = ROWS[16]
+out["f_element9"] = focal_length(build([(radius, thickness, index), (ROWS[17][0], 0.0, None)], first=17))
+radius, thickness, index = ROWS[18]
+out["f_element10"] = focal_length(build([(radius, thickness, index), (ROWS[19][0], 0.0, None)], first=19))
+print(json.dumps(out))

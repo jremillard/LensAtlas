@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_objective,focal length of surfaces 1 to 3,,mm,98.391,0.05,printed,98.3913,0.000271,pass
+f_eyepiece_1,focal length of surfaces 8 to 17,position 1,mm,12.253,0.037,printed,12.2532,0.000245,pass
+f_eyepiece_2,focal length of surfaces 8 to 17,position 2,mm,7.026,0.021,printed,7.02565,-0.000345,pass
+f_eyepiece_3,focal length of surfaces 8 to 17,position 3,mm,5.025,0.015,printed,5.02505,4.93e-05,pass

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m_1,magnification,position 1,,-0.013,7.8e-05,printed,-0.0129992,8.09e-07,pass
+m_2,magnification,position 2,,-0.01495,9e-05,printed,-0.0149465,3.49e-06,pass
+m_3,magnification,position 3,,-0.0169,0.000101,printed,-0.0169017,-1.67e-06,pass

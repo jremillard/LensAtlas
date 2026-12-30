@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,7.73,0.0773,printed,8.43453,0.705,fail
+f_2,focal length,position 2,mm,7.69,0.0769,printed,8.39538,0.705,fail
+f_3,focal length,position 3,mm,7.79,0.0779,printed,8.48929,0.699,fail
+f_rear,"focal length of surfaces 25 to the end alone, in air",,mm,-441.493,1.8,printed,,,not calculated

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,in the YZ plane,mm,0.087,0.0005,printed,0.0868743,-0.000126,pass
+bf,image distance from the last surface,"in the YZ plane, object distance as printed",mm,0.331,0.003,printed,0.332853,0.00185,pass
+magnification,magnification,in the YZ plane,,-3.03,0.03,printed,-3.0472,-0.0172,pass

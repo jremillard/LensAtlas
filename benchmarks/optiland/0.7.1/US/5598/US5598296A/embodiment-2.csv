@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fob,focal length of surfaces 1 to 3,,mm,79.45,0.32,printed,79.4499,-7.63e-05,pass
+foc,focal length of surfaces 4 to 12,,mm,11.35,0.045,printed,11.35,-1.19e-05,pass
+gamma,"angular magnification, absolute value","small angles, seen from the pupil of the eye",,7,0.05,printed,6.99136,-0.00864,pass

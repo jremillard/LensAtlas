@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fg2,"focal length of the doublet, surfaces 3 to 5",,mm,-107.99,0.65,printed,-108.3,-0.31,pass
+fg3,"focal length of the last element, surfaces 6 and 7",,mm,35.63,0.21,printed,35.6056,-0.0244,pass

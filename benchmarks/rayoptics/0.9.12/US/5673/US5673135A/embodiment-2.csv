@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,,,1,0.004,printed,1,-3.62e-07,pass
+f,focal length,"the whole way, there and back",mm,-4068,16.3,printed,4068,8.14e+03,fail
+f1,focal length of lens 1 (surfaces 1 and 2) alone,,mm,1519,12.2,printed,1519.09,0.0925,pass
+f2,focal length of lens 2 (surfaces 3 and 4) alone,,mm,3161,25.3,printed,3160.5,-0.499,pass

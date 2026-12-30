@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,55.41,0.222,printed,55.4078,-0.00218,pass
+f_2,focal length,position 2,mm,59.12,0.236,printed,59.1162,-0.00381,pass
+f_3,focal length,position 3,mm,51.49,0.206,printed,51.4915,0.00146,pass
+image_1,distance of the focusing screen from the last surface,"position 1, light from the object distance given above",mm,2.55,0.461,printed,,,not calculated
+image_2,distance of the focusing screen from the last surface,"position 2, light from the object distance given above",mm,2.55,0.524,printed,,,not calculated
+image_3,distance of the focusing screen from the last surface,"position 3, light from the object distance given above",mm,2.55,0.398,printed,,,not calculated

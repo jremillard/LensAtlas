@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,object at infinity,mm,1,0.012,printed,1.00645,0.00645,pass
+f12,focal length of surfaces 1 to 2 (absolute value),the two mirrors,mm,34.4,0.06,printed,34.385,-0.015,pass

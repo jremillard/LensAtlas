@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.6,printed,99.7671,-0.233,pass
+m,magnification,object at the given distance,,-0.09449,0.0002,printed,-0.0944901,-1.48e-07,pass
+f1_ratio,focal length of lens 1 (surfaces 1 to 2),,mm,121.1,0.6,printed,121.069,-0.0313,pass
+f2,focal length of lens 2 (surfaces 3 to 4),,mm,-28.5,0.15,printed,-28.4553,0.0447,pass

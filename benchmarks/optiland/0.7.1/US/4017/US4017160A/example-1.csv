@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,482.6,4,printed,480.71,-1.89,pass
+magnification,magnification,object at 900.4 mm,,-1,0.03,printed,-0.991941,0.00806,pass
+track,distance from object to image,,mm,1942.5,8,printed,,,not calculated

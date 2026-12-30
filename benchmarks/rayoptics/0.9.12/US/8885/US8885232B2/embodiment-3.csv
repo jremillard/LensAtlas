@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,26.071,0.01,printed,26.0937,0.0227,fail
+bf,paraxial image distance from the last surface of the table,object at 281.63 mm,mm,2.289,0.06,printed,2.29889,0.00989,pass
+m,magnification,object at 281.63 mm,1,-0.11102,0.0005,printed,-0.111104,-8.4e-05,pass

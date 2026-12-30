@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+dioptre_1,convergence of the light behind the last surface,"at the pupil of the eye, position 1",1/m,2,0.55,printed,2.38892,0.389,pass
+dioptre_2,convergence of the light behind the last surface,"at the pupil of the eye, position 2",1/m,-1,0.55,printed,-0.891716,0.108,pass
+gamma_2,"angular magnification, absolute value","position 2, small angles, seen from the pupil of the eye",,0.516,0.01032,printed,0.518735,0.00274,pass
+dioptre_3,convergence of the light behind the last surface,"at the pupil of the eye, position 3",1/m,-4,0.55,printed,-4.31284,-0.313,pass

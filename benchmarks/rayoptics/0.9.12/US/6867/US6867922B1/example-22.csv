@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,"magnification, absolute value",,,0.25,0.001,printed,0.249997,-2.53e-06,pass
+na_image,numerical aperture at the image,axis,,0.65,0.0065,printed,,,not calculated
+image,paraxial image behind the last surface of the table,,mm,37.24,0.02,printed,37.2405,0.000452,pass

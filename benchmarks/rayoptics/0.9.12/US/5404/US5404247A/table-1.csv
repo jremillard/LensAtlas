@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,250,1,printed,249.994,-0.00563,pass
+h_0p5deg,image height of the chief ray at the paraxial focus,field 0.5 degrees,mm,2.18168,0.004,printed,,,not calculated
+h_2p5deg,image height of the chief ray at the paraxial focus,field 2.5 degrees,mm,10.9062,0.004,printed,,,not calculated
+h_5p5deg,image height of the chief ray at the paraxial focus,field 5.5 degrees,mm,23.97413,0.004,printed,,,not calculated
+h_8p5deg,image height of the chief ray at the paraxial focus,field 8.5 degrees,mm,36.99684,0.004,printed,,,not calculated
+h_10p5deg,image height of the chief ray at the paraxial focus,field 10.5 degrees,mm,45.63639,0.004,printed,,,not calculated
+h_11p5deg,image height of the chief ray at the paraxial focus,field 11.5 degrees,mm,49.93677,0.004,printed,,,not calculated

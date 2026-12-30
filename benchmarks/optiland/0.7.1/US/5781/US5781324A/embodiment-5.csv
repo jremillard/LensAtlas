@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,316.7,1.27,printed,316.748,0.0481,pass
+h_39deg,height of the chief ray in the plane of the paraxial focus,beam at 39 degrees to the axis,mm,215.9,1,printed,,,not calculated

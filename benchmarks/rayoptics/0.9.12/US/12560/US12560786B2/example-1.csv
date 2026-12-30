@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,-5.4391,0.0218,printed,-5.43916,-5.76e-05,pass
+bf_1,image distance from the last surface of the table,position 1,mm,1.71841,0.00687,printed,1.71816,-0.000246,pass
+ih_1,"image height of the chief ray, magnitude","67.2435 deg, position 1",mm,13.25,0.265,printed,13.2386,-0.0114,pass
+f_2,focal length,position 2,mm,-5.6167,0.0225,printed,-5.61671,-1.24e-05,pass
+bf_2,image distance from the last surface of the table,position 2,mm,1.72656,0.00691,printed,1.7263,-0.000262,pass
+f_3,focal length,position 3,mm,-5.834,0.0233,printed,-5.83402,-2.13e-05,pass
+bf_3,image distance from the last surface of the table,position 3,mm,1.73617,0.00694,printed,1.73588,-0.000288,pass

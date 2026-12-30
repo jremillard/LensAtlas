@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,28,0.03,printed,28.0004,0.000393,pass
+bf,paraxial focus from the last surface,,mm,23.6181,0.03,printed,23.619,0.000928,pass
+ffl,distance of the front focus from surface 1,,mm,-11.16,0.02,printed,,,not calculated
+entrance_pupil,distance of the entrance pupil behind surface 1,,mm,7.5919,0.005,printed,,,not calculated

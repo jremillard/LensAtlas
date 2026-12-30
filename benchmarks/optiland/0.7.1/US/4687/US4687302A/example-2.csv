@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,100,1.56,printed,100.484,0.484,pass
+f_2,focal length,position 2,mm,150,2.34,printed,151.395,1.4,pass
+f_3,focal length,position 3,mm,192,2.99,printed,194.495,2.5,pass
+f_I,focal length of lens group 1,,mm,-198.263,3.09,printed,,,not calculated
+f_II,focal length of lens group 2,,mm,103.912,1.62,printed,,,not calculated
+f_III,focal length of lens group 3,,mm,-392.094,6.12,printed,,,not calculated
+f_IV,focal length of lens group 4,,mm,425.346,6.63,printed,,,not calculated

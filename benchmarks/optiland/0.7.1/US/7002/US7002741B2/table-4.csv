@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,image distance in the last glass,,mm,7.286,0.05,printed,7.3246,0.0386,pass

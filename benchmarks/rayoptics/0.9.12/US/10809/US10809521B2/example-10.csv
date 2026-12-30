@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+ih,"image height of the chief ray, magnitude",66.6 deg,mm,1,0.02,printed,nan,nan,fail

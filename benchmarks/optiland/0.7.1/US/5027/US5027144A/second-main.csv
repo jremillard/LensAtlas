@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,36,0.144,printed,36.0125,0.0125,pass
+bf,back focal length,,mm,32.35,0.129,printed,32.3621,0.0121,pass

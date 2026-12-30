@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,693.5,2.77,printed,693.456,-0.0435,pass
+f12,focal length of the first cemented lens,surfaces 1 to 3,mm,-210.359,0.01,printed,-210.359,-0.000268,pass

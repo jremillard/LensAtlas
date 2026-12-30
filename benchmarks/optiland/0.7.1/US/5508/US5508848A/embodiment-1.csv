@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,18,0.14,printed,17.88,-0.12,pass
+first_lens,focal length of element 1,,mm,-16.67,0.03,printed,-16.6697,0.000276,pass
+second_lens,focal length of element 2,,mm,11.424,0.03,printed,11.4241,8.17e-05,pass
+element_1,focal length of element 1,,mm,-16.67,0.0667,printed,-16.6697,0.000276,pass
+element_2,focal length of element 2,,mm,11.424,0.0457,printed,11.4241,8.17e-05,pass

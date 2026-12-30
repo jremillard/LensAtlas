@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1.093,0.00437,printed,1.09289,-0.000106,pass
+track,distance from object to image,,mm,4.856,0.001,printed,,,not calculated
+bf,distance from the last surface to the fiber,,mm,2.4151,0.03,printed,,,not calculated

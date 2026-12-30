@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,3.43,0.0137,printed,3.42018,-0.00982,pass
+mag,magnification,,,-0.16502,0.001,printed,-0.164858,0.000162,pass
+image,"image of the light source from surface 5, through the cover plate",,mm,1.9,0.004,printed,,,not calculated

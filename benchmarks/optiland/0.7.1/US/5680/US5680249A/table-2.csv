@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_objective_1,"focal length of the taking lens, surfaces 1 to 16",position 1,mm,23,0.06,printed,23.0322,0.0322,pass
+f_objective_2,"focal length of the taking lens, surfaces 1 to 16",position 2,mm,29,0.06,printed,28.9965,-0.00345,pass
+f_condenser,"focal length of the condenser, surfaces 17 and 18",,mm,40.25,0.03,printed,40.2456,-0.00436,pass
+f_relay,"focal length of the relay lens, surfaces 19 to 27",,mm,12.62,0.03,printed,12.6301,0.0101,pass

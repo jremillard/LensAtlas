@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,image distance from the last surface,eye that sees sharp at infinity,mm,130.3,0.8,printed,131.002,0.702,pass

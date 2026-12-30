@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,object heights 140 to 175,,0.2,0.001,printed,0.199972,-2.81e-05,pass
+f,focal length,,mm,808.515,3.23,printed,808.515,-0.000164,pass

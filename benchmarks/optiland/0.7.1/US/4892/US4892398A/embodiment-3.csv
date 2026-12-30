@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.4,printed,99.9977,-0.00235,pass
+f_12,focal length of surfaces 1 to 4,,mm,-73.2,0.1,printed,-73.1621,0.0379,pass
+f_3,focal length of element 3,,mm,37,0.1,printed,37.0365,0.0365,pass

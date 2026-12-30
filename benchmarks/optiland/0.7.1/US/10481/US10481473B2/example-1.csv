@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,230.8,2.31,printed,229.471,-1.33,pass
+m,"magnification, absolute value",,,0.84,0.01,printed,0.843076,0.00308,pass

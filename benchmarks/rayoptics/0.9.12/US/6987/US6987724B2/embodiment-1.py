@@ -1,0 +1,66 @@
+"""Blue laser disc lens with a chromatic corrector, 3 elements, 3 mm. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from opticalglass.opticalmedium import ConstantIndex
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 405.0  # nm
+STOP = 1  # not given in the patent
+EPD = 0.15  # no value depends on it
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14, A16, A18, A20
+    4: (-0.928355, 0.00737867, 0.000515008, 0.00010907, -9.6147e-05, 7.55098e-05, -3.42032e-05, 9.21692e-06, -1.37595e-06, 8.43459e-08),
+    5: (-135.791497, 0.00864934, -0.00203022, 0.000375653, -4.31759e-05, -3.37619e-06, -1.23502e-07, 1.42911e-07, 4.33818e-08, -4.10333e-09),
+}  # fmt: skip
+
+ROWS = [  # radius (0 is flat), thickness, index
+    (-51.340719, 1.0, 1.741876),  # 1
+    (3.0, 2.3, 1.742841),
+    (-53.981665, 10.0, None),
+    (2.0123, 1.7, 1.623855),
+    (-18.075156, 1.656, None),  # 5
+    (0.0, 0.6, 1.621462),
+    (0.0, 0.0002362954, None),  # 7
+]
+
+
+def build(table, distance=1e10, front=1.0, first=1):
+    """first: number of the first row in the lens."""
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    sm.gaps[0].medium = ConstantIndex(front, "front")
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+        if first + i - 1 in ASPHERES:
+            conic, *terms = ASPHERES[first + i - 1]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def focal_length(opm):
+    """1 / power, also if the media in front and behind are not air."""
+    return 1 / float(opm["analysis_results"]["parax_data"].fod.power)
+
+
+out = {}
+out["f_objective"] = focal_length(build(ROWS[3:5], first=4))
+out["first_lens"] = focal_length(build(ROWS[0:2], first=1))
+print(json.dumps(out))

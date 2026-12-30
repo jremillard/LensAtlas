@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m,magnification,,,-1,0.005,printed,-0.999605,0.000395,pass
+image,paraxial image from the last surface,object 3 in front of surface 1,mm,44.05,0.2,printed,44.195,0.145,pass
+exp,distance of the exit pupil from the image,ray from the object height 21.6 through the middle of the stop,mm,74.22,0.2,printed,,,not calculated

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.4,printed,100.001,0.000807,pass
+f_b,focal length of the second group,,mm,-98.8,0.395,printed,,,not calculated
+f_c,focal length of the third group,,mm,-69.7,0.279,printed,,,not calculated

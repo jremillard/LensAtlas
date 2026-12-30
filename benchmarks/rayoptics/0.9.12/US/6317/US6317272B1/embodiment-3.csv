@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,8.11,0.0324,printed,8.11199,0.00199,pass
+f_2,focal length,position 2,mm,20.3,0.0812,printed,20.2645,-0.0355,pass
+f_3,focal length,position 3,mm,45,0.18,printed,45.0024,0.00244,pass
+total,distance from surface 1 to the paraxial image,position 1,mm,80,0.06,printed,,,not calculated

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,-1067.797,4.27,printed,1067.81,2.14e+03,fail
+magnification,magnification,,,-0.25,0.001,printed,-0.249959,4.13e-05,pass
+bf,distance from mirror M5 to the wafer,,mm,260.692804,1.04,printed,,,not calculated

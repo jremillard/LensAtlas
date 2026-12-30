@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,paraxial image from the last surface of the table,,mm,32.5,0.13,printed,32.4963,-0.00369,pass

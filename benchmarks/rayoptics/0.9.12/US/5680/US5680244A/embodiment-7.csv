@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,-71,0.284,printed,-106.471,-35.5,fail
+bf,distance from the last surface to the image,,mm,214.49,0.8,printed,143.364,-71.1,fail
+h,height of the chief ray on the drum,"mirror 34.712 mm in front of surface 1, beam at 23 deg",mm,150.002,0.900012,printed,,,not calculated

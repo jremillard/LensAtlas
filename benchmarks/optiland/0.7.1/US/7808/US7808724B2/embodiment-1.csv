@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,488 nm,mm,138,0.7,printed,,,not calculated
+m,magnification,object at 265 mm,,-0.5,0.003,printed,-0.497685,0.00232,pass
+image,distance of the focus from the last surface,object at 265 mm,mm,0.94,0.03,printed,0.957632,0.0176,pass

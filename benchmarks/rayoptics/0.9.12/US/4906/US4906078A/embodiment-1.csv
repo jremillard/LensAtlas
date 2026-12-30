@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fii,focal length of surfaces 11 to 14,,mm,27.28,0.11,printed,27.2801,7.85e-05,pass
+fi_1,focal length of surfaces 1 to 10,position 1,mm,12.549,0.05,printed,12.5489,-0.000122,pass
+fi_3,focal length of surfaces 1 to 10,position 3,mm,32,0.12,printed,32.0075,0.00746,pass

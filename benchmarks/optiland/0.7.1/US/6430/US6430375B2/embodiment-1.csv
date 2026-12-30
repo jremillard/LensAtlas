@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_relay,"focal length of the relay lens, surfaces 5 to 18",,mm,23.445,0.03,printed,23.4451,0.000143,pass
+f_magnifier,"focal length of the magnifier, surfaces 19 to 27",,mm,28.489,0.03,printed,28.4881,-0.000857,pass
+f_relay_negative,focal length of the lens at surfaces 15 and 16,,mm,-13.523,0.01,printed,-13.5228,0.000248,pass
+f_magnifier_negative,focal length of the lens at surfaces 21 and 22,,mm,-30.644,0.01,printed,-30.6442,-0.000166,pass

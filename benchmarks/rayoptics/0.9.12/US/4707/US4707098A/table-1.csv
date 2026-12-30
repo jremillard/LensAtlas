@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+gamma,"angular magnification, absolute value","small angles, seen from the pupil of the eye",,0.57,0.0142,printed,0.57598,0.00598,pass

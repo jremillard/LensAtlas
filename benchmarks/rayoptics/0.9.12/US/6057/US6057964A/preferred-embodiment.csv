@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_first,focal length of surfaces 1 to 8,,mm,48.89,0.1,printed,48.8636,-0.0264,pass
+f_second_1,focal length of surfaces 10 to 26,position 1,mm,84.9,0.51,printed,84.6926,-0.207,pass
+f_second_2,focal length of surfaces 10 to 26,position 2,mm,63.5,0.38,printed,63.2044,-0.296,pass
+f_second_3,focal length of surfaces 10 to 26,position 3,mm,48.2,0.29,printed,48.0695,-0.13,pass
+f_second_4,focal length of surfaces 10 to 26,position 4,mm,35.8,0.21,printed,35.8031,0.00314,pass
+f_second_5,focal length of surfaces 10 to 26,position 5,mm,27.2,0.16,printed,27.2811,0.0811,pass

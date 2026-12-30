@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,"magnification, with sign",object at the distance above,,-0.2,0.001,printed,-0.200051,-5.15e-05,pass
+image,paraxial image behind the last surface,object at the distance above,mm,26.213,0.06,printed,26.2127,-0.000286,pass
+f_front,"focal length of the front group, surfaces 1 to 8",,mm,150.01,0.3,printed,150.005,-0.00519,pass
+f_rear,"focal length of the rear group, surfaces 9 to 16",,mm,30.01,0.06,printed,30.0087,-0.00131,pass

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,6.18,0.0247,printed,6.18002,2.19e-05,pass
+f_2,focal length,position 2,mm,16.963,0.0679,printed,16.9623,-0.00069,pass
+f_3,focal length,position 3,mm,46.56,0.186,printed,46.559,-0.000996,pass

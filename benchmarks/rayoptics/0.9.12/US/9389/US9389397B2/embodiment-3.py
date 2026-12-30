@@ -1,4 +1,4 @@
-"""US9389397B2/embodiment-3: miniature camera lens, 6 elements, 4.571 mm, f/1.8. RayOptics 0.9.12.
+"""Miniature camera lens, 6 elements, 4.571 mm, f/1.8. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -13,11 +13,25 @@ from rayoptics.raytr.traceerror import TraceError
 
 WAVELENGTH = 555.0  # nm
 STOP = 1
-EPD = 4.571 / 1.8
-HALF_FIELD = 40.0
+EPD = 2.53944
 
-ROWS = [  # radius (0 is flat), thickness, index at the wavelength
-    (0.0, -0.37782, None),  # 1: stop
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
+    2: (-1.691218, 0.0192155, 0.00109922, 9.48316e-05, 3.69343e-06, 0.0, 0.0),
+    3: (7.005724, 0.00402625, 0.00116981, -0.00142171, 0.00044191, 0.0, 0.0),
+    4: (10.777799, -0.0427409, 0.0140113, -0.00572602, 0.000701429, 0.0, 0.0),
+    5: (-11.1837, 0.0139587, -0.0125346, 0.00709896, -0.0033618, 0.0, 0.0),
+    6: (7.60619, -0.034427, -0.0260086, 0.00815697, -0.0007671, 0.0, 0.0),
+    7: (50.0, -0.0506902, 0.00443437, -0.00205814, 0.00313508, 0.0, 0.0),
+    8: (-50.0, -0.0204996, 0.00234922, -2.01359e-05, -1.86406e-05, 0.0, 0.0),
+    9: (-49.02411, -0.0301805, 0.00123606, -0.000841138, 8.56861e-05, 0.0, 0.0),
+    10: (-40.387297, -0.00334541, -0.00090918, 0.00013272, -6.0943e-05, 1.04686e-05, -9.36491e-07),
+    11: (-2.728548, 0.00480156, 6.64625e-05, 4.37731e-05, 7.78775e-06, 2.83124e-06, -5.72942e-07),
+    12: (-1.48407, -0.00312555, -0.00252466, 0.000130158, 5.39594e-05, 4.2278e-06, -9.45852e-07),
+    13: (-9.896071, -0.0113563, 0.000379742, -2.06218e-05, -4.90125e-08, 3.48566e-08, -6.36169e-09),
+}  # fmt: skip
+
+ROWS = [  # radius (0 is flat), thickness, index
+    (0.0, -0.37782, None),  # 1
     (2.38739, 0.546934, 1.565),
     (41.62105, 0.123417, None),
     (5.35768, 0.23, 1.632),
@@ -34,40 +48,23 @@ ROWS = [  # radius (0 is flat), thickness, index at the wavelength
     (0.0, 0.320111, None),  # 15
 ]
 
-ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
-    2: (-1.691218, 1.92155e-02, 1.09922e-03, 9.48316e-05, 3.69343e-06, 0.0, 0.0),
-    3: (7.005724, 4.02625e-03, 1.16981e-03, -1.42171e-03, 4.4191e-04, 0.0, 0.0),
-    4: (10.777799, -4.27409e-02, 1.40113e-02, -5.72602e-03, 7.01429e-04, 0.0, 0.0),
-    5: (-11.1837, 1.39587e-02, -1.25346e-02, 7.09896e-03, -3.3618e-03, 0.0, 0.0),
-    6: (7.60619, -3.4427e-02, -2.60086e-02, 8.15697e-03, -7.671e-04, 0.0, 0.0),
-    7: (50.0, -5.06902e-02, 4.43437e-03, -2.05814e-03, 3.13508e-03, 0.0, 0.0),
-    8: (-50.0, -2.04996e-02, 2.34922e-03, -2.01359e-05, -1.86406e-05, 0.0, 0.0),
-    9: (-49.02411, -3.01805e-02, 1.23606e-03, -8.41138e-04, 8.56861e-05, 0.0, 0.0),
-    10: (-40.387297, -3.34541e-03, -9.0918e-04, 1.3272e-04, -6.0943e-05, 1.04686e-05, -9.36491e-07),
-    11: (-2.728548, 4.80156e-03, 6.64625e-05, 4.37731e-05, 7.78775e-06, 2.83124e-06, -5.72942e-07),
-    12: (-1.48407, -3.12555e-03, -2.52466e-03, 1.30158e-04, 5.39594e-05, 4.2278e-06, -9.45852e-07),
-    13: (-9.896071, -1.13563e-02, 3.79742e-04, -2.06218e-05, -4.90125e-08, 3.48566e-08, -6.36169e-09),
-}  # fmt: skip
 
-ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8, 5: 10, 6: 12}  # number: front surface
-
-
-def build(table, epd, angle=0.0, first=1):
-    """Surfaces of the lens from number `first` on."""
+def build(table, epd=EPD, angle=0.0, distance=1e10, first=1):
+    """first: number of the first row in the lens."""
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
-    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle or 1.0, flds=[0.0, angle or 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
-    for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
-        if number == STOP:
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
             sm.set_stop()
-        if number in ASPHERES:
-            conic, *terms = ASPHERES[number]
+        if first + i - 1 in ASPHERES:
+            conic, *terms = ASPHERES[first + i - 1]
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
                 r=radius,
                 cc=conic,
@@ -77,8 +74,9 @@ def build(table, epd, angle=0.0, first=1):
     return opm
 
 
-def first_order(opm):
-    return opm["analysis_results"]["parax_data"].fod
+def focal_length(opm):
+    """1 / power, also if the last medium is not air."""
+    return float(opm["analysis_results"]["parax_data"].fod.fl_obj)
 
 
 def chief_ray_height(opm):
@@ -94,11 +92,21 @@ def chief_ray_height(opm):
     return abs(float(ray[-1][0][1])) if aimed else math.nan
 
 
-lens = build(ROWS, EPD, HALF_FIELD)
-out = {"f": first_order(lens).efl}
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+radius, thickness, index = ROWS[1]
+out["f_element1"] = focal_length(build([(radius, thickness, index), (ROWS[2][0], 0.0, None)], first=2))
+radius, thickness, index = ROWS[3]
+out["f_element2"] = focal_length(build([(radius, thickness, index), (ROWS[4][0], 0.0, None)], first=4))
+radius, thickness, index = ROWS[5]
+out["f_element3"] = focal_length(build([(radius, thickness, index), (ROWS[6][0], 0.0, None)], first=6))
+radius, thickness, index = ROWS[7]
+out["f_element4"] = focal_length(build([(radius, thickness, index), (ROWS[8][0], 0.0, None)], first=8))
+radius, thickness, index = ROWS[9]
+out["f_element5"] = focal_length(build([(radius, thickness, index), (ROWS[10][0], 0.0, None)], first=10))
+radius, thickness, index = ROWS[11]
+out["f_element6"] = focal_length(build([(radius, thickness, index), (ROWS[12][0], 0.0, None)], first=12))
+lens = build(ROWS, angle=40.0)
 out["ih"] = chief_ray_height(lens)
-for number, front in ELEMENTS.items():
-    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
-    pair = [ROWS[front - 1], (radius, thickness, None)]
-    out[f"f_element{number}"] = first_order(build(pair, 0.1, first=front)).efl
 print(json.dumps(out))

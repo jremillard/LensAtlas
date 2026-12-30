@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,170.51,0.682,printed,170.498,-0.0121,pass
+h,height of the chief ray on the drum along the scan line,mirror turned so that the beam leaves at 52 deg,mm,108.75,1.6,printed,,,not calculated
+bf,"distance from the last surface to the drum, taken as the paraxial image along the scan line",,mm,148,1.78,printed,,,not calculated

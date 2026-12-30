@@ -1,0 +1,82 @@
+"""All-round camera, ring picture over two mirrors. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 3
+EPD = 0.05  # no value depends on it
+
+ASPHERES = {  # surface: K, A4, A6
+    1: (0.271, 1.9e-05, 1.037e-07),
+    2: (-0.515, -2e-06, -4.713e-09),
+}  # fmt: skip
+
+ROWS = [  # radius, thickness, index
+    (12.659, -13.82, "mirror"),  # 1
+    (28.527, 13.82, "mirror"),
+    (INF, 0.38, None),
+    (-2.662, 2.87, 1.84665),
+    (3.76, 1.52, 1.72916),  # 5
+    (-4.125, 0.08, None),
+    (5.822, 0.94, 1.72916),
+    (737.67, 0.08, None),
+    (3.017, 1.13, 1.72916),
+    (6.441, 0.38, None),  # 10
+    (INF, 2.0, 1.5168),
+    (INF, 1.1119, None),  # 12
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF, front=1.0, first=1):
+    """first: number of the first row in the lens."""
+    lens = Optic("US7408703B2/example-2-mirrors")
+    lens.surfaces.add(index=0, thickness=distance, material=IdealMaterial(front))
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        extra = {}
+        if first + i - 1 in ASPHERES:
+            conic, *terms = ASPHERES[first + i - 1]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material="mirror" if index == "mirror" else IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    """1 / power, so that it does not depend on the last medium and direction."""
+    y, u = lens.paraxial.marginal_ray()
+    index = value(lens.surfaces.n(WAVELENGTH)[-2])
+    return -value(y[1]) / (value(u[-2]) * index)
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+out["f12"] = abs(focal_length(build(ROWS[0:2], first=1)))
+print(json.dumps(out))

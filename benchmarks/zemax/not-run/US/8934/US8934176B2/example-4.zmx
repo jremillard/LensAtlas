@@ -203,14 +203,14 @@ SURF 19
   PARM 6 0
   PARM 7 0
   PARM 8 0
-  DISZ 14.597902
+  DISZ 14.6664
   CONI -22.6774
   DIAM 5.55423 0 0 0 1 ""
 SURF 20
   TYPE STANDARD
   CURV 0 0 0 0 0 ""
   DISZ 0
-  DIAM 7.40171 0 0 0 1 ""
+  DIAM 7.41004 0 0 0 1 ""
 BLNK 
 TOL TOFF   0   0              0              0   0 0 0 0
 MNUM 1 1

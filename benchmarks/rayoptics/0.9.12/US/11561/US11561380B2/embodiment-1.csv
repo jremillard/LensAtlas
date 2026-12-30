@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,printed as f0,mm,0.914,0.002,printed,0.913872,-0.000128,pass
+fL1,focal length of the first lens,alone in air,mm,-4.197,0.005,printed,,,not calculated
+fL12,focal length of lenses 1 and 2,alone in air,mm,-1.283,0.003,printed,,,not calculated

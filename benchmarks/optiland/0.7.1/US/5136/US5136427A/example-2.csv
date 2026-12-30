@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_eyepiece,focal length of the surfaces 1 to 4,,mm,69.961,0.28,printed,69.9672,0.0062,pass
+finder_magnification,angular magnification of the camera with a 52 mm lens,52 divided by the focal length,,0.743,0.003,printed,,,not calculated

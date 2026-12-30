@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_eyepiece,focal length of the surfaces 3 to 6,,mm,63.494,0.254,printed,63.4944,0.000385,pass

@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,28.8,0.115,printed,28.8039,0.0039,pass
+bf,back focus,,mm,25.32,0.101,printed,,,not calculated
+lens_1_f,focal length of the first lens,,mm,40,0.16,printed,,,not calculated
+lens_2_f,focal length of the second lens,,mm,72.521,0.29,printed,,,not calculated

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,"focal length, whole system",,mm,-9.6332,0.01,printed,,,not calculated
+magnification,lateral magnification,,,27,2.3,printed,29.1905,2.19,pass
+bf,paraxial image distance from the last surface,,mm,264.6794,22,printed,286.2,21.5,pass

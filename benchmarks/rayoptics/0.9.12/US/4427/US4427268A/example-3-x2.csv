@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+ang,angular magnification,,1,-2,0.06,printed,,,not calculated
+fat,"focal length of the attachment lens, surfaces 5 and 6",,mm,-12.181,0.01,printed,-12.1807,0.00033,pass
+fg1,"focal length of the first positive lens group, surfaces 1 to 4",,mm,18.086,0.01,printed,18.0859,-5.41e-05,pass
+fg3,"focal length of the second positive lens group, surfaces 7 to 11",,mm,32.005,0.01,printed,32.0053,0.000263,pass
+fg4,"focal length of the eyepiece, surfaces 12 to 16",,mm,22.603,0.01,printed,22.6027,-0.000264,pass

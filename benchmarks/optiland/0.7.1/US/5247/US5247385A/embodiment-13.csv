@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fy,focal length in y,,mm,100,0.2,printed,100.001,0.000528,pass
+f_ratio,focal length of the whole lens in y divided by that of the second element,,,1.388,0.004,printed,,,not calculated

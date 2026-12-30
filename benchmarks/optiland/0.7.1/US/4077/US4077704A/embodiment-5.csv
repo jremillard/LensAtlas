@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1,0.006,printed,0.995266,-0.00473,pass
+bf,working distance,,mm,0.212,0.007,printed,,,not calculated
+f_third,"focal length of the third lens, surfaces 5 and 6",,mm,-4.516,0.027,printed,-4.51449,0.00151,pass
+f_fourth,"focal length of the fourth lens, surfaces 3 and 4",,mm,-1.539,0.009,printed,-1.53342,0.00558,pass

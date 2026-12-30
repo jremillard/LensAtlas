@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,paraxial,,0.2,0.0008,printed,0.2,1.68e-08,pass
+na_image,numerical aperture at the image,axis,,0.48,0.0048,printed,,,not calculated
+track,distance from the object to the paraxial image,,mm,800,0.05,printed,,,not calculated

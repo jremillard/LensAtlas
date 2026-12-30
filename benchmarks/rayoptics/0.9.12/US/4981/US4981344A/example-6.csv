@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,140.1,0.3,printed,140.061,-0.0393,pass
+length,"sum of all thicknesses, surface 1 to the last one",,mm,54.642,0.01,printed,,,not calculated

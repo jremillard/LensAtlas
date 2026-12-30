@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,-70.459,0.282,printed,-70.4599,-0.000868,pass
+m,"magnification, absolute value, object at the given distance",,,1.634,0.016,printed,1.63439,0.00039,pass
+f_group_1,focal length of surfaces 1 to 2 in air,,mm,28.526,0.228,printed,28.5256,-0.000444,pass
+f_group_2,focal length of surfaces 3 to 4 in air,,mm,-32.459,0.26,printed,-32.4593,-0.000334,pass
+f_group_3,focal length of surfaces 5 to 7 in air,,mm,-50.413,0.403,printed,-50.4139,-0.000861,pass

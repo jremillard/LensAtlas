@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,100,0.4,printed,100.003,0.00258,pass
+f_2,focal length,position 2,mm,150,0.6,printed,150.004,0.00405,pass
+f_3,focal length,position 3,mm,191.7,0.767,printed,191.675,-0.0249,pass
+f_front,focal length of the front group,,,-191.7,.3,printed,,,not calculated

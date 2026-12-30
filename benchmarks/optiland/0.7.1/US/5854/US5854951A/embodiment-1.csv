@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+angular_magnification_1,angular magnification,"paraxial, position 1",,0.505,0.006,printed,,,not calculated
+focal_length_eyepiece_1,"focal length of the eyepiece, surfaces 6 to 9",position 1,mm,30,0.12,printed,30,-2.42e-05,pass
+focal_length_eyepiece_2,"focal length of the eyepiece, surfaces 6 to 9",position 2,mm,27,0.11,printed,27,-1.06e-05,pass

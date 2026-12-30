@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_2,focal length,position 2,mm,136,0.4,printed,136.108,0.108,pass
+bf_1,distance of the picture behind the last surface,position 1,mm,189,0.76,printed,,,not calculated
+bf_2,distance of the picture behind the last surface,position 2,mm,255.904,1.02,printed,,,not calculated
+bf_3,distance of the picture behind the last surface,position 3,mm,327.7,1.31,printed,,,not calculated
+total,distance from original to copy,every position,mm,552.8,1.4,printed,,,not calculated

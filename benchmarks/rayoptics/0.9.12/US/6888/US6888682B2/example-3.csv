@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image_1,distance from the last surface to the paraxial image,position 1,mm,0.442,0.07,printed,0.475083,0.0331,pass
+image_2,distance from the last surface to the paraxial image,position 2,mm,0.442,0.07,printed,0.47663,0.0346,pass
+image_3,distance from the last surface to the paraxial image,position 3,mm,0.442,0.07,printed,0.478863,0.0369,pass

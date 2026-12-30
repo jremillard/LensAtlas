@@ -1,0 +1,6 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_photo,focal length of the photographing lens alone,surfaces 1 to 17,mm,23.03,0.07,printed,23.0318,0.00181,pass
+bf_photo,paraxial image of the photographing lens behind surface 17,object at infinity,mm,32.09,0.1,printed,,,not calculated
+f_relay,focal length of the relay lens alone,surfaces 20 to 31,mm,13.19,0.05,printed,13.1914,0.00144,pass
+m_relay,magnification of the relay lens,"surfaces 20 to 31, for the picture that the film lens and the condenser make",,-0.189,0.001,printed,,,not calculated
+bf_relay,"image distance behind the relay lens, with the plates replaced by air",behind surface 31,mm,7.31,0.012,printed,,,not calculated

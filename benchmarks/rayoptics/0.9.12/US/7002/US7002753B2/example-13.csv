@@ -1,0 +1,9 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,163.161,0.653,printed,163.159,-0.00154,pass
+magnification,magnification,,,-0.24,0.0005,printed,-0.239996,3.54e-06,pass
+element_1,power of a single lens,surfaces 1 and 2,1/mm,-0.0050759,1e-05,printed,-0.00507599,-9.17e-08,pass
+element_2,power of a single lens,surfaces 3 and 4,1/mm,-0.0020634,4.1e-06,printed,-0.0020634,-1.18e-09,pass
+element_3,power of a single lens,surfaces 7 and 8,1/mm,0.010165,2e-05,printed,0.0101655,4.62e-07,pass
+element_4,power of a single lens,surfaces 9 and 10,1/mm,-0.01151,2.3e-05,printed,-0.00778691,0.00372,fail
+element_5,power of a single lens,surfaces 10 and 11,1/mm,0.0087048,1.7e-05,printed,0.0032988,-0.00541,fail
+element_6,power of a single lens,surfaces 12 and 13,1/mm,7.3247e-05,2e-07,printed,7.32482e-05,1.16e-09,pass

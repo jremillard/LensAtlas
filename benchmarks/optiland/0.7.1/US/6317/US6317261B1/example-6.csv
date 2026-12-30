@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,,,-10,0.06,printed,-10.0461,-0.0461,pass
+fo,focal length of the objective (surfaces 2 to 16),,mm,20,0.08,printed,19.9931,-0.00691,pass
+ft,focal length of the imaging lens (surfaces 17 to 24),,mm,200,0.8,printed,199.98,-0.0195,pass
+bft,image of parallel light behind the prism (surfaces 17 to 24),,mm,139.31,0.05,printed,,,not calculated

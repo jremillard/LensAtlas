@@ -1,0 +1,93 @@
+"""Zoom lens, 8 elements, 29.6 to 83.9 mm, f/4.2 to 5.7. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5461  # um
+STOP = 1  # not given in the patent
+EPD = 1.0  # no value depends on it
+
+POSITIONS = {  # d3, d8, d13
+    1: (14.58, 12.4, 6.0),
+    2: (11.23, 7.25, 22.6),
+    3: (0.93, 7.32, 38.0),
+}
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14
+    5: (0.0, 4.1714e-05, -3.6063e-08, -4.6394e-09, 2.2854e-10, -3.3844e-12, 1.6804e-14),
+}  # fmt: skip
+
+
+def rows(d3, d8, d13):
+    """Surfaces 1 to 13: radius, thickness, index."""
+    return [
+        (-34.873, 1.22, 1.7762),  # 1
+        (39.167, 3.19, 1.7231),
+        (-160.09, d3, None),
+        (18.891, 3.56, 1.6256),
+        (-256.28, 0.098, None),  # 5
+        (96.13, 1.32, 1.855),
+        (24.799, 10.532, 1.4891),
+        (-22.205, d8, None),
+        (-79.728, 2.83, 1.7444),
+        (34.345, 3.57, 1.6942),  # 10
+        (-44.971, 3.3, None),
+        (-13.929, 1.04, 1.7762),
+        (-190.16, d13, None),  # 13
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US4936661A/table-v")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+out = {}
+table = rows(*POSITIONS[1])
+lens = build(table)
+out["f_1"] = focal_length(lens)
+table = rows(*POSITIONS[2])
+lens = build(table)
+out["f_2"] = focal_length(lens)
+table = rows(*POSITIONS[3])
+lens = build(table)
+out["f_3"] = focal_length(lens)
+print(json.dumps(out))

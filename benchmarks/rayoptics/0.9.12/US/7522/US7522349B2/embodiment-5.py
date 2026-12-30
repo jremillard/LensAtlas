@@ -1,0 +1,93 @@
+"""Zoom lens, 9 elements, 4.72 to 23.62 mm, f/2.7 to 5. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 9
+EPD = 0.24  # no value depends on it
+
+POSITIONS = {  # d3, d9, d14, d20
+    1: (0.5, 14.79, 4.9, 0.487516),
+    2: (8.25, 7.04, 10.08, 0.487525),
+    3: (13.22, 2.08, 19.17, 0.473387),
+}
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    6: (0.0, 0.0001514, -1.2182e-05, 6.7665e-07, -1.6395e-08),
+    10: (0.0, -0.00076456, -6.7663e-06, -2.4541e-06, 0.0),
+    11: (0.0, -0.000206, -7.5827e-06, -2.03e-06, 0.0),
+}  # fmt: skip
+
+
+def rows(d3, d9, d14, d20):
+    """Surfaces 1 to 20: radius (0 is flat), thickness, index."""
+    return [
+        (27.002, 1.0, 1.84666),  # 1
+        (19.803, 3.33, 1.72916),
+        (373.296, d3, None),
+        (23.789, 0.8, 1.883),
+        (5.598, 3.35, None),  # 5
+        (-12.756, 1.0, 1.8061),
+        (18.929, 0.51, None),
+        (17.271, 2.2, 1.84666),
+        (-24.65, d9, None),
+        (7.685, 2.9, 1.58913),  # 10
+        (-12.115, 0.1, None),
+        (6.056, 1.58, 1.48749),
+        (12.666, 0.8, 1.84666),
+        (4.096, d14, None),
+        (10.699, 2.5, 1.58913),  # 15
+        (-100.766, 2.2, None),
+        (0.0, 0.9, 1.51633),
+        (0.0, 0.61, None),
+        (0.0, 0.5, 1.51633),
+        (0.0, d20, None),  # 20
+    ]
+
+
+def build(table, distance=1e10):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def focal_length(opm):
+    """1 / power, also if the last medium is not air."""
+    return float(opm["analysis_results"]["parax_data"].fod.fl_obj)
+
+
+out = {}
+table = rows(*POSITIONS[1])
+lens = build(table)
+out["f_1"] = focal_length(lens)
+table = rows(*POSITIONS[2])
+lens = build(table)
+out["f_2"] = focal_length(lens)
+table = rows(*POSITIONS[3])
+lens = build(table)
+out["f_3"] = focal_length(lens)
+print(json.dumps(out))

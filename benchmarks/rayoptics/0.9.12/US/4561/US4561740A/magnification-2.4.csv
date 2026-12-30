@@ -1,0 +1,9 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,597.77,2.39,printed,597.785,0.015,pass
+magnification,magnification,,,-2.4,0.012,printed,-2.3948,0.0052,pass
+track,distance from object to image,,mm,1316.06,0.05,printed,,,not calculated
+f_3,focal length of element 3 alone,,mm,231.6,0.926,printed,231.598,-0.00214,pass
+f_4,focal length of element 4 alone,,mm,109.32,0.437,printed,109.323,0.00315,pass
+f_5,focal length of element 5 alone,,mm,-80.22,0.321,printed,-80.217,0.00305,pass
+f_6,focal length of element 6 alone,,mm,181.87,0.727,printed,181.867,-0.00258,pass
+f_7,focal length of element 7 alone,,mm,-199.59,0.798,printed,-199.459,0.131,pass

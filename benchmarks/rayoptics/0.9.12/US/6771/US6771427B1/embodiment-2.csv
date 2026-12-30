@@ -1,0 +1,9 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,"focal length near the axis, whole system",,mm,15.7,0.06,printed,,,not calculated
+f_first,"focal length near the axis, surfaces 1 to 6",,mm,61.3,0.25,printed,61.25,-0.05,pass
+angle_first_10,angle of the middle ray to the axis behind surface 6,object height 10 mm,deg,9.46,0.05,printed,,,not calculated
+angle_last_10,angle of the middle ray to the axis at the screen,object height 10 mm,deg,24.13,0.05,printed,,,not calculated
+angle_first_20,angle of the middle ray to the axis behind surface 6,object height 20 mm,deg,19.49,0.05,printed,,,not calculated
+angle_last_20,angle of the middle ray to the axis at the screen,object height 20 mm,deg,40.75,0.05,printed,,,not calculated
+angle_first_29p81,angle of the middle ray to the axis behind surface 6,object height 29.81 mm,deg,30.24,0.05,printed,,,not calculated
+angle_last_29p81,angle of the middle ray to the axis at the screen,object height 29.81 mm,deg,50.33,0.05,printed,,,not calculated

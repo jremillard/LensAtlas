@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,paraxial focus from the last surface,,mm,104.23,0.1,printed,104.216,-0.0145,pass
+fo,focal length of surfaces 1 to 10,without the attachment,mm,500.02,0.5,printed,500.012,-0.00774,pass
+fa,focal length of surfaces 11 to 19,the attachment alone,mm,62.12,0.1,printed,62.1237,0.00371,pass
+m,focal length of the whole lens divided by that of surfaces 1 to 10,,,-2,0.01,printed,,,not calculated

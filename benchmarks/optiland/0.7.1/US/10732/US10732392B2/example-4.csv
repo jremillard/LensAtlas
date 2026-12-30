@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,13.74,0.055,printed,13.7437,0.00367,pass
+bf_1,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 1,mm,27.95,0.112,printed,27.9574,0.00738,pass
+f_2,focal length,position 2,mm,137.44,0.55,printed,137.439,-0.000723,pass
+bf_2,"paraxial focus from the last surface with power, plane plates counted as thickness / index",position 2,mm,27.95,0.112,printed,27.9433,-0.00669,pass
+f_3,focal length,position 3,mm,1374.4,5.5,printed,1374.94,0.542,pass
+bf_3,paraxial focus from the last surface with power,position 3,mm,27.95,0.687,printed,28.0598,0.11,pass

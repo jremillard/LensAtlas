@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+img,paraxial image from the last surface,,mm,9.851,0.05,printed,9.85866,0.00766,pass

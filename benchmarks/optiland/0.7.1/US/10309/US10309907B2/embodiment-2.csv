@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+bf,paraxial image distance from the last mirror,,mm,8370.089,311.2,printed,8666.44,296,pass

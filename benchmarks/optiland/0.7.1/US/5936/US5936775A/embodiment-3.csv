@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_II,focal length of surfaces 3 to 7,,mm,16.888,0.203,printed,16.8763,-0.0117,pass

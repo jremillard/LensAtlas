@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,20.574,0.15,printed,20.4729,-0.101,pass
+f_2,focal length,position 2,mm,30.226,0.15,printed,30.2009,-0.0251,pass
+length_1,first to last vertex of the lens,position 1,mm,189.967,0.02,printed,,,not calculated
+length_2,first to last vertex of the lens,position 2,mm,186.436,0.02,printed,,,not calculated

@@ -1,0 +1,126 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Infrared lens for thermal cameras that keeps its focus with temperature, 50 mm
+NOTE 0 US4679891A, Example III,
+NOTE 0 Lens data from LensAtlas, designs/US/4679/US4679891A/example-3/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 The aperture is not given in the lens table. The one here is a choice.
+NOTE 0 The source does not say where the stop is. The surface marked here is a choice.
+NOTE 0 The field is not given in the lens table. Only the axis is set.
+NOTE 0 A material without printed Abbe number has a constant index.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 12.498041628363502 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT SCHOTT
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 0 0 1 1 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.5875618 1
+WAVM 2 0.55 1
+WAVM 3 0.55 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 1
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ INFINITY
+  DIAM 0 0 0 0 1 ""
+SURF 1
+  STOP
+  COMM zinc selenide
+  TYPE STANDARD
+  CURV 1.9480645978220638E-02 0 0 0 0 ""
+  DISZ 5.334
+  GLAS ___BLANK 1 0 2.40655 0 0 0 0 0 0 0
+  DIAM 6.24902 0 0 0 1 ""
+SURF 2
+  TYPE STANDARD
+  CURV -8.3335416718751300E-03 0 0 0 0 ""
+  DISZ 0.254
+  DIAM 5.90508 0 0 0 1 ""
+SURF 3
+  COMM zinc sulphide
+  TYPE STANDARD
+  CURV -9.0406104220156942E-03 0 0 0 0 ""
+  DISZ 0.965
+  GLAS ___BLANK 1 0 2.2002 0 0 0 0 0 0 0
+  DIAM 5.84394 0 0 0 1 ""
+SURF 4
+  TYPE STANDARD
+  CURV 4.2841046863821165E-03 0 0 0 0 ""
+  DISZ 0.381
+  DIAM 5.74758 0 0 0 1 ""
+SURF 5
+  COMM germanium
+  TYPE STANDARD
+  CURV 1.7907475654786846E-03 0 0 0 0 ""
+  DISZ 1.016
+  GLAS ___BLANK 1 0 4.00324 0 0 0 0 0 0 0
+  DIAM 5.69686 0 0 0 1 ""
+SURF 6
+  TYPE STANDARD
+  CURV 6.8807497264901981E-03 0 0 0 0 ""
+  DISZ 49.125
+  DIAM 5.64788 0 0 0 1 ""
+SURF 7
+  COMM germanium
+  TYPE STANDARD
+  CURV 3.7989590852106521E-02 0 0 0 0 ""
+  DISZ 2.286
+  GLAS ___BLANK 1 0 4.00324 0 0 0 0 0 0 0
+  DIAM 2.60179 0 0 0 1 ""
+SURF 8
+  TYPE STANDARD
+  CURV 3.2430679422733907E-02 0 0 0 0 ""
+  DISZ 19.119
+  DIAM 2.39929 0 0 0 1 ""
+SURF 9
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 0.00212012 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 1 1
+MOFF   0   1 "" 0 0 0 1 1 0 0.0 "" 0

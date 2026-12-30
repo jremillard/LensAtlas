@@ -1,4 +1,4 @@
-"""US10768394B2/embodiment-11: infrared lens, 4 elements, 1.81 mm, f/2.65. Optiland 0.7.1.
+"""Infrared lens, 4 elements, 1.81 mm, f/2.65. Optiland 0.7.1.
 
 Written by a program from lens.md, not by hand.
 """
@@ -11,12 +11,22 @@ from optiland.optic import Optic
 
 INF = np.inf
 WAVELENGTH = 0.94  # um
-OBJECT_DISTANCE = 400.0
 STOP = 1
-EPD = 1.81 / 2.65
+EPD = 0.091  # no value depends on it
 
-ROWS = [  # radius, thickness, index at the wavelength
-    (INF, 0.086, None),  # 1: stop
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14, A16
+    2: (-2.1775, 1.8666, -10.941, 65.651, -168.9, 0.0, 0.0, 0.0),
+    3: (0.24745, 1.9132, 2.5737, -14.153, 46.668, 0.0, 0.0, 0.0),
+    4: (-21.885, 0.51965, -3.4174, 12.647, -31.192, 29.29, 0.0, 0.0),
+    5: (-28.059, -1.0459, 1.2095, -4.105, 7.7627, -7.8168, 0.75984, 0.0),
+    6: (-0.65887, -0.49772, -0.037584, 1.1644, -12.425, 29.713, -20.779, 0.0),
+    7: (-0.696, 0.34437, -0.4603, -1.4706, 1.8243, 2.3583, -2.9939, 0.0),
+    8: (-1.6472, -0.2643, 4.2745, -25.923, 68.189, -83.066, 38.507, 0.0),
+    9: (-1.3038, 0.54982, 0.87275, -4.6129, 8.2569, -7.0119, 2.5548, -0.20006),
+}  # fmt: skip
+
+ROWS = [  # radius, thickness, index
+    (INF, 0.086, None),  # 1
     (-0.594, 0.162, 1.536),
     (-0.679, 0.01, None),
     (1.068, 0.386, 1.535),
@@ -26,36 +36,22 @@ ROWS = [  # radius, thickness, index at the wavelength
     (-0.335, 0.401, 1.641),
     (-0.543, 0.2, None),
     (INF, 0.145, 1.508),  # 10
-    (INF, 0.353, None),
+    (INF, 0.353, None),  # 11
 ]
-
-ASPHERES = {  # surface: K, A4, A6, ... A16
-    2: (-2.1775, 1.8666e+00, -1.0941e+01, 6.5651e+01, -1.689e+02, 0.0, 0.0, 0.0),
-    3: (0.24745, 1.9132e+00, 2.5737e+00, -1.4153e+01, 4.6668e+01, 0.0, 0.0, 0.0),
-    4: (-21.885, 5.1965e-01, -3.4174e+00, 1.2647e+01, -3.1192e+01, 2.929e+01, 7.5984e-01, 0.0),
-    5: (-28.059, -1.0459e+00, 1.2095e+00, -4.105e+00, 7.7627e+00, -7.8168e+00, 0.0, 0.0),
-    6: (-0.65887, -4.9772e-01, -3.7584e-02, 1.1644e+00, -1.2425e+01, 2.9713e+01, -2.0779e+01, -2.0006e-01),
-    7: (-0.696, 3.4437e-01, -4.603e-01, -1.4706e+00, 1.8243e+00, 2.3583e+00, -2.9939e+00, 0.0),
-    8: (-1.6472, -2.643e-01, 4.2745e+00, -2.5923e+01, 6.8189e+01, -8.3066e+01, 3.8507e+01, 0.0),
-    9: (-1.3038, 5.4982e-01, 8.7275e-01, -4.6129e+00, 8.2569e+00, -7.0119e+00, 2.5548e+00, 0.0),
-}  # fmt: skip
-
-ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8}  # number: front surface
 
 
 def value(x):
     return float(np.ravel(x)[0])
 
 
-def build(table, epd, distance=INF, first=1, stop=STOP):
-    """Surfaces of the lens from number `first` on."""
+def build(table, distance=INF, first=1):
+    """first: number of the first row in the lens."""
     lens = Optic("US10768394B2/embodiment-11")
     lens.surfaces.add(index=0, thickness=distance)
-    for i, (radius, thickness, glass) in enumerate(table, start=1):
+    for i, (radius, thickness, index) in enumerate(table, start=1):
         extra = {}
-        number = first + i - 1  # in the lens
-        if number in ASPHERES:
-            conic, *terms = ASPHERES[number]
+        if first + i - 1 in ASPHERES:
+            conic, *terms = ASPHERES[first + i - 1]
             extra = {
                 "surface_type": "even_asphere",
                 "conic": conic,
@@ -65,22 +61,31 @@ def build(table, epd, distance=INF, first=1, stop=STOP):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=IdealMaterial(glass) if glass else "air",
-            is_stop=i == stop,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
             **extra,
         )
     lens.surfaces.add(index=len(table) + 1)
-    lens.set_aperture("EPD", epd)
+    lens.set_aperture("EPD", EPD)
     lens.fields.set_type("angle")
     lens.fields.add(y=0)
     lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
-lens = build(ROWS, EPD, distance=OBJECT_DISTANCE)
-out = {"f": value(lens.paraxial.f2())}
-for number, front in ELEMENTS.items():
-    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
-    pair = [ROWS[front - 1], (radius, thickness, None)]
-    out[f"f_element{number}"] = value(build(pair, 0.1, first=front, stop=1).paraxial.f2())
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+radius, thickness, index = ROWS[1]
+out["f_element1"] = focal_length(build([(radius, thickness, index), (ROWS[2][0], 0.0, None)], first=2))
+radius, thickness, index = ROWS[3]
+out["f_element2"] = focal_length(build([(radius, thickness, index), (ROWS[4][0], 0.0, None)], first=4))
+radius, thickness, index = ROWS[5]
+out["f_element3"] = focal_length(build([(radius, thickness, index), (ROWS[6][0], 0.0, None)], first=6))
+radius, thickness, index = ROWS[7]
+out["f_element4"] = focal_length(build([(radius, thickness, index), (ROWS[8][0], 0.0, None)], first=8))
 print(json.dumps(out))

@@ -1,7 +1,9 @@
 # Zemax: not run yet
 
-A Zemax file of every lens, ready for someone who has Zemax and wants to run it as a baseline.
-There are no results here, and none of the files has been opened in Zemax itself.
+A Zemax file of 38,498 of the 42,851 lenses, ready for someone who has Zemax and wants to run it as a baseline.
+There are no results here, and none of the files has been opened in Zemax itself. For the files made on 2026-12-30 the
+focal length was calculated from the file and compared with that of the `lens.md`.
+[missing_models.csv](../../missing_models.csv) lists the lenses without a file and the reason.
 
 **These files are not the source of the lenses.** That is the `lens.md` below `designs/`, together with
 the patent or paper it was written from. The Zemax files are made from it. If they differ, correct the

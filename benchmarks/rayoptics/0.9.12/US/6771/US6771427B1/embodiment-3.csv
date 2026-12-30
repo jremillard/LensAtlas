@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,"focal length near the axis, whole system",,mm,7.9,0.06,printed,,,not calculated
+f_first,"focal length near the axis, surfaces 1 to 11",,mm,35.5,0.15,printed,35.5446,0.0446,pass
+f_mirror,"focal length near the axis, surface 13",,mm,-96,0.5,printed,,,not calculated
+screen_scale,"image height divided by object height, middle ray, without sign",object height 15 mm,,66.7,2,printed,,,not calculated

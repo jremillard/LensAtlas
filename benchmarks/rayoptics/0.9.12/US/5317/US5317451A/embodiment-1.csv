@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+angular_magnification,angular magnification,paraxial,,0.42,0.006,printed,,,not calculated
+fo,"focal length of the objective, surfaces 1 to 4",,mm,-18.22,0.03,printed,-18.2155,0.00448,pass
+fe,"focal length of the eyepiece, surfaces 5 to 8",,mm,44.42,0.05,printed,44.4242,0.00417,pass
+element_1,focal length of element 1,,mm,-29.06,0.116,printed,-29.0546,0.00535,pass
+element_2,focal length of element 2,,mm,-55.77,0.223,printed,-55.7685,0.00147,pass
+element_3,focal length of element 3,,mm,62.65,0.251,printed,62.6484,-0.00155,pass
+element_4,focal length of element 4,,mm,125.87,0.503,printed,125.866,-0.00372,pass

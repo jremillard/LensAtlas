@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,24.74,0.21,printed,24.5452,-0.195,pass
+f2,"focal length of the last element, surfaces 21 and 22",,mm,62.67,0.02,printed,62.6731,0.0031,pass
+f1,focal length of surfaces 1 to 19,,mm,32.24,0.17,printed,32.0845,-0.155,pass

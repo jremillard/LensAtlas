@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,10,0.04,printed,10.0771,0.0771,fail
+f_2,focal length,position 2,mm,30.3,0.121,printed,30.3728,0.0728,pass
+f_3,focal length,position 3,mm,60,0.24,printed,59.9345,-0.0655,pass
+total,total length,surface 1 to the image,mm,88.5,0.3,printed,,,not calculated

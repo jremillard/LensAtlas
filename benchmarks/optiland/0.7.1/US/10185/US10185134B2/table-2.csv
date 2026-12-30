@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,"in air, rounded in the text",mm,12,0.06,printed,11.9854,-0.0146,pass
+image,paraxial image from the last surface,object at infinity,mm,0.01,0.05,printed,-0.02664,-0.0366,pass

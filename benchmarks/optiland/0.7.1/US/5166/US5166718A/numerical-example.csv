@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_field,focal length of the field lens,surfaces 1 to 2,mm,38.735,0.01,printed,38.7349,-8.24e-05,pass
+f_relay,focal length of the secondary image forming lens,surfaces 5 to 14,mm,21.662,0.01,printed,21.6623,0.000306,pass
+f_eye,focal length of the eyepiece,surfaces 16 to 22,mm,20.52,0.01,printed,20.5203,0.000341,pass
+m_relay,"magnification of the second image, absolute value","object 0.5 mm in front of surface 1, surfaces 1 to 14",,1.25,0.006,printed,43.7418,42.5,fail

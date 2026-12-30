@@ -1,0 +1,85 @@
+"""Wide-angle lens, 8 elements, 100 mm, f/2.8. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 8
+EPD = 1.0  # no value depends on it
+
+POSITIONS = {  # object distance, d4, d16
+    1: (INF, 38.618, 150.427752),
+    2: (994.047135, 27.728, 161.311344),
+}
+
+
+def rows(d4, d16):
+    """Surfaces 1 to 16: radius, thickness, index."""
+    return [
+        (513.998, 11.928, 1.7106),  # 1
+        (1868.913, 0.487, None),
+        (112.337, 4.472, 1.51112),
+        (63.104, d4, None),
+        (164.899, 4.473, 1.5168),  # 5
+        (48.365, 32.52, None),
+        (145.409, 39.838, 1.77551),
+        (-652.456, 14.413, None),
+        (563.726, 8.25, 1.741),
+        (-138.385, 7.968, None),  # 10
+        (-149.947, 10.586, 1.80518),
+        (152.777, 7.317, None),
+        (-144.962, 8.13, 1.62135),
+        (-76.722, 0.487, None),
+        (715.199, 11.382, 1.6583),  # 15
+        (-111.865, d16, None),  # 16
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US4759619A/embodiment-2")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+def magnification(lens):
+    return value(lens.paraxial.magnification())
+
+
+out = {}
+distance, *spaces = POSITIONS[1]
+table = rows(*spaces)
+lens = build(table)
+out["f_1"] = focal_length(lens)
+distance, *spaces = POSITIONS[2]
+table = rows(*spaces)
+lens = build(table, distance=distance)
+out["m_2"] = abs(magnification(lens))
+print(json.dumps(out))

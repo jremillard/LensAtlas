@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fg1,"focal length of group 1, surfaces 1 to 7",,mm,109.85,0.35,printed,109.847,-0.00284,pass
+fg2,"focal length of group 2, surfaces 8 to 17",,mm,-31.25,0.15,printed,-31.2546,-0.00458,pass
+fg3,"focal length of group 3, surfaces 18 to 29",,mm,36.48,0.35,printed,36.6556,0.176,pass
+image_1,image distance from the last surface,position 1,mm,47.654,0.15,printed,47.6197,-0.0343,pass
+image_2,image distance from the last surface,position 2,mm,53.259,0.15,printed,53.2567,-0.00228,pass
+image_3,image distance from the last surface,position 3,mm,63.52,0.15,printed,63.5255,0.00546,pass
+image_4,image distance from the last surface,position 4,mm,82.256,0.15,printed,82.3196,0.0636,pass

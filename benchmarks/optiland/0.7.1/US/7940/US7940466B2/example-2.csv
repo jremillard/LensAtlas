@@ -1,0 +1,7 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,30.7,0.123,printed,30.7066,0.0066,pass
+f_2,focal length,position 2,mm,30.7,0.123,printed,30.7066,0.0066,pass
+f_3,focal length,position 3,mm,30.7,0.123,printed,30.7066,0.0066,pass
+diopter_1,convergence of the light at the eye,position 1,1/m,1,0.1,printed,,,not calculated
+diopter_2,convergence of the light at the eye,position 2,1/m,-1,0.1,printed,,,not calculated
+diopter_3,convergence of the light at the eye,position 3,1/m,-3,0.1,printed,,,not calculated

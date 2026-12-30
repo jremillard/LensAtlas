@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_ratio,"focal length of the focusing lens (surfaces 19 to 20) divided by the focal length of the lens, magnitude",position 1,,11.17,0.13,printed,,,not calculated
+image_1,paraxial image distance from the last surface,position 1,mm,0,0.02,printed,1.58026e-05,1.58e-05,pass
+image_2,paraxial image distance from the last surface,position 2,mm,0,0.02,printed,0.00178952,0.00179,pass
+image_3,paraxial image distance from the last surface,position 3,mm,0,0.02,printed,-0.00310548,-0.00311,pass

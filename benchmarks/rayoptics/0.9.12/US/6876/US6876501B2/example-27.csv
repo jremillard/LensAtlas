@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1.76,0.00704,printed,1.76461,0.00461,pass
+image,paraxial image distance,in the disc,mm,0.1,0.005,printed,0.0984975,-0.0015,pass

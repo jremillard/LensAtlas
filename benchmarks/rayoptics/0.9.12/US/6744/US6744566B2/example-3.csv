@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1.944,0.0078,printed,1.94395,-5.41e-05,pass
+bf,paraxial image from the last surface,,mm,1.15,0.01,printed,1.15405,0.00405,pass
+w,"wavefront error on the axis, rms",,waves,0.0008,0.002,printed,,,not calculated

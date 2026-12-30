@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,100,0.4,printed,99.9992,-0.000752,pass
+f_2,focal length,position 2,mm,100.0338,0.4,printed,100.034,-0.000199,pass
+f_3,focal length,position 3,mm,98.2672,0.393,printed,98.2667,-0.000451,pass
+fg5,"focal length of component 5, surfaces 9 to 11",,mm,-88.2,0.15,printed,-88.1835,0.0165,pass

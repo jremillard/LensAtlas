@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,78.249,0.23,printed,78.2486,-0.000372,pass
+magnification,"magnification, image on the light valve",object at the distance above,,-0.0249875,0.0001,printed,-0.0249875,7.67e-09,pass

@@ -1,0 +1,113 @@
+"""Zoom lens, 13 elements, 30.9169 to 147.7946 mm, f/4.02 to 11. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 13
+EPD = 1.0  # no value depends on it
+
+POSITIONS = {  # d3, d10, d13, d18, d24
+    1: (0.8482, 5.4134, 2.4631, 17.6574, 7.1756),
+    2: (10.3647, 3.6051, 4.2714, 9.7281, 26.377),
+    3: (25.4903, 1.8177, 6.0588, 1.8177, 68.0529),
+}
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    4: (0.9548, -6.18887e-05, -1.54322e-07, -2.57961e-09, 1.43098e-11),
+}  # fmt: skip
+
+
+def rows(d3, d10, d13, d18, d24):
+    """Surfaces 1 to 24: radius, thickness, index."""
+    return [
+        (51.0994, 5.0894, 1.48749),  # 1
+        (-44.119, 1.3329, 1.84666),
+        (-76.0097, d3, None),
+        (27.3639, 0.9694, 1.6968),
+        (10.437, 3.6353, None),  # 5
+        (-68.4246, 0.9694, 1.835),
+        (38.4023, 0.3635, None),
+        (14.8954, 3.8776, 1.71736),
+        (-26.0186, 0.9694, 1.835),
+        (65.3204, d10, None),  # 10
+        (-9337.4469, 2.06, 1.5168),
+        (-19.2331, 2.1812, None),
+        (INF, d13, None),
+        (-17.1666, 3.0294, 1.48749),
+        (-8.001, 0.9694, 1.84666),  # 15
+        (-12.7488, 0.1212, None),
+        (80.0472, 2.4235, 1.48749),
+        (-21.8595, d18, None),
+        (-197.0321, 2.9803, 1.84666),
+        (-28.2805, 1.7494, None),  # 20
+        (-42.5548, 1.2118, 1.835),
+        (340.6548, 4.3603, None),
+        (-16.2846, 1.4541, 1.8042),
+        (-297.6284, d24, None),  # 24
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US5748383A/embodiment-5")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+def focus(lens):
+    """Paraxial, from the last row of the table."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
+out = {}
+table = rows(*POSITIONS[1])
+lens = build(table)
+out["f_1"] = focal_length(lens)
+out["bf_1"] = focus(lens)
+table = rows(*POSITIONS[2])
+lens = build(table)
+out["f_2"] = focal_length(lens)
+out["bf_2"] = focus(lens)
+table = rows(*POSITIONS[3])
+lens = build(table)
+out["f_3"] = focal_length(lens)
+out["bf_3"] = focus(lens)
+print(json.dumps(out))

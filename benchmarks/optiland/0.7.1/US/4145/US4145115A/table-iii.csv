@@ -1,0 +1,12 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,90,0.36,printed,89.6977,-0.302,pass
+f_2,focal length,position 2,mm,100,0.4,printed,100.821,0.821,fail
+f_3,focal length,position 3,mm,120,0.48,printed,121.05,1.05,fail
+f_4,focal length,position 4,mm,130,0.52,printed,131.184,1.18,fail
+f_5,focal length,position 5,mm,140,0.56,printed,141.33,1.33,fail
+f_6,focal length,position 6,mm,150,0.6,printed,151.491,1.49,fail
+f_7,focal length,position 7,mm,160,0.64,printed,161.676,1.68,fail
+f_8,focal length,position 8,mm,170,0.68,printed,171.878,1.88,fail
+f_9,focal length,position 9,mm,175,0.7,printed,177.426,2.43,fail
+f_a,"focal length of the doublet L1, L2",surfaces 1 to 3,mm,239.3,0.8,printed,239.879,0.579,pass
+f_b,"focal length of the doublet L3, L4",surfaces 4 to 6,mm,193.4,0.6,printed,193.548,0.148,pass

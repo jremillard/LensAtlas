@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+fo,"focal length of the objective, surfaces 1 to 9",object at infinity,mm,192.09,0.77,printed,192.085,-0.00508,pass
+fo1,"focal length of the front group of the objective, surfaces 1 to 3",in air,mm,108.9,0.87,printed,108.904,0.00448,pass
+bf_objective,distance from surface 9 to the image made by the objective,object at infinity,mm,54.37,0.22,printed,,,not calculated

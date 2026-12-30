@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1,0.004,printed,0.99955,-0.00045,pass
+m,magnification,,,-0.01,5e-05,printed,-0.00999521,4.79e-06,pass
+f_a,focal length of lens group I,surfaces 1 to 4,mm,-4.861,0.02,printed,-4.86505,-0.00405,pass
+f_b,focal length of lens group II,surfaces 5 to 16,mm,1.596,0.004,printed,1.59485,-0.00115,pass

@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,9.302,0.0372,printed,9.30217,0.000168,pass
+f1,focal length of the first lens,d line,mm,11.773,0.047092,printed,,,not calculated
+f2,focal length of the second lens,d line,mm,4.166,0.016664,printed,,,not calculated

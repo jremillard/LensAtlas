@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.2,printed,100.001,0.000658,pass
+f_lens2,focal length of the second lens,,mm,-39.9,0.1,printed,,,not calculated
+f_lens5,focal length of the fifth lens,,mm,133,0.5,printed,,,not calculated

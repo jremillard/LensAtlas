@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification_1,lateral magnification,position 1,,-0.0884,0.004,printed,-0.0886193,-0.000219,pass
+magnification_2,lateral magnification,position 2,,-0.4342,0.004,printed,-0.435273,-0.00107,pass
+magnification_3,lateral magnification,position 3,,-0.7334,0.004,printed,-0.735581,-0.00218,pass

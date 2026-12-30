@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m,magnification,"printed as 6 times, without sign",,6,0.01,printed,,,not calculated
+image,paraxial image from the last surface,object 6 in front of surface 1,mm,10,0.5,printed,10.4176,0.418,pass
+fG1,focal length of the first part,surfaces 1 to 16,mm,84.676,0.1,printed,84.6706,-0.00536,pass
+fL1,focal length of the negative lens,surfaces 3 and 4,mm,-548.227,0.2,printed,-548.204,0.0232,pass

@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_32_33,focal length of surfaces 32 to 33 alone,position 1,mm,164.7,0.659,printed,164.664,-0.0363,pass

@@ -1,4 +1,4 @@
-"""US9348117B1/embodiment-1: miniature camera lens, 5 elements, 3.74 mm, f/2.06. RayOptics 0.9.12.
+"""Miniature camera lens, 5 elements, 3.74 mm, f/2.06. RayOptics 0.9.12.
 
 Written by a program from lens.md, not by hand.
 """
@@ -10,56 +10,54 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
 WAVELENGTH = 587.5618  # nm
 STOP = 1
-EPD = 3.74 / 2.06
+EPD = 0.19  # no value depends on it
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (0.0, -0.317, None),  # 1: stop
-    (1.441, 0.677, (1.544, 55.9)),
-    (14.495, 0.037, None),
-    (7.53, 0.25, (1.639, 23.5)),
-    (2.33, 0.385, None),  # 5
-    (10.837, 0.27, (1.639, 23.5)),
-    (9.073, 0.251, None),
-    (-4.374, 0.753, (1.544, 55.9)),
-    (-1.036, 0.393, None),
-    (-6.757, 0.309, (1.544, 55.9)),  # 10
-    (1.446, 0.5, None),
-    (0.0, 0.21, (1.517, 64.2)),
-    (0.0, 0.455, None),
-]
-
-ASPHERES = {  # surface: K, A4, A6, ... A16
-    2: (-4.394, 1.8141e-01, -9.3665e-02, 1.6431e-01, -3.5183e-01, 4.619e-01, -2.4315e-01, 0.0),
-    3: (-14.812, -2.8851e-01, 8.971e-01, -1.1693e+00, 3.3751e-01, 3.0442e-01, -2.15e-01, 0.0),
-    4: (-48.583, -3.5954e-01, 1.2212e+00, -1.7771e+00, 1.0608e+00, -2.4494e-01, 0.0, 0.0),
-    5: (-17.428, 4.1942e-02, 2.5207e-01, -1.7041e-01, -1.3611e-01, 2.1872e-01, 0.0, 0.0),
-    6: (-3.3227, -2.9512e-01, 1.9462e-01, -3.6206e-01, 4.5648e-01, -1.77e-01, 8.0172e-03, 0.0),
-    7: (-43.086, -2.3886e-01, 1.8504e-01, -2.3038e-01, 2.1156e-01, -6.8044e-02, 5.5731e-03, -5.8551e-04),
-    8: (-2.0953, -5.4352e-02, 1.0867e-01, -3.7278e-02, -2.6711e-03, 3.0561e-03, -3.9999e-04, 0.0),
-    9: (-2.5465, -2.5219e-02, -1.8432e-02, 7.0124e-02, -1.9049e-02, -8.8239e-03, 4.6844e-03, -7.6309e-05),
-    10: (0.93168, -1.6629e-01, 1.596e-01, -1.0975e-01, 4.8048e-02, -1.1787e-02, 1.4916e-03, 0.0),
-    11: (-9.8572, -1.1859e-01, 7.5663e-02, -3.8492e-02, 1.233e-02, -2.3884e-03, 2.5424e-04, -1.1222e-05),
+ASPHERES = {  # surface: K, A4, A6, A8, A10, A12, A14, A16
+    2: (-4.394, 0.18141, -0.093665, 0.16431, -0.35183, 0.4619, -0.24315, 0.0),
+    3: (-14.812, -0.28851, 0.8971, -1.1693, 0.33751, 0.30442, -0.215, 0.0),
+    4: (-48.583, -0.35954, 1.2212, -1.7771, 1.0608, -0.24494, 0.0, 0.0),
+    5: (-17.428, 0.041942, 0.25207, -0.17041, -0.13611, 0.21872, 0.0, 0.0),
+    6: (-3.3227, -0.29512, 0.19462, -0.36206, 0.45648, -0.177, 0.0080172, 0.0),
+    7: (-43.086, -0.23886, 0.18504, -0.23038, 0.21156, -0.068044, 0.0055731, 0.0),
+    8: (-2.0953, -0.054352, 0.10867, -0.037278, -0.0026711, 0.0030561, -0.00039999, 0.0),
+    9: (-2.5465, -0.025219, -0.018432, 0.070124, -0.019049, -0.0088239, 0.0046844, -0.00058551),
+    10: (0.93168, -0.16629, 0.1596, -0.10975, 0.048048, -0.011787, 0.0014916, -7.6309e-05),
+    11: (-9.8572, -0.11859, 0.075663, -0.038492, 0.01233, -0.0023884, 0.00025424, -1.1222e-05),
 }  # fmt: skip
 
-ELEMENTS = {1: 2, 2: 4, 3: 6, 4: 8, 5: 10}  # number: front surface
+ROWS = [  # radius (0 is flat), thickness, index
+    (0.0, -0.317, None),  # 1
+    (1.441, 0.677, 1.544),
+    (14.495, 0.037, None),
+    (7.53, 0.25, 1.639),
+    (2.33, 0.385, None),  # 5
+    (10.837, 0.27, 1.639),
+    (9.073, 0.251, None),
+    (-4.374, 0.753, 1.544),
+    (-1.036, 0.393, None),
+    (-6.757, 0.309, 1.544),  # 10
+    (1.446, 0.5, None),
+    (0.0, 0.21, 1.517),
+    (0.0, 0.455, None),  # 13
+]
 
 
-def build(table, epd, first=1):
-    """Surfaces of the lens from number `first` on."""
+def build(table, distance=1e10, first=1):
+    """first: number of the first row in the lens."""
     opm = OpticalModel()
     opm.radius_mode = True
     sm, osp = opm["seq_model"], opm["optical_spec"]
-    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
     osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
-    sm.gaps[0].thi = 1e10
-    for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface([radius, thickness, *(glass or ())])
-        if number == STOP:
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
             sm.set_stop()
-        if number in ASPHERES:
-            conic, *terms = ASPHERES[number]
+        if first + i - 1 in ASPHERES:
+            conic, *terms = ASPHERES[first + i - 1]
             sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
                 r=radius,
                 cc=conic,
@@ -69,14 +67,22 @@ def build(table, epd, first=1):
     return opm
 
 
-def first_order(opm):
-    return opm["analysis_results"]["parax_data"].fod
+def focal_length(opm):
+    """1 / power, also if the last medium is not air."""
+    return float(opm["analysis_results"]["parax_data"].fod.fl_obj)
 
 
-lens = build(ROWS, EPD)
-out = {"f": first_order(lens).efl}
-for number, front in ELEMENTS.items():
-    radius, thickness, _ = ROWS[front]  # the rear surface, with air behind it
-    pair = [ROWS[front - 1], (radius, thickness, None)]
-    out[f"f_element{number}"] = first_order(build(pair, 0.1, first=front)).efl
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+radius, thickness, index = ROWS[1]
+out["f_element1"] = focal_length(build([(radius, thickness, index), (ROWS[2][0], 0.0, None)], first=2))
+radius, thickness, index = ROWS[3]
+out["f_element2"] = focal_length(build([(radius, thickness, index), (ROWS[4][0], 0.0, None)], first=4))
+radius, thickness, index = ROWS[5]
+out["f_element3"] = focal_length(build([(radius, thickness, index), (ROWS[6][0], 0.0, None)], first=6))
+radius, thickness, index = ROWS[7]
+out["f_element4"] = focal_length(build([(radius, thickness, index), (ROWS[8][0], 0.0, None)], first=8))
+radius, thickness, index = ROWS[9]
+out["f_element5"] = focal_length(build([(radius, thickness, index), (ROWS[10][0], 0.0, None)], first=10))
 print(json.dumps(out))

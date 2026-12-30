@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,23.921,0.0957,printed,23.9213,0.00026,pass
+f_front,focal length of the fixed group,surfaces 6 to 12,mm,-150.056,0.45,printed,-150.065,-0.00884,pass
+f_focus,focal length of the focusing group,surfaces 13 to 14,mm,16.192,0.049,printed,16.1924,0.000378,pass

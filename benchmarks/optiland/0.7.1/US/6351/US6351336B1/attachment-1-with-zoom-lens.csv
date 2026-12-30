@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m_1,magnification,"position 1, object at the given distance",,-0.01894,5.682e-05,printed,-0.0189442,-4.19e-06,pass
+m_2,magnification,"position 2, object at the given distance",,-0.07576,0.00022728,printed,-0.0757991,-3.91e-05,pass
+m_3,magnification,"position 3, object at the given distance",,-0.3125,0.0009375,printed,-0.31268,-0.00018,pass

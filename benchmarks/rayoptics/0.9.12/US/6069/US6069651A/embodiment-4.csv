@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_adapter,focal length of the focusing lens and the camera lens together,,mm,10.256,0.041,printed,,,not calculated
+f_focusing,focal length of the focusing lens,,mm,9.1,0.03,printed,,,not calculated
+f_camera,focal length of the camera lens,,mm,56.882,0.228,printed,,,not calculated
+magnification,magnification,,,-1.92,0.008,printed,-1.91766,0.00234,pass

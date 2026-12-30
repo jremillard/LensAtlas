@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,printed rounded,mm,12,0.2,printed,12.0203,0.0203,pass
+pupil,exit pupil,"distance behind surface 1, image of the stop through the lenses in front of it",mm,19.58,0.2,printed,,,not calculated
+fA,focal length of the first lens,surfaces 1 and 2,mm,-32.11,0.8,printed,-32.649,-0.539,pass
+fB,focal length of the second lens,surfaces 3 and 4,mm,35.48,1.4,printed,36.7617,1.28,pass

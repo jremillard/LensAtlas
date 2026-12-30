@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_eyepiece,"focal length of the eyepiece, surfaces 8 to 18",,mm,22.906,0.046,printed,22.9064,0.00043,pass
+f_rear,"focal length of the part behind the first picture, surfaces 11 to 18",,mm,24.683,0.049,printed,24.6831,0.000126,pass

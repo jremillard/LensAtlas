@@ -1,0 +1,89 @@
+"""Viewfinder, 7 elements, angular magnification 0.37 to 1.04. RayOptics 0.9.12.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+from rayoptics.elem.profiles import EvenPolynomial
+from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
+
+WAVELENGTH = 587.5618  # nm
+STOP = 15
+EPD = 1.0  # no value depends on it
+
+POSITIONS = {  # d4, d10
+    1: (37.23, 12.09),
+    2: (24.0, 20.24),
+    3: (16.86, 32.46),
+}
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    2: (0.0, 0.0005945, -6.726e-07, 2.489e-07, 0.0),
+    5: (0.0, -0.000521, -1.197e-06, -6.206e-08, -3.372e-09),
+    13: (0.0, -0.0001688, 1.031e-05, -5.251e-07, 9.732e-09),
+}  # fmt: skip
+
+
+def rows(d4, d10):
+    """Surfaces 1 to 15: radius (0 is flat), thickness, index."""
+    return [
+        (15.2, 6.0, 1.49171),  # 1
+        (-6.82, 13.0, None),
+        (12.32, 4.0, 1.49171),
+        (99.6, d4, None),
+        (7.21, 5.0, 1.49171),  # 5
+        (-14.96, 2.47, None),
+        (-102.15, 2.0, 1.80518),
+        (6.29, 3.36, None),
+        (17.49, 4.0, 1.49171),
+        (-10.36, d10, None),  # 10
+        (30.0, 3.0, 1.49171),
+        (0.0, 20.0, None),
+        (15.0, 3.5, 1.49171),
+        (-26.39, 16.0, None),
+        (0.0, 0.0, None),  # 15
+    ]
+
+
+def build(table, distance=1e10):
+    opm = OpticalModel()
+    opm.radius_mode = True
+    sm, osp = opm["seq_model"], opm["optical_spec"]
+    osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=EPD)
+    osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=1.0, flds=[0.0, 1.0])
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
+    sm.do_apertures = False
+    sm.gaps[0].thi = distance
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        sm.add_surface([radius, thickness, index] if index else [radius, thickness])
+        if i == min(STOP, len(table)):
+            sm.set_stop()
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            sm.ifcs[sm.cur_surface].profile = EvenPolynomial(
+                r=radius,
+                cc=conic,
+                coefs=[0.0, *terms],  # starts with r^2
+            )
+    opm.update_model()
+    return opm
+
+
+def angular_magnification(opm):
+    """Paraxial, for the ray through the middle of the stop, the pupil of the eye."""
+    ray = opm["analysis_results"]["parax_data"].pr_ray
+    return abs(float(ray[-2][1]) / float(ray[0][1]))
+
+
+out = {}
+table = rows(*POSITIONS[1])
+lens = build(table)
+out["gamma_1"] = angular_magnification(lens)
+table = rows(*POSITIONS[2])
+lens = build(table)
+out["gamma_2"] = angular_magnification(lens)
+table = rows(*POSITIONS[3])
+lens = build(table)
+out["gamma_3"] = angular_magnification(lens)
+print(json.dumps(out))

@@ -1,0 +1,82 @@
+"""Camera lens, 7 elements, 1 mm, f/2.8. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 7  # not given in the patent
+EPD = 0.05  # no value depends on it
+
+POSITIONS = {  # object distance, d6, d11, d13
+    1: (INF, 0.1432, 0.0805, 0.722911),
+    2: (2.7429, 0.2162, 0.0077, 1.333581),
+}
+
+
+def rows(d6, d11, d13):
+    """Surfaces 1 to 13: radius, thickness, index."""
+    return [
+        (0.7052, 0.0736, 1.58913),  # 1
+        (33.4091, 0.0029, None),
+        (0.3613, 0.0487, 1.757),
+        (0.5766, 0.0232, None),
+        (1.4925, 0.032, 1.58921),  # 5
+        (0.286, d6, None),
+        (-0.2726, 0.0157, 1.78472),
+        (-0.7449, 0.0747, 1.72),
+        (-0.3286, 0.0029, None),
+        (8.2987, 0.042, 1.8061),  # 10
+        (-0.6996, d11, None),
+        (9.6899, 0.029, 1.51633),
+        (1.949, d13, None),  # 13
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US4464023A/embodiment-2")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+def magnification(lens):
+    return value(lens.paraxial.magnification())
+
+
+out = {}
+distance, *spaces = POSITIONS[1]
+table = rows(*spaces)
+lens = build(table)
+out["f_1"] = focal_length(lens)
+distance, *spaces = POSITIONS[2]
+table = rows(*spaces)
+lens = build(table, distance=distance)
+out["m_2"] = abs(magnification(lens))
+print(json.dumps(out))

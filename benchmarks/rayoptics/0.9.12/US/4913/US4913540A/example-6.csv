@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,100,0.4,printed,99.9818,-0.0182,pass
+fI_fII,focal length of element 1 divided by that of element 2,,,-0.872,0.003,printed,,,not calculated
+fIII,focal length of surfaces 5 to 11,,mm,85,0.3,printed,84.9512,-0.0488,pass

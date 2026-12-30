@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_eyepiece,"focal length of the eyepiece, surfaces 11 to 14",,mm,28.7,0.2,printed,28.7339,0.0339,pass
+diopter,convergence of the light behind the last surface,seen from the eye 15 mm behind the last surface,1/m,-1,0.04,printed,,,not calculated
+gamma,angular magnification,"small angles, seen from the eye 15 mm behind the last surface",,0.42,0.006,printed,,,not calculated

@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+image,image distance from the last surface,object at 42 mm,mm,39.986,0.08,printed,39.9862,0.00024,pass

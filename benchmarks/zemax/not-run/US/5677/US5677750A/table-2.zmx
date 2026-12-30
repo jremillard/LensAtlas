@@ -1,0 +1,145 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Human eye with an eyeglass lens for a short-sighted eye, 6 diopters
+NOTE 0 US5677750A, Table 2
+NOTE 0 Lens data from LensAtlas, designs/US/5677/US5677750A/table-2/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 The aperture is not given in the lens table. The one here is a choice.
+NOTE 0 The field is not given in the lens table. Only the axis is set.
+NOTE 0 A material without printed Abbe number has a constant index.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 3.888333333333333 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT SCHOTT
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 0 0 1 1 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 0 0 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.5875618 1
+WAVM 2 0.55 1
+WAVM 3 0.55 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 1
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ INFINITY
+  DIAM 0 0 0 0 1 ""
+SURF 1
+  COMM eyeglass lens
+  TYPE STANDARD
+  CURV 2.5719999889918404E-03 0 0 0 0 ""
+  DISZ 1.3
+  GLAS ___BLANK 1 0 1.5 0 0 0 0 0 0 0
+  DIAM 1.94417 0 0 0 1 ""
+SURF 2
+  COMM eyeglass lens, back
+  TYPE STANDARD
+  CURV 1.4579999069796061E-02 0 0 0 0 ""
+  DISZ 12
+  DIAM 1.94196 0 0 0 1 ""
+SURF 3
+  COMM cornea
+  TYPE STANDARD
+  CURV 1.2987012987012986E-01 0 0 0 0 ""
+  DISZ 0.5
+  GLAS ___BLANK 1 0 1.376 0 0 0 0 0 0 0
+  DIAM 2.08498 0 0 0 1 ""
+SURF 4
+  COMM cornea, back
+  TYPE STANDARD
+  CURV 1.4705882352941177E-01 0 0 0 0 ""
+  DISZ 2.5
+  GLAS ___BLANK 1 0 1.336 0 0 0 0 0 0 0
+  DIAM 2.04909 0 0 0 1 ""
+SURF 5
+  STOP
+  COMM pupil of the eye
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0.6
+  GLAS ___BLANK 1 0 1.336 0 0 0 0 0 0 0
+  DIAM 1.91675 0 0 0 1 ""
+SURF 6
+  COMM lens of the eye, outer layer
+  TYPE STANDARD
+  CURV 1.0000000000000001E-01 0 0 0 0 ""
+  DISZ 0.546
+  GLAS ___BLANK 1 0 1.386 0 0 0 0 0 0 0
+  DIAM 1.8697 0 0 0 1 ""
+SURF 7
+  COMM lens of the eye, core
+  TYPE STANDARD
+  CURV 1.2640626975097966E-01 0 0 0 0 ""
+  DISZ 2.419
+  GLAS ___BLANK 1 0 1.406 0 0 0 0 0 0 0
+  DIAM 1.83156 0 0 0 1 ""
+SURF 8
+  COMM lens of the eye, outer layer
+  TYPE STANDARD
+  CURV -1.7361111111111110E-01 0 0 0 0 ""
+  DISZ 0.635
+  GLAS ___BLANK 1 0 1.386 0 0 0 0 0 0 0
+  DIAM 1.69976 0 0 0 1 ""
+SURF 9
+  COMM vitreous humor
+  TYPE STANDARD
+  CURV -1.6666666666666666E-01 0 0 0 0 ""
+  DISZ 19.57135
+  GLAS ___BLANK 1 0 1.336 0 0 0 0 0 0 0
+  DIAM 1.65143 0 0 0 1 ""
+SURF 10
+  COMM retina
+  TYPE STANDARD
+  CURV -7.2614522178290439E-02 0 0 0 0 ""
+  DISZ 0
+  DIAM 0.0738966 0 0 0 1 ""
+SURF 11
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 0.0739193 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 1 1
+MOFF   0   1 "" 0 0 0 1 1 0 0.0 "" 0

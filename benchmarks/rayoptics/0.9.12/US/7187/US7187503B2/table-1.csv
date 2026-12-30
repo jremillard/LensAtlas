@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,lateral magnification,,,-0.2,0.0002,printed,-0.2,-1.24e-09,pass
+bf,paraxial image distance from the last surface,,mm,1.998587231,0.004,printed,1.99859,-1.42e-06,pass
+f_image,"focal length, times the index 1.435 of the immersion liquid",,mm,211,0.6,printed,,,not calculated

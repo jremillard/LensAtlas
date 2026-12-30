@@ -1,0 +1,119 @@
+VERS 150514 403 37269
+MODE SEQ
+NAME Three-element laser scanning lens for three colors, comparative example 2
+NOTE 0 US6696681B2, Comparative example 2, table 5
+NOTE 0 Lens data from LensAtlas, designs/US/6696/US6696681B2/comparative-example-2/lens.md,
+NOTE 0 github.com/jremillard/LensAtlas
+NOTE 0 Made from that lens.md. If they differ, the lens.md and its source are right, not this file.
+NOTE 0 A plane is added for the stop, so surface numbers are one higher than in lens.md.
+NOTE 0 The aperture is not given in the lens table. The one here is a choice.
+NOTE 0 The indices are printed for 0.75 um only, so this is the only wavelength.
+PFIL 0 0 0
+LANG 0
+UNIT MM X W X CM MR CPMM
+ENPD 4.652767550187744 0
+ENVD 20 1 0
+GFAC 0 0
+GCAT SCHOTT
+RAIM 0 2 1 1 0 1 0 0 0
+PUSH 0 0 0 0 0 0
+SDMA 0 1 0
+FTYP 0 0 3 1 0 0 0
+ROPD 2
+PICB 1
+XFLN 0 0 0 0 0 0 0 0 0 0 0 0
+YFLN 0 28 40 0 0 0 0 0 0 0 0 0
+FWGN 1 1 1 1 1 1 1 1 1 1 1 1
+VDXN 0 0 0 0 0 0 0 0 0 0 0 0
+VDYN 0 0 0 0 0 0 0 0 0 0 0 0
+VCXN 0 0 0 0 0 0 0 0 0 0 0 0
+VCYN 0 0 0 0 0 0 0 0 0 0 0 0
+VANN 0 0 0 0 0 0 0 0 0 0 0 0
+WAVM 1 0.75 1
+WAVM 2 0.55 1
+WAVM 3 0.55 1
+WAVM 4 0.55 1
+WAVM 5 0.55 1
+WAVM 6 0.55 1
+WAVM 7 0.55 1
+WAVM 8 0.55 1
+WAVM 9 0.55 1
+WAVM 10 0.55 1
+WAVM 11 0.55 1
+WAVM 12 0.55 1
+WAVM 13 0.55 1
+WAVM 14 0.55 1
+WAVM 15 0.55 1
+WAVM 16 0.55 1
+WAVM 17 0.55 1
+WAVM 18 0.55 1
+WAVM 19 0.55 1
+WAVM 20 0.55 1
+WAVM 21 0.55 1
+WAVM 22 0.55 1
+WAVM 23 0.55 1
+WAVM 24 0.55 1
+PWAV 1
+POLS 1 0 1 0 0 1 0
+GLRS 3 0
+GSTD 0 100 100 100 100 100 100 0 1 1 0 0 1 1 1 1 1 1
+NSCD 100 500 0 1.0E-3 5 1.0E-6 0 0 0 0 0 0 1000000 0 2
+COFN QF "COATING.DAT" "SCATTER_PROFILE.DAT" "ABG_DATA.DAT" "PROFILE.GRD"
+COFN COATING.DAT SCATTER_PROFILE.DAT ABG_DATA.DAT PROFILE.GRD
+SURF 0
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ INFINITY
+  DIAM 0 0 0 0 1 ""
+SURF 1
+  STOP
+  COMM stop, 30 before surface 1
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 30
+  DIAM 2.32638 0 0 0 1 ""
+SURF 2
+  COMM SF6, printed 1.80518 / 25.46
+  TYPE STANDARD
+  CURV -1.3333333333333333E-03 0 0 0 0 ""
+  DISZ 8
+  GLAS ___BLANK 1 0 1.787708 0 0 0 0 0 0 0
+  DIAM 27.0888 0 0 0 1 ""
+SURF 3
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 30.55 0 0 0 1 ""
+SURF 4
+  COMM N-BK7, printed 1.51680 / 64.20
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 15
+  GLAS ___BLANK 1 0 1.511836 0 0 0 0 0 0 0
+  DIAM 30.55 0 0 0 1 ""
+SURF 5
+  TYPE STANDARD
+  CURV -7.2449593195534215E-03 0 0 0 0 ""
+  DISZ 10
+  DIAM 35.6915 0 0 0 1 ""
+SURF 6
+  COMM N-BK7, printed 1.51680 / 64.20
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 23
+  GLAS ___BLANK 1 0 1.511836 0 0 0 0 0 0 0
+  DIAM 45.0794 0 0 0 1 ""
+SURF 7
+  TYPE STANDARD
+  CURV -3.2700256370009942E-03 0 0 0 0 ""
+  DISZ 247.195
+  DIAM 52.1382 0 0 0 1 ""
+SURF 8
+  TYPE STANDARD
+  CURV 0 0 0 0 0 ""
+  DISZ 0
+  DIAM 179.668 0 0 0 1 ""
+BLNK 
+TOL TOFF   0   0              0              0   0 0 0 0
+MNUM 1 1
+MOFF   0   1 "" 0 0 0 1 1 0 0.0 "" 0

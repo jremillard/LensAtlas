@@ -1,0 +1,2 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+magnification,magnification,object at 32.53 mm,,1.1,0.004,printed,1.09991,-9.14e-05,pass

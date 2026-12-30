@@ -1,0 +1,145 @@
+"""Zoom lens, 8 elements, 29 to 95 mm, f/3.5 to 6. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 11
+EPD = 1.0  # no value depends on it
+
+POSITIONS = {  # object distance, d5, d15, d16
+    1: (INF, 54.91392, 0.01434, 47.846645),
+    2: (INF, 22.32771, 7.57434, 59.186605),
+    3: (INF, 1.01192, 23.77434, 83.486455),
+    4: (824.0186, 57.78748, 0.01434, 47.846641),
+    5: (1454.0192, 23.99438, 7.57434, 59.186597),
+    6: (2804.0206, 1.88911, 23.77434, 83.486462),
+    7: (238.1086, 63.71392, 0.01434, 47.846604),
+    8: (238.1086, 31.12771, 7.57434, 59.186482),
+    9: (238.1086, 9.81192, 23.77434, 83.486011),
+}
+
+ASPHERES = {  # surface: K, A4, A6, A8, A10
+    3: (-0.5761, -6.2039e-06, -3.9451e-09, -1.144e-11, -9.3679e-15),
+}  # fmt: skip
+
+
+def rows(d5, d15, d16):
+    """Surfaces 1 to 16: radius, thickness, index."""
+    return [
+        (376.1814, 2.0, 1.796681),  # 1
+        (24.0, 0.2, 1.55307),
+        (18.3464, 9.3, None),
+        (37.7291, 5.7, 1.805182),
+        (103.4122, d5, None),  # 5
+        (70.0936, 3.0, 1.620409),
+        (-109.7991, 0.1, None),
+        (24.5279, 6.3, 1.620409),
+        (-85.4655, 1.3, 1.834),
+        (59.347, 2.3, None),  # 10
+        (INF, 1.7, None),
+        (2829.7941, 11.3, 1.80384),
+        (20.2692, 0.8, None),
+        (26.3631, 4.8, 1.531721),
+        (-38.6072, d15, None),  # 15
+        (INF, d16, None),  # 16
+    ]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US6487024B2/example-3")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        extra = {}
+        if i in ASPHERES:
+            conic, *terms = ASPHERES[i]
+            extra = {
+                "surface_type": "even_asphere",
+                "conic": conic,
+                "coefficients": [0.0, *terms],  # starts with r^2
+            }
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+            **extra,
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+def focus(lens):
+    """Paraxial, from the last row of the table."""
+    y, u = lens.paraxial.marginal_ray()
+    return -value(y[-2]) / value(u[-2])
+
+
+def magnification(lens):
+    return value(lens.paraxial.magnification())
+
+
+out = {}
+distance, *spaces = POSITIONS[1]
+table = rows(*spaces)
+lens = build(table)
+out["f_1"] = focal_length(lens)
+distance, *spaces = POSITIONS[2]
+table = rows(*spaces)
+lens = build(table)
+out["f_2"] = focal_length(lens)
+distance, *spaces = POSITIONS[3]
+table = rows(*spaces)
+lens = build(table)
+out["f_3"] = focal_length(lens)
+distance, *spaces = POSITIONS[4]
+table = rows(*spaces)
+lens = build(table, distance=distance)
+out["bf_4"] = focus(lens)
+out["magnification_4"] = magnification(lens)
+distance, *spaces = POSITIONS[5]
+table = rows(*spaces)
+lens = build(table, distance=distance)
+out["bf_5"] = focus(lens)
+out["magnification_5"] = magnification(lens)
+distance, *spaces = POSITIONS[6]
+table = rows(*spaces)
+lens = build(table, distance=distance)
+out["bf_6"] = focus(lens)
+out["magnification_6"] = magnification(lens)
+distance, *spaces = POSITIONS[7]
+table = rows(*spaces)
+lens = build(table, distance=distance)
+out["bf_7"] = focus(lens)
+out["magnification_7"] = magnification(lens)
+distance, *spaces = POSITIONS[8]
+table = rows(*spaces)
+lens = build(table, distance=distance)
+out["bf_8"] = focus(lens)
+out["magnification_8"] = magnification(lens)
+distance, *spaces = POSITIONS[9]
+table = rows(*spaces)
+lens = build(table, distance=distance)
+out["bf_9"] = focus(lens)
+out["magnification_9"] = magnification(lens)
+print(json.dumps(out))

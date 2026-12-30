@@ -1,0 +1,4 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f,focal length,,mm,1.67,0.0051,printed,1.66617,-0.00383,pass
+image,paraxial image distance from the last surface,,mm,0,0.004,printed,0.000358013,0.000358,pass
+magnification,size of the image divided by the size of the object,,,-0.08,0.0051,printed,,,not calculated

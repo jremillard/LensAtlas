@@ -1,0 +1,9 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,-389.004,1.56,printed,-389.853,-0.849,pass
+f_2,focal length,position 2,mm,9.032,0.0361,printed,9.03214,0.000144,pass
+f_3,focal length,position 3,mm,2.89,0.0116,printed,2.88972,-0.000284,pass
+f_III,"focal length of the third lens unit, surfaces 18 to 20",,mm,-9.3037,0.02,printed,-9.30361,8.81e-05,pass
+f_IV,focal length of the surfaces behind space 20,,mm,15.9608,0.02,printed,,,not calculated
+m_1,magnification,position 1,,-7.726,0.039,printed,-7.72495,0.00105,pass
+m_2,magnification,position 2,,-12.2,0.061,printed,-12.2,1.6e-05,pass
+m_3,magnification,position 3,,-20,0.1,printed,-20.0019,-0.00195,pass

@@ -1,0 +1,72 @@
+"""Reproduction lens, 6 elements, 1 mm, f/2.8. Optiland 0.7.1.
+
+Written by a program from lens.md, not by hand.
+"""
+
+import json
+
+import numpy as np
+from optiland.materials import IdealMaterial
+from optiland.optic import Optic
+
+INF = np.inf
+WAVELENGTH = 0.5875618  # um
+STOP = 1  # not given in the patent
+EPD = 0.05  # no value depends on it
+DISTANCE = 8.939405  # of the object
+
+ROWS = [  # radius, thickness, index
+    (2.4578, 0.1697, 1.51633),  # 1
+    (0.8333, 0.4441, None),
+    (0.7328, 0.2532, 1.72),
+    (-3.7826, 0.1466, None),
+    (-0.497, 0.0536, 1.74077),  # 5
+    (1.6987, 0.0288, None),
+    (-3.1388, 0.154, 1.755),
+    (-0.5253, 0.0329, None),
+    (4.8094, 0.1143, 1.755),
+    (-1.4993, 0.0774, None),  # 10
+    (1.8969, 0.0869, 1.53172),
+    (1.2516, 0.9028, None),
+    (INF, 0.0426, 1.51633),
+    (INF, -0.000169, None),  # 14
+]
+
+
+def value(x):
+    return float(np.ravel(x)[0])
+
+
+def build(table, distance=INF):
+    lens = Optic("US4206975A/embodiment-4")
+    lens.surfaces.add(index=0, thickness=distance)
+    for i, (radius, thickness, index) in enumerate(table, start=1):
+        lens.surfaces.add(
+            index=i,
+            radius=radius,
+            thickness=thickness,
+            material=IdealMaterial(index) if index else "air",
+            is_stop=i == min(STOP, len(table)),
+        )
+    lens.surfaces.add(index=len(table) + 1)
+    lens.set_aperture("EPD", EPD)
+    lens.fields.set_type("angle")
+    lens.fields.add(y=0)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
+    return lens
+
+
+def focal_length(lens):
+    return value(lens.paraxial.f2())
+
+
+def magnification(lens):
+    return value(lens.paraxial.magnification())
+
+
+out = {}
+lens = build(ROWS)
+out["f"] = focal_length(lens)
+lens = build(ROWS, distance=DISTANCE)
+out["m"] = abs(magnification(lens))
+print(json.dumps(out))

@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+front_focus,distance of the object from surface 1 for which the light leaves parallel,,mm,58.1909,0.3,printed,,,not calculated
+f,focal length,,mm,75,0.3,printed,74.8717,-0.128,pass

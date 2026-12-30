@@ -1,0 +1,5 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+m_1,magnification at position 1,from the object,,-0.3,0.0006,printed,-0.299935,6.5e-05,pass
+m_2,magnification at position 2,from the object,,-0.4,0.0008,printed,-0.399908,9.18e-05,pass
+m_3,magnification at position 3,from the object,,-0.5,0.001,printed,-0.499859,0.000141,pass
+image,image distance,"from the last surface, position 1",mm,0,0.02,printed,0.00568174,0.00568,pass

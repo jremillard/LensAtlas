@@ -1,0 +1,8 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+f_1,focal length,position 1,mm,40.0,0.16,printed,40.0017,0.0017,pass
+bf_1,paraxial focus from the last surface of the table,position 1,mm,39.00001,0.156,printed,38.9998,-0.000171,pass
+m_2,"magnification, object at the given distance",position 2,,-0.5,0.05,printed,-0.499997,2.8e-06,pass
+bf_2,image distance from the last surface of the table,position 2,mm,39.00001,0.156,printed,38.9997,-0.000339,pass
+m_3,"magnification, object at the given distance",position 3,,-1,0.01,printed,-0.999995,5.38e-06,pass
+bf_3,image distance from the last surface of the table,position 3,mm,39.00008,0.156,printed,38.9995,-0.000557,pass
+ih_1,"image height of the chief ray, magnitude","20.12 deg, position 1",mm,14.25,0.285,printed,14.25,-4.52e-05,pass

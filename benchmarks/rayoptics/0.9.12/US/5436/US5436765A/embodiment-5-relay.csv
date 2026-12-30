@@ -1,0 +1,3 @@
+id,quantity,conditions,unit,expected,tolerance,evidence,result,difference,status
+F_2,focal length of the group next to the mirror (surfaces 1 and 2),,mm,-48.052,0.192,printed,-48.0521,-7.3e-05,pass
+F_1,focal length of the other group (surfaces 3 and following),,mm,24.682,0.099,printed,,,not calculated

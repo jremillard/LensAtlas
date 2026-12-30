@@ -34,7 +34,7 @@ FIELDS = [
     "difference", "status",
 ]  # fmt: skip
 MISS_FIELDS = ["lens", "id", "expected", "unit", "tolerance", "result", "cause", "reason"]
-STATUSES = ["pass", "fail", "unsupported", "error"]
+STATUSES = ["pass", "fail", "unsupported", "error", "not calculated"]
 TIME_LIMIT = 600
 MAIN_MODULE = {"optiland": "optiland.optic", "rayoptics": "rayoptics.environment"}  # to load once
 EVIDENCE = [
@@ -95,6 +95,8 @@ def compare(rows, values, message):
             line["status"] = "unsupported" if message.startswith("UNSUPPORTED:") else "error"
         elif row["id"] not in values:
             line["status"] = "error"
+        elif values[row["id"]] is None:
+            line["status"] = "not calculated"
         else:
             result = float(values[row["id"]])
             difference = result - float(row["value"])
@@ -136,8 +138,8 @@ def summary(folder, package, version):
         "Written by `benchmarks/run.py`. The causes and reasons of the misses come from "
         "[causes.csv](causes.csv).",
         "",
-        "| values | pass | fail | unsupported | error |",
-        "|---|---|---|---|---|",
+        "| values | pass | fail | unsupported | error | not calculated |",
+        "|---|---|---|---|---|---|",
     ]
     for label, evidence in EVIDENCE:
         text.append(f"| {label} | " + " | ".join(str(count(every, s, evidence)) for s in STATUSES) + " |")
@@ -168,6 +170,9 @@ def summary(folder, package, version):
     for cause in ("source", "package", "unknown", "not looked at"):
         rows = [m for m in misses if m["cause"] == cause]
         text.append(f"| {cause} | {len(rows)} | {len({m['lens'] for m in rows})} |")
+    if (folder / "bugs.md").exists():
+        text += ["", "## Bugs of the package that these lenses show", ""]
+        text.append((folder / "bugs.md").read_text(encoding="utf-8").strip())
     if (folder / "issues.csv").exists():
         text += ["", "## Reported to the authors", "", "| problem | issue |", "|---|---|"]
         with open(folder / "issues.csv", encoding="utf-8") as lines:
