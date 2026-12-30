@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
+- f_number: 8
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -26,8 +27,8 @@ long. By Polaroid.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.01355 behind surface 12, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -71,4 +72,8 @@ Materials are index / Abbe number.
   the attachment.
 - The patent prints 1.0012 for the last space. The paraxial focus lies at 0.9789 for an object at
   infinity; the patent focuses for all colors and a wide aperture.
+- Stop: the text says that the aperture stop of the objective is between its last two lenses,
+  without a distance. The middle of the space is taken.
+- Aperture: F/8 is printed as the largest aperture of the objective. The attachment in front
+  changes the focal length but not the F-number.
 - The table was read by an AI from the text of the patent and traced before it was taken.

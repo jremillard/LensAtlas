@@ -30,7 +30,7 @@ lenses are chosen so that small jumps of the laser color do not move the spot. B
 - Object at infinity.
 - Stop: 6.013 in front of surface 1.
 - Aperture: not given in the text. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the text.
+- Field: image heights up to 58.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -63,4 +63,7 @@ Materials are index / Abbe number.
 - The table prints -56.893 for the radius of surface 4 in y. It must be -46.893: with it the focal
   length is 100 as printed and the printed ratio 1.468 comes out; with -56.893 the focal length is
   140.
+- Field: the text says that the plots of the color error are for an image height of 0.58 times the
+  focal length in the direction of the scan, which is 100. It is the largest height that the
+  patent names.
 - The table was read by an AI from the text of the patent and traced before it was taken.

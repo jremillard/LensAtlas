@@ -85,4 +85,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - The screen is 1.5 m from the first surface.
+- Stop: the text says that the aperture stop moves along with the third group; its place is only
+  drawn.
 - The table was read by an AI from the text of the patent and traced before it was taken.

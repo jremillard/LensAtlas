@@ -26,7 +26,7 @@ By Canon.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 5.17 behind surface 16, the middle of the space.
 - Aperture: see the table.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -88,4 +88,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The screen is 2.8 m from the first surface.
+- Stop: the text says that a stop is between the fourth and the fifth group, without a distance.
+  The middle of the space is taken. (Another sentence speaks of the stop in the third group.) It
+  is the middle at position 1; the space changes with the zoom.
 - The table was read by an AI from the text of the patent and traced before it was taken.

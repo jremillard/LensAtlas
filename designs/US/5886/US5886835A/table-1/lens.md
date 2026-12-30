@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
+- numerical_aperture: 0.32
 - wavelength_um: 0.710, 0.680, 0.740
 - reading: AI
 
@@ -27,7 +28,7 @@ valve to another in a projector. By Nikon and Victor Company of Japan (JVC).
 
 - Object at a distance of 1.01 from surface 1.
 - Stop: surface 14.
-- Aperture: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Numerical aperture at the object 0.32.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
