@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **30,121 lenses** from 7,299 sources.
+There are **30,129 lenses** from 7,301 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -26,11 +26,11 @@ There are **30,121 lenses** from 7,299 sources.
 | &emsp;6 elements | 1,485 | 2 | 1,483 | 6 | 0.84 to 9.9 |
 | &emsp;7 elements | 823 | 0 | 823 | 7 | 1.5 to 9.6 |
 | &emsp;8 elements or more | 497 | 0 | 497 | 8 to 11 | 2.2 to 10 |
-| **Zoom lenses for cameras** | 9,635 | 2,478 | 7,157 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 4,683 | 1,570 | 3,113 | 1 to 32 | 0.47 to 1,700 |
+| **Zoom lenses for cameras** | 9,643 | 2,481 | 7,162 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 4,688 | 1,570 | 3,118 | 1 to 32 | 0.47 to 1,700 |
 | &emsp;3x to 6x | 2,477 | 557 | 1,920 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,263 | 130 | 1,133 | 5 to 34 | 0.27 to 968 |
-| &emsp;over 12x | 1,212 | 221 | 991 | 7 to 37 | 1 to 2,945 |
+| &emsp;over 12x | 1,215 | 224 | 991 | 7 to 37 | 1 to 2,945 |
 | **Camera lenses, normal field** | 4,068 | 2,090 | 1,978 | 1 to 45 | 0.12 to 3,000 |
 | &emsp;F-number not given | 220 | 112 | 108 | 1 to 17 | 1 to 250 |
 | &emsp;f/2 or faster | 1,592 | 775 | 817 | 2 to 32 | 0.12 to 300 |
@@ -70,7 +70,7 @@ There are **30,121 lenses** from 7,299 sources.
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 18,592 |
+| even aspheres | 18,597 |
 | odd aspheres | 1,341 |
 | conics | 488 |
 | Forbes polynomials | 27 |
@@ -81,12 +81,12 @@ There are **30,121 lenses** from 7,299 sources.
 | gradient index | 682 |
 | mirrors | 1,296 |
 | tilted or decentered parts | 744 |
-| several zoom or focus positions | 10,945 |
+| several zoom or focus positions | 10,953 |
 | object at a finite distance | 4,494 |
 | infrared, beyond 2 um | 137 |
 | extreme ultraviolet | 114 |
 
-How they were read: 22,932 by a program from patent tables, 77 from the LensLibrary, 7112 by an AI from the source.
+How they were read: 22,932 by a program from patent tables, 77 from the LensLibrary, 7120 by an AI from the source.
 
 <!-- end of lenses -->
 
