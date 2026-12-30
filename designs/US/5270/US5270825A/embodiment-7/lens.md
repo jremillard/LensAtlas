@@ -1,9 +1,9 @@
-# Telephoto lens, 6 elements, 18.285 to 28.252 mm, f/3.457 to 5.125
+# Zoom lens, 6 elements, 18.285 to 28.252 mm, f/3.457 to 5.125
 
 - lens: US5270825A/embodiment-7
 - source: US5270825A
 - example: Embodiment 7, in text.md
-- type: telephoto lens
+- type: zoom lens
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -16,7 +16,7 @@
 
 ## Description
 
-A telephoto lens by Olympus Optical Co., Ltd. from the patent "Imaging optical system having a moire
+A zoom lens by Olympus Optical Co., Ltd. from the patent "Imaging optical system having a moire
 elimination effect". It has 6 elements and 1 aspheric surface. The focal length is 18.285 to 28.252
 mm at f/3.457 to 5.125. The table gives 2 positions.
 

@@ -51,7 +51,7 @@ mm at f/2.8, with a half field of 37.5 degrees.
 | 10 | 120.09 | 3.96 | air |  |
 | 11 | -1087.71 | 11.75 | 1.618 / 63.4 | element 6 |
 | 12 | -51.82 | 0.35 | air |  |
-| 13 | -421.05 | 8.46 | 1.64 / 2 | element 7 |
+| 13 | -421.05 | 8.46 | 1.64 / 60.2 | element 7 |
 | 14 | -103.5 | 129.727103 | air | to the image |
 
 Materials are index / Abbe number.
@@ -70,5 +70,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- The glass of element 7 is printed as "1.64000.60.2", which is 1.64 / 60.2.
 - r14 is printed as 103.50 without its minus sign. With the minus the printed focal length and back
   focus come out.

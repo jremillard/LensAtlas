@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 35.78 to 107 mm, f/2.8 to 6.5
+# Zoom lens, 7 elements, 35.78 to 107 mm, f/2.8 to 6.5
 
 - lens: US5319405A/zoom-lens-36-to-107
 - source: US5319405A
 - example: zoom lens, f 35.78 to 107, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 7 elements and 2
+A zoom lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 7 elements and 2
 aspheric surfaces. The focal length is 35.78 to 107 mm at f/2.8 to 6.5, with a half field of 31.15
 to 11.43 degrees. The table gives 3 positions.
 

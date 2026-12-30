@@ -1,9 +1,9 @@
-# Camera lens, 7 elements, 7.58 to 14.4 mm, f/2
+# Zoom lens, 7 elements, 7.58 to 14.4 mm, f/2
 
 - lens: US5319405A/photographic-lens-200-1
 - source: US5319405A
 - example: First Numerical Example of Photographic Lens 200, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 7
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 7 elements with
+A zoom lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 7 elements with
 spherical surfaces only. The focal length is 7.58 to 14.4 mm at f/2, with a half field of 27.8 to
 15.5 degrees. The table gives 3 positions.
 
