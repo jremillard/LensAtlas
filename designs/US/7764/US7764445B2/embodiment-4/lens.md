@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.42
 - f_number: 3
-- half_field_deg: not given
+- half_field_deg: 33
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical system". It has 3
-elements and 2 aspheric surfaces. The focal length is 1.42 mm at f/3.
+elements and 2 aspheric surfaces. The focal length is 1.42 mm at f/3, with a half field of 33
+degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ elements and 2 aspheric surfaces. The focal length is 1.42 mm at f/3.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 33 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,3 +71,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the stop may be in front of surface 1 or on it, and prints no distance.

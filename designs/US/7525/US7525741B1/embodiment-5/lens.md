@@ -1,4 +1,4 @@
-# Miniature camera lens, 2 elements, 3.8 mm
+# Miniature camera lens, 2 elements, 3.8 mm, f/3.05
 
 - lens: US7525741B1/embodiment-5
 - source: US7525741B1
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.8
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.05
+- half_field_deg: 30.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Largan Precision Co., Ltd. from the patent "Two-piece optical lens system
-for taking image". It has 2 elements and 4 aspheric surfaces. The focal length is 3.8 mm.
+for taking image". It has 2 elements and 4 aspheric surfaces. The focal length is 3.8 mm at f/3.05,
+with a half field of 30.8 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ for taking image". It has 2 elements and 4 aspheric surfaces. The focal length i
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 30.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

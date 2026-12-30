@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: not given
 - f_number: not given
-- half_field_deg: 55.5
+- half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by Hon Hai Precision Industry Co., Ltd. from the patent "Imaging lens system with
-high resolution and short length". It has 2 elements and 3 aspheric surfaces. The patent prints no focal length; the table gives 1.162 mm, with a half field of 55.5 degrees.
+high resolution and short length". It has 2 elements and 4 aspheric surfaces. The patent prints no
+focal length; the table gives 1.162 mm, with a half field of 38 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ high resolution and short length". It has 2 elements and 3 aspheric surfaces. Th
 ## System
 
 - Object at infinity.
-- Stop: 0.08 behind surface 2, the middle of the space.
+- Stop: 0.05 behind surface 2, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 55.5 degrees.
+- Half field: 38 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -43,7 +44,7 @@ high resolution and short length". It has 2 elements and 3 aspheric surfaces. Th
 | 1 | 0.800353 | 0.414264 | 1.85135 / 40.1 | element 1, asphere |
 | 2 | 0.964198 | 0.16 | air | asphere |
 | 3 | -1.85625 | 0.508718 | 1.85135 / 40.1 | element 2, asphere |
-| 4 | -0.73225 | 0.170241 | air |  |
+| 4 | -0.73225 | 0.170241 | air | asphere |
 | 5 | infinity | 0.145 | 1.5168 / 64.167 |  |
 | 6 | infinity | 0.2 | air |  |
 | 7 | infinity | 0.35 | 1.5168 / 64.167 |  |
@@ -56,6 +57,7 @@ Materials are index / Abbe number.
 | 1 | 0.270942 | 6.5045E-02 | 9.85983E-01 | -6.2622E-01 | 2.738321E+00 |
 | 2 | 9.329752 | 1.464E-02 | -1.76215E+01 | -8.8352E+00 | -8.77896E+02 |
 | 3 | 10.0096 | -7.6205E-01 | 3.337396E+00 | -3.86229E+01 | -1.69091E+02 |
+| 4 | 0.510135 | 2.71836E-01 | -1.15815E+00 | 3.819456E+00 | -2.71156E+00 |
 
 ## Expected results
 

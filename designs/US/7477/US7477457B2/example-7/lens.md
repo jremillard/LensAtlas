@@ -33,7 +33,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 11 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 | 5 | 0 | 2.08796E-04 | -7.65961E-06 | 1.42959E-07 | -1.03287E-09 |
 | 6 | 0 | 9.25739E-05 | 2.37928E-05 | -1.56581E-06 | 2.3377E-08 |
 | 10 | 13.662 | -2.04807E-04 | -2.93679E-06 | 7.51268E-08 | 0 |
-| 12 | 0 | -9.47047E-04 | -9.73137E-06 | -9.44664E-07 | 0 |
+| 12 | 0 | -9.47047E-04 | -9.73137E-06 | -9.44664E-07 | 2.30496E-07 |
 | 13 | 0 | 5.55221E-04 | -3.1666E-06 | -3.51784E-07 | 2.04855E-07 |
 | 17 | 0 | 2.11262E-05 | 1.081E-05 | -3.55468E-07 | 5.58942E-09 |
 
