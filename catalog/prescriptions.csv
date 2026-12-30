@@ -11815,6 +11815,11 @@ US/6002/US6002526A/embodiment-8,1999-12-14,even asphere,even asphere,6,12,5,4 6 
 US/6002/US6002528A/embodiment-1,1999-12-14,spheres only,sphere,0,,,,
 US/6002/US6002528A/embodiment-2,1999-12-14,spheres only,sphere,0,,,,
 US/6002/US6002528A/embodiment-4,1999-12-14,spheres only,sphere,0,,,,
+US/6008/US6008948A/example-1,1999-12-28,freeform,XY polynomial,8,5,10,2 3 4 5,
+US/6008/US6008948A/example-5,1999-12-28,freeform,XY polynomial,8,3,4,2 3,
+US/6008/US6008948A/example-6,1999-12-28,freeform,XY polynomial,8,3,4,2 3,
+US/6008/US6008948A/example-7,1999-12-28,freeform,XY polynomial,8,5,6,2 3 5,
+US/6008/US6008948A/example-8,1999-12-28,freeform,XY polynomial,8,4,7,2 3 4,
 US/6008/US6008949A/example-1,1999-12-28,spheres only,sphere,0,,,,
 US/6008/US6008950A/embodiment-2,1999-12-28,odd asphere,"even asphere, odd asphere",5,10,7,3 4 5 6 7 8 10,
 US/6008/US6008953A/example-7,1999-12-28,even asphere,even asphere,2,10,4,4 6 8 10,
@@ -13028,6 +13033,8 @@ US/6646/US6646718B2/table-8,2003-11-11,even asphere,even asphere,10,14,6,4 6 8 1
 US/6646/US6646804B2/example-1,2003-11-11,spheres only,sphere,0,,,,
 US/6646/US6646804B2/example-2,2003-11-11,spheres only,sphere,0,,,,
 US/6646/US6646804B2/example-4,2003-11-11,spheres only,sphere,0,,,,
+US/6646/US6646812B2/example-1,2003-11-11,freeform,XY polynomial,3,5,10,2 3 4 5,
+US/6646/US6646812B2/example-2,2003-11-11,freeform,"even asphere, XY polynomial",5,6,10,2 3 4 5 6,
 US/6650/US6650485B2/embodiment-2,2003-11-18,even asphere,"conic, even asphere",4,10,4,4 6 8 10,-17.9453
 US/6650/US6650485B2/embodiment-4,2003-11-18,even asphere,"conic, even asphere",4,10,4,4 6 8 10,-5.70921
 US/6650/US6650485B2/embodiment-5,2003-11-18,even asphere,"conic, even asphere",4,10,4,4 6 8 10,-27.9387
