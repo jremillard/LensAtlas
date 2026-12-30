@@ -22,7 +22,7 @@ There are **27,562 lenses** from 6,788 sources.
 | **Phone and other miniature cameras** | 5,234 | 1 | 5,233 | 1 to 11 | 0.56 to 10 |
 | &emsp;1 to 3 elements | 330 | 0 | 330 | 1 to 3 | 0.56 to 8.2 |
 | &emsp;4 elements | 637 | 0 | 637 | 4 | 0.81 to 9.9 |
-| &emsp;5 elements | 1,486 | 0 | 1,486 | 5 | 0.92 to 10 |
+| &emsp;5 elements | 1,486 | 0 | 1,486 | 5 | 0.94 to 10 |
 | &emsp;6 elements | 1,471 | 1 | 1,470 | 6 | 0.84 to 9.9 |
 | &emsp;7 elements | 816 | 0 | 816 | 7 | 1.5 to 9.6 |
 | &emsp;8 elements or more | 494 | 0 | 494 | 8 to 11 | 2.2 to 10 |
@@ -31,11 +31,11 @@ There are **27,562 lenses** from 6,788 sources.
 | &emsp;3x to 6x | 2,419 | 507 | 1,912 | 4 to 30 | 0.99 to 980 |
 | &emsp;6x to 12x | 1,213 | 97 | 1,116 | 5 to 34 | 1 to 968 |
 | &emsp;over 12x | 1,193 | 213 | 980 | 7 to 37 | 1 to 2,945 |
-| **Camera lenses, normal field** | 3,716 | 1,837 | 1,879 | 1 to 45 | 0.19 to 3,000 |
-| &emsp;F-number not given | 221 | 104 | 117 | 1 to 17 | 1 to 250 |
-| &emsp;f/2 or faster | 1,451 | 669 | 782 | 2 to 32 | 0.8 to 300 |
-| &emsp;f/2 to f/4 | 1,677 | 807 | 870 | 1 to 37 | 0.19 to 400 |
-| &emsp;slower than f/4 | 367 | 257 | 110 | 2 to 45 | 1 to 3,000 |
+| **Camera lenses, normal field** | 3,716 | 1,820 | 1,896 | 1 to 45 | 0.19 to 3,000 |
+| &emsp;F-number not given | 195 | 86 | 109 | 1 to 17 | 1 to 250 |
+| &emsp;f/2 or faster | 1,468 | 670 | 798 | 2 to 32 | 0.8 to 300 |
+| &emsp;f/2 to f/4 | 1,687 | 807 | 880 | 1 to 37 | 0.19 to 400 |
+| &emsp;slower than f/4 | 366 | 257 | 109 | 2 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,563 | 304 | 2,259 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,459 | 99 | 1,360 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 1,104 | 205 | 899 | 2 to 23 | 0.23 to 103 |
@@ -70,9 +70,9 @@ There are **27,562 lenses** from 6,788 sources.
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 17,651 |
-| odd aspheres | 1,342 |
-| conics | 433 |
+| even aspheres | 17,670 |
+| odd aspheres | 1,341 |
+| conics | 432 |
 | Forbes polynomials | 27 |
 | freeform polynomials | 627 |
 | cylinders and toroids | 407 |
@@ -81,8 +81,8 @@ There are **27,562 lenses** from 6,788 sources.
 | gradient index | 205 |
 | mirrors | 1,232 |
 | tilted or decentered parts | 718 |
-| several zoom or focus positions | 10,115 |
-| object at a finite distance | 3,662 |
+| several zoom or focus positions | 10,118 |
+| object at a finite distance | 3,672 |
 | infrared, beyond 2 um | 99 |
 | extreme ultraviolet | 114 |
 
