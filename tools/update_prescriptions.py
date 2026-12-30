@@ -41,6 +41,7 @@ WORDS = {
     "biconic with XY polynomial": "biconic",
     "asphere": None,
     "off-axis conic with XY polynomial": "off-axis conic",
+    "twisted toroid": "twisted toroid",
     "cubic spline": "cubic spline",
     "superconic": "superconic",
     "gradient index": "gradient index",
@@ -49,7 +50,7 @@ WORDS = {
 
 # From the most to the least unusual. A lens counts in the first group that one of its forms is in.
 GROUPS = [
-    ("freeform", ["XY polynomial", "Zernike", "biconic", "off-axis conic"]),
+    ("freeform", ["XY polynomial", "Zernike", "biconic", "off-axis conic", "twisted toroid"]),
     ("Forbes Q", ["Forbes Qcon", "Forbes Qbfs"]),
     ("other", ["cubic spline", "superconic", "anamorphic asphere", "cylinder or toroid", "diffractive", "grating", "gradient index", "ideal lens"]),
     ("odd asphere", ["odd asphere"]),
@@ -69,6 +70,7 @@ FORMS = [
     ("Zernike", "Zernike polynomials"),
     ("biconic", "Biconic, two radii in one square root"),
     ("off-axis conic", "Off-axis conic, with its origin at the used part"),
+    ("twisted toroid", "Toroid whose cross curve changes and twists along the main curve"),
     ("cubic spline", "Cubic spline, given point by point"),
     ("superconic", "Superconic"),
     ("anamorphic asphere", "Anamorphic asphere, two radii and aspheric terms"),
@@ -115,6 +117,10 @@ def term(name):
     if name in ("AR", "BR", "CR", "DR"):
         return "anamorphic asphere", 4 + 2 * "ABCD".index(name[0])
     if re.fullmatch(r"[A-D]P|D\d+[se]?|r_norm|order|surface|term|a|b|t \(deg\)|.* (decenter|rotation) \(.*\)", name):
+        return None
+    if match := re.fullmatch(r"[XY]A(O?)([D-G])", name):
+        return "twisted toroid", 4 + 2 * "DEFG".index(match[2]) - (1 if match[1] else 0)
+    if re.fullmatch(r"BO?[C-G]|Q[C-E]|main curve", name):
         return None
     raise ValueError(f"unknown term {name!r}")
 

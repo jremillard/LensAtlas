@@ -235,6 +235,10 @@ keep all printed digits.
   aspheres. The Conventions say about which axis the curve is turned.
 - **Toroids whose second radius changes along the lens** (laser scanning lenses): a table of its own with `D2`, `D4` and
   so on, or `D2s` and `D2e` if the two halves differ. The Conventions give the formula.
+- **Twisted toroids**: the row type is `twisted toroid` and the radius cell says both radii like for a toroid. A cross
+  curve is moved along a main curve; its radius and its tilt change on the way. The table has the columns `term`,
+  `surface 5` and so on. The first row, `main curve`, says `x` or `y`. The other rows have the names of the patent. The
+  Conventions give the formula.
 - **Off-axis conics**: the table of XY terms starts with the rows `a`, `b` and `t (deg)` instead of `K`.
 - **Superconics and splines**: a table of their own with one column for each surface. The Conventions give the formula.
 - **Zoom positions of folded lenses**: the table of the positions can also have columns for the place, the shift or the

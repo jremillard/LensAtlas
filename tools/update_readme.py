@@ -154,7 +154,7 @@ def lens_tables(lenses):
         ("odd aspheres", "surfaces", "odd asphere"),
         ("conics", "surfaces", "conic"),
         ("Forbes polynomials", "surfaces", "Forbes"),
-        ("freeform polynomials", "surfaces", "freeform|off-axis conic"),
+        ("freeform polynomials", "surfaces", "freeform|off-axis conic|twisted toroid"),
         ("cylinders and toroids", "surfaces", "cylinder|toroid(?!al)"),
         ("diffractive surfaces or gratings", "surfaces", "diffractive|grating"),
         ("splines and superconics", "surfaces", "spline|superconic"),

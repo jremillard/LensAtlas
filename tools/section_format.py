@@ -156,7 +156,7 @@ def system_problems(text):
 
 
 NUMBER = re.compile(r"[-+]?\d+(?:\.\d*)?(?:[eE][-+]?\d+)?")
-TERM = re.compile(r"x\^\d+ y\^\d+|Z\d+|Kx?|Ky|r_norm|order|a|b|t \(deg\)")
+TERM = re.compile(r"x\^\d+ y\^\d+|Z\d+|Kx?|Ky|r_norm|order|a|b|t \(deg\)|main curve|[XY]AO?[D-G]|BO?[C-G]|Q[C-E]")
 REMARKS = {  # what the remarks of these types of surface have to say
     "ideal lens": r"focal length -?[\d.]+",
     "grating": r"[\d.]+ lines/mm, order -?\d+",
