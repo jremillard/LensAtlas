@@ -75,8 +75,8 @@
 <text x="688" y="291">4,509</text>
 <text x="110" y="321" text-anchor="end">2015 to 2019</text>
 <rect x="120.0" y="306" width="70.3" height="21" fill="#9aa0a6"><title>2015 to 2019, spheres only: 788 of 6,142</title></rect>
-<rect x="191.8" y="306" width="0.8" height="21" fill="#f2a600"><title>2015 to 2019, conic only: 16 of 6,142</title></rect>
-<rect x="193.3" y="306" width="408.9" height="21" fill="#257de0"><title>2015 to 2019, even asphere: 4,501 of 6,142</title></rect>
+<rect x="191.8" y="306" width="0.8" height="21" fill="#f2a600"><title>2015 to 2019, conic only: 15 of 6,142</title></rect>
+<rect x="193.2" y="306" width="409.0" height="21" fill="#257de0"><title>2015 to 2019, even asphere: 4,502 of 6,142</title></rect>
 <rect x="603.7" y="306" width="65.8" height="21" fill="#f47230"><title>2015 to 2019, odd asphere: 738 of 6,142</title></rect>
 <rect x="671.0" y="306" width="1.3" height="21" fill="#ee7fac"><title>2015 to 2019, other: 31 of 6,142</title></rect>
 <rect x="673.8" y="306" width="4.7" height="21" fill="#00a888"><title>2015 to 2019, freeform: 68 of 6,142</title></rect>

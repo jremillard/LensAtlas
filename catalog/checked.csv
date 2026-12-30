@@ -37851,3 +37851,185 @@ US/7826/US7826149B2/embodiment-3,ok,,
 US/7830/US7830614B2/embodiment-2,corrected,aspheric terms; zoom positions; stop; note,
 US/7830/US7830614B2/embodiment-3,corrected,aspheric terms; zoom positions; stop; note,
 US/7830/US7830614B2/embodiment-6,corrected,aspheric terms; zoom positions; stop; note,
+US/9007/US9007701B2/embodiment-1,corrected,aspheric term,"A10 of surface 8: ""E- +01"" was read as E-01; it is E+01"
+US/9007/US9007701B2/embodiment-2,ok,,
+US/9007/US9007701B2/embodiment-3,ok,,
+US/9007/US9007701B2/embodiment-4,ok,,
+US/9013/US9013807B1/embodiment-5,corrected,aspheric terms,"A14 was lost; the text has it without its surfaces, found by rays"
+US/9013/US9013807B1/embodiment-8,corrected,aspheric terms,"A14 was lost; the text has it without its surfaces, found by rays"
+US/9013/US9013807B1/embodiment-9,corrected,aspheric terms,"A14 was lost; the text has it without its surfaces, found by rays"
+US/9019/US9019627B2/table-1,ok,,
+US/9036/US9036269B2/example-3,corrected,"F-number, field",read from the text
+US/9036/US9036269B2/example-6,corrected,"F-number, field",read from the text
+US/9046/US9046639B2/embodiment-2,ok,,
+US/9046/US9046639B2/embodiment-3,corrected,aspheric terms,A16 was lost
+US/9046/US9046639B2/embodiment-5,corrected,aspheric terms,A16 was lost
+US/9046/US9046672B2/embodiment-10,ok,,
+US/9046/US9046672B2/embodiment-11,ok,,
+US/9046/US9046672B2/embodiment-12,ok,,
+US/9046/US9046672B2/embodiment-13,ok,,
+US/9046/US9046672B2/embodiment-14,ok,,
+US/9046/US9046672B2/embodiment-19,ok,,
+US/9046/US9046672B2/embodiment-2,ok,,
+US/9046/US9046672B2/embodiment-3,ok,,
+US/9046/US9046672B2/embodiment-4,ok,,
+US/9046/US9046672B2/embodiment-5,ok,,
+US/9069/US9069155B2/example-1,ok,,
+US/9069/US9069155B2/example-10,ok,,
+US/9069/US9069155B2/example-11,ok,,
+US/9069/US9069155B2/example-2,ok,,
+US/9069/US9069155B2/example-3,ok,,
+US/9069/US9069155B2/example-4,ok,,
+US/9069/US9069155B2/example-5,ok,,
+US/9069/US9069155B2/example-6,ok,,
+US/9069/US9069155B2/example-7,ok,,
+US/9069/US9069155B2/example-8,ok,,
+US/9069/US9069155B2/example-9,ok,,
+US/9069/US9069159B2/table-5,corrected,"aspheric terms, field","A16 of surfaces 9, 13, 15 is 0; the program had copied the value of surface 5"
+US/9069/US9069159B2/table-7,corrected,field,image height added
+US/9110/US9110275B2/example-2,ok,,
+US/9110/US9110275B2/example-4,ok,,
+US/9110/US9110275B2/example-5,ok,,
+US/9110/US9110275B2/example-6,ok,,
+US/9110/US9110275B2/example-7,ok,,
+US/9122/US9122041B2/embodiment-3,corrected,stop,
+US/9122/US9122046B2/table-1,corrected,stop,
+US/9146/US9146381B2/embodiment-6,ok,,
+US/9146/US9146385B2/embodiment-3,ok,,
+US/9158/US9158095B2/example-1,corrected,"stop, F-number","terms of surfaces 5 and 6 are printed alike, kept"
+US/9158/US9158095B2/example-2,corrected,"stop, F-number",
+US/9158/US9158095B2/example-3,corrected,"stop, F-number",
+US/9158/US9158095B2/example-4,corrected,"stop, F-number",
+US/9158/US9158095B2/example-5,corrected,"stop, F-number",
+US/9164/US9164259B2/example-1,ok,,
+US/9164/US9164259B2/example-2,ok,,
+US/9164/US9164259B2/example-3,ok,,
+US/9164/US9164259B2/example-4,ok,,
+US/9170/US9170399B2/example-3,ok,,
+US/9170/US9170399B2/example-5,ok,,
+US/9170/US9170405B2/example-6,ok,,
+US/9170/US9170405B2/example-7,ok,,
+US/9176/US9176302B2/embodiment-5,corrected,stop,
+US/9182/US9182585B2/lens-table-1,corrected,"stop, object distance, F-number, field",finite object was read as infinity
+US/9182/US9182585B2/lens-table-2,corrected,"stop, object distance, F-number, field",finite object was read as infinity
+US/9182/US9182585B2/lens-table-3,corrected,"stop, object distance, F-number, field",finite object was read as infinity
+US/9182/US9182585B2/lens-table-4,corrected,"stop, object distance, F-number, field",finite object was read as infinity
+US/9182/US9182585B2/lens-table-5,corrected,"stop, object distance, F-number, field",finite object was read as infinity
+US/9182/US9182585B2/lens-table-6,corrected,"stop, object distance, F-number, field",finite object was read as infinity
+US/9182/US9182585B2/lens-table-7,corrected,"stop, object distance, F-number, field",finite object was read as infinity
+US/9182/US9182585B2/lens-table-8,corrected,"stop, object distance, F-number, field",finite object was read as infinity
+US/9195/US9195036B2/example-3,ok,,
+US/9207/US9207431B2/embodiment-1,corrected,"stop, field",
+US/9207/US9207431B2/embodiment-2,corrected,"stop, field",
+US/9239/US9239514B2/embodiment-1,corrected,"stop, F-number",
+US/9239/US9239514B2/embodiment-3,corrected,"stop, F-number",
+US/9256/US9256053B2/example-1,corrected,"aspheric terms, K, F-number, field",A12 and A14 were lost; KA is 1 + K
+US/9256/US9256053B2/example-2,corrected,"aspheric terms, K, F-number, field",A12 and A14 were lost; KA is 1 + K
+US/9256/US9256053B2/example-3,corrected,"aspheric terms, K, F-number, field",A12 and A14 were lost; KA is 1 + K
+US/9256/US9256053B2/example-4,corrected,"aspheric terms, K, F-number, field",A12 and A14 were lost; KA is 1 + K
+US/9256/US9256053B2/example-5,corrected,"aspheric terms, K, F-number, field",A12 and A14 were lost; KA is 1 + K
+US/9274/US9274315B2/embodiment-1,corrected,stop,
+US/9274/US9274315B2/embodiment-4,corrected,stop,
+US/9274/US9274315B2/embodiment-6,corrected,stop,
+US/9279/US9279957B2/example-1,corrected,"aspheric terms, K, F-number, field",the row printed for surface 1 belongs to surface 2; K was KA - 2
+US/9279/US9279957B2/example-10,corrected,"F-number, field",
+US/9279/US9279957B2/example-2,corrected,"F-number, field",
+US/9279/US9279957B2/example-3,corrected,"F-number, field",
+US/9279/US9279957B2/example-9,corrected,"F-number, field",
+US/9291/US9291796B1/embodiment-1,corrected,"stop, aspheric term","A8 of surface 6: printed E-03, is E-01 (rays)"
+US/9291/US9291796B1/embodiment-2,corrected,"stop, aspheric term","A8 of surface 6: printed E-03, is E-01 (rays)"
+US/9291/US9291796B1/embodiment-3,corrected,"stop, aspheric term","A8 of surface 6: printed E-03, is E-01 (rays)"
+US/9291/US9291796B1/embodiment-4,corrected,"stop, aspheric term","A8 of surface 6: printed E-03, is E-01 (rays)"
+US/9297/US9297983B2/example-1,corrected,stop,"edge of the field not sharp, as printed"
+US/9297/US9297983B2/example-10,corrected,stop,"edge of the field not sharp, as printed"
+US/9297/US9297983B2/example-3,corrected,stop,"edge of the field not sharp, as printed"
+US/9297/US9297983B2/example-5,corrected,stop,"edge of the field not sharp, as printed"
+US/9297/US9297983B2/example-7,corrected,stop,"edge of the field not sharp, as printed"
+US/9297/US9297983B2/example-8,corrected,stop,"edge of the field not sharp, as printed"
+US/9297/US9297983B2/example-9,corrected,stop,"edge of the field not sharp, as printed"
+US/9304/US9304293B2/example-1,corrected,aspheric terms,terms of three surfaces were lost or stood at surface 1
+US/9304/US9304293B2/example-4,corrected,aspheric terms,terms of three surfaces were lost or stood at surface 1
+US/9329/US9329371B2/example-1,ok,,
+US/9329/US9329371B2/example-3,ok,,
+US/9329/US9329371B2/example-4,ok,,
+US/9329/US9329371B2/example-6,ok,,
+US/9329/US9329372B2/embodiment-1,ok,,
+US/9329/US9329372B2/embodiment-2,ok,,
+US/9329/US9329372B2/embodiment-3,ok,,
+US/9329/US9329372B2/embodiment-4,ok,,
+US/9329/US9329372B2/embodiment-5,ok,,
+US/9329/US9329372B2/embodiment-6,ok,,
+US/9348/US9348112B2/embodiment-1,ok,,
+US/9348/US9348112B2/embodiment-2,ok,,
+US/9350/US9350919B2/embodiment-1,corrected,field,half fields 39.8 and 28 degrees at positions 2 and 3
+US/9383/US9383555B2/example-1,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-10,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-11,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-12,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-13,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-14,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-15,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-2,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-3,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-4,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-5,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-6,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-7,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-8,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9383/US9383555B2/example-9,corrected,"aspheric terms, K, stop",RB7 and RB8 were lost; KA is 1 + K
+US/9395/US9395516B2/table-1,corrected,material,"two layers of adhesive, index 1.6, were read as air"
+US/9429/US9429738B2/example-1,ok,,
+US/9429/US9429738B2/example-2,ok,,
+US/9465/US9465192B2/example-1,ok,,
+US/9465/US9465195B2/example-7,ok,,
+US/9465/US9465195B2/example-8,ok,,
+US/9465/US9465195B2/table-1,ok,,
+US/9465/US9465195B2/table-14,ok,,
+US/9465/US9465201B2/example-1,corrected,stop,
+US/9465/US9465201B2/example-7,corrected,stop,
+US/9465/US9465201B2/example-8,corrected,stop,
+US/9477/US9477064B1/embodiment-1,corrected,"aspheric terms, field, aperture",last terms were lost; wide fields traced only in part
+US/9477/US9477064B1/embodiment-2,corrected,"aspheric terms, field, aperture",last terms were lost; wide fields traced only in part
+US/9477/US9477064B1/embodiment-3,corrected,"aspheric terms, field, aperture",last terms were lost; wide fields traced only in part
+US/9477/US9477064B1/embodiment-5,corrected,"aspheric terms, field, aperture",last terms were lost; wide fields traced only in part
+US/9507/US9507122B2/example-2,corrected,aspheric table,A10 to A16 stood there twice
+US/9507/US9507122B2/example-4,ok,,
+US/9523/US9523840B2/embodiment-1,ok,,
+US/9523/US9523840B2/embodiment-2,ok,,
+US/9535/US9535237B2/example-2,corrected,zoom positions,three positions; printed focal lengths at 2 and 3 are those of example 1
+US/9535/US9535237B2/example-3,unclear,note,other zoom positions do not follow from the table; needs page image
+US/9547/US9547151B2/embodiment-1,corrected,"stop, F-number, field",the F-number was that of another embodiment
+US/9547/US9547151B2/embodiment-3,corrected,"stop, F-number, field",the F-number was that of another embodiment
+US/9547/US9547151B2/embodiment-4,corrected,"stop, F-number, field",the F-number was that of another embodiment
+US/9563/US9563040B2/example-4,corrected,"stop, F-number, field",
+US/9588/US9588322B2/example-1,ok,,
+US/9588/US9588322B2/example-2,ok,,
+US/9588/US9588322B2/example-3,ok,,
+US/9599/US9599789B2/example-1,corrected,"stop, field",
+US/9606/US9606323B2/table-5,ok,,
+US/9606/US9606323B2/table-7,ok,,
+US/9612/US9612419B2/embodiment-2,corrected,aspheric term,"A10 of surface 2: printed E-08, is E-10 (rays)"
+US/9612/US9612420B2/embodiment-1,corrected,aspheric terms,A16 was lost
+US/9612/US9612420B2/embodiment-2,corrected,aspheric terms,A16 was lost
+US/9612/US9612420B2/embodiment-3,corrected,aspheric terms,A16 was lost
+US/9632/US9632215B2/table-9,corrected,"first surface, aspheric terms, stop","the row ""Iris"" was lost, and with it an element face"
+US/9645/US9645353B2/table-1,corrected,"F-number, field",were those of the next example
+US/9645/US9645353B2/table-2,corrected,"F-number, field",were those of the next example
+US/9645/US9645353B2/table-3,corrected,"F-number, field",were those of the next example
+US/9645/US9645353B2/table-4,corrected,"F-number, field",were those of the next example
+US/9645/US9645353B2/table-6,corrected,"F-number, field",were those of the next example
+US/9671/US9671586B2/example-1,corrected,"object distance, image",spaces for infinity stood with the object distance for 1/20
+US/9671/US9671586B2/example-2,corrected,"object distance, image",spaces for infinity stood with the object distance for 1/20
+US/9678/US9678310B2/example-1,ok,,
+US/9678/US9678310B2/example-2,ok,,
+US/9678/US9678310B2/example-4,ok,,
+US/9715/US9715094B2/example-2,corrected,stop,
+US/9720/US9720209B2/example-1,corrected,stop,
+US/9720/US9720216B2/example-4,corrected,aspheric terms,"A13 to A16 of four surfaces were lost, surfaces found by rays"
+US/9733/US9733452B2/embodiment-3,ok,,
+US/9746/US9746642B2/embodiment-2,corrected,"F-number, field",
+US/9746/US9746642B2/embodiment-3,corrected,"F-number, field",
+US/9746/US9746642B2/embodiment-4,corrected,"F-number, field",
+US/9746/US9746642B2/embodiment-5,corrected,"F-number, field",
+US/9746/US9746642B2/embodiment-6,corrected,"F-number, field",
+US/9746/US9746642B2/embodiment-7,corrected,"F-number, field",
