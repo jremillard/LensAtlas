@@ -62,31 +62,31 @@ the patent "Head-mounted display apparatus comprising a rotationally asymmetric 
 | 8 | coordinate break |  | 0 |  |  |
 | 9 | XY polynomial | infinity | 9.8291485 | air | surface 5 in the patent |
 | 10 | coordinate break |  | 0 |  |  |
-| 11 | XY polynomial | infinity |  |  | image |
+| 11 | sphere | infinity |  |  | image |
 
 Materials are index / Abbe number.
 
-| term | surface 5 | surface 9 | surface 11 |
-|---|---|---|---|
-| K | 0 | 0 | 0 |
-| x^2 y^0 | -0.0047935 | -0.0077622 | -0.0047935 |
-| x^0 y^2 | -0.0046506 | 0.019719 | -0.0046506 |
-| x^2 y^1 | 1.697400E-05 | -5.031700E-04 | 1.697400E-05 |
-| x^0 y^3 | 2.666900E-06 | 2.373400E-05 | 2.666900E-06 |
-| x^4 y^0 | -3.584000E-07 | 4.558100E-05 | -3.584000E-07 |
-| x^2 y^2 | -4.649100E-07 | 6.359300E-05 | -4.649100E-07 |
-| x^0 y^4 | 5.453400E-07 | -2.011000E-04 | 5.453400E-07 |
-| x^4 y^1 | -7.690900E-09 | -3.096600E-06 | -7.690900E-09 |
-| x^2 y^3 | 4.464500E-08 | -1.336800E-06 | 4.464500E-08 |
-| x^0 y^5 | 1.880200E-08 | 1.612200E-05 | 1.880200E-08 |
-| x^6 y^0 | 1.381300E-11 | -2.718100E-08 | 1.381300E-11 |
-| x^4 y^2 | 1.170600E-09 | 5.968000E-09 | 1.170600E-09 |
-| x^2 y^4 | -5.279900E-11 | -6.594900E-08 | -5.279900E-11 |
-| x^0 y^6 | -1.599400E-09 | -5.228600E-07 | -1.599400E-09 |
-| x^6 y^1 | 4.756800E-12 | 2.088600E-09 | 4.756800E-12 |
-| x^4 y^3 | -5.536200E-11 | 2.211600E-09 | -5.536200E-11 |
-| x^2 y^5 | -4.611600E-11 | 2.429900E-09 | -4.611600E-11 |
-| x^0 y^7 | 2.914400E-11 | 6.275800E-09 | 2.914400E-11 |
+| term | surface 5 | surface 9 |
+|---|---|---|
+| K | 0 | 0 |
+| x^2 y^0 | -0.0047935 | -0.0077622 |
+| x^0 y^2 | -0.0046506 | 0.019719 |
+| x^2 y^1 | 1.697400E-05 | -5.031700E-04 |
+| x^0 y^3 | 2.666900E-06 | 2.373400E-05 |
+| x^4 y^0 | -3.584000E-07 | 4.558100E-05 |
+| x^2 y^2 | -4.649100E-07 | 6.359300E-05 |
+| x^0 y^4 | 5.453400E-07 | -2.011000E-04 |
+| x^4 y^1 | -7.690900E-09 | -3.096600E-06 |
+| x^2 y^3 | 4.464500E-08 | -1.336800E-06 |
+| x^0 y^5 | 1.880200E-08 | 1.612200E-05 |
+| x^6 y^0 | 1.381300E-11 | -2.718100E-08 |
+| x^4 y^2 | 1.170600E-09 | 5.968000E-09 |
+| x^2 y^4 | -5.279900E-11 | -6.594900E-08 |
+| x^0 y^6 | -1.599400E-09 | -5.228600E-07 |
+| x^6 y^1 | 4.756800E-12 | 2.088600E-09 |
+| x^4 y^3 | -5.536200E-11 | 2.211600E-09 |
+| x^2 y^5 | -4.611600E-11 | 2.429900E-09 |
+| x^0 y^7 | 2.914400E-11 | 6.275800E-09 |
 
 | coordinate break | decenter x | decenter y | tilt x (deg) | tilt y (deg) | tilt z (deg) | order |
 |---|---|---|---|---|---|---|
@@ -109,8 +109,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Check: rays through the stop were traced to the image for all fields. They meet within 0.083 to
-  0.178 mm (rms diameter).
+- Check: rays through the stop were traced to the image for all fields. They meet within 0.081 to
+  0.122 mm (rms diameter).
 - Focal length: the patent prints none for this example. 32.89 mm was traced with a ray close to
   the axial ray (in y it is 32.09 mm).
 - A face that is used more than once has a row for each pass.
