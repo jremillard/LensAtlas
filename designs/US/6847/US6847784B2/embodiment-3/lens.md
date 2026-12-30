@@ -51,7 +51,7 @@ describes one of the two halves; the other is its mirror image.
 | 5 | coordinate break |  | 0 |  | to the middle of one of the two openings |
 | 6 | sphere | infinity | 0.06 | air | stop |
 | 7 | coordinate break |  | 0 |  | to the axis of the re-imaging lens |
-| 8 | sphere | 2.91 | 3.23 | 1.52542 / 55.78 | re-imaging lens |
+| 8 | sphere | 3.29 | 3.23 | 1.52542 / 55.78 | re-imaging lens |
 | 9 | sphere | infinity | 6.03 | air |  |
 | 10 | coordinate break |  | 0 |  | back to the axis of the condenser lens |
 | 11 | sphere | infinity | 0.7 | 1.516 / 64.1 | cover glass |
@@ -79,7 +79,11 @@ Materials are index / Abbe number.
 
 - Corrected: the shift of the re-imaging lens is printed as 0.770; half the printed distance of the
   two lenses, 1.440, is 0.720.
-- Ray trace: the point on the axis meets the sensor at y = 0.990 mm, so the two pictures lie 1.98 mm
-  apart. The magnification is -0.510.
+- Corrected: the radius of the re-imaging lens is printed as 2.91, the number of Numerical data 2
+  once more. It is taken as 3.29 by calculation: with it the light is sharp on the sensor, the
+  magnification is the printed one, and the ratio LTL/fl of length and focal length is 1.280
+  (printed 1.28). With 2.91 the picture lies 1.3 mm in front of the sensor and LTL/fl is 1.17.
+- Ray trace: the point on the axis meets the sensor at y = 0.989 mm, so the two pictures lie 1.98 mm
+  apart. The magnification is -0.511.
 - The size of the openings is not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -89,7 +89,9 @@ Materials are refractive indices.
 - The machine works with 351.1, 351.4 and 363.8 nm; at 363.8 nm fused silica has the index 1.474723.
 - Corrected misprint: the text prints the radius of the first face as "-724800". The trace asks for
   -7.24800 inch: with it the light of each point lands within 8 um and the size is 1:1 within
-  0.0003; with a flat face the light spreads over 100 um and the size is 2.8 % off.
+  0.0003; with a flat face the light spreads over 100 um and the size is 2.8 % off. The listing
+  proves it too: "EFL 1514.9226", "RED 0.9984" and "FNO 12.4804" (inches) follow as 1514.87, 0.9984
+  and 12.4804 with -7.24800; with a flat face the focal length would be 15.0.
 - The row of spots is along y, from -38.1 to 38.1 mm. The listing names points at 0, 25.4 and 38.1
   mm.
 - Code V counts tilts about y the other way than this file: its BDE has the opposite sign here.

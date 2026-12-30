@@ -17,4 +17,5 @@
 
 ## Lenses in this file
 
+- [optical-system-a](optical-system-a/lens.md)
 - [optical-system-b](optical-system-b/lens.md)
