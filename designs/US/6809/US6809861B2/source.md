@@ -18,3 +18,9 @@
 ## Lenses in this file
 
 - [table-5](table-5/lens.md)
+- [table-1-1-objective](table-1-1-objective/lens.md)
+- [table-1-1-illumination](table-1-1-illumination/lens.md)
+- [table-2-1](table-2-1/lens.md)
+- [table-2-2](table-2-2/lens.md)
+- [table-3](table-3/lens.md)
+- [table-4](table-4/lens.md)
