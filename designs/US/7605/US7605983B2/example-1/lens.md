@@ -32,8 +32,7 @@ the dioptre. It has 4 elements.
 ## System
 
 - Object at a distance of 4.9 from surface 1.
-- Stop: surface 10.
-- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 10, diameter 8.
 - Field: object heights up to 11.
 - Image plane: the lens makes a far virtual image for the eye. It lies 1000 mm divided by the
   dioptre setting behind the eye, so in front of the eye for negative settings.
@@ -86,4 +85,5 @@ Materials are index / Abbe number.
 - The prism is unfolded into a glass plate, as in the table of the patent.
 - The patent names surface 4 aspheric but prints no terms for it. With a sphere the printed focal
   lengths and dioptres follow.
+- The stop is the pupil of the eye. The patent prints a pupil diameter of 8 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

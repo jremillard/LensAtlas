@@ -33,7 +33,7 @@ cemented elements stand still.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 21.51 degrees.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | object distance | d10 |
 |---|---|---|---|

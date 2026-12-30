@@ -35,8 +35,8 @@ main lens of embodiment 5 with such a lens of glass.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
-- Image plane at the printed distance, the last thickness.
+- Field: image heights up to 2.25.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | d9 | d14 | d17 | d22 | d27 |
 |---|---|---|---|---|---|---|---|

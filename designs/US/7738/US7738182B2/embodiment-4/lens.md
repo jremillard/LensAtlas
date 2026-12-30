@@ -37,7 +37,7 @@ errors.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
-- Image plane at the printed distance, the last thickness.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d18 | d21 |
 |---|---|---|---|---|---|---|

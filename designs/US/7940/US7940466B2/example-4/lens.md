@@ -30,8 +30,7 @@ eyepiece. It has 3 elements.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: surface 6.
-- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 6, diameter 4.
 - Field: object heights up to 8.88.
 - Image plane: the lens makes a far virtual image for the eye. It lies 1000 mm divided by the
   dioptre setting behind the eye, so in front of the eye for negative settings.
@@ -74,4 +73,6 @@ Materials are index / Abbe number.
 
 - Surface 1 of the patent is the screen. It is left out here, so all surface numbers are one smaller
   than in the patent.
+- The stop is the pupil of the eye. The patent defines the eye point with a virtual stop of 4 mm
+  diameter.
 - The table was read by an AI from the text of the patent and traced before it was taken.

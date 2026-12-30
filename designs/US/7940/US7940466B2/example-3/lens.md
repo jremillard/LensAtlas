@@ -32,8 +32,7 @@ eyepiece. It has 4 elements.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: surface 8.
-- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 8, diameter 4.
 - Field: object heights up to 5.58.
 - Image plane: the lens makes a far virtual image for the eye. It lies 1000 mm divided by the
   dioptre setting behind the eye, so in front of the eye for negative settings.
@@ -86,4 +85,6 @@ Materials are index / Abbe number.
   lens has a focal length of 38.5 mm and not the printed 40.75 mm, the eyepiece 18.8 mm and not 19.3
   mm, and the dioptres are off by 1.2 to 1.6. With 1.48749 / 70.23, the glass of the same lens in
   Example 4, all of these numbers follow, so it is used here.
+- The stop is the pupil of the eye. The patent defines the eye point with a virtual stop of 4 mm
+  diameter.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -11,7 +11,7 @@
 - object: finite
 - focal_length_mm: 1.347 to 1.704
 - f_number: 5.88 to 7.87
-- half_field_deg: not given
+- half_field_deg: 65.93
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -34,7 +34,7 @@ microscope that sees tissue in close contact at 2.9 times. It has 11 elements.
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 65.93 degrees at the weakest magnification.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | object distance | d8 | d14 | d17 |
@@ -100,4 +100,7 @@ Materials are index / Abbe number.
 
 - The last space, from the cover glass to the image, has only its name in the table and no number.
   The printed magnifications and focus follow with 0 mm.
+- The half field stands in table 1 of the patent, in the line ".epsilon.", a misprint for the
+  .omega. of condition (5), and holds for position 1. A ray traced at this angle meets the image
+  within 2 percent of the largest image height that follows from two other lines of that table.
 - The table was read by an AI from the text of the patent and traced before it was taken.
