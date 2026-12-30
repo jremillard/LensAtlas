@@ -32,7 +32,7 @@ tube. The plastic lenses near the tube make up for the change of the liquid when
 ## System
 
 - Object at a distance of 791.6 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 6. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39 degrees.
 - Image: surface 12, sphere with the radius -350.
@@ -89,6 +89,9 @@ Materials are given by their index at the e line.
 - Object distance: the table has no distance to the screen. The one used here follows from the
   printed magnification of 9.2. The rays of the full opening then meet the axis within a few tenths
   of a mm of the phosphor.
+- Stop: the text does not tell its place. A narrow bundle through the middle of surface 6 meets on the
+  curved phosphor within 0.4 mm (root mean square) at the corner, 39 degrees, and within 0.04 mm up to 30
+  degrees. Through the middle of surface 1 it would be 2.2 mm at the corner. So surface 6 is used here.
 - The patent also gives the indexes of a warm lens (tables 2 and 3). They are not filed as lenses of
   their own.
 - The table was read by an AI from the text of the patent and traced before it was taken.
