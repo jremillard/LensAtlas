@@ -5,7 +5,7 @@
 - example: TABLE-US-00059 in text.md
 - type: microscope objective
 - elements: 13
-- surfaces: sphere, even asphere, diffractive
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: finite
@@ -28,13 +28,10 @@ object directly onto a sensor. It has 13 elements. The focal length is 10.42 mm,
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The diffractive surface is written the way of the patent: as a layer without thickness and with the
-  index 1001.00000 and the Abbe number -3.45 (Sweatt model). The small difference of the two radii
-  gives its power.
 
 ## System
 
-- Object at a distance of 29.9237 from surface 1.
+- Object at a distance of 29.7989 from surface 1.
 - Stop: surface 12.
 - Numerical aperture at the object 0.23.
 - Field: object heights up to 3.6992.
@@ -60,8 +57,8 @@ object directly onto a sensor. It has 13 elements. The focal length is 10.42 mm,
 | 14 | 9.293 | 3.1 | 1.61800 / 63.33 | element 8 |
 | 15 | -40.883 | 1.32 | air |  |
 | 16 | 12.708 | 2.72 | 1.60999 / 27.48 | element 9, asphere |
-| 17 | 27.809 | 0 | 1001.00000 / -3.45 | diffractive layer |
-| 18 | 27.809 | 0.2 | 1.63762 / 34.21 | element 10 |
+| 17 | 27.809 | 0 | 1001 / -3.45 | diffractive layer |
+| 18 | 27.809308 | 0.2 | 1.63762 / 34.21 | element 10 |
 | 19 | 27.322 | 6.28 | air | asphere |
 | 20 | 28.448 | 1.49 | 1.49700 / 81.61 | element 11, asphere |
 | 21 | 12.258 | 7.34 | air | asphere |
@@ -95,6 +92,16 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 10.42 | mm | 0.0417 | printed | TABLE-US-00059 or the text next to it |
 | m | magnification |  | -1.33 |  | 0.0053 | printed | TABLE-US-00059 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 31.29 | mm | 0.188 | printed | TABLE-US-00101 |
+| f_element2 | focal length of element 2 in air |  | -30.71 | mm | 0.184 | printed | TABLE-US-00101 |
+| f_element3 | focal length of element 3 in air |  | 19.65 | mm | 0.118 | printed | TABLE-US-00101 |
+| f_element4 | focal length of element 4 in air |  | 29.48 | mm | 0.177 | printed | TABLE-US-00101 |
+| f_element5 | focal length of element 5 in air |  | 19.15 | mm | 0.115 | printed | TABLE-US-00101 |
+| f_element6 | focal length of element 6 in air |  | -11.24 | mm | 0.0674 | printed | TABLE-US-00101 |
+| f_element7 | focal length of element 7 in air |  | -8.32 | mm | 0.0499 | printed | TABLE-US-00101 |
+| f_element8 | focal length of element 8 in air |  | 12.55 | mm | 0.0753 | printed | TABLE-US-00101 |
+| f_element11 | focal length of element 11 in air |  | -44.7 | mm | 0.268 | printed | TABLE-US-00101 |
+| f_element12 | focal length of element 12 in air |  | 13.63 | mm | 0.0818 | printed | TABLE-US-00101 |
 
 ## Printed but not compared
 
@@ -104,9 +111,17 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table does not give the distance of the object. It is calculated from the printed distance of
-  the image, and the printed magnification follows from it. Rays from the middle of the object at 100,
-  70 and 40 percent of the aperture miss the image point by 2.58, 0.32 and 0.36 micrometers.
-- The two radii of the diffractive layer are the same as printed, because the patent rounds them to
-  three decimals. So its small power is lost in the table. The focal length is 10.42 as printed and
-  10.417 calculated.
+- Surface 17 is a diffractive surface. The patent writes it as a layer without thickness and with
+  index 1001 (ultra-high index method). An earlier version of this file took the layer as air, which
+  left out its power.
+- The power of the layer is in the tiny difference between the radii of surfaces 17 and 18. The
+  patent prints both with 3 decimals (27.809 and 27.809), too few for it. The radius of surface 18
+  was calculated from the focal length of the second lens unit (-27.06 mm in TABLE-US-00101) and
+  from that of the whole lens. The two agree, and the result rounds to the printed value within one
+  unit of the last digit. The printed magnification and working distance then follow as well.
+- The object distance is calculated so that the image falls on the printed image plane. Rays from
+  the middle of the object at 100, 70 and 40 percent of the aperture miss the image point by 2.8,
+  0.4 and 0.3 micrometers.
+- TABLE-US-00101 prints rounded values for this example: working distance 29.8 mm, object height 3.7
+  mm, diameter of the stop 9.81 mm, greatest angle of a central ray at the image 17.68 degrees. This
+  file gives 29.80, 3.70, 9.44 (filled by the rays at the printed numerical aperture) and 17.8.

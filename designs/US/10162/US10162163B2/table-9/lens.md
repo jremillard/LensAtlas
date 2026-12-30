@@ -92,6 +92,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 29.3 | mm | 0.117 | printed | TABLE-US-00009 or the text next to it |
 | m | magnification |  | -0.4 |  | 0.0041 | printed | TABLE-US-00009 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 80.4 | mm | 0.482 | printed | TABLE-US-00024 |
+| f_element13 | focal length of element 13 in air |  | 35 | mm | 0.21 | printed | TABLE-US-00024 |
+| f_element14 | focal length of element 14 in air |  | -14.6 | mm | 0.0876 | printed | TABLE-US-00024 |
 
 ## Printed but not compared
 
@@ -101,6 +104,14 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table does not give the distance of the object. It is calculated from the printed distance of
-  the image, and the printed magnification follows from it. Rays from the middle of the object at 100,
-  70 and 40 percent of the aperture miss the image point by 0.83, 0.32 and 0.16 micrometers.
+- The lens table does not give the distance of the object. It is calculated from the printed
+  distance of the image, and the printed magnification follows from it. Rays from the middle of the
+  object at 100, 70 and 40 percent of the aperture miss the image point by 0.83, 0.32 and 0.16
+  micrometers.
+- TABLE-US-00024 prints rounded values for this example: working distance 22 mm, object height 25.2
+  mm, diameter of the stop 10.3 mm, greatest angle of a central ray at the image 25 degrees. This
+  file gives 21.87, 24.98, 10.43 (filled by the rays at the printed numerical aperture) and 25.0.
+- The image is sharp up to about 70 percent of the object height. At full height rays that fill 70
+  percent of the stop land up to 0.2 mm apart. The other examples of the patent stay within 10
+  micrometers there, so one printed number is probably wrong. No single digit, sign or power of ten
+  in the table repairs it. The table stands as printed.
