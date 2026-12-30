@@ -1,4 +1,4 @@
-# Zoom viewfinder, angular magnification 0.44 to 0.65
+# Zoom viewfinder, angular magnification 0.435 to 0.653
 
 - lens: US4725130A/embodiment-1
 - source: US4725130A
@@ -14,7 +14,7 @@
 
 ## Description
 
-A zoom viewfinder: the eye looks through it and sees the scene 0.44 to 0.65 times as large as
+A zoom viewfinder: the eye looks through it and sees the scene 0.435 to 0.653 times as large as
 without it. The patent's title is "Zoom finder".
 
 ## Conventions
@@ -30,14 +30,14 @@ without it. The patent's title is "Zoom finder".
 - Object at infinity.
 - Stop: surface 11.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 2 mm for drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d4 | d8 |
-|---|---|---|---|
-| 1 | 0.435 | 14.569 | 1.462 |
-| 2 | not given | 11.647 | 3.848 |
-| 3 | not given | 9.262 | 6.769 |
+| position | angular magnification | half field (deg) | d4 | d8 |
+|---|---|---|---|---|
+| 1 | 0.435 | 24.25 | 14.569 | 1.462 |
+| 2 | 0.533 | not given | 11.647 | 3.848 |
+| 3 | 0.653 | 16.7 | 9.262 | 6.769 |
 
 ## Prescription
 
@@ -69,6 +69,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.435 |  | 0.0017 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.533 |  | 0.0021 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 0.653 |  | 0.0026 | printed | head of the table |
 | dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1.04 | 1/m | 0.06 | printed | printed with the table |
 | f2 | focal length of surfaces 5 to 8 |  | 13 | mm | 0.052 | printed | printed with the table |
 

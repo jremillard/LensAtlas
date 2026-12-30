@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 22.28
 - f_number: not given
 - half_field_deg: 35.6
@@ -31,8 +31,8 @@ mm, with a half field of 35.6 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of -982.35 from surface 1. It is a virtual one: the light runs towards it.
+- Stop: 17.65 in front of surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 35.6 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -49,16 +49,16 @@ mm, with a half field of 35.6 degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 4 | 0 | -1.354E-04 | 5.074E-07 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 4 | 0 | -1.354E-04 | 5.074E-07 | -5.009E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 22.28 | mm | 0.0891 | printed | lens table of Embodiment 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 12.55 | mm | 0.0502 | printed | lens table of Embodiment 1 in text.md |
+| bf | paraxial image from the last surface of the table |  | 12.55 | mm | 0.0502 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -68,5 +68,8 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 13.0442). The
-  patent means something else, or the number was misread.
+- The text shows A8 as "-5.009x10'19", a damaged exponent. It is read as E-09, as in the other
+  embodiments.
+- The table is written from the eye to the picture. The eye is the stop. The picture is seen at -1
+  dioptre, that is 1000 mm in front of the eye: with this distance the printed space behind the last
+  surface comes out.

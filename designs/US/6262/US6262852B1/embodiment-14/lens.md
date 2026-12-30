@@ -28,17 +28,17 @@ listed as plane blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at a distance of 2500 from surface 1.
+- Object at a distance of 3000 from surface 1.
 - Stop: surface 14.
 - Aperture: 4 mm diameter at the stop.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.37 | 7.1902 | 4.8168 | 0.3 |
-| 2 | not given | 2.38 | 5.1206 | 4.8069 |
-| 3 | 1.18 | 0.3179 | 0.7996 | 11.1876 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.37 | 25.6 | 7.1902 | 4.8168 | 0.3 |
+| 2 | not given | not given | 2.38 | 5.1206 | 4.8069 |
+| 3 | 1.18 | 8 | 0.3179 | 0.7996 | 11.1876 |
 
 ## Prescription
 
@@ -73,8 +73,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.37 |  | 0.0055 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.18 |  | 0.0055 | printed | head of the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.37 |  | 0.0024 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.18 |  | 0.0047 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -82,10 +82,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 2500 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -0.58 to -0.50 dioptres (1/m; negative: as from an object
-  in front of the eye). One wrong radius would change that by much more, so it checks the whole
-  table.
+- The light leaves with a convergence of -0.49 dioptres (1/m; negative: as from an object in front
+  of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.28 dioptres of that.
+- Object: the patent does not print the distance. 3000 mm is taken because the light then leaves at
+  every position of nearly all finders of this patent with a convergence of about -0.5 dioptres.
 - The table was read by a program and not by a person.

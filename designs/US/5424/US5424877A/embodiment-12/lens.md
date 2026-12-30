@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
 - f_number: 6.97
 - half_field_deg: not given
@@ -31,11 +31,11 @@ endoscopes". It has 6 elements and 2 aspheric surfaces. The focal length is 1 mm
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 10.352 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 1.0352.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -50,7 +50,7 @@ endoscopes". It has 6 elements and 2 aspheric surfaces. The focal length is 1 mm
 | 7 | -2.5717 | 2.027 | air |  |
 | 8 | 4.0195 | 1.4966 | 1.56873 / 63.16 | element 4 |
 | 9 | -2.7906 | 1.1387 | 1.84666 / 23.78 | element 5 |
-| 10 | infinity | 0.7593 | 1.5638 / 60.69 | element 6 |
+| 10 | infinity | 0.7593 | 1.56384 / 60.69 | element 6 |
 | 11 | -5.6376 | 3.934462 | air | asphere, to the image |
 
 Materials are index / Abbe number.
@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 3 | 0 | 1.9607E-01 | -1.2207E-02 | 0 |
-| 11 | -1.8118 | 8.5868E-03 | -2.8924E-04 | -6.2463E-05 |
+| 11 | -1.8118 | 4.022912 | -2.8924E-04 | -6.2463E-05 |
 
 ## Expected results
 
@@ -72,6 +72,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The index of element 6 is printed as "1.5638A". It is the glass with 1.56384 of the other
+  embodiments.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

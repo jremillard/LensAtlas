@@ -28,17 +28,17 @@ plane blocks of glass, so the light path is unfolded.
 
 ## System
 
-- Object at a distance of 5000 from surface 1.
+- Object at a distance of 3000 from surface 1.
 - Stop: surface 14.
 - Aperture: 4 mm diameter at the stop.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d2 | d4 | d6 |
-|---|---|---|---|---|
-| 1 | 0.4 | 6.4953 | 1.9166 | 1.3405 |
-| 2 | not given | 2.753 | 2.7838 | 4.1852 |
-| 3 | 1.04 | 0.7 | 0.7 | 8.3457 |
+| position | angular magnification | half field (deg) | d2 | d4 | d6 |
+|---|---|---|---|---|---|
+| 1 | 0.4 | 24.8 | 6.4953 | 1.9166 | 1.3405 |
+| 2 | not given | not given | 2.753 | 2.7838 | 4.1852 |
+| 3 | 1.04 | 9.1 | 0.7 | 0.7 | 8.3457 |
 
 ## Prescription
 
@@ -50,7 +50,7 @@ plane blocks of glass, so the light path is unfolded.
 | 4 | 56.4043 | d4 | air |  |
 | 5 | 9.7835 | 1.6034 | 1.49241 / 57.66 |  |
 | 6 | -11.4742 | d6 | air | asphere |
-| 7 | -12.276 | 14.15 | 1.52542 / 55.78 |  |
+| 7 | -12.276 | 14.15 | 1.52542 / 55.78 | asphere |
 | 8 | infinity | 1.5 | air |  |
 | 9 | infinity | 0 | air |  |
 | 10 | 9.3752 | 27 | 1.52542 / 55.78 |  |
@@ -66,14 +66,15 @@ Materials are index / Abbe number.
 | 2 | -9.0375 | 2.919E-03 | -1.9028E-04 | 2.4857E-05 | -3.5462E-06 |
 | 3 | -0.378 | -6.9458E-04 | 1.5259E-05 | 2.6078E-06 | -7.7165E-07 |
 | 6 | -9.3792 | 1.3385E-04 | 2.8367E-05 | -1.5231E-06 | 7.4239E-08 |
+| 7 | 17.4105 | 9.736E-04 | -3.1247E-04 | 1.2173E-04 | -1.1815E-05 |
 | 12 | 2.1491 | -3.7353E-04 | -4.215E-06 | -1.7729E-08 | -5.0117E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.4 |  | 0.055 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.04 |  | 0.0055 | printed | head of the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.4 |  | 0.0037 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1.04 |  | 0.0054 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -81,10 +82,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 5000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -0.48 to -0.36 dioptres (1/m; negative: as from an object
-  in front of the eye). One wrong radius would change that by much more, so it checks the whole
-  table.
-- Real rays through a pupil of 2 mm diameter leave within 0.23 dioptres of that.
+- The light leaves with a convergence of -0.50 dioptres (1/m; negative: as from an object in front
+  of the eye). One wrong radius would change that by much more, so it checks the whole table.
+- Real rays through a pupil of 2 mm diameter leave within 0.17 dioptres of that.
+- Object: the patent does not print the distance. 3000 mm is taken because the light then leaves at
+  every position of nearly all finders of this patent with a convergence of about -0.5 dioptres.
 - The table was read by a program and not by a person.

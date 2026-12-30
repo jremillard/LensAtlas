@@ -17,7 +17,7 @@
 
 ## Lenses in this file
 
-- [embodiment-3](embodiment-3/lens.md)
+- [conventional-example](conventional-example/lens.md)
 - [embodiment-1](embodiment-1/lens.md)
 - [embodiment-2](embodiment-2/lens.md)
-- [embodiment-3-lens-table-4](embodiment-3-lens-table-4/lens.md)
+- [embodiment-3](embodiment-3/lens.md)

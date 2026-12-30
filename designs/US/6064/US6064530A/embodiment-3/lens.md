@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 22.29
 - f_number: not given
 - half_field_deg: 35.6
@@ -31,8 +31,8 @@ mm, with a half field of 35.6 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of -982.778 from surface 1. It is a virtual one: the light runs towards it.
+- Stop: 17.222 in front of surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 35.6 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 22.29 | mm | 0.0892 | printed | lens table of Embodiment 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 14.219 | mm | 0.0569 | printed | lens table of Embodiment 3 in text.md |
+| bf | paraxial image from the last surface of the table |  | 14.219 | mm | 0.0569 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -68,5 +68,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 14.7036). The
-  patent means something else, or the number was misread.
+- The table is written from the eye to the picture. The eye is the stop. The picture is seen at -1
+  dioptre, that is 1000 mm in front of the eye: with this distance the printed space behind the last
+  surface comes out.

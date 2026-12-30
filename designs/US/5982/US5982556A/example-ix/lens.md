@@ -31,7 +31,7 @@ patent's title is "Optical system and lens element for view finder".
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.6 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: 29.83 degrees.
 - Image plane: none, the light leaves nearly parallel.
 
 ## Prescription
@@ -54,7 +54,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.54 |  | 0.0055 | printed | head of the table |
+| gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.54 |  | 0.0022 | printed | head of the table |
 
 ## Printed but not compared
 
@@ -64,9 +64,10 @@ Materials are index / Abbe number.
 
 - The light leaves with a convergence of -0.95 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
-- Real rays through a pupil of 2 mm diameter leave within 0.03 dioptres of that.
+- Real rays through a pupil of 2 mm diameter leave within 0.06 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
-- The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
-  together this way. 1 is subtracted here.
+- The patent draws the light for a pupil of 4 mm diameter at the eye.
+- The first term of surface 3 probably has the wrong sign in print: with -1.4299E-05 (it is negative
+  in the other examples) rays also come together at the edge of the picture. It is kept as printed.
 - The table was read by a program and not by a person.

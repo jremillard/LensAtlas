@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Fuji Photo Film Co., Ltd. from the patent "Optical system for rangefinding
-devices". It has 2 elements and one aspheric surface. The focal length is 12 mm at f/1.38.
+devices". It has 2 elements and 3 aspheric surfaces. The focal length is 12 mm at f/1.38.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ devices". It has 2 elements and one aspheric surface. The focal length is 12 mm 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane at the printed distance, the last thickness.
+- Field: image heights up to 1.75.
+- Image plane: the back of the protective glass, where the sensor is.
 
 ## Prescription
 
@@ -42,14 +42,18 @@ devices". It has 2 elements and one aspheric surface. The focal length is 12 mm 
 |---|---|---|---|---|
 | 1 | 5.5 | 3.5 | 1.48554 | element 1, asphere |
 | 2 | 36.381 | 6.087 | air |  |
-| 3 | 3.884 | 1.507 | 1.48554 | element 2 |
-| 4 | 2.831 | 2.07 | air | to the image |
+| 3 | 3.884 | 1.507 | 1.48554 | element 2, asphere |
+| 4 | 2.831 | 2.07 | air | to the image, asphere |
+| 5 | infinity | 0.54 | 1.52 | protective glass of the sensor |
+| 6 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | -0.4456 | 5.873E-05 | -4.876E-06 | 3.531E-07 | -7.729E-09 |
+| 3 | 0 | -4.85E-03 | -1.929E-03 | -5.052E-06 | 2.02E-05 |
+| 4 | 0 | -1.675E-02 | -1.345E-03 | -1.626E-08 | -1.222E-10 |
 
 ## Expected results
 
@@ -63,6 +67,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The lens is for near-infrared light. The wavelength is not printed, and the index 1.48554 is taken
+  at the d line here. The picture is a line of light, 3.5 mm long on the sensor.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

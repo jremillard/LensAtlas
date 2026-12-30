@@ -1,4 +1,4 @@
-# Eyepiece, 4 elements, 1 mm, f/1.98
+# Eyepiece, 4 elements, 1 mm, f/1.984
 
 - lens: US5305147A/embodiment-21
 - source: US5305147A
@@ -8,17 +8,16 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
-- f_number: 1.98
-- half_field_deg: not given
+- f_number: 1.984
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 An eyepiece by Olympus Optical Co., Ltd. from the patent "Eyepiece lens system for endoscopes". It
-has 4 elements and 2 aspheric surfaces. The focal length is 1 mm at f/1.98.
+has 4 elements and 2 aspheric surfaces. The focal length is 1 mm at f/1.984.
 
 ## Conventions
 
@@ -30,11 +29,11 @@ has 4 elements and 2 aspheric surfaces. The focal length is 1 mm at f/1.98.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 54.522 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 0.0983.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -51,14 +50,14 @@ has 4 elements and 2 aspheric surfaces. The focal length is 1 mm at f/1.98.
 | 9 | 0.3868 | 0.2773 | 1.788 / 47.38 | element 4 |
 | 10 | -0.6534 | 0.242 | air |  |
 | 11 | infinity | 0.1093 | 1.51633 / 64.15 |  |
-| 12 | infinity | 0.091805 | air | to the image |
+| 12 | infinity | 0.110062 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 7 | 0 | 3.0726E+00 | 3.5434E+01 | 0 |
-| 8 | 0 | -7.4764E-01 | 1.6156E+01 | -2.5125E+02 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 7 | 0 | 3.0726E+00 | 3.5434E+01 | 1.0294E+04 | -2.9264E+04 |
+| 8 | 0 | -7.4764E-01 | 1.6156E+01 | -2.5125E+02 | 0 |
 
 ## Expected results
 

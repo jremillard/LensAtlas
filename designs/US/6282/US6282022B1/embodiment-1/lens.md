@@ -1,8 +1,8 @@
 # Viewfinder, angular magnification 0.38
 
-- lens: US6282022B1/table-1
+- lens: US6282022B1/embodiment-1
 - source: US6282022B1
-- example: Table 1, in text.md
+- example: Embodiment 1, in text.md
 - type: viewfinder
 - elements: 9
 - surfaces: sphere, even asphere
@@ -31,7 +31,7 @@ patent's title is "Real-image finder optical system".
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 1.1 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: 28.79 degrees.
 - Image plane: none, the light leaves nearly parallel.
 
 ## Prescription
@@ -76,11 +76,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 1000 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
 - The light leaves with a convergence of -0.95 dioptres (1/m; negative: as from an object in front
   of the eye). One wrong radius would change that by much more, so it checks the whole table.
-- Real rays through a pupil of 2 mm diameter leave within 0.13 dioptres of that.
+- Real rays through a pupil of 2 mm diameter leave within 0.12 dioptres of that.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
+- Object: the patent does not print the distance. 1000 mm is taken because the light then leaves
+  with about the printed convergence.
 - The table was read by a program and not by a person.

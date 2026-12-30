@@ -1,4 +1,4 @@
-# Zoom viewfinder, angular magnification 0.41 to 0.75
+# Zoom viewfinder, angular magnification 0.406 to 0.749
 
 - lens: US4725130A/embodiment-2
 - source: US4725130A
@@ -14,7 +14,7 @@
 
 ## Description
 
-A zoom viewfinder: the eye looks through it and sees the scene 0.41 to 0.75 times as large as
+A zoom viewfinder: the eye looks through it and sees the scene 0.406 to 0.749 times as large as
 without it. The patent's title is "Zoom finder".
 
 ## Conventions
@@ -31,14 +31,14 @@ without it. The patent's title is "Zoom finder".
 - Stop: surface 11.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.2 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d4 | d8 |
-|---|---|---|---|
-| 1 | 0.406 | 20.204 | 1.41 |
-| 2 | not given | 14.464 | 5.634 |
-| 3 | not given | 10.24 | 11.374 |
+| position | angular magnification | half field (deg) | d4 | d8 |
+|---|---|---|---|---|
+| 1 | 0.406 | 26.3 | 20.204 | 1.41 |
+| 2 | 0.551 | not given | 14.464 | 5.634 |
+| 3 | 0.749 | 15 | 10.24 | 11.374 |
 
 ## Prescription
 
@@ -71,6 +71,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.406 |  | 0.0016 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.551 |  | 0.0022 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 0.749 |  | 0.003 | printed | head of the table |
 | dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1 | 1/m | 0.06 | printed | printed with the table |
 | f2 | focal length of surfaces 5 to 8 |  | 16 | mm | 0.064 | printed | printed with the table |
 
@@ -80,7 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The light leaves with a convergence of -1.00 dioptres (1/m; negative: as from an object in front
-  of the eye). One wrong radius would change that by much more, so it checks the whole table.
-- Real rays through a pupil of 2 mm diameter leave within 0.10 dioptres of that.
+- The light leaves with a convergence of -1.00 to -0.99 dioptres (1/m; negative: as from an object
+  in front of the eye). One wrong radius would change that by much more, so it checks the whole
+  table.
+- Real rays through a pupil of 2 mm diameter leave within 0.09 dioptres of that.
 - The table was read by a program and not by a person.

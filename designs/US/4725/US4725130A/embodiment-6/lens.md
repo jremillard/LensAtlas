@@ -1,4 +1,4 @@
-# Zoom viewfinder, angular magnification 0.39 to 0.72
+# Zoom viewfinder, angular magnification 0.39 to 0.719
 
 - lens: US4725130A/embodiment-6
 - source: US4725130A
@@ -8,13 +8,13 @@
 - surfaces: sphere, even asphere, conic
 - materials: model glass
 - configurations: 3
-- object: finite
+- object: infinity
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A zoom viewfinder: the eye looks through it and sees the scene 0.39 to 0.72 times as large as
+A zoom viewfinder: the eye looks through it and sees the scene 0.39 to 0.719 times as large as
 without it. The patent's title is "Zoom finder".
 
 ## Conventions
@@ -27,18 +27,18 @@ without it. The patent's title is "Zoom finder".
 
 ## System
 
-- Object at a distance of 2500 from surface 1.
+- Object at infinity.
 - Stop: surface 15.
 - Aperture: not given. No expected value depends on it. Use an entrance pupil of 2.2 mm for
   drawings.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
-| position | angular magnification | d4 | d8 |
-|---|---|---|---|
-| 1 | 0.39 | 14.167 | 1.387 |
-| 2 | not given | 8.786 | 5.348 |
-| 3 | 0.72 | 4.826 | 10.729 |
+| position | angular magnification | half field (deg) | d4 | d8 |
+|---|---|---|---|---|
+| 1 | 0.39 | 26.3 | 14.167 | 1.387 |
+| 2 | 0.529 | not given | 8.786 | 5.348 |
+| 3 | 0.719 | 15 | 4.826 | 10.729 |
 
 ## Prescription
 
@@ -62,19 +62,20 @@ without it. The patent's title is "Zoom finder".
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 1 | 136.0039 | 9.793942E-07 |
-| 9 | -1.724112 | 7.45083E-07 |
-| 12 | -2.12 | 0 |
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 1 | 137.0039 | 9.793942E-07 | 0 |
+| 9 | -0.724112 | 7.45083E-07 | -1.623024E-07 |
+| 12 | -1.12 | 0 | 0 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.39 |  | 0.0055 | printed | head of the table |
-| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 0.72 |  | 0.0055 | printed | head of the table |
-| dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1.14 | 1/m | 0.094 | printed | printed with the table |
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.39 |  | 0.0016 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.529 |  | 0.0021 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 0.719 |  | 0.0029 | printed | head of the table |
+| dioptre | convergence of the light behind the last surface | at the pupil of the eye, every position | -1 | 1/m | 0.06 | printed | printed with the table |
 | f2 | focal length of surfaces 5 to 8 |  | 15 | mm | 0.06 | printed | printed with the table |
 
 ## Printed but not compared
@@ -83,12 +84,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Object: the distance is not read from the patent. 2500 mm is taken because the light then leaves
-  with nearly the same convergence at every position.
-- The light leaves with a convergence of -1.20 to -1.06 dioptres (1/m; negative: as from an object
-  in front of the eye). One wrong radius would change that by much more, so it checks the whole
-  table.
+- The light leaves with a convergence of -1.00 dioptres (1/m; negative: as from an object in front
+  of the eye). One wrong radius would change that by much more, so it checks the whole table.
 - Real rays through a pupil of 2 mm diameter leave within 0.01 dioptres of that.
-- The patent prints 1 + K for the conic constant, or the letter for it means that: rays only come
-  together this way. 1 is subtracted here.
 - The table was read by a program and not by a person.

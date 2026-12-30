@@ -1,4 +1,4 @@
-# Viewfinder, angular magnification 0.69
+# Viewfinder, angular magnification 0.691
 
 - lens: US4650293A/embodiment-4
 - source: US4650293A
@@ -14,7 +14,7 @@
 
 ## Description
 
-A viewfinder: the eye looks through it and sees the scene 0.69 times as large as without it. The
+A viewfinder: the eye looks through it and sees the scene 0.691 times as large as without it. The
 patent's title is "Albada finder optical system of inverted Galilean type". Prisms are listed as
 plane blocks of glass, so the light path is unfolded.
 
@@ -51,7 +51,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | gamma | angular magnification, absolute value | small angles, seen from the pupil of the eye 15 mm behind the last surface | 0.691 |  | 0.0028 | printed | head of the table |
-| dioptre | convergence of the light behind the last surface | at the pupil of the eye 15 mm behind the last surface | -1.04 | 1/m | 0.06 | printed | printed with the table |
+| dioptre | convergence of the light behind the last surface | at the pupil of the eye 15 mm behind the last surface | -1.016 | 1/m | 0.06 | printed | printed with the table |
 
 ## Printed but not compared
 
