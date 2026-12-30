@@ -50,7 +50,7 @@ Six free-form mirrors throw the picture of a panel (12.4 mm x 22.1 mm) onto a sc
 
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
-| 1 | sphere | infinity | -1.1538512 | air | plane parallel to the panel, not in the patent, surface 0 in the patent |
+| 1 | sphere | infinity | -1.1538512 | air | plane parallel to the panel, not in the patent |
 | 2 | coordinate break |  | 0 |  |  |
 | 3 | XY polynomial | infinity | -55.74 | mirror | surface 1 in the patent |
 | 4 | coordinate break |  | 0 |  |  |
