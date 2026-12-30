@@ -93,6 +93,19 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8.25 | mm | 0.033 | printed | TABLE-US-00037 or the text next to it |
 | m | magnification |  | -1.33 |  | 0.0063 | printed | TABLE-US-00037 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 13.48 | mm | 0.0809 | printed | TABLE-US-00101 |
+| f_element2 | focal length of element 2 in air |  | -11.53 | mm | 0.0692 | printed | TABLE-US-00101 |
+| f_element3 | focal length of element 3 in air |  | 15.57 | mm | 0.0934 | printed | TABLE-US-00101 |
+| f_element4 | focal length of element 4 in air |  | 17.36 | mm | 0.104 | printed | TABLE-US-00101 |
+| f_element5 | focal length of element 5 in air |  | 11.81 | mm | 0.0709 | printed | TABLE-US-00101 |
+| f_element6 | focal length of element 6 in air |  | -6.86 | mm | 0.0412 | printed | TABLE-US-00101 |
+| f_element7 | focal length of element 7 in air |  | -8.3 | mm | 0.0498 | printed | TABLE-US-00101 |
+| f_element8 | focal length of element 8 in air |  | 14.58 | mm | 0.0875 | printed | TABLE-US-00101 |
+| f_element9 | focal length of element 9 in air |  | 19.96 | mm | 0.12 | printed | TABLE-US-00101 |
+| f_element10 | focal length of element 10 in air |  | 85.87 | mm | 0.515 | printed | TABLE-US-00101 |
+| f_element11 | focal length of element 11 in air |  | 19.6 | mm | 0.118 | printed | TABLE-US-00101 |
+| f_element12 | focal length of element 12 in air |  | -8.1 | mm | 0.0486 | printed | TABLE-US-00101 |
+| f_element13 | focal length of element 13 in air |  | 1846.69 | mm | 11.1 | printed | TABLE-US-00101 |
 
 ## Printed but not compared
 
@@ -102,6 +115,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table does not give the distance of the object. It is calculated from the printed distance of
-  the image, and the printed magnification follows from it. Rays from the middle of the object at 100,
-  70 and 40 percent of the aperture miss the image point by 3.13, 0.95 and 0.01 micrometers.
+- The lens table does not give the distance of the object. It is calculated from the printed
+  distance of the image, and the printed magnification follows from it. Rays from the middle of the
+  object at 100, 70 and 40 percent of the aperture miss the image point by 3.13, 0.95 and 0.01
+  micrometers.
+- TABLE-US-00101 prints rounded values for this example: working distance 16.3 mm, object height 3.7
+  mm, diameter of the stop 5.87 mm, greatest angle of a central ray at the image 18.64 degrees. This
+  file gives 16.32, 3.70, 5.95 (filled by the rays at the printed numerical aperture) and 18.6.

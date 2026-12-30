@@ -1,4 +1,4 @@
-# Microscope objective for a close object, 13 elements, 7.78 mm, magnification 1.56, NA 0.2
+# Microscope objective for a close object, 13 elements, 7.72 mm, magnification 1.56, NA 0.2
 
 - lens: US9151937B2/table-56
 - source: US9151937B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: 7.78
+- focal_length_mm: 7.72
 - numerical_aperture: 0.2
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 
 A microscope objective by OLYMPUS CORPORATION from the patent "Optical system and optical
 instrument, image pickup apparatus, and image pickup system using the same". It images a close
-object directly onto a sensor. It has 13 elements. The focal length is 7.78 mm, the magnification
+object directly onto a sensor. It has 13 elements. The focal length is 7.72 mm, the magnification
 -1.56 and the numerical aperture on the side of the object 0.2.
 
 ## Conventions
@@ -31,7 +31,7 @@ object directly onto a sensor. It has 13 elements. The focal length is 7.78 mm, 
 
 ## System
 
-- Object at a distance of 25.0154 from surface 1.
+- Object at a distance of 24.7629 from surface 1.
 - Stop: surface 12.
 - Numerical aperture at the object 0.2.
 - Field: object heights up to 3.1538.
@@ -42,8 +42,8 @@ object directly onto a sensor. It has 13 elements. The focal length is 7.78 mm, 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 22.916 | 1.51 | 1.60999 / 27.48 | element 1 |
-| 2 | 44.302 | 0 | air |  |
-| 3 | 44.303 | 0.2 | 1.63762 / 34.21 | element 2 |
+| 2 | 44.302 | 0 | 1001 / -3.45 | diffractive layer |
+| 3 | 44.30278 | 0.2 | 1.63762 / 34.21 | element 2 |
 | 4 | 44.214 | 0.75 | air |  |
 | 5 | 11.892 | 4.5 | 1.49700 / 81.61 | element 3, asphere |
 | 6 | -75.023 | 0.1 | air |  |
@@ -90,8 +90,18 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.78 | mm | 0.0311 | printed | TABLE-US-00056 or the text next to it |
+| f | focal length |  | 7.72 | mm | 0.0311 | printed | TABLE-US-00056 or the text next to it |
 | m | magnification |  | -1.56 |  | 0.013 | printed | TABLE-US-00056 or the text next to it |
+| f_element3 | focal length of element 3 in air |  | 21.02 | mm | 0.126 | printed | TABLE-US-00101 |
+| f_element4 | focal length of element 4 in air |  | 62.82 | mm | 0.377 | printed | TABLE-US-00101 |
+| f_element5 | focal length of element 5 in air |  | 15.66 | mm | 0.094 | printed | TABLE-US-00101 |
+| f_element6 | focal length of element 6 in air |  | -16.51 | mm | 0.0991 | printed | TABLE-US-00101 |
+| f_element7 | focal length of element 7 in air |  | -7.43 | mm | 0.0446 | printed | TABLE-US-00101 |
+| f_element8 | focal length of element 8 in air |  | 18.11 | mm | 0.109 | printed | TABLE-US-00101 |
+| f_element9 | focal length of element 9 in air |  | 25.89 | mm | 0.155 | printed | TABLE-US-00101 |
+| f_element10 | focal length of element 10 in air |  | -396.91 | mm | 2.38 | printed | TABLE-US-00101 |
+| f_element11 | focal length of element 11 in air |  | 14.48 | mm | 0.0869 | printed | TABLE-US-00101 |
+| f_element12 | focal length of element 12 in air |  | -14.11 | mm | 0.0847 | printed | TABLE-US-00101 |
 
 ## Printed but not compared
 
@@ -101,6 +111,19 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table does not give the distance of the object. It is calculated from the printed distance of
-  the image, and the printed magnification follows from it. Rays from the middle of the object at 100,
-  70 and 40 percent of the aperture miss the image point by 12.13, 3.91 and 0.75 micrometers.
+- The patent prints a focal length of 7.72 mm. An earlier version of this file gave 7.78 mm, the
+  value without the diffractive layer.
+- Surface 2 is a diffractive surface. The patent writes it as a layer without thickness and with
+  index 1001 (ultra-high index method). An earlier version of this file took the layer as air, which
+  left out its power.
+- The power of the layer is in the tiny difference between the radii of surfaces 2 and 3. The patent
+  prints both with 3 decimals (44.302 and 44.303), too few for it. The radius of surface 3 was
+  calculated from the focal length of the first lens unit (12.26 mm in TABLE-US-00101) and from that
+  of the whole lens. The two agree, and the result rounds to the printed value within one unit of
+  the last digit. The printed magnification and working distance then follow as well.
+- The object distance is calculated so that the image falls on the printed image plane. Rays from
+  the middle of the object at 100, 70 and 40 percent of the aperture miss the image point by 0.7,
+  0.1 and 0.0 micrometers.
+- TABLE-US-00101 prints rounded values for this example: working distance 24.76 mm, object height
+  3.1 mm, diameter of the stop 7.44 mm, greatest angle of a central ray at the image 20.33 degrees.
+  This file gives 24.76, 3.15, 6.83 (filled by the rays at the printed numerical aperture) and 20.4.

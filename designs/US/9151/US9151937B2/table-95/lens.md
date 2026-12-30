@@ -31,7 +31,7 @@ and the numerical aperture on the side of the object 0.32.
 
 ## System
 
-- Object at a distance of 2.1081 from surface 1.
+- Object at a distance of 2.0239 from surface 1.
 - Stop: surface 12.
 - Numerical aperture at the object 0.32.
 - Field: object heights up to 1.935.
@@ -46,8 +46,8 @@ and the numerical aperture on the side of the object 0.32.
 | 3 | 22.215 | 2.37 | 1.84666 / 23.77 | element 2, asphere |
 | 4 | -9.110 | 2.81 | air |  |
 | 5 | -5.145 | 0.5 | 1.60999 / 27.48 | element 3 |
-| 6 | -11.263 | 0 | air |  |
-| 7 | -11.263 | 0.2 | 1.63762 / 34.21 | element 4 |
+| 6 | -11.263 | 0 | 1001 / -3.45 | diffractive layer |
+| 7 | -11.262641 | 0.2 | 1.63762 / 34.21 | element 4 |
 | 8 | 91.067 | 0.65 | air |  |
 | 9 | 83.446 | 2.36 | 1.61800 / 63.33 | element 5 |
 | 10 | -4.282 | 0.7 | 1.72047 / 34.71 | element 6 |
@@ -88,6 +88,17 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.75 | mm | 0.0304 | printed | TABLE-US-00095 or the text next to it |
 | m | magnification |  | -2 |  | 0.016 | printed | TABLE-US-00095 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 28.96 | mm | 0.174 | printed | TABLE-US-00101 |
+| f_element2 | focal length of element 2 in air |  | 7.91 | mm | 0.0475 | printed | TABLE-US-00101 |
+| f_element5 | focal length of element 5 in air |  | 6.66 | mm | 0.04 | printed | TABLE-US-00101 |
+| f_element6 | focal length of element 6 in air |  | -10.48 | mm | 0.0629 | printed | TABLE-US-00101 |
+| f_element7 | focal length of element 7 in air |  | -7.74 | mm | 0.0464 | printed | TABLE-US-00101 |
+| f_element8 | focal length of element 8 in air |  | 9.09 | mm | 0.0545 | printed | TABLE-US-00101 |
+| f_element9 | focal length of element 9 in air |  | 11.82 | mm | 0.0709 | printed | TABLE-US-00101 |
+| f_element10 | focal length of element 10 in air |  | -61.1 | mm | 0.367 | printed | TABLE-US-00101 |
+| f_element11 | focal length of element 11 in air |  | 13.27 | mm | 0.0796 | printed | TABLE-US-00101 |
+| f_element12 | focal length of element 12 in air |  | -9.57 | mm | 0.0574 | printed | TABLE-US-00101 |
+| f_element13 | focal length of element 13 in air |  | -10.77 | mm | 0.0646 | printed | TABLE-US-00101 |
 
 ## Printed but not compared
 
@@ -97,6 +108,17 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table does not give the distance of the object. It is calculated from the printed distance of
-  the image, and the printed magnification follows from it. Rays from the middle of the object at 100,
-  70 and 40 percent of the aperture miss the image point by 0.3, 0.71 and 0.22 micrometers.
+- Surface 6 is a diffractive surface. The patent writes it as a layer without thickness and with
+  index 1001 (ultra-high index method). An earlier version of this file took the layer as air, which
+  left out its power.
+- The power of the layer is in the tiny difference between the radii of surfaces 6 and 7. The patent
+  prints both with 3 decimals (-11.263 and -11.263), too few for it. The radius of surface 7 was
+  calculated from the focal length of the first lens unit (8.64 mm in TABLE-US-00101) and from that
+  of the whole lens. The two agree, and the result rounds to the printed value within one unit of
+  the last digit. The printed magnification and working distance then follow as well.
+- The object distance is calculated so that the image falls on the printed image plane. Rays from
+  the middle of the object at 100, 70 and 40 percent of the aperture miss the image point by 2.2,
+  0.1 and 0.1 micrometers.
+- TABLE-US-00101 prints rounded values for this example: working distance 2.01 mm, object height 1.9
+  mm, diameter of the stop 5.58 mm, greatest angle of a central ray at the image 23.82 degrees. This
+  file gives 2.02, 1.94, 5.14 (filled by the rays at the printed numerical aperture) and 23.9.

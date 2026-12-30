@@ -94,6 +94,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 44.61 | mm | 0.178 | printed | TABLE-US-00012 or the text next to it |
 | m | magnification |  | -0.32 |  | 0.0013 | printed | TABLE-US-00012 or the text next to it |
+| f_element1 | focal length of element 1 in air |  | 131.3 | mm | 0.788 | printed | TABLE-US-00024 |
+| f_element14 | focal length of element 14 in air |  | 25.2 | mm | 0.151 | printed | TABLE-US-00024 |
+| f_element15 | focal length of element 15 in air |  | -18 | mm | 0.108 | printed | TABLE-US-00024 |
 
 ## Printed but not compared
 
@@ -103,6 +106,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table does not give the distance of the object. It is calculated from the printed distance of
-  the image, and the printed magnification follows from it. Rays from the middle of the object at 100,
-  70 and 40 percent of the aperture miss the image point by 0.62, 0.24 and 0.24 micrometers.
+- The lens table does not give the distance of the object. It is calculated from the printed
+  distance of the image, and the printed magnification follows from it. Rays from the middle of the
+  object at 100, 70 and 40 percent of the aperture miss the image point by 0.62, 0.24 and 0.24
+  micrometers.
+- TABLE-US-00024 prints rounded values for this example: working distance 50 mm, object height 25.2
+  mm, diameter of the stop 14.4 mm, greatest angle of a central ray at the image 12.2 degrees. This
+  file gives 49.93, 25.22, 13.73 (filled by the rays at the printed numerical aperture) and 11.7.
