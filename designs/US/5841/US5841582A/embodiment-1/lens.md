@@ -1,4 +1,4 @@
-# Zoom lens for photographic printers, 11 elements, 34.58 to 132.97 mm
+# Zoom lens for photographic printers, 11 elements, 34.58 to 132.97 mm, f/6.2 to 8
 
 - lens: US5841582A/embodiment-1
 - source: US5841582A
@@ -10,6 +10,7 @@
 - configurations: 3
 - object: finite
 - focal_length_mm: 34.58 to 132.97
+- f_number: 6.2 to 8
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -28,15 +29,15 @@ magnifications; the table runs from the paper to the negative and ends with a bl
 
 - The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 13. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: image heights up to 21.4.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | magnification | object distance | d5 | d12 | d15 | d26 |
-|---|---|---|---|---|---|---|---|
-| 1 | 34.58 | -0.07143 | 421.954 | 1.398 | 69.487 | 6.138 | 66.75426 |
-| 2 | 73.25 | -0.15015 | 427.004 | 8.879 | 30.009 | 4.404 | 95.31614 |
-| 3 | 132.97 | -0.33333 | 395.892 | 13.981 | 6.796 | 1.299 | 147.7597 |
+| position | focal length | magnification | object distance | d5 | d12 | d15 | d26 | F-number | image height |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 34.58 | -0.07143 | 421.954 | 1.398 | 69.487 | 6.138 | 66.75426 | 6.2 | 6.72 |
+| 2 | 73.25 | -0.15015 | 427.004 | 8.879 | 30.009 | 4.404 | 95.31614 | 6.9 | 21.4 |
+| 3 | 132.97 | -0.33333 | 395.892 | 13.981 | 6.796 | 1.299 | 147.7597 | 8 | 21.4 |
 
 ## Prescription
 
@@ -91,6 +92,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent does not say whether the F-numbers are those for light from infinity or the effective
+  ones at the printed magnifications. Divided by 1 + magnification they are nearly the same at all
+  positions (5.8, 6.0 and 6.0), so they are probably the effective ones. The beam in this file is
+  then up to a quarter too narrow.
 - The table of the variable spaces lists them the other way round: its first line holds D_A at the
   three magnifications, the second D_B, the third D_C. Only so the focal lengths, the image
   distances and the groups fit.
@@ -99,5 +104,4 @@ Materials are index / Abbe number.
   length.
 - Light goes from the paper print to the negative in the table; in the printer it goes the other
   way. The magnification is that of the table.
-- F-numbers for the printed magnifications: 6.2, 6.9 and 8.0. Image heights: 6.72, 21.4 and 21.4 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 24.5 to 48.5
 - f_number: 2.8
+- half_field_deg: 42
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "High speed wide angle zoom lens system". It has 14
-elements and 1 aspheric surface. The focal length is 24.5 to 48.5 mm at f/2.8. The table gives 3
-positions.
+elements and 1 aspheric surface. The focal length is 24.5 to 48.5 mm at f/2.8, with a half field of
+42 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +34,14 @@ positions.
 - Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d6 | d11 | d17 | d26 |
-|---|---|---|---|---|---|---|
-| 1 | 24.5 | 2.8 | 31.4924 | 1.224 | 13.3568 | 37.9905 |
-| 2 | 34.5 | 2.8 | 14.205 | 9.3427 | 8.8167 | 41.1789 |
-| 3 | 48.5 | 2.8 | 1.9212 | 17.5804 | 3.6965 | 47.5341 |
+| position | focal length | F-number | d6 | d11 | d17 | d26 | half field (deg) |
+|---|---|---|---|---|---|---|---|
+| 1 | 24.5 | 2.8 | 31.4924 | 1.224 | 13.3568 | 37.9905 | 42 |
+| 2 | 34.5 | 2.8 | 14.205 | 9.3427 | 8.8167 | 41.1789 | not given |
+| 3 | 48.5 | 2.8 | 1.9212 | 17.5804 | 3.6965 | 47.5341 | not given |
 
 ## Prescription
 
@@ -96,4 +97,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives the angle of view of the invention at the short end as 84 degrees. For the focal
+  length of 24.5 mm that is the 24 x 36 mm film of single-lens reflex cameras.
 - The table was read by an AI from the text of the patent and traced before it was taken.
