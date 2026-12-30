@@ -88,6 +88,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 6.2284 | mm | 0.0249 | printed | TABLE-US-00007 or the text next to it |
+| ih | image height of the chief ray, magnitude | 50.75 deg | 5.145 | mm | 0.026 | printed | Table 21 in text.md |
 
 ## Printed but not compared
 
@@ -97,8 +98,9 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent prints the letters of an ordinary power series (terms r^4, r^6 and so on), but with them
-  no ray comes through. As Forbes Qcon terms, with the printed effective radius of each surface as
-  normalization radius, the rays meet at the printed image plane. So the terms are read that way.
-- The half field is half of the printed full diagonal field of 101.5 degrees. The full horizontal field
-  is 82.5 degrees, the image height 5.1450 mm.
+- The patent prints the letters of an ordinary power series (terms r^4, r^6 and so on), but with
+  them no ray comes through. As Forbes Qcon terms, with the printed effective radius of each surface
+  as normalization radius, the rays meet at the printed image plane. So the terms are read that way.
+  The image height at the edge of the field proves it: it comes out as printed.
+- The half field is half of the printed full diagonal field of 101.5 degrees. The full horizontal
+  field is 82.5 degrees, the image height 5.1450 mm.

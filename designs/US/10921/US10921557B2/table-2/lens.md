@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 4.235 mm, f/2
+# Miniature camera lens, 4 elements, 4.235 mm, f/2.19
 
 - lens: US10921557B2/table-2
 - source: US10921557B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: finite
 - focal_length_mm: 4.235
-- f_number: 2
+- f_number: 2.19
+- half_field_deg: 23.929
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging system
-of camera lens assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.235 mm at
-f/2.
+of camera lens assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.235 mm
+at f/2.19, with a half field of 23.929 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ f/2.
 
 - Object at a distance of 300 from surface 1.
 - Stop: 0.4367 behind surface 1, as printed in the patent.
-- F-number 2 (focal length divided by entrance pupil diameter).
-- Field: image heights up to 0.747.
+- F-number 2.19 (focal length divided by entrance pupil diameter).
+- Half field: 23.929 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,6 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4.235 | mm | 0.0169 | printed | TABLE-US-00002 or the text next to it |
+| ih | image height of the chief ray, magnitude | 23.929 deg | 1.965 | mm | 0.0098 | printed | Table 1 in text.md |
 
 ## Printed but not compared
 
@@ -78,6 +80,4 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 85 percent of the aperture meet within 0.68 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
+- Table 1 prints the F-number 2.19, the half field 23.929 degrees and an image height of 1.965 mm.
