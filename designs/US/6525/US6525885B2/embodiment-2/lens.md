@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 7.51 to 21.23 mm, f/2.68
+# Zoom lens, 13 elements, 7.51 to 21.23 mm, f/2.68 to 3.5
 
 - lens: US6525885B2/embodiment-2
 - source: US6525885B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 7.51 to 21.23
-- f_number: 2.68
+- f_number: 2.68 to 3.5
 - half_field_deg: 33.2 to 12.2
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera and portable information
 terminal device". It has 13 elements and 3 aspheric surfaces. The focal length is 7.51 to 21.23 mm
-at f/2.68, with a half field of 33.2 to 12.2 degrees. The table gives 3 positions.
+at f/2.68 to 3.5, with a half field of 33.2 to 12.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,15 @@ at f/2.68, with a half field of 33.2 to 12.2 degrees. The table gives 3 position
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d12 | d18 | d21 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 7.51 | 2.68 | 33.2 | 1.4 | 12.3 | 5.819 | 5.011 | 6.285651 |
 | 2 | 12.55 | not given | not given | 7 | 6.7 | 3.245 | 7.585 | 6.264592 |
-| 3 | 21.23 | not given | 12.2 | 12.6 | 1.1 | 1.42 | 9.41 | 6.245571 |
+| 3 | 21.23 | 3.5 | 12.2 | 12.6 | 1.1 | 1.42 | 9.41 | 6.245571 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -74,11 +73,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 6 | 0 | 1.07973E-04 | -1.95022E-06 | 3.30936E-08 |
-| 13 | -5.84434 | 1.31144E-04 | 6.14724E-07 | -1.68267E-07 |
-| 21 | 11.53148 | 1.63303E-04 | -3.95256E-06 | 1.19208E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 6 | 0 | 1.07973E-04 | -1.95022E-06 | 3.30936E-08 | -2.82138E-10 |
+| 13 | -5.84434 | 1.31144E-04 | 6.14724E-07 | -1.68267E-07 | 4.04411E-09 |
+| 21 | 11.53148 | 1.63303E-04 | -3.95256E-06 | 1.19208E-07 | -1.84451E-09 |
 
 ## Expected results
 

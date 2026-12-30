@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens capable of focusing at close range". It
 has 11 elements with spherical surfaces only. The focal length is 38.795 to 122.038 mm at f/4.1 to
-9.0, with a half field of 28.91 to 9.77 degrees. The table gives 4 positions.
+9.0, with a half field of 28.91 to 9.77 degrees. The table gives 8 positions.
 
 ## Conventions
 

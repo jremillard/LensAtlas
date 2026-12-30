@@ -1,9 +1,9 @@
-# Zoom lens, 13 elements, 37.4 to 44.5 mm, f/2 to 2.17
+# Zoom projection lens, 13 elements, 37.4 to 44.5 mm, f/2 to 2.17
 
-- lens: US6636361B2/table-1
+- lens: US6636361B2/embodiment-1
 - source: US6636361B2
-- example: Table 1, in text.md
-- type: zoom lens
+- example: Embodiment 1, in text.md
+- type: zoom projection lens
 - elements: 13
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image display apparatus using
-the same". It has 13 elements with spherical surfaces only. The focal length is 37.4 to 44.5 mm at
-f/2 to 2.17. The table gives 2 positions.
+A zoom projection lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image display
+apparatus using the same". It has 13 elements with spherical surfaces only. The focal length is 37.4
+to 44.5 mm at f/2 to 2.17. The table gives 2 positions.
 
 ## Conventions
 
@@ -86,8 +86,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 37.4 | mm | 0.15 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 44.5 | mm | 0.178 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 37.4 | mm | 0.15 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 44.5 | mm | 0.178 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -95,6 +95,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The drawings of the errors are for a screen at 2.8 m, focused by moving the first lens group. The
+  printed spaces are for a far screen: with them the image stays in its place at both ends only for
+  an object at infinity.
+- The text says that the stop is in the third lens group (surfaces 15 to 18) and moves with it. Its
+  place is only in the drawing.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
