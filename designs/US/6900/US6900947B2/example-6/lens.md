@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.8 to 12.8
 - f_number: 2.58 to 4.8
+- half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Imaging lens device". It has 12 elements and 5
-aspheric surfaces. The focal length is 4.8 to 12.8 mm at f/2.58 to 4.8. The table gives 3 positions.
+aspheric surfaces. The focal length is 4.8 to 12.8 mm at f/2.58 to 4.8, with a half field of 32
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +34,14 @@ aspheric surfaces. The focal length is 4.8 to 12.8 mm at f/2.58 to 4.8. The tabl
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d7 | d14 | d18 | d22 |
-|---|---|---|---|---|---|---|
-| 1 | 4.8 | 2.58 | 15.275 | 1.17 | 6.86 | 1.072785 |
-| 2 | 7.8 | 3.57 | 8.982 | 10.323 | 4 | 1.069799 |
-| 3 | 12.8 | 4.8 | 2.8 | 18.245 | 2.259 | 1.074961 |
+| position | focal length | F-number | half field (deg) | d7 | d14 | d18 | d22 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.8 | 2.58 | 32 | 15.275 | 1.17 | 6.86 | 1.072785 |
+| 2 | 7.8 | 3.57 | not given | 8.982 | 10.323 | 4 | 1.069799 |
+| 3 | 12.8 | 4.8 | not given | 2.8 | 18.245 | 2.259 | 1.074961 |
 
 ## Prescription
 
@@ -92,6 +94,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The half field is printed for the short end only, in the table of the condition values.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
   within 0.0014 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

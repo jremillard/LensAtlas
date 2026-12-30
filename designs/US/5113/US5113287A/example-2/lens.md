@@ -33,7 +33,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 9. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text only says that the diaphragm is near the first lens group. Examples 5 to 8 print it
+  1.2 mm behind this group, so surface 9, the last one of the group, is taken for drawings.
 - Misprint corrected: the coefficient a_4 is printed as -9.67 D-18 and taken as -9.67e-10. With it
   the light from the middle of the picture meets within 0.003 mm at the long focal length instead of
   0.04 mm. In the similar examples 3 and 4 the coefficient is -1.16e-09 and -1.86e-09.

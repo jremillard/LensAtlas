@@ -32,7 +32,7 @@ field of 29.9 to 12.1 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 5. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not name its place. Surface 5 is taken for drawings: rays traced over the
+  whole field are sharpest with it.
 - Misprint corrected: the space d6 at the short focal length is printed as 18.26 and taken as 19.26.
   As printed, the focal length would be 41.6 instead of 39.18; with it the focal length and the
   image distance both follow within 0.02 %.

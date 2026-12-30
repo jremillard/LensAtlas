@@ -69,6 +69,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text speaks of an angle of view of about 70 degrees for these lenses, a half field of about 35
+  degrees. No number is printed for the single examples.
 - The patent prints the distance of the stop as the "position of focus" behind surface 6. The focus
   is not there, so it is read as the place of the stop.
 - The K of the patent is 1 for a sphere; 1 is subtracted here.

@@ -30,7 +30,7 @@ spherical surfaces only. The focal length is 8.15 to 23.5 mm at f/2.8 to 5.7, wi
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -79,6 +79,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not name its place. Surface 12 is taken for drawings: rays traced over the
+  whole field are sharpest with it.
 - The last face of the plate (surface 17) is not printed. It is added as a plane; without it the
   focal lengths would be 1.516 times too long. The image then lies at this face within 0.04 mm.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets

@@ -80,6 +80,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives a field angle of 84 degrees at the short end, a half field of 42 degrees.
 - Misprints corrected: radii 13, 15 and 19 are printed without a minus sign. They are negative in
   the other embodiments, and only so do both focal lengths follow (within 0.1 %; as printed, 29 %
   off).

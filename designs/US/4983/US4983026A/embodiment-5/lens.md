@@ -55,7 +55,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 7 | 0 | -1.2491E-05 | 4.2177E-08 | 1.1229E-08 | 4.4337E-13 | -8.5153E-17 |
+| 7 | 0 | -1.2491E-05 | -4.2177E-08 | 1.1229E-08 | 4.4337E-13 | -8.5153E-17 |
 
 ## Expected results
 
@@ -70,6 +70,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 7: this patent prints C (A6) = 0.42177 x 10^-7, US5086355A prints -0.42177 x 10^-7 for the
+  same lens. The minus sign is taken: with it the image is sharper over the whole field. The focal
+  lengths do not depend on it.
 - This is the master lens group alone, the short focal length of the camera. With the converter
   behind it, it is embodiment-5-converter.
 - The back focal length is that of 20 °C in Table 7. It counts from the last row of this table.

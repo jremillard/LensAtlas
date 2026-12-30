@@ -90,6 +90,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives field angles of 15 to 45 degrees for the lens, half fields of about 22.5 to 7.5
+  degrees. No number is printed for the single examples.
 - The index of element 3 is printed as "n_14"; it is n_3.
 - The patent prints no focal length for the middle position. The table gives 24.25 mm.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets

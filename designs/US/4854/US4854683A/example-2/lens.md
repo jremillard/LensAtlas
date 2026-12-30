@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 5. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -81,6 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not name its place. Surface 5 is taken for drawings: rays traced over the
+  whole field are sharpest with it.
 - The conic constant is taken as printed. The picture tells little about it; a value one smaller
   changes nothing visible.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets

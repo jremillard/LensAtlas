@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 4. No expected value depends on it.
+- Stop: 0.09695 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 16.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -64,6 +64,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it is between the third and the fourth lens. The place in this space is
+  not printed.
 - The patent gives F/4.8 and half the field angle of 16.3 degrees for all embodiments, and the
   magnification -0.126 of use. Here the object is far away.
 - The table was read by an AI from the text of the patent and traced before it was taken.

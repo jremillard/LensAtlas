@@ -32,7 +32,7 @@ field of 29 to 12 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 5. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not name its place. Surface 5 is taken for drawings: rays traced over the
+  whole field are sharpest with it.
 - A8 of surface 6 is printed as "0.150118 x 10-7" and read as 0.150118 x 10^-7.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
   within 0.025 mm of the axis, after refocusing.

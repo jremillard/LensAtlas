@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 25.35 to 48.5 mm at f/4 to 7.4, with a ha
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 1.0655 behind surface 9, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that it is between the cemented lens and the last lens of the front group. The
+  place in this space is not printed.
 - The coefficients are printed as "a_4, a_4, a_4" or with other wrong indices; they stand in the
   order of the powers 4, 6 and 8, as in the other examples.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets

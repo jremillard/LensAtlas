@@ -60,8 +60,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 7 | 0 | -1.2491E-05 | 4.2177E-08 | 1.1229E-08 | 4.4337E-13 | -8.5153E-17 |
-| 10 | 0 | 1.2975E-04 | 1.6095E-06 | -2.7366E-08 | -2.3507E-12 | -4.3704E-15 |
+| 7 | 0 | -1.2491E-05 | -4.2177E-08 | 1.1229E-08 | 4.4337E-13 | -8.5153E-17 |
+| 10 | 0 | 1.2975E-04 | 1.6095E-06 | 2.7366E-08 | -2.3507E-12 | -4.3704E-15 |
 
 ## Expected results
 
@@ -77,6 +77,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 7: this patent prints C (A6) = 0.42177 x 10^-7, US5086355A prints -0.42177 x 10^-7 for the
+  same lens. The minus sign is taken: with it the image is sharper over the whole field in the
+  master lens alone. The focal lengths do not depend on it.
+- Surface 10: both patents print D (A8) = -2.7366 x 10^-8. The minus sign is taken as a misprint:
+  with plus (and the sign above) the blur on the axis falls from 0.30 to 0.02 mm and at the edge of
+  the field from 0.40 to 0.03 mm.
 - The master lens group with the rear conversion lens group behind the stop, the long focal length
   of the camera. The master lens group alone is embodiment-5.
 - The back focal length is that of 20 °C in Table 8. It counts from the last row of this table.

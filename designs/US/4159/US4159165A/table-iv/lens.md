@@ -28,9 +28,9 @@ surfaces only. The focal length is 24.5 to 47.5 mm at f/3.8. The table gives 2 p
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | d8 | d19 |
@@ -77,12 +77,15 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the text names an image frame of 24 x 36 mm, half its diagonal is 21.6 mm.
+- Stop: the text says "in the lens of Table VI the aperture stop is placed closely before surface
+  R9, while in the lens of Table V" it is closely behind surface R11. The sentence speaks about the
+  lenses of Tables IV and V, so VI is read as IV here. The distance is not printed; surface 9 is
+  taken.
 - Misprint corrected: thickness 10 is printed as 1.80 and taken as 7.80. As printed, the focal
   length at the long end is 55.5 mm, not 47.5, and the back focal lengths are 40.9 and 65.3 mm. With
   7.80 both focal lengths follow within 0.4 %, and the back focal lengths are 39.04 and 58.42 mm
   (printed 39.0 and 58.3). It is the only wrong digit that does this.
-- The text says that in one of the two lenses of Fig. 4 the stop is close before surface 9 and in
-  the other close behind surface 11; it does not say which one this is.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
   within 0.064 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

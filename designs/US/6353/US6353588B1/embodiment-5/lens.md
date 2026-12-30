@@ -15,7 +15,7 @@
 
 ## Description
 
-A optical disc lens by Fuji Photo Optical Co., Ltd. from the patent "Objective lens used with high
+An optical disc lens by Fuji Photo Optical Co., Ltd. from the patent "Objective lens used with high
 density optical recording medium". It has 2 elements and 2 aspheric surfaces. The focal length is
 2.9001 mm.
 
