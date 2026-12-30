@@ -8,11 +8,11 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: finite
+- object: infinity
 - focal_length_mm: 100.09
 - f_number: 10
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.488
 - reading: program
 
 ## Description
@@ -25,12 +25,12 @@ length is 100.09 mm at f/10.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 488 nm.
 
 ## System
 
-- Object at a distance of 64.27 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at infinity.
+- Stop: 64.27 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

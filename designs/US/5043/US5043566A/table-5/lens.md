@@ -51,6 +51,7 @@ with spherical surfaces only. The focal length is 179.99 mm.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 179.99 | mm | 0.72 | printed | lens table of Table 5 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 116.62 | mm | 0.1 | printed | text below table 5 |
 
 ## Printed but not compared
 
@@ -58,5 +59,7 @@ with spherical surfaces only. The focal length is 179.99 mm.
 
 ## Notes
 
+- This lens stands in front of the turning mirror and focuses the beam near a modulator: 54.67 to
+  the modulator and 61.95 from there to the focus, together 116.62.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

@@ -1,25 +1,24 @@
-# Viewfinder, 4 elements, 27.23 mm
+# Eyepiece, 4 elements, 27.23 mm
 
 - lens: US5034763A/embodiment-7
 - source: US5034763A
 - example: Embodiment 7, in text.md
-- type: viewfinder
+- type: eyepiece
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 27.23
 - f_number: not given
-- half_field_deg: 24.7
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A viewfinder by Olympus Optical Co., Ltd. from the patent "Viewfinder optical system". It has 4
-elements with spherical surfaces only. The focal length is 27.23 mm, with a half field of 24.7
-degrees.
+An eyepiece by Olympus Optical Co., Ltd. from the patent "Viewfinder optical system". It has 4
+elements with spherical surfaces only. The focal length is 27.23 mm.
 
 ## Conventions
 
@@ -29,11 +28,12 @@ degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 24.7 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of 0 from surface 1.
+- Stop: 13.5 behind surface 8, as printed in the patent.
+- Aperture: 4 mm diameter at the stop.
+- Field: object heights up to 5.379.
+- Image plane: the lens makes a far virtual image for the eye. The last thickness is the paraxial
+  image of the object.
 
 ## Prescription
 
@@ -46,7 +46,7 @@ degrees.
 | 5 | 12.6596 | 1.5 | 1.49216 / 57.5 | element 3 |
 | 6 | 19.1291 | 0.2 | air |  |
 | 7 | 9.0269 | 2 | 1.49216 / 57.5 | element 4 |
-| 8 | 7.297 | 13.163247 | air | to the image |
+| 8 | 7.297 | -2325.81 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -62,6 +62,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- This is the eyepiece part of a camera finder; the thick first lens stands for its prisms. The
+  table runs from the picture made by the objective, which lies on surface 1 (the printed length
+  from it to the eye point, 62.874, is the sum of all spaces), to the eye point, r9.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The field is the one the patent names for the invention as a whole, not next to the table.

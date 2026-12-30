@@ -1,8 +1,8 @@
 # Laser scanning lens, 6 elements, 151.207 mm, f/6
 
-- lens: US5043566A/lens-f
+- lens: US5043566A/table-10
 - source: US5043566A
-- example: Lens F, in text.md
+- example: Table 10 (f-theta lens 500), in text.md
 - type: laser scanning lens
 - elements: 6
 - surfaces: sphere
@@ -31,7 +31,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 94.03 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -67,5 +67,7 @@ degrees.
 
 ## Notes
 
+- The stop is the turning mirror. The same lens is variable example 7 in US5055663A, where the laser
+  line is 488 nm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

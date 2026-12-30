@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 10 to 15.967
 - f_number: 4.5
 - half_field_deg: not given
@@ -29,17 +29,17 @@ positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of -202.593 from surface 1. It is a virtual one: the light runs towards it.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 1.1345.
+- Image plane: the last thickness is the paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d1 | d3 | d5 | d7 | d16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 10 | 4.5 | not given | 5.843 | 0.405 | 0.485 | 1.353 | 3.728988 |
-| 2 | 12.492 | 4.5 | not given | 5.741 | 0.507 | 0.949 | 0.889 | 3.989334 |
-| 3 | 15.967 | 4.5 | not given | 5.843 | 0.405 | 1.514 | 0.324 | 4.414576 |
+| 1 | 10 | 4.5 | not given | 5.843 | 0.405 | 0.485 | 1.353 | 3.22897 |
+| 2 | 12.492 | 4.5 | not given | 5.741 | 0.507 | 0.949 | 0.889 | 3.22845 |
+| 3 | 15.967 | 4.5 | not given | 5.843 | 0.405 | 1.514 | 0.324 | 3.22905 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,6 +80,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The lens stands behind the eyepiece of an endoscope. The table prints the object point 202.593.
+  Taken as a point behind the stop, towards which the light runs, the image stays at the same place
+  in all three positions to 0.0006 mm; with an object in front or at infinity it would move by 0.7
+  mm or more.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -1,8 +1,8 @@
 # Eyepiece, 4 elements, 1 mm
 
-- lens: US4268128A/claim-4
+- lens: US4268128A/embodiment-3
 - source: US4268128A
-- example: Claim 4, in text.md
+- example: Embodiment 3 and claim 4, in text.md
 - type: eyepiece
 - elements: 4
 - surfaces: sphere
@@ -53,8 +53,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Claim 4 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1.743 | mm | 0.00697 | printed | lens table of Claim 4 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -62,7 +61,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A microscope eyepiece. The eye point is said to be far out, but its distance is not printed. The
+  printed fA = 1.557 is the focal length of the first lens and fB = 1.743 the one of the cemented
+  triplet, not an image distance. Two radii (r2, r8) are printed without their minus sign in the
+  description; claim 4 has it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.571299). The
-  patent means something else, or the number was misread.

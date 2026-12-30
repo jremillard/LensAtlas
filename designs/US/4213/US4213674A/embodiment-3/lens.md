@@ -1,8 +1,8 @@
 # Camera lens, 4 elements, 1 mm, f/2.8
 
-- lens: US4213674A/claim-6
+- lens: US4213674A/embodiment-3
 - source: US4213674A
-- example: Claim 6, in text.md
+- example: Embodiment 3 and claim 6, in text.md
 - type: camera lens
 - elements: 4
 - surfaces: sphere
@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 26.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -53,7 +53,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Claim 6 in text.md |
+| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 0.77532 | mm | 0.006 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -61,5 +62,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The diaphragm is behind the last lens. The patent does not print the distance, so the last surface
+  is taken.
+- The table of Embodiment 3 prints R3 = 0.86680 without a minus sign. Claim 6 prints it with one,
+  and only so the focal length and the image distance come out.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

@@ -12,7 +12,7 @@
 - focal_length_mm: 1
 - f_number: 3
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.6327999999999999
 - reading: program
 
 ## Description
@@ -25,12 +25,12 @@ f/3.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 632.8 nm.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.9439 in front of surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -57,6 +57,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 4 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 0.2545 | mm | 0.0015 | printed | lens table |
 
 ## Printed but not compared
 

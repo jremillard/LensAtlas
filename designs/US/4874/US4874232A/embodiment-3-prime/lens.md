@@ -1,14 +1,14 @@
 # Zoom lens, 6 elements, 6.441 to 9.956 mm, f/3
 
-- lens: US4874232A/embodiment-3-lens-table-4
+- lens: US4874232A/embodiment-3-prime
 - source: US4874232A
-- example: Embodiment 3 lens table 4, in text.md
+- example: Embodiment 3', in text.md
 - type: zoom lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 6.441 to 9.956
 - f_number: 3
 - half_field_deg: not given
@@ -29,17 +29,17 @@ positions.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of -202.59 from surface 1. It is a virtual one: the light runs towards it.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 0.77.
+- Image plane: the last thickness is the paraxial image of the object.
 
 | position | focal length | F-number | half field (deg) | d1 | d3 | d5 | d7 | d16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.441 | 3 | not given | 5.843 | 0.405 | 0.485 | 1.353 | 1.26354 |
-| 2 | 7.946 | 3 | not given | 5.741 | 0.507 | 0.949 | 0.889 | 1.370212 |
-| 3 | 9.956 | 3 | not given | 5.843 | 0.405 | 1.514 | 0.324 | 1.538889 |
+| 1 | 6.441 | 3 | not given | 5.843 | 0.405 | 0.485 | 1.353 | 1.051 |
+| 2 | 7.946 | 3 | not given | 5.741 | 0.507 | 0.949 | 0.889 | 1.05077 |
+| 3 | 9.956 | 3 | not given | 5.843 | 0.405 | 1.514 | 0.324 | 1.05103 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,6 +80,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The lens stands behind the eyepiece of an endoscope. The table prints the object point 202.59.
+  Taken as a point behind the stop, towards which the light runs, the image stays at the same place
+  in all three positions to 0.0003 mm; with an object in front or at infinity it would move by 0.5
+  mm or more.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

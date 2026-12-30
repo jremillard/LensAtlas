@@ -1,4 +1,4 @@
-# Endoscope objective, 6 elements, 1 mm
+# Endoscope objective, 6 elements, 1 mm, f/2
 
 - lens: US4902115A/embodiment-1
 - source: US4902115A
@@ -8,9 +8,9 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 2
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Optical system for endoscopes".
-It has 6 elements with spherical surfaces only. The focal length is 1 mm.
+It has 6 elements with spherical surfaces only. The focal length is 1 mm at f/2.
 
 ## Conventions
 
@@ -28,11 +28,11 @@ It has 6 elements with spherical surfaces only. The focal length is 1 mm.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Object at a distance of 14.8 from surface 1.
+- Stop: surface 4.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -50,7 +50,7 @@ It has 6 elements with spherical surfaces only. The focal length is 1 mm.
 | 10 | -1.689 | 0.378 | 1.84666 / 23.9 | element 5 |
 | 11 | 4.4406 | 0.2592 | air |  |
 | 12 | 1.7397 | 1.3391 | 1.51633 / 64.15 | element 6 |
-| 13 | infinity | -0.06663 | air | to the image |
+| 13 | infinity | -0.00216226 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -66,5 +66,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The variable stop stands directly in front of the lens with the two-part concave surface 5. The
+  table prints an image side aperture of 0.25 (open) to 0.10, that is F/2 to F/5, the object at 14.8
+  and the front focal length 0.711. The image lies on the rear face of the last lens. For near
+  objects (5.4) the middle of surface 5 has the radius -3.6828 and the focal length is 0.985.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
