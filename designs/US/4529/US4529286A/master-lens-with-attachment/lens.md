@@ -1,4 +1,4 @@
-# Camera lens with a beam splitter behind it, 55 mm, f/1.9
+# Camera lens with a beam splitter behind it, 55 mm, f/1.92
 
 - lens: US4529286A/master-lens-with-attachment
 - source: US4529286A
@@ -30,7 +30,8 @@ form the picture. The focal length grows 1.07 times.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 6, the plane surface in air between the two halves of the camera lens. The text does
+  not name it as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

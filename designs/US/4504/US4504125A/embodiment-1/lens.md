@@ -28,7 +28,7 @@ spherical surfaces only. The focal length is 67 to 194 mm at f/4. The table give
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 13. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text gives no place for the stop, only that it moves together with the third group. Surface
+  13, the front of that group, is used here.
 - Misprint corrected: the radius of surface 5 is printed as -2910.332, in the claim as well. Used
   here: -2190.332. With it the first group has exactly the printed focal length 96.453, the three
   focal lengths fit and the image stays in place; with the printed number the longest focal length

@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 28.98 to 48.3
 - f_number: 2.8
+- half_field_deg: 36.7 to 24.2
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -18,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Large-aperture wide-angle zoom lens
 system". It has 11 elements with spherical surfaces only. The focal length is 28.98 to 48.3 mm at
-f/2.8. The table gives 3 positions.
+f/2.8, with a half field of 36.7 to 24.2 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +32,14 @@ f/2.8. The table gives 3 positions.
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d8 | d22 |
-|---|---|---|---|---|
-| 1 | 28.98 | 2.8 | 30.49 | 37.90508 |
-| 2 | 37.41 | 2.8 | 13.84 | 43.61086 |
-| 3 | 48.3 | 2.8 | 0.92 | 50.99043 |
+| position | focal length | F-number | d8 | d22 | half field (deg) |
+|---|---|---|---|---|---|
+| 1 | 28.98 | 2.8 | 30.49 | 37.90508 | 36.7 |
+| 2 | 37.41 | 2.8 | 13.84 | 43.61086 | not given |
+| 3 | 48.3 | 2.8 | 0.92 | 50.99043 | 24.2 |
 
 ## Prescription
 
@@ -83,6 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The half fields are half of the 73.4 and 48.4 degrees that the text names for the lenses of the
+  patent.
 - The table numbers two surfaces r_12. They are counted on here, so the later surfaces are one
   higher than in the patent.
 - The table was read by an AI from the text of the patent and traced before it was taken.

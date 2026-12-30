@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 36.235 to 101.295
 - f_number: 4.1
+- half_field_deg: 31 to 12
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact zoom lens system". It has 15
-elements with spherical surfaces only. The focal length is 36.235 to 101.295 mm at f/4.1. The table
-gives 3 positions.
+elements with spherical surfaces only. The focal length is 36.235 to 101.295 mm at f/4.1, with a
+half field of 31 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +32,14 @@ gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d5 | d13 | d14 | d28 |
-|---|---|---|---|---|---|---|
-| 1 | 36.235 | 4.1 | 0.764 | 7.673 | 10.418 | 43.33117 |
-| 2 | 60.401 | 4.1 | 9.901 | 2.376 | 7.184 | 51.85278 |
-| 3 | 101.295 | 4.1 | 17.377 | 0.548 | 0.293 | 60.5765 |
+| position | focal length | F-number | d5 | d13 | d14 | d28 | half field (deg) |
+|---|---|---|---|---|---|---|---|
+| 1 | 36.235 | 4.1 | 0.764 | 7.673 | 10.418 | 43.33117 | 31 |
+| 2 | 60.401 | 4.1 | 9.901 | 2.376 | 7.184 | 51.85278 | not given |
+| 3 | 101.295 | 4.1 | 17.377 | 0.548 | 0.293 | 60.5765 | 12 |
 
 ## Prescription
 
@@ -91,4 +92,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The half fields are half of the printed full angles of about 62 and 24 degrees for the whole zoom
+  range. The text says that these focal lengths are for 35 mm film.
 - The table was read by an AI from the text of the patent and traced before it was taken.

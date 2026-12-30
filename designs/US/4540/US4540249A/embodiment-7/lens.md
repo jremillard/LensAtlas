@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 21.5 to 34.5
 - f_number: 3.5
+- half_field_deg: 45
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Nippon Kogaku K.K. from the patent "Wide angle zoom lens". It has 10 elements and 1
-aspheric surface. The focal length is 21.5 to 34.5 mm at f/3.5. The table gives 2 positions.
+aspheric surface. The focal length is 21.5 to 34.5 mm at f/3.5, with a half field of 45 degrees. The
+table gives 2 positions.
 
 ## Conventions
 
@@ -32,13 +34,13 @@ aspheric surface. The focal length is 21.5 to 34.5 mm at f/3.5. The table gives 
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d8 | d20 |
-|---|---|---|---|---|
-| 1 | 21.5 | 3.5 | 23.84 | 39.54 |
-| 2 | 34.5 | 3.5 | 1.84 | 52.89 |
+| position | focal length | F-number | d8 | d20 | half field (deg) |
+|---|---|---|---|---|---|
+| 1 | 21.5 | 3.5 | 23.84 | 39.54 | 45 |
+| 2 | 34.5 | 3.5 | 1.84 | 52.89 | not given |
 
 ## Prescription
 
@@ -86,6 +88,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The half field at the short end is half of the 90 degrees that the text names for all the
+  embodiments ("90 degrees or greater").
 - Surface 11 has the printed radius .000 and air on both sides. It is read as the plane of the
   diaphragm.
 - The text does not print the formula of the asphere. C4 to C10 are used as the terms of the height
