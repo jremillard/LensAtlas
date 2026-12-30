@@ -95,6 +95,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| image_height | height on the screen | ray from the edge of the display, position 3 | 1970.754 | mm | 10 | printed | Table 1 |
 
 ## Printed but not compared
 
