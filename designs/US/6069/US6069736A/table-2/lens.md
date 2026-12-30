@@ -1,38 +1,38 @@
-# Converter lens, 8 elements, -46.53 mm, f/2
+# Relay lens that steadies the picture, 1.25 times, f/2, table 2
 
 - lens: US6069736A/table-2
 - source: US6069736A
-- example: Table 2, in text.md
-- type: converter lens
-- elements: 8
+- example: Embodiment 1, Table 2 in text.md
+- type: relay lens
+- elements: 9
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: -46.53
-- f_number: 2
-- half_field_deg: not given
+- magnification: -1.25
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
-A converter lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Anti-vibration lens
-attachment". It has 8 elements with spherical surfaces only. The focal length is -46.53 mm at f/2.
+An attachment by Asahi (Pentax) between the lens and the body of a video camera. It takes the image
+of the camera lens and forms it again, 1.25 times larger. One of its lens groups moves sideways and
+so keeps the picture still when the camera shakes.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 17.999 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Numerical aperture at the object 0.3125.
+- Field: not given in the text.
+- Image plane: the last thickness is the calculated image of the object.
 
 ## Prescription
 
@@ -54,8 +54,8 @@ attachment". It has 8 elements with spherical surfaces only. The focal length is
 | 14 | -22.616 | 2.106 | air |  |
 | 15 | 28.026 | 7.5 | 1.7725 / 49.6 | element 8 |
 | 16 | 103.88 | 5 | air |  |
-| 17 | infinity | 3.5 | 1.51633 / 64.1 |  |
-| 18 | infinity | 73.345414 | air | to the image |
+| 17 | infinity | 3.5 | 1.51633 / 64.1 | element 9 |
+| 18 | infinity | 15.18996 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -63,16 +63,18 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | -46.53 | mm | 0.186 | printed | lens table of Table 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 15.19 | mm | 0.0608 | printed | lens table of Table 2 in text.md |
+| f | focal length |  | -46.53 | mm | 0.186 | printed | Embodiment 1, Table 2 in text.md |
+| magnification | magnification |  | -1.25 |  | 0.005 | printed | Table 2 in text.md |
+| image | distance of the image from the last surface |  | 15.19 | mm | 0.03 | printed | fB of Table 2 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 73.3454). The
-  patent means something else, or the number was misread.
+- The object is the image formed by the camera lens (Table 1). Its distance is not printed; 17.999
+  mm gives the printed magnification, and then the printed image distance fB follows too.
+- Aperture: the printed F-number 2 on the image side is a numerical aperture of 0.25; divided by the
+  magnification it is 0.3125 on the object side.
+- The table was read by an AI from the text of the patent and traced before it was taken.

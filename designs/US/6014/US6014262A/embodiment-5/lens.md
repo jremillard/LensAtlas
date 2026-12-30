@@ -1,39 +1,38 @@
-# Optical disc lens or collimator, 5 elements, 100 mm
+# Collimator lens of a laser scanner, 5 elements, NA 0.3, embodiment 5
 
 - lens: US6014262A/embodiment-5
 - source: US6014262A
-- example: Embodiment 5, in text.md
-- type: optical disc lens or collimator
+- example: Embodiment 5, Table 5 in text.md
+- type: collimator lens
 - elements: 5
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: not given
-- half_field_deg: not given
-- wavelength_um: 0.5876
-- reading: program
+- f_number: 1.667
+- wavelength_um: 0.83
+- reading: AI
 
 ## Description
 
-An optical disc lens or collimator by Fuji Photo Optical Co., Ltd. from the patent "Collimator lens
-and optical scanner device which uses such collimator lens". It has 5 elements with spherical
-surfaces only. The focal length is 100 mm.
+A collimator lens by Fuji Photo Optical for a laser scanner. The table runs from the parallel beam
+to the light source. All lengths are for a focal length of 100 mm; the patent scales the lens as
+needed.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index at 830 nm, the design wavelength; Abbe number at the d line.
 
 ## System
 
 - Object at infinity.
-- Stop: 7.31 in front of surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Stop: 7.31 in front of surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -48,7 +47,7 @@ surfaces only. The focal length is 100 mm.
 | 7 | 96.68 | 55.49 | 1.61 / 63.3 | element 4 |
 | 8 | 90867.37 | 14.41 | air |  |
 | 9 | -143.43 | 28.77 | 1.539 / 45.8 | element 5 |
-| 10 | infinity | 38.494572 | air | to the image |
+| 10 | infinity | 38.51 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -56,13 +55,16 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 5 in text.md |
+| f | focal length |  | 100 | mm | 0.4 | printed | Embodiment 5, Table 5 in text.md |
+| bf | paraxial focus from the last surface |  | 38.51 | mm | 0.25 | printed | Embodiment 5, Table 5 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
+- F-number: from the printed numerical aperture 0.3 on the side of the light source.
+- A cover glass of 5 mm (index 1.51) stands in front of the light source. Its place is not printed,
+  so it is not in the table.
+- The table was read by an AI from the text of the patent and traced before it was taken.

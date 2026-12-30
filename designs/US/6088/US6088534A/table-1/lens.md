@@ -2,7 +2,7 @@
 
 - lens: US6088534A/table-1
 - source: US6088534A
-- example: Table 1, in text.md
+- example: Tables 1 and 2 in text.md
 - type: zoom lens
 - elements: 5
 - surfaces: sphere, even asphere
@@ -11,9 +11,8 @@
 - object: infinity
 - focal_length_mm: 39.3 to 86.6
 - f_number: 3.5
-- half_field_deg: not given
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
@@ -25,26 +24,23 @@ gives 3 positions.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d10 |
-|---|---|---|---|---|---|
-| 1 | 39.3 | 3.5 | not given | 11.961 | 9.508777 |
-| 2 | 58.5 | 3.5 | not given | 7.209 | 25.302902 |
-| 3 | 86.6 | 3.5 | not given | 4.04 | 48.492494 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
+| position | focal length | F-number | d6 | d10 |
+|---|---|---|---|---|
+| 1 | 39.3 | 3.5 | 11.961 | 9.508777 |
+| 2 | 58.5 | not given | 7.209 | 25.3029 |
+| 3 | 86.6 | not given | 4.04 | 48.49249 |
 
 ## Prescription
 
@@ -74,16 +70,17 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 39.3 | mm | 0.157 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 58.5 | mm | 0.234 | printed | lens table of Table 1 in text.md |
-| f_3 | focal length | position 3 | 86.6 | mm | 0.346 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 39.3 | mm | 0.157 | printed | Tables 1 and 2 in text.md |
+| f_2 | focal length | position 2 | 58.5 | mm | 0.234 | printed | Tables 1 and 2 in text.md |
+| f_3 | focal length | position 3 | 86.6 | mm | 0.346 | printed | Tables 1 and 2 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
+- The printed F-number, 3.5, is that of the shortest focal length. The patent keeps the diameter of
+  the opening the same while zooming, so the F-number grows with the focal length.
+- The conic parameter of the patent is K + 1.
+- The table was read by an AI from the text of the patent and traced before it was taken.

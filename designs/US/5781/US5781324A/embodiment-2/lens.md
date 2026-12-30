@@ -1,8 +1,8 @@
-# Laser scanning lens, 2 elements, 316.6 mm
+# Laser scanning lens, 2 elements, 316.6 mm, half field 39 degrees, embodiment 2
 
 - lens: US5781324A/embodiment-2
 - source: US5781324A
-- example: Embodiment 2, in text.md
+- example: Embodiment 2 in text.md
 - type: laser scanning lens
 - elements: 2
 - surfaces: sphere
@@ -10,29 +10,28 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 316.6
-- f_number: not given
 - half_field_deg: 39
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
-A laser scanning lens by Ricoh Company, Ltd. from the patent "Optical scanning lens and optical
-scanner". It has 2 elements with spherical surfaces only. The focal length is 316.6 mm, with a half
-field of 39 degrees.
+A scanning lens by Ricoh for a laser printer or copier: a weak curved plastic or glass lens near the
+polygon mirror and a positive lens behind it. All surfaces are spherical. The beam reaches 216 mm on
+each side of the drum.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The wavelength of the index is not printed.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 39.0 degrees.
+- Stop: 45 in front of surface 1.
+- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Half field: 39 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -42,24 +41,29 @@ field of 39 degrees.
 | 1 | -117.406 | 24.1 | 1.60909 | element 1 |
 | 2 | -123.315 | 37.1 | air |  |
 | 3 | -3950 | 24.4 | 1.71117 | element 2 |
-| 4 | -237.362 | 339.884599 | air | to the image |
+| 4 | -237.362 | 339.8846 | air | to the image |
 
-Materials are index / Abbe number.
+Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 316.6 | mm | 1.27 | printed | lens table of Embodiment 2 in text.md |
-| f_element1 | focal length of element 1 in air |  | 7363.8 | mm | 58.9 | printed | lens table of Embodiment 2 in text.md |
-| f_element2 | focal length of element 2 in air |  | 353.8 | mm | 2.83 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 316.6 | mm | 1.27 | printed | Embodiment 2 in text.md |
+| h_39deg | height of the chief ray in the plane of the paraxial focus | beam at 39 degrees to the axis | 216 | mm | 1 | printed | table of embodiment 2 in text.md |
+| f_element1 | focal length of the first lens |  | 7396.6 | mm | 9 | printed | text before the table |
+| f_element2 | focal length of the second lens |  | 354.1 | mm | 0.4 | printed | text before the table |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
+- The stop is the facet of the polygon mirror, printed as surface 0.
+- A third lens in front of the drum, with two toric faces, corrects the tilt of the mirror facets
+  across the scan line. Tables 11 and 12 describe it (208 mm behind surface 4). It is not in this
+  table.
+- The patent names no wavelength for the indices.
+- Traced focal lengths of the two lenses: 7397 and 354.1 mm.
+- The table was read by an AI from the text of the patent and traced before it was taken.
