@@ -64,11 +64,13 @@ Materials are given by their refractive index.
 ## Notes
 
 - The light is shown without the small tilts: in the patent it falls on the turning mirror at 4
-  degrees and on the curved mirror at about 2.5 degrees, and the toric lens is moved by up to 2 mm,
-  so that the scan line stays straight.
+  degrees and on the curved mirror at 2.4 degrees, and the toric lens is moved by 1.5 mm, so that
+  the scan line stays straight.
 - The image height is K times the scan angle, with K = 125 mm (scanning coefficient). K = (S + P) Q
   / S with 1/Q = 1/S + 2/R gives the printed value.
 - The rear face of the toric lens has only one radius in the table. With the same radius in both
   directions the light comes together on the drum along and across the line, as it should.
-- Table 5 (the same lens with a glass prism behind it) is left out.
+- Left out: tables 5 and 7 are this lens with one or two thin glass prisms behind it, table 9 is
+  nearly the lens of table 6 with a prism. In table 10, with a spherical mirror, the light comes
+  together about 5 mm behind the drum across the scan line, so a number there may be misprinted.
 - The table was read by an AI from the text of the patent and traced before it was taken.

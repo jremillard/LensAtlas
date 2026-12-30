@@ -62,6 +62,8 @@ Materials are given by their refractive index.
 - The radius of surface 6 is printed as -200. With it the focus lies 42 mm in front of the drum and
   the scan is uneven by 3 %. With -250 the focus lies within 4 mm of the drum at all angles and the
   scan is even within 1 %. No other single digit does that, so -250 is taken.
+- The patent names neither the wavelength of the light nor that of the refractive indices. 780 nm, a
+  usual laser of such devices, and the d line are assumed.
 - The largest scan angle is printed as 0.75 rad, 43 degrees.
 - Only one radius is printed for each surface. A lens for this use mostly has a stronger curve
   across the scan line; the patent does not say so in the table.

@@ -51,7 +51,7 @@ to the display.
 | 6 | sphere | infinity | 30 | air | beam splitter S7, light is reflected |
 | 7 | sphere | -70.722 | -30 | mirror | S8 |
 | 8 | sphere | infinity | -1.5 | 1.522489 | beam splitter S9, light goes through |
-| 9 | sphere | infinity | -30.04 | air | S10 |
+| 9 | sphere | infinity | -30.05 | air | S10 |
 | 10 | sphere | infinity |  |  | image |
 
 Materials are index / Abbe number.
@@ -65,7 +65,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| bf | paraxial image from the last surface | light from infinity | -30.04 | mm | 0.3 | printed | places of S10 and S11 in Table A, text.md |
+| bf | paraxial image from the last surface | light from infinity | -29.6 | mm | 0.6 | printed | places of S7, S8 and S11 in Table A, text.md |
+| image_height | height on the display of the ray through the middle of the pupil | 22.6 degrees | 7.5 | mm | 0.1 | printed | half the width of S11 in Table A, half the field in Table C, text.md |
 
 ## Printed but not compared
 
@@ -77,10 +78,16 @@ Materials are index / Abbe number.
   here are taken from it: 40 mm from S5 to the folding mirror, 32 mm to the beam splitter, 30 mm to
   the curved mirror. The display is 31.1 mm from the middle of the beam splitter.
 - The patent prints the radii without signs, except that of the mirror. Both lenses must be
-  biconvex, with the stronger faces towards each other: only then the light comes together at the
-  display (calculated 30.1 mm behind the plate, from the table 30.0 mm). The signs of the aspheric
+  biconvex, with the stronger faces towards each other: only then the light comes together near
+  the display. The signs of the aspheric
   terms are chosen in the same way: they flatten both strong faces and make the picture sharper.
 - The beam splitter plate stands at 45 degrees in reality; that shifts the light a little and adds a
-  small error that is not shown here.
+  small error that is not shown here. The printed places put the display 61.1 mm in front of the
+  mirror along the axis, 29.6 mm behind the plate as it stands here. The light from infinity comes
+  together at 30.05 mm, and this distance is used.
+- The text writes the second aspheric term with the fifth power of the height and calls it a6. With
+  the sixth power the picture is sharp and flat: 7 to 12 micrometers (rms) with a pupil of 8 mm up
+  to 22.6 degrees, and the edge of the field falls 7.48 mm from the middle, half the printed width
+  of 15 mm. With the fifth power it is not.
 - The printed field is 45.2 by 33.5 degrees; the display is 15 by 11 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.
