@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 20.406 to 156.87
 - f_number: 2.8 to 5
+- half_field_deg: 22.8 to 2.9
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -18,7 +19,8 @@
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Lens system capable of wide range
 zooming and macrophotography". It has 20 elements with spherical surfaces only. The focal length is
-20.406 to 156.87 mm at f/2.8 to 5. The table gives 4 positions.
+20.406 to 156.87 mm at f/2.8 to 5, with a half field of 22.8 to 2.9 degrees. The table gives 4
+positions.
 
 ## Conventions
 
@@ -31,15 +33,17 @@ zooming and macrophotography". It has 20 elements with spherical surfaces only. 
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | d6 | d11 | d15 | d28 | d33 | d39 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 20.406 | 2.8 | 0.903 | 12.219 | 27.437 | 22.37 | 2.831 | 62.9877 |
-| 2 | 78.436 | 2.8 | 25.903 | 12.777 | 1.879 | 22.37 | 2.831 | 62.8629 |
-| 3 | 41.003 | 5 | 0.903 | 12.219 | 27.437 | 2.37 | 22.831 | 63.37266 |
-| 4 | 156.87 | 5 | 25.903 | 12.777 | 1.879 | 2.37 | 22.831 | 62.87105 |
+| position | focal length | F-number | half field (deg) | d6 | d11 | d15 | d28 | d33 | d39 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 20.406 | 2.8 | 22.8 | 0.903 | 12.219 | 27.437 | 22.37 | 2.831 | 62.9877 |
+| 2 | 78.436 | 2.8 | not given | 25.903 | 12.777 | 1.879 | 22.37 | 2.831 | 62.8629 |
+| 3 | 41.003 | 5 | not given | 0.903 | 12.219 | 27.437 | 2.37 | 22.831 | 63.37266 |
+| 4 | 156.87 | 5 | 2.9 | 25.903 | 12.777 | 1.879 | 2.37 | 22.831 | 62.87105 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 

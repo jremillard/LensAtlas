@@ -83,6 +83,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the patent prints an image angle of about 180 degrees for the close-focus place (focal
+  length 0.11).
 - Lengths are for a middle focal length of 1.
 - Radius r26 is printed without its sign in the text (0.826). Used: -0.826, as in table D and as
   needed for the printed focal lengths.

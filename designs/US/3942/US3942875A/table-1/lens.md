@@ -30,7 +30,7 @@ A camera lens by Ponder & Best, Inc. from the patent "Wide aperture long focal l
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -63,6 +63,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the lens is made for the picture of 24 x 36 mm. Half of its diagonal is 21.6 mm.
 - Radii R8 and R9 are printed as +60.832 and +44.268 in the text. Used: -60.832 and -44.268. With
   them the focal length and the image distance are the printed ones, and the lens of Table II has
   the same signs.

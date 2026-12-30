@@ -5,7 +5,7 @@
 - example: Example 3 in text.md
 - type: camera lens
 - elements: 9
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -17,13 +17,15 @@
 ## Description
 
 A camera lens by Carl-Zeiss-Stiftung from the patent "High power wide-angle lens". It has 9 elements
-with spherical surfaces only. The focal length is 1 mm at f/1.5.
+and one aspheric surface. The focal length is 1 mm at f/1.5.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -46,7 +48,7 @@ with spherical surfaces only. The focal length is 1 mm at f/1.5.
 | 7 | -1.88 | 0.0014 | air |  |
 | 8 | 0.842 | 0.0945 | 1.731 | element 5 |
 | 9 | 1.017 | 0.186 | air |  |
-| 10 | -2.439 | 0.0455 | 1.516 | element 6 |
+| 10 | -2.439 | 0.0455 | 1.516 | element 6, asphere |
 | 11 | 1.086 | 0.1476 | air |  |
 | 12 | -1.205 | 0.0343 | 1.847 | element 7 |
 | 13 | 1.3 | 0.2574 | 1.788 | element 8 |
@@ -55,6 +57,10 @@ with spherical surfaces only. The focal length is 1 mm at f/1.5.
 | 16 | -3.65657 | 1.0336 | air | to the image |
 
 Materials are the refractive index. The patent prints no Abbe numbers.
+
+| surface | K | A4 |
+|---|---|---|
+| 10 | -1 | -6.816726E-01 |
 
 ## Expected results
 
@@ -69,6 +75,10 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- Asphere: surface 10; the text gives the coefficients of the front surface of the fifth component
+  behind the lens table. The sagitta is c_1 H² + c_2 H⁴ + c_3 H⁶ and so on, where c_1 is the
+  reciprocal of twice the vertex radius. That is a parabola with added terms, so K is -1 and A4, A6
+  and so on are the printed c_2, c_3 and so on.
 - Radius R2 (surface 3) is printed as 1.558. Used: 1.588. With it the focal length is 1.0000 and the
   image distance is the printed one; with the printed one they are 1.0009 and 1.0278.
 - Stop: the patent names this space as the place of the diaphragm.

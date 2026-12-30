@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the patent prints an image angle of 90 degrees for the close-focus place (focal length
+  0.22).
 - Lengths are for a middle focal length of 1.
 - The diaphragm stands between the zoom part and the fixed rear group; its exact place is not
   printed.

@@ -5,7 +5,7 @@
 - example: Example 2 in text.md
 - type: camera lens
 - elements: 10
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Carl-Zeiss-Stiftung from the patent "Wide angle photographic lens". It has 10
-elements with spherical surfaces only. The focal length is 1 mm at f/2.8, with a half field of 49
+elements and one aspheric surface. The focal length is 1 mm at f/2.8, with a half field of 49
 degrees.
 
 ## Conventions
@@ -26,6 +26,8 @@ degrees.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -53,13 +55,17 @@ degrees.
 | 12 | 0.9028 | 0.6039 | 1.5481 / 45.75 | element 7 |
 | 13 | -1.0353 | 0.1531 | air |  |
 | 14 | -1.0857 | 0.4305 | 1.7847 / 26.08 | element 8 |
-| 15 | 3.6924 | 0.0591 | air |  |
+| 15 | 3.6924 | 0.0591 | air | asphere |
 | 16 | -2.2744 | 0.1046 | 1.5038 / 66.99 | element 9 |
 | 17 | -0.8466 | 0.0027 | air |  |
 | 18 | -2.6585 | 0.1112 | 1.6127 / 58.58 | element 10 |
 | 19 | -1.0537 | 1.862 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 15 | -1 | 1.637834E-01 | 1.279149E-03 | 1.687399E-04 | 2.49306E-05 |
 
 ## Expected results
 
@@ -74,5 +80,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Asphere: surface 15; the text gives the coefficients behind the lens tables. The sagitta is c_1 H²
+  + c_2 H⁴ + c_3 H⁶ and so on, where c_1 is the reciprocal of twice the vertex radius. That is a
+  parabola with added terms, so K is -1 and A4, A6 and so on are the printed c_2, c_3 and so on.
 - Stop: the patent names this space as the place of the diaphragm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

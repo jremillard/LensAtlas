@@ -86,6 +86,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between the second and the third component (space d11), in front of the
+  fixed rear component. Its distance from it is not printed, only that it has room at the longest
+  focal length, where d11 is 0.9.
 - Table 2 gives only the fixed rear component; the front part (surfaces 1 to 11) is that of Table 1.
 - Lengths are for a middle focal length of 1 and have two or three decimals. The printed image
   diagonal is 0.54.

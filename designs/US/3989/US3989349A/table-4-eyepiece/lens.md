@@ -1,22 +1,23 @@
-# Camera lens, 4 elements, 12 mm
+# Eyepiece, 4 elements, 12 mm, f/3.4
 
 - lens: US3989349A/table-4-eyepiece
 - source: US3989349A
 - example: Table IV, lenses C1 to C4 in text.md
-- type: camera lens
+- type: eyepiece
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 12
+- f_number: 3.4
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
-A camera lens by Karl Vockenhuber and Raimund Hauser from the patent "Reflex finder". It has 4
-elements with spherical surfaces only. The focal length is 12 mm.
+An eyepiece by Karl Vockenhuber and Raimund Hauser from the patent "Reflex finder". It has 4
+elements with spherical surfaces only. The focal length is 12 mm at f/3.4.
 
 ## Conventions
 
@@ -26,11 +27,11 @@ elements with spherical surfaces only. The focal length is 12 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 5.33 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: none, the light leaves nearly parallel.
 
 ## Prescription
 
@@ -43,7 +44,7 @@ elements with spherical surfaces only. The focal length is 12 mm.
 | 5 | 38.521 | 4.5 | 1.623 / 58.1 | element 3 |
 | 6 | -38.521 | 0.1 | air |  |
 | 7 | 19.174 | 3.6 | 1.623 / 58.1 | element 4 |
-| 8 | infinity | 11.09368 | air | to the image |
+| 8 | infinity |  | air |  |
 
 Materials are index / Abbe number.
 
@@ -59,6 +60,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- F-number: the text names a stop number of about 3.4, the focal length divided by the diameter of
+  the exit pupil.
 - This is the wide-angle eyepiece of the viewfinder in Fig. 1A, in the direction of the light: the
   intermediate image lies 5.33 mm in front of surface 1. The other parts of the viewfinder are in
   the same table.

@@ -30,7 +30,7 @@ mm at f/2.8, with a half field of 40 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.0535 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -72,6 +72,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between components V and VI; its exact place in this space is not
+  printed.
 - Radius r14 is printed as -3.9876. Used: +3.9876. The aberration table of the patent (Petzval term
   -0.0026 of surface 14) needs a positive radius, and with it the focal length and the back focus
   agree with the printed ones.

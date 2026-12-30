@@ -29,7 +29,7 @@ mm at f/1.8 to 4.5. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 4.555 behind surface 20, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: image heights up to 8.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -111,6 +111,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm lies between the two positive lens groups of the fixed front system A; its
+  exact place in this space is not printed.
 - Field: the patent prints the picture size 16 mm diameter.
 - The patent prints no focal length for the middle position; it is calculated from the table.
 - Surfaces 50 and 51: the color prism of the television camera, given as a glass block.

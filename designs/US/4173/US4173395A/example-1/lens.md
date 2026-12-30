@@ -30,7 +30,7 @@ half field of 40 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 4.52 behind surface 10, calculated.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -72,6 +72,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: calculated from the printed place of the entrance pupil, 0.724 focal lengths behind surface
+  1.
 - Two spaces are misprinted: d10 as 9.93 (used: 8.93) and d13 as 5.07 (used: 6.07, as in example 2).
   The table of coefficients proves both: the spherical coefficients S1, calculated from the table,
   agree with the printed ones up to surface 10 and then depart; with 8.93 they agree up to surface
