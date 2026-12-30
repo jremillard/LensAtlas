@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 1 to 4.84 mm, f/1.9 to 3.3
+# Zoom lens, 11 elements, 1 to 23.424 mm, f/1.9 to 3.3
 
 - lens: US7542212B2/embodiment-2
 - source: US7542212B2
@@ -7,19 +7,19 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1 to 4.84
+- focal_length_mm: 1 to 23.424
 - f_number: 1.9 to 3.3
-- half_field_deg: not given
+- half_field_deg: 33.1 to 1.35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image capture apparatus". It has 11
-elements and 5 aspheric surfaces. The focal length is 1 to 4.84 mm at f/1.9 to 3.3. The table gives
-2 positions.
+elements and 5 aspheric surfaces. The focal length is 1 to 23.424 mm at f/1.9 to 3.3, with a half
+field of 33.1 to 1.35 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,13 +34,14 @@ elements and 5 aspheric surfaces. The focal length is 1 to 4.84 mm at f/1.9 to 3
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d17 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.9 | not given | 0.28 | 8.2 | 2.236 | 1.479 | 0.234827 |
-| 2 | 4.84 | 3.3 | not given | 5.386 | 3.094 | 1.066 | 2.648 | 0.239126 |
+| 1 | 1 | 1.9 | 33.1 | 0.28 | 8.2 | 2.236 | 1.479 | 0.234827 |
+| 2 | 4.84 | not given | not given | 5.386 | 3.094 | 1.066 | 2.648 | 0.239126 |
+| 3 | 23.424 | 3.3 | 1.35 | 8.173 | 0.307 | 3.247 | 0.468 | 0.265000 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,6 +87,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 4.84 | mm | 0.0194 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 23.424 | mm | 0.12 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

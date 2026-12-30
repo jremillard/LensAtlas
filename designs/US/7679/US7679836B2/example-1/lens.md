@@ -86,7 +86,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.1005 | mm | 0.0244 | printed | lens table of Example 1 in text.md |
 | bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 9.68844 | mm | 0.0388 | printed | lens table of Example 1 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 60.6721 deg, position 1 | 7.14 | mm | 0.143 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 7.5637 | mm | 0.0303 | printed | lens table of Example 1 in text.md |
 | bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 10.17585 | mm | 0.0407 | printed | lens table of Example 1 in text.md |
 | f_3 | focal length | position 3 | 60.9959 | mm | 0.244 | printed | lens table of Example 1 in text.md |
@@ -101,3 +100,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints an "angle of view" of 60.6721 degrees and an "image height" of 7.14 mm. Both
+  belong to the whole image, from corner to corner, so the half field is half the printed angle and
+  the image height is about 3.57 mm.
