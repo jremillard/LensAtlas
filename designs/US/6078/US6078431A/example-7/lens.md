@@ -5,7 +5,7 @@
 - example: Example 7, table 1, in text.md
 - type: optical disc, gradient-index objective
 - elements: 1
-- surfaces: 2
+- surfaces: plane, sphere, gradient index
 - materials: gradient index
 - configurations: 1
 - object: finite

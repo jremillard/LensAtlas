@@ -118,7 +118,6 @@ US/5153/US5153898A/example-1-12,US/5153/US5153898A/example-1-11,size differ,kept
 US/5153/US5153898A/example-1-13,US/5153/US5153898A/example-1-12,size differ,kept
 US/5153/US5153898A/example-1-9,US/5153/US5153898A/example-1-8,size differ,kept
 US/5159/US5159494A/embodiment-1,US/5194/US5194991A/embodiment-1,,left out
-US/5173/US5173809A/table-2,US/5173/US5173809A/example-1,aspheric terms differ,kept
 US/5212/US5212588A/design-1,US/5212/US5212588A/design-10,"aspheric terms, radii and distances differ a little: separate designs of the patent for other fields and apertures",kept
 US/5212/US5212588A/design-1,US/5212/US5212588A/design-2,"aspheric terms, radii and distances differ a little: separate designs of the patent for other fields and apertures",kept
 US/5212/US5212588A/design-1,US/5212/US5212588A/design-9,"aspheric terms, radii and distances differ a little: separate designs of the patent for other fields and apertures",kept
@@ -273,7 +272,6 @@ US/6950/US6950245B2/example-9-wide,US/6950/US6950245B2/example-9,other shape of 
 US/6950/US6950245B2/example-9-wide,US/6950/US6950245B2/example-9-tele,other shape of the variable mirror,kept
 US/6975/US6975461B2/embodiment-1-lens-table-2,US/6975/US6975461B2/embodiment-2,,left out
 US/6975/US6975461B2/embodiment-1-lens-table-4,US/6975/US6975461B2/embodiment-4,,left out
-US/6985/US6985300B2/embodiment-1,US/6985/US6985300B2/embodiment-2,air spaces differ,kept
 US/7161/US7161746B2/example-1,US/6844/US6844991B2/example-1,,left out
 US/7215/US7215486B2/embodiment-1,US/7085/US7085070B2/embodiment-1,,left out
 US/7277/US7277232B2/example-4,US/20060007/US20060007559A1/example-4,,left out
@@ -332,7 +330,6 @@ US/8643/US8643764B2/table-16,US/8411/US8411378B2/example-6,,left out
 US/8643/US8643764B2/table-4,US/8325/US8325423B2/example-2,,left out
 US/8643/US8643764B2/table-6,US/8411/US8411378B2/example-1,,left out
 US/8670/US8670192B2/example-2,US/8670/US8670192B2/example-23,stop or plane plates differ,kept
-US/8670/US8670192B2/example-21,US/8670/US8670192B2/example-22,stop or plane plates differ,kept
 US/8681/US8681435B2/embodiment-1,US/8203/US8203795B2/table-1,,left out
 US/8730/US8730594B2/table-1,US/8730/US8730594B2/table-2,aspheric terms differ,kept
 US/8730/US8730594B2/table-4,US/8730/US8730594B2/table-5,aspheric terms differ,kept
@@ -512,9 +509,6 @@ US/10288/US10288855B2/example-2,US/10120/US10120170B2/example-1,,left out
 US/10215/US10215972B2/embodiment-1,US/10120/US10120172B2/data-1,,left out
 US/10288/US10288855B2/example-4,US/10175/US10175464B2/embodiment-1,,left out
 US/9523/US9523843B2/example-6,US/10203/US10203488B2/embodiment-2,air spaces differ,kept
-US/10324/US10324269B2/lens-table-1,US/10324/US10324269B2/lens-1,direction differ,kept
-US/10324/US10324269B2/lens-table-2,US/10324/US10324269B2/objective-2,direction differ,kept
-US/10324/US10324269B2/lens-table-3,US/10324/US10324269B2/objective-3,direction differ,kept
 US/10416/US10416410B2/example-1,US/20170351/US20170351051A1/example-1,aspheric terms differ,left out
 US/10678/US10678031B2/lens-table-1,US/10545/US10545335B2/lens-table-1,,left out
 US/11099/US11099364B2/example-1,US/10757/US10757317B2/table-1,aspheric terms differ,left out
@@ -530,9 +524,6 @@ US/12529/US12529866B2/embodiment-4,US/9904/US9904043B2/embodiment-1,air spaces d
 US/7808/US7808723B2/table-1,US/20100073/US20100073777A1/embodiment-1,,left out
 US/4514/US4514051A/embodiment-2,US/4338/US4338001A/embodiment-2,the size differs,left out
 US/4909/US4909613A/example-8,US/4909/US4909613A/example-4,,left out
-US/4911/US4911538A/table-i,US/4911/US4911538A/embodiment-1,the size differs,kept
-US/4950/US4950041A/claim-10,US/4950/US4950041A/embodiment-3,the size differs,kept
-US/4950/US4950041A/table-i,US/4950/US4950041A/embodiment-1,the size differs,kept
 US/5751/US5751485A/embodiment-2,US/4986/US4986643A/embodiment-1,,left out
 US/5751/US5751485A/embodiment-4,US/4986/US4986643A/embodiment-1,,left out
 US/5212/US5212597A/lens-table-1,US/5212/US5212597A/embodiment-1,,left out
@@ -565,11 +556,7 @@ US/7054/US7054072B2/embodiment-5,US/7054/US7054072B2/table-1,,left out
 US/7054/US7054072B2/embodiment-5-lens-table-5,US/7054/US7054072B2/table-9,,left out
 US/7057/US7057659B1/example-a,US/7432/US7432974B2/table-1,,left out
 US/7057/US7057659B1/example-c,US/7432/US7432974B2/table-3,,left out
-US/7119/US7119966B2/lens-table-1,US/7119/US7119966B2/embodiment-1,aspheric terms differ,kept
-US/7119/US7119966B2/lens-table-2,US/7119/US7119966B2/embodiment-2,aspheric terms differ,kept
-US/7239/US7239457B2/table-1,US/7239/US7239457B2/embodiment-1,air spaces differ,kept
 US/7301/US7301711B2/embodiment-4,US/7301/US7301711B2/table-7,,left out
-US/7301/US7301711B2/embodiment-5,US/7301/US7301711B2/table-9,air spaces differ,kept
 US/7317/US7317581B2/embodiment-10,US/7317/US7317581B2/table-10,,left out
 US/7317/US7317581B2/embodiment-2,US/7317/US7317581B2/table-2,,left out
 US/7317/US7317581B2/embodiment-3,US/7317/US7317581B2/table-3,,left out
@@ -594,9 +581,6 @@ US/8643/US8643764B2/example-3,US/8411/US8411378B2/example-1,,left out
 US/8643/US8643764B2/example-4,US/8411/US8411378B2/example-2,air spaces differ,kept
 US/8643/US8643764B2/example-4-lens-table-8,US/8411/US8411378B2/example-2,,left out
 US/8643/US8643764B2/example-8,US/8411/US8411378B2/example-6,,left out
-US/8587/US8587877B2/example-1,US/8587/US8587877B2/table-3,air spaces differ,kept
-US/8605/US8605362B2/table-2,US/8605/US8605362B2/example-2,air spaces differ,kept
-US/8605/US8605362B2/table-3,US/8605/US8605362B2/example-3,air spaces differ,kept
 US/8879/US8879163B2/embodiment-3,US/8879/US8879163B2/embodiment-1,,left out
 US/8934/US8934177B2/embodiment-1,US/9158/US9158092B2/embodiment-4,air spaces and aspheric terms differ,left out
 US/9110/US9110270B2/embodiment-4,US/9638/US9638898B2/embodiment-4,aspheric terms differ,left out
@@ -625,16 +609,12 @@ US/9268/US9268120B2/embodiment-2,US/9264/US9264638B2/embodiment-2,nearly all num
 US/4874/US4874232A/embodiment-1,US/5270/US5270825A/embodiment-7,size differs,kept
 US/10558/US10558018B2/embodiment-1,US/10598/US10598899B2/embodiment-1,,left out
 US/10598/US10598898B2/embodiment-2,US/10641/US10641996B2/embodiment-2,,left out
-US/10641/US10641998B2/embodiment-1,US/10641/US10641998B2/table-1,air spaces differ,kept
-US/10641/US10641999B2/example-1,US/10641/US10641999B2/table-1,air spaces differ,kept
 US/10739/US10739564B2/embodiment-1,US/10739/US10739564B2/table-2,,left out
 US/10914/US10914920B2/embodiment-1-lens-table-3,US/10914/US10914920B2/table-9,,left out
 US/10914/US10914920B2/embodiment-2,US/10914/US10914920B2/table-5,,left out
 US/11262/US11262536B2/embodiment-2,US/11262/US11262536B2/table-5,,left out
-US/11333/US11333854B2/embodiment-1,US/11333/US11333854B2/table-1,aspheric terms differ,kept
 US/11333/US11333854B2/embodiment-2,US/11333/US11333854B2/table-5,,left out
 US/11333/US11333854B2/embodiment-3,US/11333/US11333854B2/table-9,,left out
-US/11402/US11402615B2/embodiment-1,US/11402/US11402615B2/table-1,aspheric terms differ,kept
 US/11402/US11402615B2/embodiment-2,US/11402/US11402615B2/table-5,,left out
 US/11402/US11402615B2/embodiment-2-lens-table-4,US/11402/US11402615B2/table-13,,left out
 US/11402/US11402615B2/embodiment-3,US/11402/US11402615B2/table-9,,left out
@@ -657,7 +637,6 @@ US/11803/US11803040B2/embodiment-2,US/11803/US11803040B2/table-5,,left out
 US/11892/US11892605B2/embodiment-2,US/11892/US11892605B2/table-5,,left out
 US/11892/US11892605B2/embodiment-3,US/11892/US11892605B2/table-9,,left out
 US/11947/US11947189B2/embodiment-2,US/11947/US11947189B2/table-5,,left out
-US/11966/US11966025B2/embodiment-1,US/11966/US11966025B2/table-1,aspheric terms differ,kept
 US/11966/US11966025B2/embodiment-1-lens-table-3,US/11966/US11966025B2/table-9,,left out
 US/11966/US11966025B2/embodiment-2,US/11966/US11966025B2/table-5,,left out
 US/12158/US12158564B2/embodiment-1,US/12158/US12158564B2/table-1,,left out
@@ -665,27 +644,20 @@ US/12158/US12158564B2/embodiment-3,US/12158/US12158564B2/table-9,,left out
 US/12164/US12164085B2/embodiment-1,US/12164/US12164085B2/table-1,,left out
 US/12164/US12164085B2/embodiment-2,US/12164/US12164085B2/table-5,,left out
 US/12164/US12164085B2/embodiment-4,US/12164/US12164085B2/table-13,,left out
-US/12449/US12449638B2/embodiment-1,US/12449/US12449638B2/table-1,aspheric terms differ,kept
 US/12687/US12687702B2/embodiment-3,US/12687/US12687702B2/table-5,,left out
 US/12687/US12687702B2/embodiment-4,US/12687/US12687702B2/table-7,,left out
 US/12693/US12693497B2/embodiment-2,US/12693/US12693497B2/table-3,,left out
 US/12693/US12693497B2/embodiment-3,US/12693/US12693497B2/table-5,,left out
 US/12693/US12693497B2/embodiment-4,US/12693/US12693497B2/table-7,,left out
-US/12724/US12724242B2/embodiment-1,US/12724/US12724242B2/table-1,aspheric terms differ,kept
 US/12724/US12724242B2/embodiment-2,US/12724/US12724242B2/table-5,,left out
 US/12724/US12724242B2/embodiment-3,US/12724/US12724242B2/table-9,,left out
 US/12724/US12724242B2/embodiment-4,US/12724/US12724242B2/table-13,,left out
-US/12782/US12782690B2/embodiment-1,US/12782/US12782690B2/table-1,aspheric terms differ,kept
 US/12782/US12782690B2/embodiment-2,US/12782/US12782690B2/table-5,,left out
 US/12782/US12782690B2/embodiment-4,US/12782/US12782690B2/table-13,,left out
-US/12782/US12782692B2/embodiment-1,US/12782/US12782692B2/table-1,aspheric terms differ,kept
-US/12782/US12782692B2/embodiment-2,US/12782/US12782692B2/table-5,aspheric terms differ,kept
 US/12782/US12782692B2/embodiment-3,US/12782/US12782692B2/table-9,,left out
 US/12782/US12782692B2/embodiment-4,US/12782/US12782692B2/table-13,,left out
-US/12782/US12782692B2/embodiment-5,US/12782/US12782692B2/table-17,aspheric terms differ,kept
 US/12800/US12800883B2/embodiment-1,US/12800/US12800883B2/table-1,,left out
 US/12800/US12800883B2/embodiment-3,US/12800/US12800883B2/table-5,,left out
-US/12831/US12831098B2/example-1,US/12831/US12831098B2/table-1,aspheric terms differ,kept
 US/12831/US12831098B2/example-2,US/12831/US12831098B2/table-3,,left out
 US/12831/US12831098B2/example-3,US/12831/US12831098B2/table-5,,left out
 US/12831/US12831098B2/example-4,US/12831/US12831098B2/table-7,,left out
@@ -1046,3 +1018,33 @@ US/7474/US7474472B2/example-15,US/7808/US7808721B2/example-6,two spaces differ,l
 US/11054/US11054611B2/embodiment-2,US/11914/US11914110B2/embodiment-2,size differs,kept
 US/8659/US8659838B2/example-6,US/8427/US8427569B2/example-2,more digits,left out
 US/8659/US8659838B2/example-3,US/8427/US8427569B2/example-9,more digits,left out
+US/6088/US6088156A/embodiment-1,US/6088/US6088156A/embodiment-6,air spaces and aspheric terms differ,kept
+US/6384/US6384983B1/embodiment-4,US/6646/US6646811B2/table-1,same prism with another lamp and display plate,kept
+US/5896/US5896218A/embodiment-2,US/6104/US6104521A/second-embodiment,the second lens is moved sideways by 1.36 mm in the later patent,kept
+US/5896/US5896218A/embodiment-5,US/6104/US6104521A/fifth-embodiment,the second lens is moved sideways by 1.36 mm in the later patent,kept
+US/6618/US6618209B2/example-x-tele,US/6618/US6618209B2/example-x-tele-near,the variable mirror has another shape,kept
+US/6618/US6618209B2/example-x-tele,US/6618/US6618209B2/example-x-wide,zoom state,kept
+US/6618/US6618209B2/example-x-tele,US/6618/US6618209B2/example-x-wide-near,zoom state,kept
+US/6618/US6618209B2/example-x-tele-near,US/6618/US6618209B2/example-x-wide,zoom state,kept
+US/6618/US6618209B2/example-x-tele-near,US/6618/US6618209B2/example-x-wide-near,zoom state,kept
+US/6618/US6618209B2/example-x-wide,US/6618/US6618209B2/example-x-wide-near,the variable mirror has another shape,kept
+US/6618/US6618209B2/example-n-wide,US/6671/US6671099B2/example-7,,left out
+US/5864/US5864724A/table-1,US/5864/US5864724A/example-1,,left out
+US/5864/US5864724A/table-2,US/5864/US5864724A/example-2,,left out
+US/6847/US6847784B2/example-1,US/6847/US6847784B2/embodiment-1,without the two openings,left out
+US/6847/US6847784B2/example-3,US/6847/US6847784B2/embodiment-3,without the two openings; a radius is 3.29 against 2.91,left out
+US/4139/US4139265A/example-1,US/4514/US4514051A/reference-lens-ml2,size differs,kept
+US/6618/US6618209B2/example-b-far,US/6618/US6618209B2/example-b,,left out
+US/6618/US6618209B2/example-d-far,US/6618/US6618209B2/example-d,,left out
+US/6618/US6618209B2/example-m-far,US/6618/US6618209B2/example-m,,left out
+US/6618/US6618209B2/example-p-far,US/6618/US6618209B2/example-p,,left out
+US/6618/US6618209B2/example-q-far,US/6618/US6618209B2/example-q,,left out
+US/6618/US6618209B2/example-r-far,US/6618/US6618209B2/example-r,,left out
+US/6123/US6123263A/optic-assembly-300,US/5992/US5992753A/optic-assembly-43,,left out
+US/7841/US7841785B2/example-17,US/7841/US7841785B2/example-9,stop and focal length differ,kept
+US/6295/US6295163B1/embodiment-1,US/6724/US6724534B2/embodiment-1,"family patent; read twice, a radius is printed with another digit",left out
+US/6295/US6295163B1/embodiment-3,US/6724/US6724534B2/embodiment-3,"family patent; read twice, a radius is printed with another digit",left out
+US/6643/US6643043B2/embodiment-1,US/6816/US6816293B2/embodiment-1,family patent; surface 3 read as even asphere instead of toroid,left out
+US/6643/US6643043B2/embodiment-3,US/6816/US6816293B2/embodiment-3,family patent; surface 3 read as even asphere instead of toroid,left out
+US/6643/US6643043B2/embodiment-5,US/6816/US6816293B2/embodiment-5,family patent; surface 3 read as even asphere instead of toroid,left out
+US/6643/US6643043B2/embodiment-6,US/6816/US6816293B2/embodiment-6,family patent; surface 3 read as even asphere instead of toroid,left out

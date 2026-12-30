@@ -118,7 +118,7 @@ def term(name):
         return "conic", 2
     if name in ("AR", "BR", "CR", "DR"):
         return "anamorphic asphere", 4 + 2 * "ABCD".index(name[0])
-    if re.fullmatch(r"[A-D]P|[BD]\d+[se]?|A\d+e|r_norm|order|surface|term|a|b|t \(deg\)|.* (decenter|rotation) \(.*\)", name):
+    if re.fullmatch(r"a\d+|[A-D]P|[BD]\d+[se]?|A\d+e|r_norm|order|surface|term|a|b|t \(deg\)|.* (decenter|rotation) \(.*\)", name):
         return None
     if match := re.fullmatch(r"[XY]A(O?)([D-G])", name):
         return "twisted toroid", 4 + 2 * "DEFG".index(match[2]) - (1 if match[1] else 0)
