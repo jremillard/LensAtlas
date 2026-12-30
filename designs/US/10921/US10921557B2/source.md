@@ -19,3 +19,6 @@
 
 - [table-14](table-14/lens.md)
 - [table-11](table-11/lens.md)
+- [table-2](table-2/lens.md)
+- [table-5](table-5/lens.md)
+- [table-8](table-8/lens.md)
