@@ -30,7 +30,7 @@ with a half field of 37.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 7.25 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -72,6 +72,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the first positive meniscus lens (L5) stands next to the aperture stop,
+  on its image side. The place in the space is not printed.
 - The patent divides the thick fourth lens in two here; the added surfaces are numbered 7' and 7''
   in the patent, so the numbers behind them are higher here.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -29,7 +29,7 @@ table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 18. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -83,6 +83,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the aperture stop in the third lens group, claim 2 between its front and rear
+  subgroups, which is the long space behind surface 18. The distance is not printed.
 - The text prints the values of the three positions without spaces between them; they were separated
   by hand, and all focal lengths follow.
 - The table was read by an AI from the text of the patent and traced before it was taken.

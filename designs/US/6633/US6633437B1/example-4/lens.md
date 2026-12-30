@@ -64,7 +64,7 @@ it". It has 9 elements and 2 aspheric surfaces. The focal length is 7.13 to 20.7
 | 13 | -20.293 | 0.5 | 1.84666 / 23.9 | element 7 |
 | 14 | 6.149 | 1.2 | air |  |
 | 15 | infinity | d15 | air |  |
-| 16 | 17.351 | 2 | 1.8061 | element 8, asphere |
+| 16 | 17.351 | 2 | 1.8061 / 40.7 | element 8, asphere |
 | 17 | -100.186 | d17 | air |  |
 | 18 | infinity | 3.39 | 1.51633 / 64.1 | element 9 |
 | 19 | infinity | d19 | air | to the image |
@@ -92,4 +92,5 @@ Materials are the refractive index / Abbe number, where printed.
 
 ## Notes
 
+- The Abbe number of the eighth lens is printed without its number, ".nu.= 40.7".
 - The table was read by an AI from the text of the patent and traced before it was taken.

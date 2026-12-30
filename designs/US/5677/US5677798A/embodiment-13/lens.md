@@ -33,7 +33,7 @@ system". It has 2 elements and 3 aspheric surfaces. The focal length is 25.06 mm
 - Object at a distance of 252.407 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 12.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

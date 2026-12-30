@@ -31,7 +31,7 @@ finder". It has 6 elements, 6 of the surfaces are aspheric. The angular magnific
 
 - Object at infinity.
 - Stop: surface 13.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Aperture: 5 mm diameter at the stop.
 - Half field: see the table.
 - Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
@@ -84,6 +84,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints a pupil diameter of 5 mm. It is that of the pupil of the eye, the last surface.
 - The two thick blocks are the prisms that turn the image, unfolded; the curved face between them is
   the field lens.
 - With the printed numbers the light leaves with -0.67, -0.63, -0.44 dioptres for a distant object.

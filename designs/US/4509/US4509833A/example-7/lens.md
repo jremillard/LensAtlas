@@ -30,7 +30,7 @@ lens". It has 13 elements with spherical surfaces only. The focal length is 100 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -87,4 +87,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the diaphragm within the second lens group (surfaces 11 to 20). The place is
+  not printed; surface 16 is a guess.
 - The table was read by an AI from the text of the patent and traced before it was taken.

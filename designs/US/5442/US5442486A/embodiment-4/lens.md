@@ -29,7 +29,7 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 17. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -99,6 +99,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the aperture stop S behind the cemented lens at the end of the first lens unit
+  (surface 17) and in front of the second lens unit. The distance is not printed.
 - **The radius of surface 8 is calculated, not printed.** The table prints 0.000, which stands for a
   plane. With a plane the focal lengths are 1186, 1492 and 1841 and the image does not stay in
   place. With -19782 all three focal lengths and back focal lengths follow to 0.01 mm, as does the

@@ -54,7 +54,7 @@ A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It 
 | 2 | 36.605 | 1 | air |  |
 | 3 | 38.30754 | 6 | 1.734 / 51.47 | element 2, asphere, diffractive |
 | 4 | -216.687 | 0.15 | air |  |
-| 5 | 28.197 | 3.6 | 1.713 | element 3 |
+| 5 | 28.197 | 3.6 | 1.713 / 53.87 | element 3 |
 | 6 | 81.311 | d6 | air |  |
 | 7 | 53.167 | 0.9 | 1.83481 / 42.72 | element 4 |
 | 8 | 8.6 | 3.6 | air |  |
@@ -99,6 +99,7 @@ Materials are the refractive index / Abbe number, where printed.
 
 ## Notes
 
+- The Abbe number of the third lens is printed with a wrong letter, ".theta.d4 = 53.87".
 - The patent describes the grooves as a layer of zero thickness with the index 1001 and the Abbe
   number -3.45 between its surfaces 3 and 4 (ultra-high index method). The layer is left out here:
   the difference of the two faces, times 1000, is the optical path of the grooves on surface 3.

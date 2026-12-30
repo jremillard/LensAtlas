@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 14. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -94,6 +94,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the stop S in the third lens unit (surfaces 12 to 14). The distance is not
+  printed; behind surface 14 is a guess.
 - The thickness of the element behind surface 10 is printed as 2.200. With 5.0 all three focal
   lengths follow to 0.2 % and all three back focal lengths to 0.04 mm (with 2.2 they are off by 2 %
   and 0.6 mm); no other single number does this. The first lens group agrees with the printed focal

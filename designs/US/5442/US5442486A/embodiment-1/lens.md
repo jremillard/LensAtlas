@@ -29,7 +29,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 17. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -98,6 +98,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the aperture stop S behind the cemented lens at the end of the first lens unit
+  (surface 17) and in front of the second lens unit. The distance is not printed.
 - Near setting, printed too: for an object at 9272.76 in front of surface 1 the spaces are d8 =
   214.5725 and d14 = 6.8069, the others stay; the magnifications are -0.0901, -0.1126 and -0.1351
   and the image stays in place. The table gives exactly that.

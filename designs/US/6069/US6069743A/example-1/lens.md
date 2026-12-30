@@ -88,6 +88,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 5 | mm | 0.02 | printed | Example 1 in text.md |
 | f_2 | focal length | position 2 | 12.27 | mm | 0.0491 | printed | Example 1 in text.md |
 | f_3 | focal length | position 3 | 30 | mm | 0.12 | printed | Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1.00 | mm | 0.03 | printed | Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1.01 | mm | 0.03 | printed | Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.99 | mm | 0.03 | printed | Example 1 in text.md |
 
 ## Printed but not compared
 
