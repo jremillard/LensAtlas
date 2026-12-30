@@ -58,6 +58,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| y | image height | half field 31.5 degrees | 21.6 | mm | 1.2 | printed | text, "field angles of up to 63°" on 35 mm film (half diagonal 21.6 mm) |
 
 ## Printed but not compared
 
