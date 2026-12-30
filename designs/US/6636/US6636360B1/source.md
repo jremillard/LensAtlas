@@ -21,4 +21,4 @@
 - [embodiment-10](embodiment-10/lens.md)
 - [embodiment-14](embodiment-14/lens.md)
 
-Not here: embodiments 6, 8, 11, 12 and 15, whose pictures stay blurred with the printed numbers (misprints that could not be found), and embodiment 16, whose surface R21 has no shape in the text. US6639729B2 prints the same tables.
+Not here: embodiments 6, 8, 11 and 12, which are in US6021004A (the patent prints some angles without their sign), embodiment 15, which is in US6639729B2, and embodiment 16, whose surface R21 has no shape in the text. All three patents print the same tables.

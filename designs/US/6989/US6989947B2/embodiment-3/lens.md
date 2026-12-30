@@ -33,7 +33,7 @@ towards it, and the third corrects the edge of the picture.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Field: image heights up to 0.55.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,6 +67,9 @@ Materials are the refractive index / Abbe number, where printed.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.004 | printed | Embodiment 3, table 3 in text.md |
 | bf | paraxial focus from the last surface |  | 0.1 | mm | 0.006 | printed | Embodiment 3, table 3 in text.md |
+| f_L1 | focal length of lens 1 |  | 1.14 | mm | 0.005 | printed | description of embodiment 3 in text.md |
+| f_L2 | focal length of lens 2 |  | 1.19 | mm | 0.005 | printed | description of embodiment 3 in text.md |
+| f_L3 | focal length of lens 3 |  | -3.79 | mm | 0.0152 | printed | description of embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -74,5 +77,6 @@ Materials are the refractive index / Abbe number, where printed.
 
 ## Notes
 
+- The full picture height of 0.55 mm is told in the description of the curves.
 - The table is scaled to a focal length of 1 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

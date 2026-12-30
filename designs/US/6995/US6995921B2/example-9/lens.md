@@ -91,4 +91,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- At the short end the picture is not sharp beyond half the field with the printed numbers. The
+  cause is probably a misprint in the row of surface 4; changes of `A10` or of `A12` both repair
+  it, so the row was left as printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

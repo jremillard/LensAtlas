@@ -89,9 +89,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  3: A6, A8, A10; surface 7: A6, A8, A10; surface 9: A6, A8, A10; surface 11: A6, A8, A10). They
+  have the signs and sizes of the other embodiments. With all printed terms the light on the axis is
+  less sharp at the long positions than in the other embodiments (rms radius up to 0.10 mm). One
+  digit may be a misprint, but no single change makes all positions sharp.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- With the printed terms the light on the axis is less sharp at the long positions than in the other
-  embodiments (rms radius 0.022 and 0.045). One of the terms may be a misprint, but it is not clear
-  which.

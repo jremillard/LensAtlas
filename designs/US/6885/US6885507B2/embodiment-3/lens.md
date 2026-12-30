@@ -32,7 +32,7 @@ f/5.4 to 12.7, with a half field of 42.2 to 12.6 degrees. The table gives 4 posi
 ## System
 
 - Object at infinity.
-- Stop: surface 8.
+- Stop: 0.4 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -55,7 +55,7 @@ f/5.4 to 12.7, with a half field of 42.2 to 12.6 degrees. The table gives 4 posi
 | 5 | -11.05 | 1.2 | 1.80518 / 25.4 | element 4 |
 | 6 | -251.725 | 0.1 | air |  |
 | 7 | 26.653 | 2.94 | 1.72752 / 40.3 | element 5 |
-| 8 | -16.897 | d8 | air | stop, asphere |
+| 8 | -16.897 | d8 | air | asphere |
 | 9 | -207.724 | 2.8 | 1.58547 / 29.9 | element 6, asphere |
 | 10 | -19.532 | 3.01 | air | asphere |
 | 11 | -9.4 | 1.4 | 1.72916 / 54.7 | element 7 |
@@ -91,6 +91,5 @@ Materials are index / Abbe number.
 - The radius of surface 12 is printed as -173.952 and was read as 173.952: only then do all focal
   lengths and back distances follow.
 - The Abbe number of surface 7 is printed as "0.3"; embodiment 5 has the same glass with 40.3.
-- The stop is 0.40 mm behind surface 8.
 - Between 50 and 70 mm the first two lens groups move closer together.
 - The table was read by an AI from the text of the patent and traced before it was taken.

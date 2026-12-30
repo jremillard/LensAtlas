@@ -92,4 +92,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The A8 of surface 12 is printed under the name A4 a second time. The related patent US6587281B2 prints
+  it as A8.
 - The table was read by an AI from the text of the patent and traced before it was taken.

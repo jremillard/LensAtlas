@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | 0.9898 | 0.3478 | air |  |
 | 8 | -1.8354 | 0.1087 | 1.6968 / 55.5 | element 5 |
 | 9 | 1.4686 | 0.2174 | air |  |
-| 10 | 1.9545 | 0.2391 | 1.84666 | element 6 |
+| 10 | 1.9545 | 0.2391 | 1.84666 / 23.8 | element 6 |
 | 11 | 7.0798 | d11 | air |  |
 | 12 | infinity | 0.24 | air | stop |
 | 13 | 1.52137 | 0.6304 | 1.58313 / 59.4 | element 7, asphere |
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The Abbe number of element 6 is printed as 3.8. Used here is 23.8, as for the same glass in the
+  other examples of the patent.

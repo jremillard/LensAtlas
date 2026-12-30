@@ -65,16 +65,16 @@ table gives 2 positions.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A12 |
-|---|---|---|---|---|---|
-| 1 | 3.418 | 3.0567E-04 | -1.8229E-05 | 4.9808E-07 | 0 |
-| 2 | -4.74377 | 4.6384E-04 | -2.4408E-05 | 6.3435E-07 | 0 |
-| 3 | -0.876847 | -1.413E-04 | 1.2927E-04 | -3.9191E-06 | 6E-09 |
-| 4 | -4.49987 | 1.44005E-03 | -1.3152E-04 | 1.1902E-05 | 0 |
-| 5 | -6.34506 | 2.03638E-03 | 8.8331E-07 | 8.2896E-07 | 0 |
-| 6 | -3.20362 | -9.919E-04 | 2.6123E-04 | -1.2871E-05 | 0 |
-| 7 | 2.33942 | 3.9883E-04 | 1.1145E-04 | -1.3402E-05 | 0 |
-| 17 | 0.4 | 2.1716E-04 | 2.4847E-06 | -7.9278E-08 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 3.418 | 3.0567E-04 | -1.8229E-05 | 4.9808E-07 | 0 | 0 |
+| 2 | -4.74377 | 4.6384E-04 | -2.4408E-05 | 6.3435E-07 | 0 | 0 |
+| 3 | -0.876847 | -1.413E-04 | 1.2927E-04 | -3.9191E-06 | 0 | 6E-09 |
+| 4 | -4.49987 | 1.44005E-03 | -1.3152E-04 | 1.1902E-05 | 0 | 0 |
+| 5 | -6.34506 | 2.03638E-03 | 8.8331E-07 | 8.2896E-07 | 0 | 0 |
+| 6 | -3.20362 | -9.919E-04 | 2.6123E-04 | -1.2871E-05 | 0 | 0 |
+| 7 | 2.33942 | 3.9883E-04 | 1.1145E-04 | -1.3402E-05 | 0 | 0 |
+| 17 | 0.4 | 2.1716E-04 | 2.4847E-06 | -7.9278E-08 | 0 | 0 |
 
 ## Expected results
 
@@ -97,4 +97,5 @@ Materials are index / Abbe number.
   color.
 - The image lies in the stated frame inside the prisms, which are drawn unfolded.
 - With the printed numbers the light leaves with -0.97, 0.38 dioptres for a distant object.
+- The patent prints .epsilon. = 1 + K. The table has K.
 - The table was read by an AI from the text of the patent and traced before it was taken.

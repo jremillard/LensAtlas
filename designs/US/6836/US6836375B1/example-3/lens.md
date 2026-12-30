@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -1.96126 | 3.35138E-03 | 7.71219E-05 | 9.68668E-07 | 1.6684E-08 |
+| 2 | -1.96126 | 3.35138E-03 | -7.71219E-05 | 9.68668E-07 | 1.6684E-08 |
 | 6 | -0.0107763 | -6.66938E-04 | -9.9411E-05 | -7.73302E-06 | 7.39438E-08 |
 | 9 | 0 | 5.49272E-03 | 3.911E-04 | -6.17978E-05 | 2.81159E-05 |
 
@@ -85,4 +85,7 @@ Materials are index / Abbe number.
 - Misprint corrected: d9 at the shortest focal length is printed as 1.35. With 1.85 the printed
   focal length follows and the image stays in place at all positions; with 1.35 the focal length is
   4.326 and the image moves by 0.1 mm.
+- Lost minus sign: `A6` of surface 2 is printed as 7.71219e-5. With the minus sign, as in the other
+  examples, the spot of light away from the axis is 2 to 8 times smaller at both ends of the zoom
+  range.
 - The table was read by an AI from the text of the patent and traced before it was taken.

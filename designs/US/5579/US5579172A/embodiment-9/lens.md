@@ -114,6 +114,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  2: A6, A8).
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

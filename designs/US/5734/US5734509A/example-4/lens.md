@@ -72,6 +72,9 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface | position 2 | -12.9 | mm | 0.25 | printed | Example 4, tables 4 and 5 in text.md |
 | f_3 | focal length | position 3 | 21 | mm | 0.2 | printed | Example 4, tables 4 and 5 in text.md |
 | bf_3 | paraxial focus from the last surface | position 3 | -5.5 | mm | 0.25 | printed | Example 4, tables 4 and 5 in text.md |
+| f_g1 | focal length of the first group |  | 35.0 | mm | 0.14 | printed | Example 4, table 4 in text.md |
+| f_g2 | focal length of the second group |  | 29.0 | mm | 0.116 | printed | Example 4, table 4 in text.md |
+| f_g3 | focal length of the third group |  | -38.0 | mm | 0.152 | printed | Example 4, table 4 in text.md |
 
 ## Printed but not compared
 

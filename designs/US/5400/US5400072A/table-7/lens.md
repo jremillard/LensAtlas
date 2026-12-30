@@ -32,7 +32,7 @@ aspheric face.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 3. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22.5 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -52,8 +52,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | 0 | 3.6524E-03 | 3.9891E-04 | -5.195E-05 | 2.3457E-05 |
-| 5 | 0 | 3.4555E-03 | 8.3953E-04 | -2.5228E-04 | 2.1174E-05 |
+| 3 | 0 | -1.9195E+00 | -1.3653E+01 | 1.158E+02 | -3.4051E+03 |
+| 5 | 0 | -1.8161E+00 | -2.8735E+01 | 5.6234E+02 | -3.0737E+03 |
 
 ## Expected results
 
@@ -68,8 +68,14 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text does not say where the stop is. At surface 3 the light over the field is the sharpest, so
+  it is used for drawings.
+- The aspheric terms of table 8 are not scaled to the focal length of 1 like the radii. They belong
+  to the real lens of about 8.07 mm focal length and are converted here: A4 times 8.07^3 and so on,
+  with the opposite sign (the numbers were copied unchanged before). The Seidel table of the patent
+  (column SA) proves it: each surface gives the same factor within its printed digits, and the light
+  then comes to a much sharper point. On the axis the light spot becomes seven times smaller.
 - The table is scaled to a focal length of 1. The printed focal length "1.0" has two digits, the
   table gives 1.013. Radii with three digits explain about half of the difference.
 - The Petzval column of table 9 agrees with all radii.
-- The text does not say where the stop is.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 |
 |---|---|---|---|---|---|---|---|---|---|
-| 4 | 0 | -1.02022E-03 | -3.93818E-05 | 1.97916E-06 | -1.53007E-07 | -4.44419E-09 | 7.31585E-10 | 2.6246E-11 | 1.9261E-13 |
+| 4 | 0 | -1.02022E-03 | -3.93818E-05 | 1.97916E-06 | -1.53007E-07 | -4.44419E-09 | 7.31585E-10 | -2.6246E-11 | 1.9261E-13 |
 | 8 | 0 | -2.24405E-04 | -8.90364E-06 | 4.63818E-07 | -2.3746E-08 | 0 | 0 | 0 | 0 |
 | 15 | 0 | 5.53413E-04 | 4.41225E-05 | -3.6529E-06 | 2.40663E-07 | 0 | 0 | 0 | 0 |
 | 16 | 0 | -2.20885E-04 | 1.16366E-05 | -8.37756E-07 | 3.42795E-08 | 0 | 0 | 0 | 0 |
@@ -92,4 +92,7 @@ Materials are index / Abbe number.
 
 - The patent does not print the distance from the filter to the image. It comes out as 1.00 mm at
   all three positions.
+- Lost minus sign: `A16` of surface 4 is printed as 2.62460e-11. With the minus sign, as in the
+  first embodiment, the spot of light at 0.7 of the field is 13 instead of 210 micrometers wide at
+  the short end.
 - The table was read by an AI from the text of the patent and traced before it was taken.

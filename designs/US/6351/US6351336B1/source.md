@@ -18,3 +18,9 @@
 ## Lenses in this file
 
 - [embodiment-1](embodiment-1/lens.md)
+- [attachment-1-with-zoom-lens](attachment-1-with-zoom-lens/lens.md)
+- [attachment-2-with-zoom-lens](attachment-2-with-zoom-lens/lens.md)
+- [attachment-3-with-zoom-lens](attachment-3-with-zoom-lens/lens.md)
+- [attachment-4-with-zoom-lens](attachment-4-with-zoom-lens/lens.md)
+- [attachment-5-with-zoom-lens](attachment-5-with-zoom-lens/lens.md)
+- [attachment-6-with-zoom-lens](attachment-6-with-zoom-lens/lens.md)

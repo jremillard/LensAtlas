@@ -63,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -684.6836 | d12 | air |  |
 | 13 | infinity | d13 | air | stop |
 | 14 | 25.1714 | 2.55 | 1.80518 / 25.42 | element 8 |
-| 15 | 37.7199 | 2.6185 | air |  |
+| 15 | 37.7119 | 2.6185 | air |  |
 | 16 | 21.7475 | 3.6553 | 1.6935 / 53.2 | element 9, asphere |
 | 17 | -46.9959 | 0.15 | air |  |
 | 18 | 41.4814 | 0.8673 | 1.80518 / 25.42 | element 10 |
@@ -77,7 +77,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 26 | infinity | 1 | air |  |
 | 27 | infinity | 1.6 | 1.54771 / 62.84 |  |
 | 28 | infinity | 1 | air |  |
-| 29 | infinity | 0.75 | 1.523 / 75 |  |
+| 29 | infinity | 0.75 | 1.523 / 55 |  |
 | 30 | infinity | d30 | air | to the image |
 
 Materials are index / Abbe number.
@@ -110,3 +110,5 @@ Materials are index / Abbe number.
 - Even at the best focus the rays on the axis spread over about 9 micrometers, more than in the
   other examples. With A6 of surface 16 as -4.0e-9 the picture would be sharper, but this is not
   proven, so the numbers are kept as printed.
+- The patent prints r15 = 37.7199 and the Abbe number 75.00 for the last plate. US6414799B1 prints
+  the same lens with 37.7119 and 55.00; the focal lengths then agree to 0.001 mm.

@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The patent prints no focal length; the table gives 30.00 mm. The proof of the table is the place
+- The patent prints a focal length of 30.08 mm in the text; the table gives 30.00 mm. The proof of the table is the place
   of the display: it stands where the eye sees its picture about 1 m away (-1 dioptre), in all 20
   examples.
 - The light passes the half mirror twice. Only the reflection has a row.

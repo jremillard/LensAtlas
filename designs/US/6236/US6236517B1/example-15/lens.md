@@ -52,7 +52,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 |---|---|---|---|---|
 | 1 | 163.89 | 3.25 | 1.51633 / 64.2 | element 1 |
 | 2 | -26.34 | 1.2 | 1.804 / 46.6 | element 2 |
-| 3 | 16.98 | 1.21 | air |  |
+| 3 | 16.98 | 1.21 | air | asphere |
 | 4 | 18.93 | 2.5 | 1.84665 / 23.8 | element 3 |
 | 5 | 108.28 | d5 | air |  |
 | 6 | 16.38 | 0.9 | 1.84665 / 23.8 | element 4 |
@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
+| 3 | 0.297 | -5.495E-06 | -1.753E-08 | 0 |
 | 11 | 5.794 | -7.033E-05 | -5.377E-07 | -8.804E-09 |
 | 15 | -2.657 | -1.393E-04 | 1.88E-07 | -2.909E-09 |
 

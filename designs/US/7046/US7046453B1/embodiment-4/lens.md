@@ -79,6 +79,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- **Doubtful values** `bf_1` (calculated 2.29258), `bf_2` (calculated 5.05084): with the printed
+  table the picture does not stay in place. A number of the first group seems to be wrong; no single
+  change gives both the printed place and the printed ratio of the focal lengths.
 - The conic numbers are printed for a formula in which a sphere has K = 1. The conic constant is one
   less.
 - The patent prints no focal lengths of the whole lens, only their ratio z=1.730; the table gives

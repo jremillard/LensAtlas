@@ -92,4 +92,5 @@ Materials are index / Abbe number.
   color.
 - The image lies in the stated frame inside the prisms, which are drawn unfolded.
 - With the printed numbers the light leaves with -0.93, -0.5 dioptres for a distant object.
+- The patent prints .epsilon. = 1 + K. The table has K.
 - The table was read by an AI from the text of the patent and traced before it was taken.

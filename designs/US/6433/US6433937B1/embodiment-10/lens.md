@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 1 to 2.188
 - half_field_deg: 65.35 to 20.25
 - wavelength_um: 0.5876
@@ -28,7 +28,7 @@ to 20.25 degrees. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 12.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: see the table.

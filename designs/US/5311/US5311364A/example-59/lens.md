@@ -1,8 +1,8 @@
-# Reproduction lens, 6 elements, 43 mm, f/3
+# Scanner reading lens, 6 elements, 43 mm, f/3
 
 - lens: US5311364A/example-59
 - source: US5311364A
-- example: Example 59, in text.md
+- example: Example 59, table in text.md
 - type: reproduction lens
 - elements: 6
 - surfaces: sphere, even asphere
@@ -14,28 +14,30 @@
 - half_field_deg: 20
 - magnification: -0.1102
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
-A reproduction lens by Ricoh Company, Ltd. from the patent "Reading lens for scanner". It has 6
-elements and one aspheric surface. The focal length is 43 mm at f/3, with a half field of 20
-degrees. It is used at a magnification of -0.1102.
+A lens by Ricoh for flatbed scanners, fax machines and digital copiers. It makes a picture of a line
+of the original, about nine times smaller, on a row of tiny sensor pixels of 7 µm. The form is a
+Topogon, two strongly bent thin lenses around the stop, with a cemented pair on each side against
+color errors. Two of the ten surfaces are aspheric. The patent has 90 examples of the same form with
+different aspheric surfaces.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at a distance of 414.332 from surface 1.
-- Stop: 5.12 behind surface 5, the middle of the space.
+- Stop: 5.1195 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 20.0 degrees.
+- Half field: 20 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -45,38 +47,37 @@ degrees. It is used at a magnification of -0.1102.
 | 1 | 18.178 | 4.803 | 1.72916 / 54.68 | element 1 |
 | 2 | 109.538 | 1.272 | 1.78472 / 25.71 | element 2 |
 | 3 | 45.59 | 0.1 | air |  |
-| 4 | 15.334 | 3.85 | 1.84666 / 23.89 | element 3 |
+| 4 | 15.334 | 3.85 | 1.84666 / 23.89 | element 3, asphere |
 | 5 | 10.363 | 10.239 | air |  |
 | 6 | -10.178 | 3.186 | 1.74077 / 27.79 | element 4 |
 | 7 | -14.274 | 0.1 | air | asphere |
 | 8 | -176.476 | 1 | 1.68893 / 31.08 | element 5 |
 | 9 | 77.144 | 5.171 | 1.72916 / 54.68 | element 6 |
 | 10 | -22.216 | 27.846 | air |  |
-| 11 | infinity | 0.7 | 1.51633 / 64.15 |  |
-| 12 | infinity | 1.1096 | air | to the image |
+| 11 | infinity | 0.7 | 1.51633 / 64.15 | cover glass of the sensor |
+| 12 | infinity | 1.109601 | air |  |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
+| 4 | -0.016945 | -1.39906E-06 | -1.87671E-08 | 2.77907E-10 | -2.70287E-12 |
 | 7 | 0.000458 | 6.70937E-06 | -7.10084E-08 | 1.23191E-09 | -6.02898E-12 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 43 | mm | 0.172 | printed | lens table of Example 59 in text.md |
+| f | focal length |  | 43 | mm | 0.172 | printed | Example 59 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -0.1102, like the distance of the
-  image.
-- Stop: the text puts the aperture stop between the third and the fourth lens, that is between
-  surfaces 5 and 6.
+- The object distance is calculated from the printed magnification, 0.1102 (reduced, upside down).
+  The distance of the image behind the cover glass is not printed.
+- The text puts the aperture stop between the third and the fourth lens, that is between surfaces 5
+  and 6, without a number. The middle of the space is used.
+- The table was read by an AI from the text of the patent and traced before it was taken.

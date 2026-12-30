@@ -97,6 +97,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A6 of surface 1 is printed as "A=-6.63505e-06", without its number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

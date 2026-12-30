@@ -34,7 +34,7 @@ used at a magnification of -0.0538.
 ## System
 
 - Object at a distance of 3443.164 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 19.5 behind surface 6, calculated.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 24.7 degrees.
 - Image plane: the last thickness is calculated, the paraxial image of the object.
@@ -85,3 +85,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The patent prints the projecting magnification -18.58 and counts from the screen. Here it is
   1/-18.58. The object distance and the last thickness are calculated from it.
+- Stop: the text says that the diaphragm is between the first and the second lens group, but this
+  embodiment has no number for it. The sixth embodiment, which has nearly the same lens, prints
+  19.5 mm behind surface 6.

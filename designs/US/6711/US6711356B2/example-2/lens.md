@@ -46,7 +46,7 @@ table gives 2 positions.
 |---|---|---|---|---|
 | 1 | 50.4722 | 1.4904 | 1.49329 / 57.82 | element 1, asphere |
 | 2 | -6.06833 | d2 | air | asphere |
-| 3 | -4.19479 | 0.8 | 1.53799 / 39.7 | element 2, asphere |
+| 3 | -4.89479 | 0.8 | 1.5785 / 33 | element 2, asphere |
 | 4 | 4.10394 | d4 | air | asphere |
 | 5 | 6.81608 | 2.07892 | 1.52438 / 52.2 | element 3, asphere |
 | 6 | -4.8384 | d6 | air | asphere |
@@ -65,16 +65,16 @@ table gives 2 positions.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A12 |
-|---|---|---|---|---|---|
-| 1 | 35.9215 | 1.32865E-03 | -6.8853E-06 | -3.7166E-07 | 0 |
-| 2 | -4.34277 | 1.05992E-03 | -4.2167E-06 | -4.3285E-07 | 0 |
-| 3 | -0.708229 | 1.01481E-03 | 1.5458E-05 | 1.3201E-05 | 6E-09 |
-| 4 | -5.61676 | 3.7003E-04 | -7.5653E-05 | 1.9904E-05 | 0 |
-| 5 | -5.63468 | 2.17338E-03 | -4.8888E-05 | 4.1878E-06 | 0 |
-| 6 | -2.9693 | 1.0528E-04 | 1.5443E-04 | -6.2566E-06 | 0 |
-| 7 | 3.74155 | 7.0528E-04 | 5.1159E-05 | -9.7758E-06 | 0 |
-| 17 | 0 | 2.5143E-04 | -1.2508E-06 | -5E-08 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 35.9215 | 1.32865E-03 | -6.8853E-06 | -3.7166E-07 | 0 | 0 |
+| 2 | -4.34277 | 1.05992E-03 | -4.2167E-06 | -4.3285E-07 | 0 | 0 |
+| 3 | -0.708229 | 1.01481E-03 | 1.5458E-05 | 1.3201E-05 | 0 | 6E-09 |
+| 4 | -5.61676 | 3.7003E-04 | -7.5653E-05 | 1.9904E-05 | 0 | 0 |
+| 5 | -5.63468 | 2.17338E-03 | -4.8888E-05 | 4.1878E-06 | 0 | 0 |
+| 6 | -2.9693 | 1.0528E-04 | 1.5443E-04 | -6.2566E-06 | 0 | 0 |
+| 7 | 3.74155 | 7.0528E-04 | 5.1159E-05 | -9.7758E-06 | 0 | 0 |
+| 17 | 0 | 2.5143E-04 | -1.2508E-06 | -5E-08 | 0 | 0 |
 
 ## Expected results
 
@@ -91,13 +91,16 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Misprint corrected: the radius of surface 3 is printed as -4.89479. With -4.19479 the four printed
-  magnifications of the second and third lens unit follow within 1 %, and the light leaves nearly
-  parallel at both ends; as printed they are up to 30 % off.
+- Misprint corrected: the glass behind surface 3 is printed as 1.53799 / 39.7, which is the glass of
+  Example 3. With 1.5785 / 33, the glass of the same lens in Example 1, the four printed
+  magnifications of the second and third lens unit follow within 2 %, and rays through the whole
+  pupil leave nearly parallel over the field at both ends. As printed the magnifications are up to
+  30 % off.
 - Index at the e line, 546.1 nm.
 - The printed magnifications of the lens units follow within 2 %, and better if the first lens has
   the index 1.4913 of the d line instead of 1.49329; so they seem to be calculated for another
   color.
 - The image lies in the stated frame inside the prisms, which are drawn unfolded.
-- With the printed numbers the light leaves with -0.96, -0.61 dioptres for a distant object.
+- With the printed numbers the light leaves with -0.97, -0.25 dioptres for a distant object.
+- The patent prints .epsilon. = 1 + K. The table has K.
 - The table was read by an AI from the text of the patent and traced before it was taken.

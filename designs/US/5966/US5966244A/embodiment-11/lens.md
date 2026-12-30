@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 2
 - object: infinity
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -23,7 +23,7 @@ fine rings that takes away the color fringes.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), the Abbe number is that of the d line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is
   the distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -79,10 +79,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the indices of all examples are those of the e line (546.1 nm). The head said
+  the d line before.
 - The magnification is printed for an object nearby. For a far object the table gives 0.341 and
   0.780, for one at 3 m, compared with the naked eye at the same place, about 2 percent more. That
   is within 1.5 percent of the printed values.
 - The distance of the eye is not printed; 18 mm is assumed. No expected value depends on it.
 - The diffractive face is written as in the patent, by the ultra-high index method: a layer
-  without thickness with the index 10001 at the d line and an Abbe number of -3.45.
+  without thickness with the index 10001 at the e line and an Abbe number of -3.45.
 - The table was read by an AI from the text of the patent and traced before it was taken.

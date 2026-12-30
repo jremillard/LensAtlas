@@ -18,3 +18,11 @@
 ## Lenses in this file
 
 - [embodiment-1](embodiment-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
+- [embodiment-2-converter](embodiment-2-converter/lens.md)
+- [embodiment-3](embodiment-3/lens.md)
+- [embodiment-3-converter](embodiment-3-converter/lens.md)
+- [embodiment-5](embodiment-5/lens.md)
+- [embodiment-5-converter](embodiment-5-converter/lens.md)
+- [embodiment-6](embodiment-6/lens.md)
+- [embodiment-6-converter](embodiment-6-converter/lens.md)

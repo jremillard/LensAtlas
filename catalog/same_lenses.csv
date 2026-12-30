@@ -219,7 +219,7 @@ US/6552/US6552857B2/embodiment-15-lens-table-20,US/6552/US6552857B2/embodiment-2
 US/6552/US6552857B2/table-15,US/6552/US6552857B2/embodiment-15,,left out
 US/6580/US6580565B2/table-1,US/6580/US6580565B2/embodiment-1,,left out
 US/6580/US6580565B2/table-2,US/6580/US6580565B2/embodiment-2,,left out
-US/6690/US6690519B2/embodiment-4,US/6690/US6690519B2/embodiment-5,aspheric terms differ,kept
+US/6690/US6690519B2/embodiment-4,US/6690/US6690519B2/embodiment-5,,left out
 US/6735/US6735018B2/example-1,US/6476/US6476983B2/example-1,,left out
 US/6744/US6744571B2/example-13,US/6185/US6185048B1/example-13,,left out
 US/6751/US6751028B1/example-3,US/6166/US6166864A/example-3,,left out
@@ -914,3 +914,96 @@ US/4265/US4265529A/example-5,US/4265/US4265529A/example-6,printed examples with 
 US/4265/US4265529A/example-7,US/4265/US4265529A/example-8,printed examples with other aspheric terms,kept
 US/4265/US4265529A/example-7,US/4265/US4265529A/example-9,printed examples with other aspheric terms,kept
 US/4265/US4265529A/example-8,US/4265/US4265529A/example-9,printed examples with other aspheric terms,kept
+US/6018/US6018425A/table-1,US/6018/US6018425A/table-2,two lenses of a set: other spaces and terms,kept
+US/4037/US4037938A/embodiment-3,US/4042/US4042295A/embodiment-2,the same shape in another size,kept
+US/5877/US5877850A/example-17-telephoto,US/5877/US5877850A/example-17-wide-angle,two settings of one lens: other plates with grooves,kept
+US/5877/US5877850A/example-19-telephoto,US/5877/US5877850A/example-19-wide-angle,two settings of one lens: other plates with grooves,kept
+US/5877/US5877850A/example-22-telephoto,US/5877/US5877850A/example-22-wide-angle,two settings of one lens: other plates with grooves,kept
+US/6097/US6097547A/master-lens-2,US/5504/US5504626A/embodiment-2,same table,left out
+US/5825/US5825555A/beam-expander-1,US/5978/US5978148A/table-2,same table,left out
+US/5825/US5825555A/beam-expander-2,US/5978/US5978148A/table-4,same table,left out
+US/5825/US5825555A/beam-expander-3,US/5978/US5978148A/table-6,same table,left out
+US/5825/US5825555A/beam-expander-4,US/5978/US5978148A/table-8,same table,left out
+US/5825/US5825555A/beam-expander-5,US/5978/US5978148A/table-10,same table,left out
+US/5825/US5825555A/collimator,US/5978/US5978148A/table-1,same table,left out
+US/6587/US6587281B2/embodiment-1,US/6788/US6788474B2/embodiment-1,same table,left out
+US/6206/US6206825B1/embodiment-5,US/6206/US6206825B1/embodiment-6,printed as different examples: other air spaces,kept
+US/6361/US6361491B1/lens-data-3,US/6361/US6361491B1/lens-data-4,printed as different examples: other air spaces,kept
+US/6587/US6587281B2/embodiment-4,US/6788/US6788474B2/embodiment-4,same table,left out
+US/5691/US5691851A/example-12,US/6236/US6236517B1/example-3,same table,left out
+US/5691/US5691851A/example-33,US/6028/US6028716A/example-1,same table,left out
+US/5598/US5598296A/embodiment-1-fig-3,US/5598/US5598296A/embodiment-2,other air spaces,kept
+US/6891/US6891679B2/comparative-example,US/7420/US7420609B2/example-1,with a fluid lens and focused at 50 mm,kept
+US/6891/US6891679B2/example-1,US/7420/US7420609B2/example-1,with a fluid lens and focused at 50 mm,kept
+US/6166/US6166784A/embodiment-1-far-focus,US/6166/US6166784A/embodiment-1-near-focus-b,two states of one lens: the index of a liquid crystal layer is switched,kept
+US/6166/US6166784A/embodiment-2-far-focus,US/6166/US6166784A/embodiment-2-near-focus-a,two states of one lens: the index of a liquid crystal layer is switched,kept
+US/6166/US6166784A/embodiment-3-far-focus,US/6166/US6166784A/embodiment-3-near-focus-a,two states of one lens: the index of a liquid crystal layer is switched,kept
+US/6166/US6166784A/embodiment-4-far-focus,US/6166/US6166784A/embodiment-4-near-focus-a,two states of one lens: the index of a liquid crystal layer is switched,kept
+US/5270/US5270866A/example-7,US/5319/US5319405A/zoom-lens-36-to-107,other air spaces,kept
+US/5754/US5754513A/example-1,US/5757/US5757758A/example-1,the same lens; the first has the settings for both kinds of disc,kept
+US/6088/US6088156A/embodiment-1,US/6088/US6088156A/embodiment-6,other air spaces and aspheric terms,kept
+US/6995/US6995922B2/embodiment-8,US/7301/US7301576B2/embodiment-1,the same design in another size,kept
+US/5289/US5289317A/example-23,US/5319/US5319405A/numerical-example-1,same table,left out
+US/5523/US5523888A/example-9,US/6236/US6236517B1/example-15,same table (K of surface 3 printed 0.279 and 0.297),left out
+US/6618/US6618209B2/example-e-tele,US/6618/US6618209B2/example-e-wide,other zoom position and shape of the variable mirror,kept
+US/6618/US6618209B2/example-f,US/6618/US6618209B2/example-f-near,other shape of the variable mirror,kept
+US/6618/US6618209B2/example-j-tele,US/6618/US6618209B2/example-j-wide,other shape of the variable mirror,kept
+US/6618/US6618209B2/example-k-tele,US/6618/US6618209B2/example-k-wide,other shape of the variable mirror,kept
+US/6618/US6618209B2/example-m,US/6618/US6618209B2/example-m-near,other shape of the variable mirror,kept
+US/6618/US6618209B2/example-p,US/6618/US6618209B2/example-p-near,other shape of the variable mirror,kept
+US/6618/US6618209B2/example-q,US/6618/US6618209B2/example-q-near,other shape of the variable mirror,kept
+US/6618/US6618209B2/example-x-tele,US/6618/US6618209B2/example-x-tele-near,other shape of the variable mirror,kept
+US/6618/US6618209B2/example-x-tele,US/6618/US6618209B2/example-x-wide,other zoom position and shape of the variable mirror,kept
+US/6618/US6618209B2/example-x-tele,US/6618/US6618209B2/example-x-wide-near,other zoom position and shape of the variable mirror,kept
+US/6618/US6618209B2/example-x-tele-near,US/6618/US6618209B2/example-x-wide,other zoom position and shape of the variable mirror,kept
+US/6618/US6618209B2/example-x-tele-near,US/6618/US6618209B2/example-x-wide-near,other zoom position and shape of the variable mirror,kept
+US/6618/US6618209B2/example-x-wide,US/6618/US6618209B2/example-x-wide-near,other shape of the variable mirror,kept
+US/5991/US5991088A/example-1,US/5991/US5991088A/example-4,the plate is aspheric in one and diffractive in the other,kept
+US/5991/US5991088A/example-3,US/5991/US5991088A/example-5,the plate is aspheric in one and diffractive in the other,kept
+US/6331/US6331917B1/example-6,US/RE40/USRE40582E/example-6,other aspheric terms,kept
+US/6331/US6331917B1/example-6,US/RE40/USRE40582E/example-8,other air spaces and aspheric terms,kept
+US/RE40/USRE40582E/example-6,US/RE40/USRE40582E/example-8,other air spaces and aspheric terms,kept
+US/6940/US6940655B2/example-1,US/7365/US7365916B2/example-2,the second has a layer of resin on the aspheric lens and other air spaces,kept
+US/5225/US5225927A/example-12,US/5191/US5191477A/embodiment-12,,left out
+US/5007/US5007719A/embodiment-5-unit-g10,US/5007/US5007719A/embodiment-5,"variant with lens unit G10, aspheric terms differ",kept
+US/6339/US6339509B1/example-2,US/6271/US6271973B1/embodiment-1,aspheric terms differ,left out
+US/5828/US5828499A/embodiment-4,US/5831/US5831768A/embodiment-5,size differ,kept
+US/6295/US6295155B1/embodiment-2,US/6433/US6433937B1/embodiment-10,one has a phase plate,kept
+US/6307/US6307661B1/example-3,US/6307/US6307661B1/example-4,air spaces differ,kept
+US/6424/US6424465B1/embodiment-1,US/6424/US6424465B1/embodiment-3,aspheric terms differ,kept
+US/6424/US6424465B1/embodiment-2,US/6424/US6424465B1/embodiment-4,aspheric terms differ,kept
+US/4542/US4542961A/example-1,US/4542/US4542961A/example-5,aspheric terms differ,kept
+US/4542/US4542961A/example-2,US/4542/US4542961A/example-6,aspheric terms differ,kept
+US/4542/US4542961A/example-3,US/4542/US4542961A/example-7,aspheric terms differ,kept
+US/4542/US4542961A/example-4,US/4542/US4542961A/example-8,aspheric terms differ,kept
+US/5576/US5576779A/example-1,US/5270/US5270866A/example-14,,left out
+US/6751/US6751028B1/example-5,US/6166/US6166864A/example-5,,left out
+US/6751/US6751028B1/example-6,US/6166/US6166864A/example-6,,left out
+US/6025/US6025962A/embodiment-1,US/5933/US5933281A/embodiment-2,aspheric terms differ,left out
+US/6118/US6118591A/table-1,US/6118/US6118591A/table-2,cylinder mirror and the spaces around it differ,kept
+US/6118/US6118591A/table-1,US/6118/US6118591A/table-4,cylinder mirror and the spaces around it differ,kept
+US/6118/US6118591A/table-2,US/6118/US6118591A/table-4,cylinder mirror and the spaces around it differ,kept
+US/6118/US6118591A/table-6,US/6118/US6118591A/table-7,cylinder mirror and the spaces around it differ,kept
+US/6118/US6118591A/table-6,US/6118/US6118591A/table-8,cylinder mirror and the spaces around it differ,kept
+US/6118/US6118591A/table-7,US/6118/US6118591A/table-8,cylinder mirror and the spaces around it differ,kept
+US/6064/US6064417A/f-theta-lens,US/5835/US5835280A/lens-70,,left out
+US/4456/US4456340A/master-lens,US/4468/US4468099A/example-4,1.159 times larger,left out
+US/4992/US4992809A/example-8,US/5225/US5225927A/example-8,,left out
+US/4992/US4992809A/example-9,US/5225/US5225927A/example-9,,left out
+US/5760/US5760970A/embodiment-5,US/5745/US5745299A/embodiment-2,other rounding,left out
+US/6094/US6094312A/lens-table-1,US/5847/US5847882A/example-1,,left out
+US/6351/US6351332B1/embodiment-16,US/6144/US6144493A/embodiment-16,,left out
+US/6351/US6351332B1/embodiment-8,US/6144/US6144493A/embodiment-8,aspheric terms differ,left out
+US/6456/US6456443B2/example-10,US/6229/US6229655B1/example-10,,left out
+US/6456/US6456443B2/example-15,US/6229/US6229655B1/example-15,aspheric terms differ,left out
+US/6456/US6456443B2/example-8,US/6229/US6229655B1/example-8,,left out
+US/6456/US6456443B2/example-9,US/6229/US6229655B1/example-9,,left out
+US/6825/US6825989B2/example-13,US/6594/US6594087B2/example-13,,left out
+US/6825/US6825989B2/example-25,US/6594/US6594087B2/example-25,,left out
+US/6825/US6825989B2/example-9,US/6594/US6594087B2/example-9,,left out
+US/6124/US6124984A/embodiment-6,US/6504/US6504655B2/table-3,size differ,kept
+US/6144/US6144493A/embodiment-8,US/6351/US6351332B1/embodiment-12,air spaces and aspheric terms differ,kept
+US/5986/US5986820A/example-7,US/5745/US5745300A/example-7,,left out
+US/6031/US6031561A/lens-70,US/5835/US5835280A/lens-70,,left out
+US/6055/US6055105A/example-5,US/6055/US6055105A/example-8,aspheric terms differ,kept
+US/6924/US6924936B2/table-2,US/6924/US6924936B2/table-3,air spaces differ,kept

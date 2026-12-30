@@ -33,7 +33,7 @@ around the lens and takes in more than 100 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.55 in front of surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 51.1 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -68,7 +68,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Stop: the text says that the stop stands in front of the triplet; its distance is not printed.
 - The indices of the elements 1 and 3 are printed 1.583 and 1.805, with the Abbe numbers 46.5 and
   39.6. The glasses with these numbers have 1.58267 and 1.80440. With them the focal length is 15.04
   mm, with the printed ones 15.11 mm.

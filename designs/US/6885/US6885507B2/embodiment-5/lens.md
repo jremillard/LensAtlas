@@ -32,7 +32,7 @@ at f/5 to 13.6, with a half field of 41.5 to 11.5 degrees. The table gives 4 pos
 ## System
 
 - Object at infinity.
-- Stop: surface 8.
+- Stop: 0.4 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -55,7 +55,7 @@ at f/5 to 13.6, with a half field of 41.5 to 11.5 degrees. The table gives 4 pos
 | 5 | -13.8 | 1.2 | 1.84666 / 23.8 | element 4 |
 | 6 | -65 | 0.1 | air |  |
 | 7 | 34.336 | 2.78 | 1.72752 / 40.3 | element 5 |
-| 8 | -20.966 | d8 | air | stop, asphere |
+| 8 | -20.966 | d8 | air | asphere |
 | 9 | -724.931 | 2.66 | 1.58547 / 29.9 | element 6, asphere |
 | 10 | -20.439 | 3.11 | air | asphere |
 | 11 | -9.4 | 1.4 | 1.7725 / 49.6 | element 7 |
@@ -88,6 +88,5 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The stop is 0.40 mm behind surface 8.
 - Between 50 and 70 mm the first two lens groups move closer together.
 - The table was read by an AI from the text of the patent and traced before it was taken.

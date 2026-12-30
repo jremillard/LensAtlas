@@ -1,0 +1,74 @@
+# Endoscope objective, 2 elements, 0.58 mm, f/5.2
+
+- lens: US6256155B1/embodiment-30
+- source: US6256155B1
+- example: Embodiment 30 in text.md
+- type: endoscope objective
+- elements: 2
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 0.58
+- f_number: 5.2
+- half_field_deg: 60.15
+- magnification: -0.05388
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+An objective for endoscopes by Olympus Optical Co., Ltd. from the patent "Objective optical system".
+It has 2 elements with spherical surfaces only and a block of glass, which stands for the prism that
+turns the direction of view. The focal length is 0.58 mm at f/5.2, with a half field of 60.15
+degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+
+## System
+
+- Object at a distance of 10 from surface 1.
+- Stop: surface 5.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 60.15 degrees.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0.3 | 1.883 / 40.76 | element 1 |
+| 2 | 0.8285 | 0.7 | air |  |
+| 3 | infinity | 4.339 | 1.883 / 40.76 |  |
+| 4 | infinity | 0.2 | air |  |
+| 5 | infinity | 0.05 | air | stop |
+| 6 | 1.2429 | 0.5523 | 1.883 / 40.76 | element 2 |
+| 7 | 8.8763 | 0.1 | air |  |
+| 8 | infinity | 0.4 | 1.52287 / 59.89 |  |
+| 9 | infinity | 1.2684 | air |  |
+| 10 | infinity | 0.5 | 1.51633 / 64.14 |  |
+| 11 | infinity | 0.4 | 1.51633 / 64.14 |  |
+| 12 | infinity | 0.0374884 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 0.58 | mm | 0.00232 | printed | Embodiment 30 in text.md |
+| ih | image height of the chief ray, magnitude | 60.15 deg | 0.5 | mm | 0.01 | printed | table of Embodiment 30 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The object distance, 10 mm, is printed. The magnification and the last thickness are calculated
+  from it.
+- The table was read by an AI from the text of the patent and traced before it was taken.

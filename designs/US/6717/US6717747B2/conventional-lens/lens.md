@@ -1,4 +1,4 @@
-# Camera lens, 3 elements, 4.1239 mm
+# Camera lens, 3 elements, 4.1239 mm, f/2.2
 
 - lens: US6717747B2/conventional-lens
 - source: US6717747B2
@@ -10,13 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.1239
+- f_number: 2.2
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A camera lens by Enplas Corporation from the patent "Image pickup lens". It has 3 elements and 2
-aspheric surfaces. The focal length is 4.1239 mm.
+aspheric surfaces. The focal length is 4.1239 mm
+at f/2.2, with a half field of 30 degrees.
 
 ## Conventions
 
@@ -30,8 +33,8 @@ aspheric surfaces. The focal length is 4.1239 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 30 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -51,7 +54,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 |
 |---|---|---|---|
 | 2 | 1468.005 | -1.31273E-02 | -7.674194E-03 |
-| 3 | -1.315709 | -4.2635E-02 | -1.495094E-03 |
+| 3 | -1.315709 | -4.2635E-03 | -1.495094E-03 |
 
 ## Expected results
 
@@ -65,4 +68,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints f = 4.10 mm, F = 2.2 and a full angle of 60.0 degrees above the table. The table
+  itself gives 4.124 mm, so the printed focal length is not compared.
+- Misprint corrected: `A` (A4) of surface 3 is printed as -4.2635e-2. With it the lens has a spot
+  of light 0.4 mm wide on the axis; with -4.2635e-3 it is 0.02 mm over the whole field.
 - The table was read by an AI from the text of the patent and traced before it was taken.

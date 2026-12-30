@@ -1,4 +1,4 @@
-# Folded zoom lens with 5 freeform mirrors, 1.7x, 36 to 21.6 degrees
+# Folded zoom lens with 5 freeform mirrors, 1.7x, 41.6 to 21.6 degrees
 
 - lens: US6270224B1/embodiment-3
 - source: US6270224B1
@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 3
 - object: infinity
-- half_field_deg: 23.4
+- half_field_deg: 25.4
 - wavelength_um: 0.58756
 - reading: AI
 
@@ -43,14 +43,14 @@ plane. By Canon, from the patent "Optical system and optical apparatus having th
 - Object at infinity.
 - Stop: surface 26.
 - Aperture: see the table.
-- Fields, field angle in deg as (x, y): (0, 0), (0, 18), (0, -18), (15.9, 0).
+- Fields, field angle in deg as (x, y): (0, 0), (0, 20.8), (0, -20.8), (15.9, 0).
 - Wavelengths: 0.58756 um. The main one is 0.58756 um.
 - Rays are aimed at the stop.
 - Image: surface 38, plane.
 
 | position | d14 | d25 | d37 | stop diameter | half field y (deg) | half field x (deg) |
 |---|---|---|---|---|---|---|
-| 1 | -19.02 | -3.9 | -1.4 | 1.89 | 18 | 15.9 |
+| 1 | -19.02 | -3.9 | -1.4 | 1.89 | 20.8 | 15.9 |
 | 2 | -8.04 | -6.12 | -10.16 | 1.75 | 14.2 | 10.8 |
 | 3 | -6.5 | -4.1 | -13.72 | 2.01 | 10.8 | 8.1 |
 
@@ -114,6 +114,7 @@ Materials are index / Abbe number.
 | x^4 y^1 | -2.226680E-08 | 0.00402124 | 1.398030E-06 | 3.235270E-05 | 5.113840E-06 |
 | x^2 y^3 | 1.756060E-06 | -0.00318296 | -1.196500E-06 | 4.964330E-05 | 8.683140E-06 |
 | x^0 y^5 | 3.122370E-07 | 5.023660E-04 | -2.583620E-06 | 1.493200E-05 | 2.157160E-06 |
+| x^6 y^0 | -1.049430E-06 | -6.858530E-03 | -3.276290E-07 | -1.340010E-06 | 3.401000E-07 |
 | x^4 y^2 | -1.080820E-06 | -0.00168283 | 2.621350E-06 | -1.679390E-06 | 1.143620E-06 |
 | x^2 y^4 | -6.512980E-07 | 1.156000E-06 | 1.462090E-06 | -7.733490E-06 | -9.773880E-08 |
 | x^0 y^6 | -2.045040E-07 | -0.00122075 | -4.965750E-07 | -2.370060E-06 | 7.705330E-09 |
@@ -131,7 +132,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| x1 | half of the picture along x, x of the middle ray | position 1, field (15.9, 0) | 1.333 | mm | 0.16 | printed | head of the table |
+| y1 | half of the picture along y, half the distance between the y of the two middle rays | position 1, fields (0, 20.8) and (0, -20.8) | 1.777 | mm | 0.089 | printed | head of the table |
+| x1 | half of the picture along x, x of the middle ray | position 1, field (15.9, 0) | 1.333 | mm | 0.067 | printed | head of the table |
 | y2 | half of the picture along y, half the distance between the y of the two middle rays | position 2, fields (0, 14.2) and (0, -14.2) | 1.777 | mm | 0.089 | printed | head of the table |
 | x2 | half of the picture along x, x of the middle ray | position 2, field (10.8, 0) | 1.333 | mm | 0.067 | printed | head of the table |
 | y3 | half of the picture along y, half the distance between the y of the two middle rays | position 3, fields (0, 10.8) and (0, -10.8) | 1.777 | mm | 0.089 | printed | head of the table |
@@ -144,11 +146,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Field: the patent prints 20.8 degrees along y for the wide end. In the trace a part of the light
-  at more than 18 degrees misses a surface, so 18 is used here. The two other positions reach
-  their printed fields.
+- At the wide end the start height of a ray must be searched in small steps of the angle, or the
+  search leaves the surfaces. Then all printed fields reach the image.
 - Check: rays were traced through the stop to the image. In the three positions they meet within
-  0.008 to 0.103, 0.002 to 0.018, 0.017 to 0.033 mm (rms diameter).
+  0.022 to 0.047, 0.002 to 0.019, 0.018 to
+  0.034 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
 | f1 | focal length: height of a ray that comes in parallel to the axis, divided by the tangent of its angle to the middle ray behind the last surface | position 1, ray close to the axis, in x | 4.67 | mm | 0.05 | printed | text |

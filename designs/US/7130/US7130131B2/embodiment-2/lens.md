@@ -28,7 +28,7 @@ elements and 1 aspheric surface. The focal length is 77 to 147 mm. The table giv
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 15.
 - Aperture: 40 mm diameter at the stop.
 - Field: object heights up to 8.89.

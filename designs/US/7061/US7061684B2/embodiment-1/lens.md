@@ -50,7 +50,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | 0.3151 | -1.304E-04 | -7.9908E-07 | 4.0073E-08 | 5.0867E-10 |
+| 3 | 0.3151 | -1.304E-04 | -7.9908E-07 | 4.0073E-08 | -5.0867E-10 |
 
 ## Expected results
 
@@ -71,6 +71,7 @@ Materials are index / Abbe number.
   be changed to set it.
 - Field: the text gives the diagonal of the visible picture as 6.72 mm. Half of it is used here.
 - Aperture: the eye pupil of 4 mm is the one that the text assumes for condition (4).
-- **Doubtful values:** A10 of surface 3 is printed as +5.0867 x 10^-10. The other two embodiments
-  have nearly the same surface and -6.2 and -6.0 x 10^-10, so a minus sign may be missing.
+- **Misprint corrected:** A10 of surface 3 is printed as +5.0867 x 10^-10. The other two embodiments
+  have nearly the same surface and -6.2 and -6.0 x 10^-10. With the minus sign the image of the edge
+  of the field is as sharp as in those two, with the plus sign it is nine times as wide.
 - The table was read by an AI from the text of the patent and traced before it was taken.

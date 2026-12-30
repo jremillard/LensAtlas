@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 4 | -0.390916 | -3.33119E-04 | -7.91113E-06 | 2.10942E-07 | -1.05499E-10 |
+| 4 | -0.390916 | -3.33119E-04 | -7.91113E-06 | 2.10942E-07 | -1.05499E-08 |
 | 8 | -0.0946819 | -1.82568E-04 | -1.25225E-06 | -3.68305E-08 | -1.18383E-09 |
 | 13 | 0 | -5.99418E-04 | -2.53415E-05 | -1.58225E-07 | -1.36821E-07 |
 
@@ -90,4 +90,7 @@ Materials are index / Abbe number.
 
 - The last block is the filter and cover glass. The patent does not print the distance from there to
   the sensor.
+- Misprint corrected: `G` (A10) of surface 4 is printed as -1.05499e-10. The other embodiments have
+  -0.6e-8 to -1.7e-8 there. With -1.05499e-8 the spot of light at the edge of the field is 31
+  instead of 207 micrometers wide at the short end.
 - The table was read by an AI from the text of the patent and traced before it was taken.

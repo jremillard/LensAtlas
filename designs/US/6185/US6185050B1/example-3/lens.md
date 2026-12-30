@@ -87,6 +87,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  3: A6, A8, A10). With them the light on the axis is less sharp than without (rms radius 0.016 mm
+  at the short and 0.066 mm at the long position). A misprint is possible, but none could be proven,
+  so the terms stand as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
@@ -94,5 +98,3 @@ Materials are index / Abbe number.
   8, 10 and 12 beside them. The powers are used.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 34.5649). The
   patent means something else, or the number was misread.
-- With the printed terms of surface 3 the picture is sharper over most of the field but less sharp on
-  the axis than without them, and less sharp than the other examples. One number may be a misprint.

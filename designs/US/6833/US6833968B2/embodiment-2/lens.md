@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.74
 - f_number: 2.8
+- half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -33,7 +34,7 @@ diaphragm against stray light, a weak plastic lens and the cover glass of the se
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: 32 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -65,6 +66,8 @@ Materials are the refractive index / Abbe number, where printed.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.74 | mm | 0.015 | printed | Embodiment 2, table 2 in text.md |
 | bf | paraxial focus from the last surface |  | 1.2159 | mm | 0.02244 | printed | Embodiment 2, table 2 in text.md |
+| f_L1 | focal length of lens 1 |  | 3.98 | mm | 0.0159 | printed | description of embodiment 2 in text.md |
+| f_L2 | focal length of lens 2 |  | -38.38 | mm | 0.154 | printed | description of embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -72,6 +75,7 @@ Materials are the refractive index / Abbe number, where printed.
 
 ## Notes
 
+- The text says that the picture height of 2.3 mm corresponds to a half field of 32 degrees.
 - The text of the table prints each radius one line too high: the stop has the radius of the first
   lens face, and the last flat face of the lens has none. Moved down by one line, the radii fit the
   drawing (two bent lenses, a second diaphragm between them) and give the printed focal length and

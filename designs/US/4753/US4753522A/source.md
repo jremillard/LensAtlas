@@ -22,3 +22,4 @@
 - [example-1-cold](example-1-cold/lens.md)
 - [example-2](example-2/lens.md)
 - [example-2-hot](example-2-hot/lens.md)
+- [example-2-cold](example-2-cold/lens.md)

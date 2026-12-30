@@ -92,4 +92,5 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A10 of surface 12 is printed as "A.sub.10--1.93115", with a dash instead of the equals sign.
 - The table was read by an AI from the text of the patent and traced before it was taken.

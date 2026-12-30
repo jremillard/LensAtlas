@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 100
 - f_number: 3.5
+- half_field_deg: 31.5
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,9 +33,9 @@ with one aspheric face. It makes the lens shorter than its focal length.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 6. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: 31.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -61,6 +62,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | Embodiment 1 in text.md |
+| f_123 | focal length of the first three components |  | 70.308 | mm | 0.281 | printed | Embodiment 1 in text.md |
+| f_4 | focal length of the fourth component |  | -145.663 | mm | 0.583 | printed | Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -68,6 +71,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The place of the stop is not printed. Behind surface 6 the light over the whole field is by far
+  the sharpest, so this surface is used for drawings and ray traces.
+- The half field is half of the "around 63 degrees" that the text names for all embodiments.
 - The table is scaled to a focal length of 100 mm.
 - The printed telephoto ratio and the focal lengths of the first three components and of the fourth
   follow from the table.

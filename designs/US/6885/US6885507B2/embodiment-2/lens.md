@@ -32,7 +32,7 @@ f/5.3 to 11.8, with a half field of 41.8 to 12.5 degrees. The table gives 4 posi
 ## System
 
 - Object at infinity.
-- Stop: surface 7.
+- Stop: 0.4 behind surface 7, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -54,7 +54,7 @@ f/5.3 to 11.8, with a half field of 41.8 to 12.5 degrees. The table gives 4 posi
 | 4 | -10.462 | 1 | 1.84666 / 23.9 | element 3 |
 | 5 | -34.053 | 0.1 | air |  |
 | 6 | 52.116 | 2.5 | 1.6935 / 53.2 | element 4 |
-| 7 | -14.943 | d7 | air | stop, asphere |
+| 7 | -14.943 | d7 | air | asphere |
 | 8 | -42.648 | 2.5 | 1.80518 / 25.4 | element 5, asphere |
 | 9 | -21.025 | 3.27 | air | asphere |
 | 10 | -9.2 | 1.4 | 1.7725 / 49.6 | element 6 |
@@ -90,6 +90,5 @@ Materials are index / Abbe number.
 - The sign of `A8` of surface 7 is printed as + (0.90010 x 10^-8) and was read as -. With + the rays
   at the edge of the full aperture go astray at the long focal length (error 29 mm); with - they
   behave as in the other embodiments.
-- The stop is 0.40 mm behind surface 7.
 - Between 50 and 70 mm the first two lens groups move closer together.
 - The table was read by an AI from the text of the patent and traced before it was taken.

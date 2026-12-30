@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 2
 - object: infinity
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -23,7 +23,7 @@ diffractive face, given for comparison; it shows stronger color fringes.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm), the Abbe number is that of the d line.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is
   the distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -77,6 +77,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the indices of all examples are those of the e line (546.1 nm). The head said
+  the d line before.
 - The magnification is printed for an object nearby. For a far object the table gives 0.369 and
   0.840, for one at 3 m, compared with the naked eye at the same place, about 2 percent more. That
   is within 1.5 percent of the printed values.

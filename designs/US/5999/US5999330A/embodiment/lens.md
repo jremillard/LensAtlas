@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 25.75 to 72.82
 - f_number: 5.8 to 7.9
+- half_field_deg: 33 to 13
 - wavelength_um: 0.5461
 - reading: AI
 
 ## Description
 
 A zoom lens by Eastman Kodak Company from the patent "Zoom lens". It has 5 elements and 3 aspheric
-surfaces. The focal length is 25.75 to 72.82 mm at f/5.8 to 7.9. The table gives 5 positions.
+surfaces. The focal length is 25.75 to 72.82 mm at f/5.8 to 7.9, with a half field of 33 to 13
+degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -32,16 +34,16 @@ surfaces. The focal length is 25.75 to 72.82 mm at f/5.8 to 7.9. The table gives
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d5 | d9 | d11 |
-|---|---|---|---|---|---|
-| 1 | 25.75 | 5.8 | 2.551 | 8.49 | 5.94 |
-| 2 | 33.39 | 6.55 | 5.042 | 5.999 | 11.54 |
-| 3 | 43.3 | 7.14 | 7.12 | 3.921 | 18.69 |
-| 4 | 56.15 | 7.79 | 8.838 | 2.203 | 27.87 |
-| 5 | 72.82 | 7.9 | 10.247 | 0.794 | 39.67 |
+| position | focal length | F-number | d5 | d9 | d11 | half field (deg) |
+|---|---|---|---|---|---|---|
+| 1 | 25.75 | 5.8 | 2.551 | 8.49 | 5.94 | 33 |
+| 2 | 33.39 | 6.55 | 5.042 | 5.999 | 11.54 | not given |
+| 3 | 43.3 | 7.14 | 7.12 | 3.921 | 18.69 | 22 |
+| 4 | 56.15 | 7.79 | 8.838 | 2.203 | 27.87 | not given |
+| 5 | 72.82 | 7.9 | 10.247 | 0.794 | 39.67 | 13 |
 
 ## Prescription
 
@@ -88,7 +90,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Field: claim 5 says that half the field is at least 30 degrees, without naming the position.
+- The half fields of 33, 22 and 13 degrees are printed in the description of the plots, for the
+  wide, the middle and the long setting. The middle one is taken as position 3: only there it gives
+  nearly the same picture height as the ends.
 - The powers of ten of the aspheric terms are printed as e^-4 and so on.
 - Stop diameters at the five positions: 3.65, 4.2, 5.00, 5.97 and 7.71 mm.
 - The focal lengths from the table are 25.77, 33.41, 43.33, 56.18 and 72.83 mm, about 0.02 mm above

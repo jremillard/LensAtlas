@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | -1.08887 | 0 | 0 | 0 | 0 |
+| 2 | -1.08887 | 1.80057E-05 | -1.43826E-06 | 1.46413E-08 | -1.52379E-10 |
 | 10 | -0.884982 | -8.76118E-05 | -6.35206E-06 | 3.80462E-07 | -1.89851E-08 |
 
 ## Expected results
@@ -91,6 +91,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: A4 (B) of surface 2 is printed as -1.80057e-05. With +1.80057e-05 the light at
+  0.8 of the half field meets within 4 micrometers (rms) at the wide end and 3 at the long end; as
+  printed it is 33 and 9.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

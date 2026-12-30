@@ -103,4 +103,6 @@ Materials are index / Abbe number.
 - The first half field is that of the wide end. The pupil of the eye has 4 mm.
 - The blocks of glass are prisms, drawn straight; the field frame is surface 11.
 - The same table is printed in US6862411B2 and US6973266B2 and was compared with them.
+- Rays traced back from the pupil of the eye meet in the far field within 5 minutes of arc, as the
+  eye sees it, up to 0.9 of the half field at all three positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.
