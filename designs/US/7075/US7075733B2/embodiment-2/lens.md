@@ -61,7 +61,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | 20.744 | 0.73 | 1.84666 / 23.8 | element 5 |
 | 10 | 8.821 | 2.65 | 1.696797 / 55.5 | element 6 |
 | 11 | -16.616 | d11 | air |  |
-| 12 | 20.287 | 2.21 | 1.589129 / 61.3 | element 7 |
+| 12 | 20.287 | 2.21 | 1.589129 / 61.3 | element 7, asphere |
 | 13 | -2587.247 | d13 | air |  |
 | 14 | infinity | 2 | 1.51633 / 64.1 |  |
 | 15 | infinity | d15 | air | to the image |
@@ -72,6 +72,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 3 | 0 | 1.7506E-04 | 2.03087E-06 | -3.81094E-08 | 1.65002E-09 |
 | 6 | -1.65377 | 5.70807E-04 | 1.04001E-07 | 4.58874E-08 | 0 |
+| 12 | 0 | -2.4356E-05 | -2.26966E-08 | 4.72288E-09 | -3.66244E-11 |
 
 ## Expected results
 
@@ -87,6 +88,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The terms of surface 12 stand in the text without the name of the surface. They follow those of
+  surface 6, and the asterisk at R12 marks it as the third asphere.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
