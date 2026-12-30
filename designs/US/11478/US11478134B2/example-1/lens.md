@@ -18,8 +18,8 @@
 ## Description
 
 An endoscope objective by OLYMPUS CORPORATION from the patent "Stereoscopic-vision endoscope optical
-system and endoscope using the same". It has 45 elements with spherical surfaces only. The focal
-length is 4 mm at f/6.1.
+system and endoscope using the same". It has 45 elements and 2 aspheric surfaces. The focal length
+is 4 mm at f/6.1.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ length is 4 mm at f/6.1.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 65.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 2.7.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -165,3 +165,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Folding prisms: the patent turns surfaces 72, 73, 87 and 88 by 45 degrees. They are mirrors or
+  cemented faces in prisms of one glass, and the file gives the light path unfolded. Surface 71 is
+  decentered by -0.15; the file leaves that out.

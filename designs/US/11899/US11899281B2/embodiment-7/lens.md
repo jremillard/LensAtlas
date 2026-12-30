@@ -1,24 +1,25 @@
-# Miniature camera lens, 7 elements, 4.45 mm
+# Wide-angle lens, 7 elements, 4.45 mm, f/1.87
 
 - lens: US11899281B2/embodiment-7
 - source: US11899281B2
 - example: Embodiment 7, in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 7
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.45
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.87
+- half_field_deg: 50.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens".
-It has 7 elements and 14 aspheric surfaces. The focal length is 4.45 mm.
+A wide-angle lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens". It has
+7 elements and 14 aspheric surfaces. The focal length is 4.45 mm at f/1.87, with a half field of
+50.15 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 4.45 mm.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 50.15 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -60,39 +61,22 @@ It has 7 elements and 14 aspheric surfaces. The focal length is 4.45 mm.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 98.101 | 1.2063E-02 | 2.0476E-03 | -1.5965E-03 | 5.5889E-04 | -8.9715E-05 | 0 | 0 |
-| 2 | -98.1564 | 2.7714E-02 | -3.4572E-03 | 1.2893E-03 | 6.6993E-05 | -9.0553E-05 | 0 | 0 |
-| 3 | -0.4531 | 3.3348E-03 | -1.3662E-02 | 2.6028E-02 | -3.9866E-02 | 3.5096E-02 | -1.6481E-02 | 3.2493E-03 |
-| 4 | -51.8357 | 2.7996E-02 | -6.7856E-02 | 8.0037E-02 | -8.1854E-02 | 5.8855E-02 | -2.5123E-02 | 5.3075E-03 |
-| 6 | -23.1466 | -2.5919E-02 | -1.6294E-02 | 1.5143E-02 | -3.2473E-02 | 4.5499E-02 | -4.0256E-02 | 2.0106E-02 |
-| 7 | 11.556 | -2.9674E-02 | -2.9358E-03 | -1.833E-02 | 3.2897E-02 | -3.4786E-02 | 2.2959E-02 | -8.3499E-03 |
-| 8 | 2.6732 | -7.7419E-02 | 8.5639E-02 | -2.5633E-01 | 4.5873E-01 | -5.3729E-01 | 4.1327E-01 | -1.9769E-01 |
-| 9 | 9.6063 | -8.0304E-02 | 1.1155E-01 | -1.5086E-01 | 1.319E-01 | -7.6824E-02 | 2.9676E-02 | -7.2388E-03 |
-| 10 | 19.1112 | -9.5694E-02 | 1.5599E-01 | -1.2859E-01 | 6.4979E-02 | -2.0864E-02 | 4.067E-03 | -4.1391E-04 |
-| 11 | -2.4378 | -2.1981E-03 | 3.3007E-03 | 1.1838E-03 | -5.4673E-03 | 4.5416E-03 | -1.8058E-03 | 3.8912E-04 |
-| 12 | 73.9504 | 1.0786E-01 | -7.0077E-02 | 2.2766E-02 | -5.1698E-03 | 9.4828E-04 | -1.5618E-04 | 2.0078E-05 |
-| 13 | -0.0087 | 7.0185E-02 | -5.66E-02 | 1.9899E-02 | -4.541E-03 | 6.9967E-04 | -7.1877E-05 | 4.7052E-06 |
-| 14 | -7.3627 | -3.7231E-02 | -1.5811E-02 | 8.0772E-03 | -1.5507E-03 | 1.6724E-04 | -1.0979E-05 | 4.3621E-07 |
-| 15 | -3.4997 | -4.7276E-02 | 6.5981E-03 | -3.5499E-04 | 3.8565E-06 | -1.3905E-06 | 2.9717E-07 | -2.179E-08 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 1 | 0 | 0 |
-| 2 | 0 | 0 |
-| 3 | 0 | 0 |
-| 4 | 0 | 0 |
-| 6 | -4.1576E-03 | 0 |
-| 7 | 1.2484E-03 | 0 |
-| 8 | 5.2792E-02 | -5.9535E-03 |
-| 9 | 9.928E-04 | -5.5648E-05 |
-| 10 | 9.5485E-06 | 1.2246E-06 |
-| 11 | -4.3878E-05 | 2.0341E-06 |
-| 12 | -1.5435E-06 | 5.0095E-08 |
-| 13 | -1.769E-07 | 2.8965E-09 |
-| 14 | -9.6652E-09 | 9.1816E-11 |
-| 15 | 7.1514E-10 | -8.9888E-12 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 98.101 | 1.2063E-02 | 2.0476E-03 | -1.5965E-03 | 5.5889E-04 | -8.9715E-05 | 0 | 0 | 0 | 0 |
+| 2 | -98.1564 | 2.7714E-02 | -3.4572E-03 | 1.2893E-03 | 6.6993E-05 | -9.0553E-05 | 0 | 0 | 0 | 0 |
+| 3 | -0.4531 | 3.3348E-03 | -1.3662E-02 | 2.6028E-02 | -3.9866E-02 | 3.5096E-02 | -1.6481E-02 | 3.2493E-03 | 0 | 0 |
+| 4 | -51.8357 | 2.7996E-02 | -6.7856E-02 | 8.0037E-02 | -8.1854E-02 | 5.8855E-02 | -2.5123E-02 | 5.3075E-03 | 0 | 0 |
+| 6 | -23.1466 | -2.5919E-02 | -1.6294E-02 | 1.5143E-02 | -3.2473E-02 | 4.5499E-02 | -4.0256E-02 | 2.0106E-02 | -4.1576E-03 | 0 |
+| 7 | 11.556 | -2.9674E-02 | -2.9358E-03 | -1.833E-02 | 3.2897E-02 | -3.4786E-02 | 2.2959E-02 | -8.3499E-03 | 1.2484E-03 | 0 |
+| 8 | 2.6732 | -7.7419E-02 | 8.5639E-02 | -2.5633E-01 | 4.5873E-01 | -5.3729E-01 | 4.1327E-01 | -1.9769E-01 | 5.2792E-02 | -5.9535E-03 |
+| 9 | 9.6063 | -8.0304E-02 | 1.1155E-01 | -1.5086E-01 | 1.319E-01 | -7.6824E-02 | 2.9676E-02 | -7.2388E-03 | 9.928E-04 | -5.5648E-05 |
+| 10 | 19.1112 | -9.5694E-02 | 1.5599E-01 | -1.2859E-01 | 6.4979E-02 | -2.0864E-02 | 4.067E-03 | -4.1391E-04 | 9.5485E-06 | 1.2246E-06 |
+| 11 | -2.4378 | -2.1981E-03 | 3.3007E-03 | 1.1838E-03 | -5.4673E-03 | 4.5416E-03 | -1.8058E-03 | 3.8912E-04 | -4.3878E-05 | 2.0341E-06 |
+| 12 | 73.9504 | 1.0786E-01 | -7.0077E-02 | 2.2766E-02 | -5.1698E-03 | 9.4828E-04 | -1.5618E-04 | 2.0078E-05 | -1.5435E-06 | 5.0095E-08 |
+| 13 | -0.0087 | 7.0185E-02 | -5.66E-02 | 1.9899E-02 | -4.541E-03 | 6.9967E-04 | -7.1877E-05 | 4.7052E-06 | -1.769E-07 | 2.8965E-09 |
+| 14 | -7.3627 | -3.7231E-02 | -1.5811E-02 | 8.0772E-03 | -1.5507E-03 | 1.6724E-04 | -1.0979E-05 | 4.3621E-07 | -9.6652E-09 | 9.1816E-11 |
+| 15 | -3.4997 | -4.7276E-02 | 6.5981E-03 | -3.5499E-04 | 3.8565E-06 | -1.3905E-06 | 2.9717E-07 | -2.179E-08 | 7.1514E-10 | -8.9888E-12 |
 
 ## Expected results
 
@@ -111,3 +95,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 4.40974). The
   patent means something else, or the number was misread.
+- F-number: from the table of f/EPD.

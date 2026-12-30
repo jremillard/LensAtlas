@@ -32,7 +32,7 @@ a half field of 31.73 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.73 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 15, 17, 19 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- For a near object three spaces change: d15 2.00 to 8.25, d17 11.44 to 3.80, d19 2.00 to 3.39. The
+  distance of that object is not printed.

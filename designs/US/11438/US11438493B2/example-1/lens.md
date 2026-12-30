@@ -70,3 +70,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 10.2092). The
   patent means something else, or the number was misread.
+- One lens of an array: the other lenses of the same example, AB(2, 2) with a focal length of 16.29
+  and AB(1, 2) with 19.99, are not in this file.
+- Stop: the text has only a field stop in the intermediate image of the objective in front.

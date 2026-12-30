@@ -70,3 +70,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- A converter works only behind its master lens, so there is no own stop and field. Magnification in
+  the patent: 2.
