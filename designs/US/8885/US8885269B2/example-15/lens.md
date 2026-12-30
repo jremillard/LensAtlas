@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.76 mm, f/2.01
+# Miniature camera lens, 5 elements, 3.73 mm, f/2
 
 - lens: US8885269B2/example-15
 - source: US8885269B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.76
-- f_number: 2.01
+- focal_length_mm: 3.73
+- f_number: 2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus
-including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.76 mm
-at f/2.01.
+including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.73 mm
+at f/2.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ at f/2.01.
 
 - Object at infinity.
 - Stop: 0.179 behind surface 1, as printed in the patent.
-- F-number 2.01 (focal length divided by entrance pupil diameter).
+- F-number 2 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
 
@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 | 2 | 11.41475 | -2.602348E-02 | 4.949839E-02 | -2.326016E-01 | -7.195935E-02 | 8.950806E-01 | -8.288637E-01 | -1.1873E+00 | 2.152353E+00 | -6.369767E-01 | 6.342884E-01 | -1.907689E+00 | -1.618794E-01 | 3.044418E+00 | -2.43068E+00 | 5.945957E-01 |
 | 3 | -44.07906 | 1.401059E-03 | -1.272296E-01 | 2.147625E-01 | -2.649255E+00 | 1.640777E+01 | -5.531488E+01 | 1.015227E+02 | -7.953762E+01 | -4.279835E+01 | 1.361115E+02 | -7.153256E+01 | -5.257944E+01 | 7.93455E+01 | -3.377276E+01 | 4.580785E+00 |
 | 4 | -12.31747 | -1.78083E-02 | -9.001265E-02 | 7.122426E-01 | -2.35242E+00 | 3.573598E+00 | -1.894699E+00 | -9.211671E-01 | 9.484434E-01 | -7.09765E-01 | 2.940502E+00 | -2.454394E+00 | -1.092824E+00 | 2.22695E+00 | -8.561785E-01 | 6.503408E-02 |
-| 5 | -3.567377 | -7.730697E-02 | 9.948377E-02 | -3.413315E-01 | 1.806301E-01 | 7.402249E-01 | -9.245629E-01 | -1.967446E-01 | 5.095818E-01 | 2.590837E-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 5 | -3.567377 | -7.730697E-02 | 9.948377E-02 | -3.413315E-01 | 1.806301E-01 | 7.402249E-01 | -9.245629E-01 | -1.967446E-01 | 5.095818E-01 | 2.590837E-01 | -2.303319E-01 | -1.79709E-01 | -3.453064E-02 | 2.084775E-01 | -7.327978E-02 | -1.908237E-03 |
 | 6 | -50.06128 | 2.663676E-02 | -4.074728E-01 | 8.008049E-01 | -1.094733E+00 | 6.945347E-01 | 1.405393E-01 | -5.651447E-01 | 4.448564E-01 | -1.10668E-01 | -2.257454E-01 | 2.389085E-01 | 7.339123E-02 | -2.253947E-01 | 1.209604E-01 | -2.138528E-02 |
 | 7 | -32.15963 | 3.968477E-02 | -1.127304E-01 | 1.806688E-01 | 1.025398E-02 | -3.463652E-01 | 2.435023E-01 | 1.395872E-01 | -2.305921E-01 | 5.685009E-02 | 3.187587E-02 | -2.117584E-02 | 6.447444E-03 | 1.153045E-03 | -2.255612E-03 | 5.50053E-04 |
 | 8 | -5.136747 | -4.927098E-02 | 2.072801E-02 | 1.737332E-01 | -2.666521E-01 | 2.699485E-01 | -5.849633E-02 | -1.688684E-01 | 1.350083E-01 | -4.106567E-02 | 1.750486E-02 | -6.741205E-03 | -2.888105E-03 | 2.694169E-03 | -5.861937E-04 | 3.321785E-05 |
@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.76 | mm | 0.0313 | printed | TABLE-US-00029 or the text next to it |
+| f | focal length |  | 3.73 | mm | 0.0149 | printed | TABLE-US-00029 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,8 +82,8 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 85 percent of the aperture meet within 5.4 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
 - The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
   the rays meet.
+- Unclear: off the axis the rays do not meet although the values agree with the text of the patent.
+  At least two aspheric terms must be misprinted; it is not settled which. A3 of surface 4 is
+  printed with one digit less than all others (-1.78083E-02). The page image is needed.

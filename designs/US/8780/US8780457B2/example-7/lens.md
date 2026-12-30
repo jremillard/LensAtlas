@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 3.74
 - f_number: 2.25
-- half_field_deg: 18.8
+- half_field_deg: 37.3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Largan Precision Co., Ltd. from the patent "Optical photographing
 system". It has 6 elements and 12 aspheric surfaces. The focal length is 3.74 mm at f/2.25, with a
-half field of 18.8 degrees.
+half field of 37.3 degrees.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ half field of 18.8 degrees.
 - Object at infinity.
 - Stop: surface 1.
 - F-number 2.25 (focal length divided by entrance pupil diameter).
-- Half field: 18.8 degrees.
+- Half field: 37.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

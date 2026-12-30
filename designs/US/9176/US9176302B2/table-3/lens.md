@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.816 mm, f/2.4
+# Miniature camera lens, 5 elements, 3.816 mm, f/1.9
 
 - lens: US9176302B2/table-3
 - source: US9176302B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.816
-- f_number: 2.4
-- half_field_deg: 36.5
+- f_number: 1.9
+- half_field_deg: 36.35
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Technologies Pte, Ltd. from the patent "Imaging lens". It has 5
-elements and 10 aspheric surfaces. The focal length is 3.816 mm at f/2.4, with a half field of 36.5
+elements and 10 aspheric surfaces. The focal length is 3.816 mm at f/1.9, with a half field of 36.35
 degrees.
 
 ## Conventions
@@ -33,8 +33,8 @@ degrees.
 
 - Object at infinity.
 - Stop: 0.12 behind surface 1, as printed in the patent.
-- F-number 2.4 (focal length divided by entrance pupil diameter).
-- Half field: 36.5 degrees.
+- F-number 1.9 (focal length divided by entrance pupil diameter).
+- Half field: 36.35 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.816 | mm | 0.0153 | printed | TABLE-US-00003 or the text next to it |
-| ih | image height of the chief ray, magnitude | 36.5 deg | 2.856 | mm | 0.0571 | printed | TABLE-US-00003 or the text next to it |
+| ih | image height of the chief ray, magnitude | 36.35 deg | 2.856 | mm | 0.0571 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
 

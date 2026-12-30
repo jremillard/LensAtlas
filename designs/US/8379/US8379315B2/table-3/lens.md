@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 22.76
 - f_number: 3.54
+- half_field_deg: 11.22
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A camera lens by Samsung Electronics Co., Ltd. from the patent "Teleconverter lens system and
 photographing apparatus including the same". It has 14 elements and 6 aspheric surfaces. The focal
-length is 22.76 mm at f/3.54.
+length is 22.76 mm at f/3.54, with a half field of 11.22 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ length is 22.76 mm at f/3.54.
 - Object at infinity.
 - Stop: surface 16.
 - F-number 3.54 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 11.22 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

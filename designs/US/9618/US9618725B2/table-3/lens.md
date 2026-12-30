@@ -88,9 +88,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 85 percent of the aperture meet within 1.8 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.

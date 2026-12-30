@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | 10 | -1.0241 | -5.6E-02 | 4.35E-04 | 5.86E-04 | 7.61E-04 | -1.65E-03 | 4.67E-04 |
 | 11 | -0.72238 | 6.9092E-02 | -2.638E-02 | 1.8292E-02 | -5.31E-03 | 7.01E-04 | -3.9E-05 |
 | 12 | 0 | -2.191E-02 | 1.3075E-02 | -1E-03 | -4.7E-05 | 6.47E-06 | 1.55E-07 |
-| 13 | 15.1597 | -3.625E-02 | 8.696E-03 | -1.77E-03 | 2.16E-04 | -1.6E-05 | 5.53E-07 |
+| 13 | -15.1597 | -3.625E-02 | 8.696E-03 | -1.77E-03 | 2.16E-04 | -1.6E-05 | 5.53E-07 |
 
 ## Expected results
 
@@ -86,3 +86,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- K of surface 13 is printed as 15.1597. The other embodiments have negative values there, and only
+  -15.1597 gives a sharp picture. The minus sign is entered.

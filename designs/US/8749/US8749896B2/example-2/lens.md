@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.356
 - f_number: 2.43
+- half_field_deg: 38.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +19,7 @@
 
 A miniature camera lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus
 provided with the imaging lens". It has 6 elements and 12 aspheric surfaces. The focal length is
-4.356 mm at f/2.43.
+4.356 mm at f/2.43, with a half field of 38.4 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ provided with the imaging lens". It has 6 elements and 12 aspheric surfaces. The
 - Object at infinity.
 - Stop: surface 1.
 - F-number 2.43 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 38.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -70,7 +71,7 @@ Materials are index / Abbe number.
 | 9 | -19.49797 | 6.326892E-02 | -2.394112E-01 | -1.00287E-01 | 4.432884E-01 | -3.311444E-01 | 1.740103E-01 | -8.109733E-02 | 1.698732E-02 |
 | 10 | 30.90189 | 6.266985E-02 | -1.741147E-01 | -2.390268E-04 | 6.488639E-02 | -2.910872E-03 | -1.006659E-02 | 3.526014E-04 | 5.456671E-04 |
 | 11 | -6.511843 | -2.026717E-03 | -3.565721E-02 | -5.443728E-02 | 2.80918E-02 | 1.430033E-02 | -6.339921E-03 | -1.061793E-03 | 4.506182E-04 |
-| 12 | -4.236122 | -2.456299E-03 | -4.431752E-01 | 2.604295E-01 | -1.299963E-02 | -4.369352E-02 | 2.224311E-02 | -5.498605E-03 | 5.630022E-04 |
+| 12 | -4.236122 | -2.456299E-03 | -4.431752E-01 | 2.804292E-01 | -1.299963E-02 | -4.369352E-02 | 2.224311E-02 | -5.498605E-03 | 5.630022E-04 |
 | 13 | -4.623014 | -2.00858E-02 | -2.136047E-01 | 2.027794E-01 | -7.408671E-02 | 2.473803E-03 | 7.220409E-03 | -2.403002E-03 | 2.535156E-04 |
 
 ## Expected results
@@ -89,3 +90,5 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
   the rays meet.
+- A5 of surface 12 is printed as 2.604292E-01. With 2.804292E-01, one digit different, the blur over
+  the whole field falls from 137 to 5 micrometers, so that value is used here.

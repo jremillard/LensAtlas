@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3 mm
+# Miniature camera lens, 5 elements, 2.954 mm, f/2.88
 
 - lens: US8368786B2/table-4
 - source: US8368786B2
@@ -8,8 +8,10 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
-- focal_length_mm: 3
+- object: finite
+- focal_length_mm: 2.954
+- f_number: 2.88
+- half_field_deg: 30.092
 - wavelength_um: 0.5876
 - reading: program
 
@@ -18,7 +20,8 @@
 A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens including at
 least one lens block wherein a lens portion or lens portions are formed on a lens substrate, image
 pickup device, digital apparatus and manufacturing method of image pickup lens". It has 5 elements
-and 4 aspheric surfaces. The focal length is 3 mm.
+and 4 aspheric surfaces. The focal length is 2.954 mm at f/2.88, with a half field of 30.092
+degrees.
 
 ## Conventions
 
@@ -30,10 +33,10 @@ and 4 aspheric surfaces. The focal length is 3 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 850 from surface 1.
 - Stop: surface 2.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- F-number 2.88 (focal length divided by entrance pupil diameter).
+- Half field: 30.092 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -55,8 +58,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | -0.37084 | 4.7596E-02 | 1.0306E+00 | -5.8738E+00 | 2.1133E+01 | -4.5409E+01 | 5.6652E+01 | 4E+00 | 6.57E+01 | -3.2906E+02 |
-| 4 | 4.5387 | 1.0291E-02 | 3.3694E+00 | -2.2397E+01 | 5.8509E+01 | 0 | 0 | 0 | 0 | 0 |
+| 1 | -0.37084 | 4.7596E-02 | 1.0306E+00 | -5.8738E+00 | 2.1133E+01 | -4.5409E+01 | 5.6652E+01 | 0 | 0 | 0 |
+| 4 | 4.5387 | 1.0291E-02 | 3.3694E+00 | -2.2397E+01 | 5.8509E+01 | 6.57E+01 | -3.2906E+02 | 0 | 0 | 0 |
 | 5 | -147.55 | 7.7521E-03 | -5.7401E-01 | 9.6302E-01 | -7.0437E-01 | 9.8465E-02 | -1.602E-02 | 6.4661E-02 | 6.175E-02 | -4.4763E-02 |
 | 8 | -12.524 | -6.1843E-02 | -6.0965E-02 | 4.3801E-02 | -4.0477E-03 | -8.4558E-03 | 2.3313E-03 | 0 | 0 | 0 |
 
@@ -64,7 +67,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3 | mm | 0.601 | printed | TABLE-US-00004 or the text next to it |
+| f | focal length |  | 2.954 | mm | 0.06 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -74,3 +77,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The focal length calculated from the table is 2.904 mm, 1.7 percent less than the printed 2.954
+  mm. The printed focal lengths of the two lens groups are 3.060 and -15.530 mm; the table gives
+  3.015 and -15.527 mm. The picture is sharp over the whole field, so the fault is left open.

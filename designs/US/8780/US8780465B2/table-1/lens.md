@@ -29,7 +29,7 @@ camera". It has 5 elements and 10 aspheric surfaces. The focal length is 4.05 mm
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 2.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given.
 - Image: surface 13, plane.
@@ -84,6 +84,7 @@ Materials are index / Abbe number.
 - The table prints 0.69 for the last distance. There the rays do not meet: they come together 0.7776
   behind the last surface, and that distance is used here. The printed one may belong to another
   focus setting or be a misprint.
-- Rays in the inner 85 percent of the aperture meet within 4.3 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.
+- The text puts the aperture stop between lens 1 and lens 2 and gives no distance. Here it is the
+  rear surface of lens 1.
+- Unclear: rays far from the axis do not meet. The text names aspheric terms A to F but the table
+  ends with E, and the terms have only four decimals.

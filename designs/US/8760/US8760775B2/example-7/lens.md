@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.72 mm, f/2.79
+# Miniature camera lens, 5 elements, 3.71 mm, f/2.76
 
 - lens: US8760775B2/example-7
 - source: US8760775B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.72
-- f_number: 2.79
+- focal_length_mm: 3.71
+- f_number: 2.76
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus
-including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.72 mm
-at f/2.79.
+including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.71 mm
+at f/2.76.
 
 ## Conventions
 
@@ -31,8 +31,8 @@ at f/2.79.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 2.79 (focal length divided by entrance pupil diameter).
+- Stop: 0.13 behind surface 1, as printed in the patent.
+- F-number 2.76 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image: surface 13, plane.
 
@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.72 | mm | 0.0149 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 3.71 | mm | 0.0148 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 

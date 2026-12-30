@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.2 mm
+# Miniature camera lens, 5 elements, 3.2 mm, f/1.95
 
 - lens: US8885269B2/example-5
 - source: US8885269B2
@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.2
+- f_number: 1.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus
-including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.2 mm.
+including the imaging lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.2 mm
+at f/1.95.
 
 ## Conventions
 
@@ -29,8 +31,8 @@ including the imaging lens". It has 5 elements and 10 aspheric surfaces. The foc
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.18 behind surface 1, as printed in the patent.
+- F-number 1.95 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image: surface 13, plane.
 
@@ -86,3 +88,5 @@ Materials are index / Abbe number.
   another focus setting or be a misprint.
 - The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
   the rays meet.
+- Unclear: off the axis the rays do not meet although the values agree with the text of the patent.
+  At least two aspheric terms must be misprinted; it is not settled which. The page image is needed.

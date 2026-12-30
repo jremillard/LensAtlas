@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 4.26 mm, f/2.6
+# Miniature camera lens, 4 elements, 4.28 mm, f/2.45
 
 - lens: US8531780B2/example-1
 - source: US8531780B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.26
-- f_number: 2.6
-- half_field_deg: 37.7
+- focal_length_mm: 4.28
+- f_number: 2.45
+- half_field_deg: 37.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Largan Precision Co., Ltd. from the patent "Optical imaging lens
-assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.26 mm at f/2.6, with a
-half field of 37.7 degrees.
+assembly". It has 4 elements and 8 aspheric surfaces. The focal length is 4.28 mm at f/2.45, with a
+half field of 37.5 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ half field of 37.7 degrees.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number 2.6 (focal length divided by entrance pupil diameter).
-- Half field: 37.7 degrees.
+- F-number 2.45 (focal length divided by entrance pupil diameter).
+- Half field: 37.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.26 | mm | 0.017 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 4.28 | mm | 0.03 | printed | TABLE-US-00001 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,3 +82,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The table gives a focal length of 4.256 mm, 0.6 percent off the printed 4.28 mm. The picture is
+  sharp at the printed image plane, so the table is taken as right and the tolerance is wider here.

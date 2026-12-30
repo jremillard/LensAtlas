@@ -62,9 +62,9 @@ Materials are index / Abbe number.
 | 4 | -1 | -4.01524E-02 | 5.91822E-02 | 6.81259E-01 | -3.39246E+00 | 8.84128E+00 | -1.33944E+01 | 9.103E+00 |
 | 5 | -10 | 8.38326E-02 | 1.46912E-01 | -3.77038E-02 | 1.42766E+00 | -5.45341E+00 | 8.53601E+00 | -3.94755E+00 |
 | 6 | -0.336938 | -2.58709E-01 | 4.9162E-02 | -3.11022E-01 | 1.10153E-01 | -2.16266E-01 | 8.8375E-01 | -1.51003E+00 |
-| 7 | -0.380114 | -2.27432E-01 | 0 | -5.23115E-01 | 0 | -3.0535E-01 | 9.13509E-04 | 4.85489E-02 |
-| 8 | -8.60869 | -1.41133E-01 | 0 | 7.34396E-03 | 0 | 1.23228E-03 | -7.66144E-05 | 0 |
-| 9 | -3.78246 | -1.25182E-01 | 0 | -2.55046E-02 | 0 | -9.02223E-04 | 5.40134E-05 | 0 |
+| 7 | -0.380114 | -2.27432E-01 | 2.82613E-01 | -5.23115E-01 | 5.84786E-01 | -3.0535E-01 | 9.13509E-04 | 4.85489E-02 |
+| 8 | -8.60869 | -1.41133E-01 | 3.51392E-02 | 7.34396E-03 | -6.15495E-03 | 1.23228E-03 | -7.66144E-05 | 0 |
+| 9 | -3.78246 | -1.25182E-01 | 6.54399E-02 | -2.55046E-02 | 6.3321E-03 | -9.02223E-04 | 5.40134E-05 | 0 |
 
 ## Expected results
 
@@ -80,6 +80,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 75 percent of the aperture meet within 3.4 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.

@@ -1,39 +1,39 @@
-# Telephoto lens, 5 elements, 43.4 mm, f/2
+# Document scanner lens, 5 elements, 43.4 mm, f/4.5
 
 - lens: US8345323B2/table-10
 - source: US8345323B2
 - example: Table 10, TABLE-US-00010 in text.md
-- type: telephoto lens
+- type: document scanner lens
 - elements: 5
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 43.4
-- f_number: 2
-- half_field_deg: 9.9
-- wavelength_um: 0.5876
+- f_number: 4.5
+- half_field_deg: 19.75
+- wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-A telephoto lens by FUJIFILM Corporation from the patent "Image reading lens system and image
-reading apparatus". It has 5 elements. The focal length is 43.4 mm at f/2, with a half field of 9.9
-degrees.
+A document scanner lens by FUJIFILM Corporation from the patent "Image reading lens system and image
+reading apparatus". It has 5 elements. The focal length is 43.4 mm at f/4.5, with a half field of
+19.75 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- The index is at the e line (546.1 nm), the Abbe number at the d line.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number 2 (focal length divided by entrance pupil diameter).
-- Half field: 9.9 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object at a distance of 445.68 from surface 1.
+- Stop: not given. Use surface 4. No expected value depends on it.
+- F-number 4.5 (focal length divided by entrance pupil diameter).
+- Half field: 19.75 degrees.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -48,7 +48,7 @@ degrees.
 | 7 | 96.049 | 7.21 | 1.83932 / 37.2 | element 4 |
 | 8 | -60.441 | 5.16 | air |  |
 | 9 | -10.923 | 6.02 | 1.65222 / 33.8 | element 5 |
-| 10 | -30.927 | 15.207562 | air | to the image |
+| 10 | -30.927 | 19.9818 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -66,3 +66,7 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- The patent prints the imaging magnification 0.11 and no distances. The object distance and the
+  last thickness are calculated from it. The picture is then sharp over the whole field.
+- The patent does not say where the aperture stop is. With surface 4, near the middle of the lens,
+  the picture is sharp over the whole field.

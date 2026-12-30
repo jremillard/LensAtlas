@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4.488 mm
+# Miniature camera lens, 6 elements, 4.488 mm, f/2.04
 
 - lens: US10007091B2/table-3
 - source: US10007091B2
@@ -10,13 +10,14 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.488
+- f_number: 2.04
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AO ETHER OPTRONICS (SHENZHEN) LIMITED from the patent "Lens assembly". It
-has 6 elements and 12 aspheric surfaces. The focal length is 4.488 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 4.488 mm at f/2.04.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ has 6 elements and 12 aspheric surfaces. The focal length is 4.488 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- F-number 2.04 (focal length divided by entrance pupil diameter).
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
 
@@ -69,7 +70,7 @@ Materials are index / Abbe number.
 | 10 | 78.61808 | -4.853E-02 | 3.439E-03 | -7.9E-06 | 1.21E-04 | -7.4E-04 | 2.34E-04 |
 | 11 | -0.68733 | 4.488E-02 | -1.698E-02 | 1.1015E-02 | -2.78E-03 | 3.2E-04 | -1.6E-05 |
 | 12 | 0 | -2.691E-02 | 9.054E-03 | -5.1E-04 | -2.3E-05 | 2.1E-06 | 2.75E-08 |
-| 13 | -11.5165 | -3.092E-02 | 6.713E-03 | -1.16E-03 | 1.19E-04 | -7.1E+00 | 6.19E-06 |
+| 13 | -11.5165 | -3.092E-02 | 6.713E-03 | -1.16E-03 | 1.19E-04 | -7.1E-06 | 1.9E-07 |
 
 ## Expected results
 

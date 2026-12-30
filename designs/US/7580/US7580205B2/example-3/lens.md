@@ -11,13 +11,14 @@
 - object: infinity
 - focal_length_mm: 1.8
 - f_number: 2
+- half_field_deg: 83
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Fujinon Corporation from the patent "Imaging lens and imaging device". It has 6
-elements. The focal length is 1.8 mm at f/2.
+elements. The focal length is 1.8 mm at f/2, with a half field of 83 degrees.
 
 ## Conventions
 
@@ -30,7 +31,7 @@ elements. The focal length is 1.8 mm at f/2.
 - Object at infinity.
 - Stop: surface 7.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 83 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

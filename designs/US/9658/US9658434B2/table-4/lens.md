@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.5588
 - f_number: 2.33
+- half_field_deg: 39.18
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by KOLEN CO., LTD. from the patent "Photographic lens optical system". It
-has 5 elements and 9 aspheric surfaces. The focal length is 3.5588 mm at f/2.33.
+has 5 elements and 9 aspheric surfaces. The focal length is 3.5588 mm at f/2.33, with a half field
+of 39.18 degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ has 5 elements and 9 aspheric surfaces. The focal length is 3.5588 mm at f/2.33.
 - Object at infinity.
 - Stop: surface 2.
 - F-number 2.33 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 39.18 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

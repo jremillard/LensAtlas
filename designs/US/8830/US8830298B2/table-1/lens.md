@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 0.95 mm, f/2
+# Wide-angle lens, 5 elements, 0.95 mm, f/2
 
 - lens: US8830298B2/table-1
 - source: US8830298B2
 - example: Table 1, TABLE-US-00001 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 0.95
 - f_number: 2
+- half_field_deg: 100
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by Ricoh Company, Ltd. from the patent "Wide-angle lens and imaging
-apparatus using the same". It has 5 elements and 6 aspheric surfaces. The focal length is 0.95 mm at
-f/2.
+A wide-angle lens by Ricoh Company, Ltd. from the patent "Wide-angle lens and imaging apparatus
+using the same". It has 5 elements and 6 aspheric surfaces. The focal length is 0.95 mm at f/2, with
+a half field of 100 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ f/2.
 - Object at infinity.
 - Stop: surface 7.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 100 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -58,12 +59,12 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 3 | -2.974281 | -4.1192E-02 | 5.065E-03 | -2E-04 |
-| 4 | -1.770286 | -2.16903E-01 | -1.5592E-02 | -1.6246E-02 |
-| 5 | -0.09114 | -1.9677E-02 | -5.351E-03 | -1.061E-03 |
-| 6 | 4.364467 | 1.25059E-01 | -1.64217E-01 | 2.40824E-01 |
-| 10 | -1.841657 | 1.9348E-02 | -1.2266E-02 | -2.5E-04 |
-| 11 | -1.055434 | 1.63871E-01 | -6.2138E-02 | 6.209E-03 |
+| 3 | -1.974281 | -4.1192E-02 | 5.065E-03 | -2E-04 |
+| 4 | -0.770286 | -2.16903E-01 | -1.5592E-02 | -1.6246E-02 |
+| 5 | 0.90886 | -1.9677E-02 | -5.351E-03 | -1.061E-03 |
+| 6 | 5.364467 | 1.25059E-01 | -1.64217E-01 | 2.40824E-01 |
+| 10 | -0.841657 | 1.9348E-02 | -1.2266E-02 | -2.5E-04 |
+| 11 | -0.055434 | 1.63871E-01 | -6.2138E-02 | 6.209E-03 |
 
 ## Expected results
 
@@ -79,5 +80,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
-  the rays meet.

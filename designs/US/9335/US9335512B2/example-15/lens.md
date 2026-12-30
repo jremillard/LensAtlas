@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 4 mm
+# Miniature camera lens, 5 elements, 4.22 mm
 
 - lens: US9335512B2/example-15
 - source: US9335512B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4
+- focal_length_mm: 4.22
 - wavelength_um: 0.5876
 - reading: program
 
@@ -17,7 +17,7 @@
 
 A miniature camera lens by FUJIFILM Corporation from the patent "Image capturing lens and image
 capturing apparatus provided with the image capturing lens". It has 5 elements and 10 aspheric
-surfaces. The focal length is 4 mm.
+surfaces. The focal length is 4.22 mm.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ surfaces. The focal length is 4 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.1509 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given.
 - Image plane at the printed distance, the last thickness.
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4 | mm | 0.729 | printed | TABLE-US-00029 or the text next to it |
+| bf | paraxial focus from the last surface of the table |  | 0.4258 | mm | 0.005 | printed | TABLE-US-00029 |
 
 ## Printed but not compared
 
@@ -83,3 +83,5 @@ Materials are index / Abbe number.
   focal length follows from the table and real rays on the axis meet at the image plane.
 - The conic constants of the table are 1 + K in the formula used here: 1 is taken off. Only so do
   the rays meet.
+- The patent does not print the focal length of this example: 4.22 mm is calculated from the table.
+  The printed distance of the image plane, 0.4258 mm, is compared instead.

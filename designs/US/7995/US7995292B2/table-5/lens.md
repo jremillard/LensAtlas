@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 4.6 mm, f/2
+# Miniature camera lens, 4 elements, 4.6 mm, f/2.8
 
 - lens: US7995292B2/table-5
 - source: US7995292B2
@@ -10,14 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.6
-- f_number: 2
+- f_number: 2.8
+- half_field_deg: 31.45
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Image pickup lens and image pickup
-apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 4.6 mm at f/2.
+apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 4.6 mm at f/2.8, with a
+half field of 31.45 degrees.
 
 ## Conventions
 
@@ -31,8 +33,8 @@ apparatus". It has 4 elements and 6 aspheric surfaces. The focal length is 4.6 m
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number 2 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- F-number 2.8 (focal length divided by entrance pupil diameter).
+- Half field: 31.45 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,6 +78,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 75 percent of the aperture meet within 5.1 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.

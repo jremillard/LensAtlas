@@ -60,7 +60,7 @@ Materials are index / Abbe number.
 | 3 | -1 | -3.75158E-04 | 9.70823E-03 | 2.33549E-03 | -8.56603E-04 | 8.20186E-05 |
 | 4 | 7.59335 | 5.29215E-01 | 9.00953E-01 | -2.53915E+00 | 3.93047E+01 | 0 |
 | 6 | -54.8167 | 1.07346E+00 | -4.03356E+00 | 2.51012E+01 | -6.57883E+01 | 0 |
-| 7 | -1.22 | 2.52E-03 | 0 | 0 | 1.98E+00 | 0 |
+| 7 | -1.22 | 2.52E-03 | 1.72E-01 | 6.78E-01 | 1.98E+00 | 0 |
 
 ## Expected results
 
@@ -76,6 +76,3 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- Rays in the inner 85 percent of the aperture meet within 1.9 micrometers (rms). Rays at the edge
-  of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
-  is smaller in use.

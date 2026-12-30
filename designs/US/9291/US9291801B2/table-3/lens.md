@@ -1,9 +1,9 @@
-# Telephoto lens, 5 elements, 2.84 mm, f/2.4
+# Wide-angle lens, 5 elements, 2.84 mm, f/2.4
 
 - lens: US9291801B2/table-3
 - source: US9291801B2
 - example: TABLE-US-00003 in text.md
-- type: telephoto lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 2.84
 - f_number: 2.4
-- half_field_deg: 6
+- half_field_deg: 85
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by OPTICAL LOGIC INC. from the patent "Imaging lens". It has 5 elements and 10
-aspheric surfaces. The focal length is 2.84 mm at f/2.4, with a half field of 6 degrees.
+A wide-angle lens by OPTICAL LOGIC INC. from the patent "Imaging lens". It has 5 elements and 10
+aspheric surfaces. The focal length is 2.84 mm at f/2.4, with a half field of 85 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ aspheric surfaces. The focal length is 2.84 mm at f/2.4, with a half field of 6 
 - Object at infinity.
 - Stop: surface 7.
 - F-number 2.4 (focal length divided by entrance pupil diameter).
-- Half field: 6 degrees.
+- Half field: 85 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

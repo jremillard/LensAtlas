@@ -1,9 +1,9 @@
-# Miniature camera lens, 5 elements, 1.5843 mm, f/2.8
+# Wide-angle lens, 5 elements, 1.5843 mm, f/2.8
 
 - lens: US9329364B2/table-3
 - source: US9329364B2
 - example: Table 3, TABLE-US-00003 in text.md
-- type: miniature camera lens
+- type: wide-angle lens
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,13 +11,14 @@
 - object: infinity
 - focal_length_mm: 1.5843
 - f_number: 2.8
+- half_field_deg: 99
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A miniature camera lens by KOLEN CO., LTD. from the patent "Optical lens system". It has 5 elements
-and 8 aspheric surfaces. The focal length is 1.5843 mm at f/2.8.
+A wide-angle lens by KOLEN CO., LTD. from the patent "Optical lens system". It has 5 elements and 8
+aspheric surfaces. The focal length is 1.5843 mm at f/2.8, with a half field of 99 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ and 8 aspheric surfaces. The focal length is 1.5843 mm at f/2.8.
 - Object at infinity.
 - Stop: surface 5.
 - F-number 2.8 (focal length divided by entrance pupil diameter).
-- Field: not given.
-- Image: surface 14, plane.
+- Half field: 99 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -50,9 +51,8 @@ and 8 aspheric surfaces. The focal length is 1.5843 mm at f/2.8.
 | 9 | 1.6882 | 0.1378 | air | asphere |
 | 10 | 3.3504 | 1.9619 | 1.534 / 55.86 | element 5, asphere |
 | 11 | -1.8518 | 0.1 | air | asphere |
-| 12 | infinity | 0.7 | air |  |
-| 13 | infinity | 0.983533 | air |  |
-| 14 | infinity |  |  | image |
+| 12 | infinity | 0.7 | 1.517 / 64.2 | filter or cover glass |
+| 13 | infinity | 1.201 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -81,6 +81,7 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 1.201 for the last distance. There the rays do not meet: they come together
-  0.9835 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
+- Surfaces 12 and 13 stand in the table without a glass. The rays meet at the printed image plane
+  only if they are the faces of a filter plate 0.7 mm thick; the index of BK7 is used for it.
+- Rays more than about 30 degrees from the axis meet only within about 0.05 mm: the aspheric terms
+  have only four decimals, and terms of the 12th order are printed as 0.0000.
