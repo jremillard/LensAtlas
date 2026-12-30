@@ -120,16 +120,16 @@ the numbers that the source prints, and they are compared.
 
 | package | lenses | values | match | miss | not supported | misses caused by the package |
 |---|---:|---:|---:|---:|---:|---:|
-| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14985 | 74310 | 68080 | 6230 | 0 | 812 |
-| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14985 | 74310 | 68466 | 5806 | 38 | 403 |
+| [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | 14985 | 74310 | 68082 | 6228 | 0 | 812 |
+| [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) | 14985 | 74310 | 68468 | 5804 | 38 | 403 |
 
 Matching values by kind of lens:
 
 | lenses with | [Optiland 0.7.1](benchmarks/optiland/0.7.1/SUMMARY.md) | [RayOptics 0.9.12](benchmarks/rayoptics/0.9.12/SUMMARY.md) |
 |---|---|---|
 | spheres only | 8167 of 8768 | 8165 of 8768 |
-| aspheres | 59836 of 65456 | 60256 of 65456 |
-| several zoom or focus positions | 27206 of 30202 | 27220 of 30202 |
+| aspheres | 59838 of 65456 | 60258 of 65456 |
+| several zoom or focus positions | 27207 of 30202 | 27221 of 30202 |
 | a field of 90 degrees or more | 14899 of 16248 | 14930 of 16248 |
 | cylinders or toroids | 13 of 15 | 13 of 15 |
 | diffractive surfaces or gratings | 93 of 95 | 49 of 91 |
