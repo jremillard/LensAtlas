@@ -2,7 +2,7 @@
 
 - lens: US6320607B1/example-1
 - source: US6320607B1
-- example: Example 1, in text.md
+- example: Example 1 in text.md
 - type: camera lens
 - elements: 7
 - surfaces: sphere
@@ -11,9 +11,8 @@
 - object: infinity
 - focal_length_mm: 6.035
 - f_number: 2.8
-- half_field_deg: not given
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
@@ -24,14 +23,14 @@ with spherical surfaces only. The focal length is 6.035 mm at f/2.8.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 7. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -51,11 +50,11 @@ with spherical surfaces only. The focal length is 6.035 mm at f/2.8.
 | 11 | -12.521 | 0.2 | air |  |
 | 12 | 19.019 | 1.4 | 1.7859 / 44.2 | element 7 |
 | 13 | -89.125 | 5.31 | air |  |
-| 14 | infinity | 1 | 1.52 / 65 |  |
+| 14 | infinity | 1 | 1.52 / 65 | infrared filter |
 | 15 | infinity | 0 | air |  |
-| 16 | infinity | 3.31 | 1.5488 / 67 |  |
+| 16 | infinity | 3.31 | 1.5488 / 67 | low-pass filter |
 | 17 | infinity | 0.2 | air |  |
-| 18 | infinity | 0.75 | 1.51633 / 64.1 |  |
+| 18 | infinity | 0.75 | 1.51633 / 64.1 | cover glass |
 | 19 | infinity | 1.365517 | air | to the image |
 
 Materials are index / Abbe number.
@@ -64,13 +63,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.035 | mm | 0.0241 | printed | lens table of Example 1 in text.md |
+| f | focal length |  | 6.035 | mm | 0.0241 | printed | Example 1 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
+- The image sensor has a size of 1/3 inch.
+- The table was read by an AI from the text of the patent and traced before it was taken.
