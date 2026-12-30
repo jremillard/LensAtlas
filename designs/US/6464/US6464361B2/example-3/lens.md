@@ -90,7 +90,7 @@ Materials are index / Abbe number.
 | x^1 y^3 |  |  | 3.4678E-05 | -1.0329E-06 | -4.5097E-07 |
 | x^2 y^0 | -0.0074375 | 0.012113 | 0.0027585 | -0.0038824 | -0.0077644 |
 | x^2 y^1 | 3.6852E-05 |  | 2.4352E-05 | 1.9357E-05 | -1.6971E-05 |
-| x^2 y^2 | 2.5929E-06 |  | 3.7744E-05 | 1.5047E-06 | -7.3208E-07 |
+| x^2 y^2 | 2.5929E-06 |  | 3.7744E-06 | 1.5047E-06 | -7.3208E-07 |
 | x^2 y^3 | 2.3475E-08 |  | 1.0242E-07 | 1.3303E-07 | 5.0804E-09 |
 | x^3 y^0 |  | -6.7274E-05 | -1.298E-05 | 8.2712E-06 | 3.1011E-06 |
 | x^3 y^1 |  |  | 3.4083E-06 | -1.8579E-07 | -3.1221E-07 |
@@ -132,11 +132,14 @@ Materials are index / Abbe number.
   runs towards a point 1000 behind surface 1, so the object distance is negative.
 - The place and the angles of each face are printed as shifts and as turns about three axes. The
   central ray lands 0.00 from the middle of the display. The fields of ±17.5 degrees in x land at
-  4.41 and -4.41, those of ±13.3 degrees in y at -3.41 and 3.40; half the printed size of the
-  display is 4.45 and 3.35. The rms size of the beams is 0.010 to 0.040.
+  4.43 and -4.43, those of ±13.3 degrees in y at -3.42 and 3.41; half the printed size of the
+  display is 4.45 and 3.35. The rms size of the beams is 0.012 to 0.029.
 - The scanned text mixes up the digits 6 and 8: "C_8" printed in the place of C_6 (y²) is C_6 (face
   FFS2).
 - FFS3: C_5 (x y) is printed as +2.2633E-03 for the right eye and -2.2633E-03 for the left. FFS5:
   C_4 (x²) is printed as +7.7644E-03. Both are negative: only then are the beams sharp, 0.02 instead
   of 4.
+- FFS3: C_13 (x² y²) is printed as 3.7744E-05 for the right eye and 3.7744E-06 for the left. The
+  second one is used: with it the picture is the same on both sides and the beams are about half as
+  wide, with the first one the corner at (17.5, 13.3) is blurred by 0.06.
 - The table was read by an AI from the text of the patent and traced before it was taken.
