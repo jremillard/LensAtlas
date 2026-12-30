@@ -40,7 +40,7 @@ f/2.8 to 3.06, with a half field of 46.204 degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d21 | d27 | d46 | object distance |
 |---|---|---|---|---|---|---|---|
 | 1 | -12.483 | 2.8 | 46.204 | 18.207 | 39.408 | 0.5 | 1204 |
-| 2 | not given | 3.06 | not given | 36.301 | 5.17 | 15.671 | 1204 |
+| 2 | not given | 3.06 | not given | 36.301 | 6.143 | 15.671 | 1204 |
 
 ## Prescription
 
@@ -119,4 +119,7 @@ Materials are index / Abbe number.
 - The last surface is missing in the table: only the distance 40 behind it is printed. Its radius,
   -434.7, is calculated from the printed focal length. With it the image also lies at the printed
   place within 0.13 mm and the printed zoom ratio comes out.
+- Misprint corrected: the space 27 at the telephoto end is printed as 5.170, the value of example 1.
+  6.143 is calculated here, so that the lens keeps its length as in the other examples. Then the
+  picture is sharp there too, at the same place as at the wide end.
 - The table was read by an AI from the text of the patent and traced before it was taken.
