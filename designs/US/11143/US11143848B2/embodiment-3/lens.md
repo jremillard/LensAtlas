@@ -17,8 +17,9 @@
 
 ## Description
 
-A fixed focal length lens by Carl Zeiss for film cameras with a full-frame sensor. The text gives a
-focal length of about 35 mm and the F-number 1.7. Two or three spaces change for focusing.
+A fixed focal length lens from a patent of Austrian Capital Management GmbH for film cameras with a
+full-frame sensor. The text gives a focal length of about 35 mm and the F-number 1.7. Two or three
+spaces change for focusing.
 
 ## Conventions
 
