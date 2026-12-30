@@ -52,9 +52,9 @@ optical system".
 
 | position | d12 | d23 | d32 | entrance pupil diameter | half field (deg) | half field x (deg) | half field y (deg) |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.56 | 15.97 | -11.91 | 2 | 31.3 | 26.0 | 20 |
-| 2 | 14.76 | 10.87 | -16.01 | 2.5 | 24.6 | 20.1 | 15.3 |
-| 3 | 30.43 | 5.31 | -26.12 | 3.0 | 16.9 | 13.7 | 10.3 |
+| 1 | 5.56 | 15.97 | -11.91 | 2 | 31.3 | 20 | 26.0 |
+| 2 | 14.76 | 10.87 | -16.01 | 2.5 | 24.6 | 15.3 | 20.1 |
+| 3 | 30.43 | 5.31 | -26.12 | 3.0 | 16.9 | 10.3 | 13.7 |
 
 Position 1 is the wide end, 3 the telephoto end. The half field is that of the corner, with the angles in x and y after it.
 
@@ -131,8 +131,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.02 | printed | place of the image in the table |
-| height_y | image height in y, mean of the two sides | position 1, (0, 20) and (0, -20) | 3.0 | mm | 0.17 | printed | data of the embodiment, image size |
-| height_x | image height in x | position 1, (26, 0) | 4.0 | mm | 0.2 | printed | data of the embodiment, image size |
+| height_y | image height in y, mean of the two sides | position 1, (0, 26) and (0, -26) | 4.0 | mm | 0.2 | printed | data of the embodiment, image size |
+| height_x | image height in x | position 1, (20, 0) | 3.0 | mm | 0.17 | printed | data of the embodiment, image size |
 
 ## Printed but not compared
 

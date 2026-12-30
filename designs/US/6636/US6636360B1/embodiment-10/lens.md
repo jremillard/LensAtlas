@@ -52,9 +52,9 @@ of symmetry, only a plane. By Canon, from the patent "Reflecting type of zoom op
 
 | position | d7 | d13 | entrance pupil diameter | half field (deg) | half field x (deg) | half field y (deg) |
 |---|---|---|---|---|---|---|
-| 1 | 23.9 | 13 | 1.5 | 23.4 | 19.1 | 14.5 |
-| 2 | 20.31 | 14.61 | 1.8 | 19.1 | 15.5 | 11.7 |
-| 3 | 17.63 | 16.44 | 2.2 | 16.1 | 13.0 | 9.8 |
+| 1 | 23.9 | 13 | 1.5 | 23.4 | 14.5 | 19.1 |
+| 2 | 20.31 | 14.61 | 1.8 | 19.1 | 11.7 | 15.5 |
+| 3 | 17.63 | 16.44 | 2.2 | 16.1 | 9.8 | 13.0 |
 
 Position 1 is the wide end, 3 the telephoto end. The half field is that of the corner, with the angles in x and y after it.
 
@@ -104,8 +104,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | center | place where the ray through the middle of the stop, straight ahead, meets the image, distance from its middle | (0, 0) | 0 | mm | 0.02 | printed | place of the image in the table |
-| height_y | image height in y, mean of the two sides | position 1, (0, 14.5) and (0, -14.5) | 1.5 | mm | 0.075 | printed | data of the embodiment, image size |
-| height_x | image height in x | position 1, (19.1, 0) | 2.0 | mm | 0.1 | printed | data of the embodiment, image size |
+| height_y | image height in y, mean of the two sides | position 1, (0, 19.1) and (0, -19.1) | 2.0 | mm | 0.1 | printed | data of the embodiment, image size |
+| height_x | image height in x | position 1, (14.5, 0) | 1.5 | mm | 0.075 | printed | data of the embodiment, image size |
 
 ## Printed but not compared
 
