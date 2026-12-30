@@ -24,14 +24,14 @@ instead of quartz glass, so the laser may be a little less pure in color (0.001 
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 193.4 nm, the wavelength of the laser. The patent prints no Abbe number.
 
 ## System
 
 - Object at a distance of 103.390978 from surface 1.
 - Stop: surface 37.
 - Numerical aperture at the object 0.15.
-- Field: image heights up to 15.3.
+- Field: image heights up to 13.4.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

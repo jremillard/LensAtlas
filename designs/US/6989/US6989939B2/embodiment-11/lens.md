@@ -12,7 +12,7 @@
 - focal_length_mm: 15.1 to 17.97
 - f_number: 1.94
 - half_field_deg: 29.1
-- wavelength_um: 0.5876
+- wavelength_um: 0.55
 - reading: AI
 
 ## Description
@@ -24,7 +24,7 @@ stays in place, so there is much room behind the lens for the prisms that join t
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 550 nm (green), see the notes. The Abbe number is that of the d line.
 
 ## System
 
@@ -97,3 +97,6 @@ Materials are index / Abbe number.
 - The last thickness, from the prism block to the display, is not printed; it is calculated for a
   far screen.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Wavelength: the text gives the d line only for embodiments 1 to 3. In this table every index is
+  that of a known glass at 550 nm, for example 1.51805 for the glass with 1.51633 at the d line. The
+  plots of this embodiment take 550 nm as their reference too.
