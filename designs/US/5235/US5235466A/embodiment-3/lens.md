@@ -93,10 +93,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - The spaces of Table 11 are for an object 2 m in front of surface 1. The calculated focal lengths
-  of positions 2 and 3 are 0.5 and 0.8 % longer than printed, and the image moves by 0.2 mm (in
-  embodiment 2 by 0.002 mm). So one number of the first lens group must be slightly misprinted.
-  Several changes of one digit would cure it, for example 26.287 for radius 5 or 36.329 for radius
-  1, so the table is kept as printed.
+  of positions 2 and 3 (`f_2`, `f_3`) are 0.5 and 0.8 % longer than printed, and the image moves by
+  0.2 mm (in embodiment 2 by 0.002 mm). So one number of the first lens group must be slightly
+  misprinted. Several changes of one digit would cure it, for example 26.287 for radius 5 or 36.329
+  for radius 1, so the table is kept as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

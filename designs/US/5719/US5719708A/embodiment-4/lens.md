@@ -102,9 +102,9 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The patent also prints a last space D3' for each position, for an object at a finite distance. The
   spaces here are for an object at infinity.
-- The calculated focal lengths are 0.3 to 0.7 % shorter than printed, and the image moves by 0.3 mm.
-  With a radius of 78.55 instead of 76.55 at surface 5, or -311.68 instead of -331.68 at surface 3,
-  all three agree within 0.02 %. So one digit of the first lens group is misprinted, and the table
-  is kept as printed.
+- The calculated focal lengths (`f_2`, `f_3`) are 0.3 to 0.7 % shorter than printed, and the image
+  moves by 0.3 mm. With a radius of 78.55 instead of 76.55 at surface 5, or -311.68 instead of
+  -331.68 at surface 3, all three agree within 0.02 %. So one digit of the first lens group is
+  misprinted, and the table is kept as printed.
 - The text of the patent prints the exponent of A8 at surface 15 without its minus sign, a fault of
   the text. It is read as negative.
