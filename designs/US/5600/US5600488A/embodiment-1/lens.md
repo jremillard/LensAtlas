@@ -53,7 +53,7 @@ half field of 40.6 degrees.
 | 10 | -30.507 | 5.48 | 1.51633 / 64.1 | 9 in the patent, element 6 |
 | 11 | -25.342 | 10.61 | air | 10 in the patent |
 | 12 | infinity | 1.97 | 1.49176 / 57.4 | 11 in the patent, element 7 |
-| 13 | -17.27 | 11.059477 | air | 12 in the patent, asphere, to the image |
+| 13 | -17.27 | 11.059477 | air | 12 in the patent, asphere, Fresnel surface, to the image |
 
 Materials are index / Abbe number.
 
@@ -73,6 +73,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 13 is an aspheric Fresnel surface in the patent, which this file did not say before: light
+  meets it at its vertex plane and is bent as if the surface had the slope of the curve at that
+  height. The curve is given by the radius and the aspheric terms.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
