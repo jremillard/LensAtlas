@@ -65,7 +65,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 1 | 0 | -3.611E-05 | -1.98299E-07 | -1.29356E-09 | 0 |
 | 5 | 0 | 3.30453E-05 | 5.69713E-08 | 0 | 0 |
-| 9 | 0 | -2.66865E-05 | 1.00677E-07 | -1.15295E-09 | -4.13689E-12 |
+| 9 | 0 | -2.66865E-05 | 1.00677E-07 | -1.15295E-09 | 4.13689E-12 |
 
 ## Expected results
 
@@ -81,4 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 9: the patent prints E = -4.13689 x 10^-12. The minus sign is taken as a misprint: with
+  plus the image at the edge of the field is 14 times sharper at the short end and 1.6 times sharper
+  at the long end, and example 2 also has a plus sign for this term. The focal lengths do not depend
+  on it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

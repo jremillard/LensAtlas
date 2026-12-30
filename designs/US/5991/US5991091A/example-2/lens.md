@@ -90,6 +90,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- On the axis the image is about ten times less sharp at the long end than in examples 1 and 3 (blur
+  0.12 mm). One digit of the terms of surface 14 may be wrong; with A10 = 1.228 x 10^-11, for
+  example, the blur is 0.01 mm. The terms are kept as printed.
 - The minus signs of the exponents of the aspheric terms are missing in the text ("8.395D 06"). They
   are put back: with them the light comes to a focus at all three positions.
 - Surface 19 is a second stop that only cuts stray light.

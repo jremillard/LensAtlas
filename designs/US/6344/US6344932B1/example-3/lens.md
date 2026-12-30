@@ -73,7 +73,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 8 | -4.50456 | -3.09884E-01 | 2.50989E-01 | 6.4844E-01 | -2.27707E+00 | 0 |
+| 8 | -4.50456 | -3.09884E-01 | 2.50989E-01 | 6.4844E-01 | -2.27707E+00 | 6.82481E-02 |
 | 13 | -1.91329 | 3.85319E-02 | 4.7181E-03 | -2.5526E-03 | 7.78379E-04 | 0 |
 | 14 | -6.13608 | 9.23044E-03 | 2.23193E-02 | -1.69313E-02 | 4.73874E-03 | 0 |
 | 17 | -10.6759 | 6.50657E-02 | -4.8477E-02 | -2.3297E-02 | 1.11685E-01 | -9.25738E-02 |
@@ -92,6 +92,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text prints the letter E twice for surface 8: -2.27707 and 6.82481E-02. The second one is F,
+  the 12th power, as in the other lists.
 - The text prints k = -1.06759 for surface 17. The power of ten is lost: with k = -10.6759 the light
   comes to a focus at all three positions, and the other examples have -11 to -15 at this surface.
 - The table was read by an AI from the text of the patent and traced before it was taken.
