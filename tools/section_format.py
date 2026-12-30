@@ -158,6 +158,7 @@ def system_problems(text):
 
 NUMBER = re.compile(r"[-+]?\d+(?:\.\d*)?(?:[eE][-+]?\d+)?")
 TERM = re.compile(r"x\^\d+ y\^\d+|Z\d+|Kx?|Ky|r_norm|order|a|b|t \(deg\)|main curve|[XY]AO?[D-G]|BO?[C-G]|Q[C-E]")
+GRADIENT = re.compile(r"N(?:[02468]\d|\d*[02468],\d+)")  # N20 is the coefficient of r^2 z^0
 REMARKS = {  # what the remarks of these types of surface have to say
     "ideal lens": r"focal length -?[\d.]+",
     "grating": r"[\d.]+ lines/mm, order -?\d+",
@@ -167,6 +168,22 @@ FIRST = {  # the first columns of all tables that a prescription can have
     "surface", "coordinate break", "term", "material", "gradient", "spline", "superconic",
     "surface in the patent",
 }  # fmt: skip
+
+
+def gradient_problems(row):
+    """Radial (N0, N1 ...), spherical (also center) or general (term and value)."""
+    where = f"Prescription: gradient {row['gradient']}"
+    names = row.keys() - {"gradient", "wavelength (um)"}
+    if "term" in names or "value" in names:
+        if names != {"term", "value"}:
+            yield f"{where} needs the columns term and value and no others"
+        elif not GRADIENT.fullmatch(row["term"]):
+            yield f"{where} has the unknown term {row['term']}"
+    elif "N0" not in names or any(n != "center" and not re.fullmatch(r"N\d+", n) for n in names):
+        yield f"{where} has the columns {sorted(names)}"
+    for name in names - {"term"}:
+        if not NUMBER.fullmatch(row[name]):
+            yield f"{where}, {name} is {row[name]}"
 
 
 def prescription_problems(text):
@@ -216,6 +233,8 @@ def prescription_problems(text):
                 for name, cell in row.items():
                     if cell and name not in ("order", "Zemax file") and not known(cell):
                         yield f"Prescription: surface {row[first]}, {name} is {cell}"
+            if first == "gradient":
+                yield from gradient_problems(row)
             if first == "term" and not TERM.fullmatch(row["term"]):
                 yield f"Prescription: unknown term {row['term']}"
 
