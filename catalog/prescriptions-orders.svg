@@ -72,11 +72,11 @@
 <rect x="636.6" y="276" width="41.9" height="21" fill="#0f4a96"><title>2015 to 2019, r^18, r^20: 424 of 5,467</title></rect>
 <text x="688" y="291">5,467</text>
 <text x="110" y="321" text-anchor="end">2020 to 2024</text>
-<rect x="120.0" y="306" width="31.2" height="21" fill="#b6d5f8"><title>2020 to 2024, up to r^8: 261 of 4,465</title></rect>
-<rect x="152.7" y="306" width="62.2" height="21" fill="#84b9f3"><title>2020 to 2024, r^10: 508 of 4,465</title></rect>
-<rect x="216.4" y="306" width="58.3" height="21" fill="#519ced"><title>2020 to 2024, r^12, r^14: 477 of 4,465</title></rect>
-<rect x="276.3" y="306" width="163.2" height="21" fill="#2370cd"><title>2020 to 2024, r^16: 1,313 of 4,465</title></rect>
-<rect x="440.9" y="306" width="222.1" height="21" fill="#0f4a96"><title>2020 to 2024, r^18, r^20: 1,783 of 4,465</title></rect>
+<rect x="120.0" y="306" width="30.9" height="21" fill="#b6d5f8"><title>2020 to 2024, up to r^8: 258 of 4,465</title></rect>
+<rect x="152.4" y="306" width="62.2" height="21" fill="#84b9f3"><title>2020 to 2024, r^10: 508 of 4,465</title></rect>
+<rect x="216.1" y="306" width="58.2" height="21" fill="#519ced"><title>2020 to 2024, r^12, r^14: 476 of 4,465</title></rect>
+<rect x="275.8" y="306" width="163.3" height="21" fill="#2370cd"><title>2020 to 2024, r^16: 1,314 of 4,465</title></rect>
+<rect x="440.6" y="306" width="222.5" height="21" fill="#0f4a96"><title>2020 to 2024, r^18, r^20: 1,786 of 4,465</title></rect>
 <rect x="664.6" y="306" width="13.9" height="21" fill="#e76624"><title>2020 to 2024, above r^20: 123 of 4,465</title></rect>
 <text x="688" y="321">4,465</text>
 <text x="110" y="351" text-anchor="end">since 2025</text>

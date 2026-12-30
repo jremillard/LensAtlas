@@ -43,10 +43,10 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 10,721 | 27% | 3,091 | 1894 to 2026 |
+| Spheres and planes, nothing else | 10,721 | 27% | 3,090 | 1894 to 2026 |
 | Conic constant, on any surface | 19,183 | 48% | 4,754 | 1974 to 2026 |
-| Even powers of r | 26,834 | 67% | 6,226 | 1975 to 2026 |
-| Odd powers of r | 1,969 | 5% | 519 | 1983 to 2026 |
+| Even powers of r | 26,835 | 67% | 6,226 | 1975 to 2026 |
+| Odd powers of r | 1,968 | 5% | 518 | 1983 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
 | XY polynomial | 905 | 2% | 226 | 1983 to 2026 |
@@ -88,7 +88,7 @@ polynomials, Zernike terms and off-axis conics.
 | 2005 to 2009 | 599 | 19 | 2,423 | 165 | 151 | 0 | 137 | 3,494 |
 | 2010 to 2014 | 647 | 6 | 3,438 | 397 | 11 | 0 | 10 | 4,509 |
 | 2015 to 2019 | 807 | 12 | 4,600 | 771 | 31 | 0 | 68 | 6,289 |
-| 2020 to 2024 | 553 | 7 | 4,067 | 265 | 25 | 3 | 114 | 5,034 |
+| 2020 to 2024 | 553 | 7 | 4,068 | 264 | 25 | 3 | 114 | 5,034 |
 | since 2025 | 288 | 5 | 1,469 | 147 | 2 | 24 | 35 | 1,970 |
 
 <!-- end of kinds -->
@@ -112,7 +112,7 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | 2005 to 2009 | 553 | 1,508 | 583 | 127 | 73 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 442 | 1,495 | 1,058 | 720 | 137 | 2 | r<sup>10</sup> | r<sup>40</sup> | 6 |
 | 2015 to 2019 | 640 | 1,152 | 1,324 | 1,927 | 424 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
-| 2020 to 2024 | 261 | 508 | 477 | 1,313 | 1,783 | 123 | r<sup>16</sup> | r<sup>30</sup> | 12 |
+| 2020 to 2024 | 258 | 508 | 476 | 1,314 | 1,786 | 123 | r<sup>16</sup> | r<sup>30</sup> | 12 |
 | since 2025 | 78 | 245 | 328 | 232 | 427 | 367 | r<sup>16</sup> | r<sup>32</sup> | 8 |
 
 <!-- end of orders -->
@@ -148,13 +148,13 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | Nikon | 1,543 | r<sup>10</sup> | 0 | 35 | 66% |
 | Ricoh | 733 | r<sup>10</sup> | 2 | 2 | 65% |
 | Panasonic | 654 | r<sup>12</sup> | 0 | 0 | 54% |
-| Samsung | 620 | r<sup>12</sup> | 54 | 4 | 89% |
+| Samsung | 619 | r<sup>12</sup> | 54 | 4 | 89% |
 | Sunny | 595 | r<sup>20</sup> | 30 | 0 | 97% |
 | Hoya and Pentax | 540 | r<sup>8</sup> | 0 | 12 | 49% |
 | Sony | 419 | r<sup>10</sup> | 0 | 33 | 50% |
 | Kantatsu | 362 | r<sup>16</sup> | 0 | 2 | 95% |
 | Zeiss | 254 | r<sup>12</sup> | 5 | 0 | 56% |
-| others | 4,261 | r<sup>10</sup> | 26 | 100 | 73% |
+| others | 4,262 | r<sup>10</sup> | 26 | 99 | 73% |
 
 <!-- end of owners -->
 
@@ -190,11 +190,11 @@ Round aspheres that packages handle wrong more often than others:
 
 | what | lenses | a short example |
 |---|---:|---:|
-| An r<sup>3</sup> term | 1,544 | [US6424468B1 embodiment-4](designs/US/6424/US6424468B1/embodiment-4/lens.md) |
+| An r<sup>3</sup> term | 1,543 | [US6424468B1 embodiment-4](designs/US/6424/US6424468B1/embodiment-4/lens.md) |
 | An r<sup>2</sup> term, which changes the focal length | 219 | [US7136226B2 example-2](designs/US/7136/US7136226B2/example-2/lens.md) |
 | An r<sup>1</sup> term, a point in the middle | 3 | [US6229782B1 focusing-device-2050](designs/US/6229/US6229782B1/focusing-device-2050/lens.md) |
-| Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,753 | [US10012819B2 embodiment-2](designs/US/10012/US10012819B2/embodiment-2/lens.md) |
-| Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,895 | [US7420746B2 example-1](designs/US/7420/US7420746B2/example-1/lens.md) |
+| Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,757 | [US10012819B2 embodiment-2](designs/US/10012/US10012819B2/embodiment-2/lens.md) |
+| Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,894 | [US7420746B2 example-1](designs/US/7420/US7420746B2/example-1/lens.md) |
 | A conic constant above 50 or below -50 | 6,183 | [US10302906B2 embodiment-2](designs/US/10302/US10302906B2/embodiment-2/lens.md) |
 | Aspheric terms, but no conic constant other than 0 | 8,760 | [US4265529A example-2](designs/US/4265/US4265529A/example-2/lens.md) |
 
