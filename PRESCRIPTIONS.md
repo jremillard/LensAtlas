@@ -126,7 +126,7 @@ highest power of the middle lens for each kind of lens. Cells with fewer than 10
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | miniature camera lens |  |  |  |  | r<sup>10</sup> | r<sup>12</sup> | r<sup>16</sup> | r<sup>16</sup> | r<sup>20</sup> | r<sup>22</sup> |
 | zoom lens |  | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>12</sup> |
-| wide-angle and fisheye |  |  |  | r<sup>10</sup> |  | r<sup>10</sup> | r<sup>10</sup> | r<sup>14</sup> | r<sup>20</sup> | r<sup>20</sup> |
+| wide-angle and fisheye |  |  |  | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>14</sup> | r<sup>20</sup> | r<sup>20</sup> |
 | camera lens, normal field | r<sup>6</sup> | r<sup>10</sup> | r<sup>8</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>14</sup> | r<sup>14</sup> |
 
 <!-- end of uses -->
