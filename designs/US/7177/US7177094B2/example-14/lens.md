@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 2.509 to 4.334 mm, f/2.69 to 3.45
+# Zoom lens, 10 elements, 2.50881 to 7.49747 mm, f/2.6859 to 4.5092
 
 - lens: US7177094B2/example-14
 - source: US7177094B2
@@ -7,19 +7,19 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 2.509 to 4.334
-- f_number: 2.69 to 3.45
-- half_field_deg: not given
+- focal_length_mm: 2.50881 to 7.49747
+- f_number: 2.6859 to 4.5092
+- half_field_deg: 39.7 to 14.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens, and electronic imaging system using
-the same". It has 10 elements and 3 aspheric surfaces. The focal length is 2.509 to 4.334 mm at
-f/2.69 to 3.45. The table gives 2 positions.
+the same". It has 10 elements and 3 aspheric surfaces. The focal length is 2.50881 to 7.49747 mm at
+f/2.6859 to 4.5092, with a half field of 39.7 to 14.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,13 +34,14 @@ f/2.69 to 3.45. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 | d17 |
 |---|---|---|---|---|---|---|
-| 1 | 2.50881 | 2.6859 | not given | 11.53831 | 1.02955 | 1.15683 |
-| 2 | 4.33366 | 3.4516 | not given | 5.32706 | 4.22279 | 4.18253 |
+| 1 | 2.50881 | 2.6859 | 39.7 | 11.53831 | 1.10008 | 1.0863 |
+| 2 | 4.33366 | 3.4516 | 24.8 | 5.32706 | 4.40521 | 4.0001 |
+| 3 | 7.49747 | 4.5092 | 14.5 | 0.89925 | 1.29951 | 11.52593 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,6 +87,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 2.50881 | mm | 0.01 | printed | lens table of Example 14 in text.md |
 | f_2 | focal length | position 2 | 4.33366 | mm | 0.0173 | printed | lens table of Example 14 in text.md |
+| f_3 | focal length | position 3 | 7.49747 | mm | 0.03 | printed | lens table of Example 14 in text.md |
 
 ## Printed but not compared
 
@@ -96,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the spaces d15 and d17 also for an object at 162.656 from surface 1 (d15 =
+  1.02955, 4.22279 at the first two positions). This file has the values for infinity.

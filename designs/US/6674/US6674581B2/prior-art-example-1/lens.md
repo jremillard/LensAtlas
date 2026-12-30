@@ -1,8 +1,8 @@
 # Zoom lens, 21 elements, 8 to 160 mm, f/1.65 to 2.56
 
-- lens: US6674581B2/table-1
+- lens: US6674581B2/prior-art-example-1
 - source: US6674581B2
-- example: Table 1, in text.md
+- example: Prior Art Example 1, in text.md
 - type: zoom lens
 - elements: 21
 - surfaces: sphere
@@ -32,7 +32,7 @@ positions.
 - Object at infinity.
 - Stop: surface 22.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 5.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d18 | d21 | d42 |
@@ -95,9 +95,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 8 | mm | 0.051 | printed | lens table of Table 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 4 | mm | 0.051 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 160 | mm | 0.64 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 8 | mm | 0.051 | printed | lens table of Prior Art Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 40.171 | mm | 0.161 | printed | Table 2 of Prior Art Example 1 in text.md |
+| f_2 | focal length | position 2 | 160 | mm | 0.64 | printed | lens table of Prior Art Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -108,5 +108,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated -2.39938e-05).
-  The patent means something else, or the number was misread.
+- Back focus: the printed Bf = 40.171 counts the two plane plates as thickness / index.
+- Field: the patent prints a screen size of 11.0, the diameter of the image.

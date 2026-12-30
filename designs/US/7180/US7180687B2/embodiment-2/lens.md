@@ -1,8 +1,8 @@
 # Miniature camera lens, 3 elements, 4.69 mm, f/4
 
-- lens: US7180687B2/embodiment-1-lens-table-2
+- lens: US7180687B2/embodiment-2
 - source: US7180687B2
-- example: Embodiment 1 lens table 2, in text.md
+- example: Embodiment 2, in text.md
 - type: miniature camera lens
 - elements: 3
 - surfaces: sphere, odd asphere
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.69 | mm | 0.0188 | printed | lens table of Embodiment 1 lens table 2 in text.md |
+| f | focal length |  | 4.69 | mm | 0.0188 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 

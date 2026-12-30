@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.38 to 8.45
 - f_number: 2.84 to 3.84
-- half_field_deg: 3
+- half_field_deg: 37.2 to 21.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Corporation from the patent "Electronic image pickup system". It has 4
 elements and 8 aspheric surfaces. The focal length is 4.38 to 8.45 mm at f/2.84 to 3.84, with a half
-field of 3 degrees. The table gives 3 positions.
+field of 37.2 to 21.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ field of 3 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 |
 |---|---|---|---|---|---|
-| 1 | 4.38 | 2.84 | 3 | 6.59 | 2.77 |
-| 2 | not given | 3.28 | not given | 3.46 | 4.13 |
-| 3 | 8.45 | 3.84 | not given | 1.42 | 5.86 |
+| 1 | 4.38 | 2.84 | 37.2 | 6.59 | 2.77 |
+| 2 | 6.08 | 3.28 | 28.6 | 3.46 | 4.13 |
+| 3 | 8.45 | 3.84 | 21.4 | 1.42 | 5.86 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
+- **Doubtful: the focal length of position 2.** The patent prints 6.08. The table gives 6.184, and
+  the printed F-number fits that too. It is not among the expected results.

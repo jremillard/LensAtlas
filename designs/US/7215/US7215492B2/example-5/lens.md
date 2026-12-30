@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 4 elements, 4.66 mm, f/3.2
+# Miniature camera lens, 4 elements, 4.66 mm, f/3.2
 
 - lens: US7215492B2/example-5
 - source: US7215492B2
 - example: Example 5, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 4
 - surfaces: even asphere, conic
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.66
 - f_number: 3.2
-- half_field_deg: 3
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup apparatus, and mobile terminal provided with image pickup apparatus". It has 4 elements
-and 6 aspheric surfaces. The focal length is 4.66 mm at f/3.2, with a half field of 3 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup apparatus, and mobile terminal provided with image pickup apparatus". It has 4 elements and 8
+aspheric surfaces. The focal length is 4.66 mm at f/3.2.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ and 6 aspheric surfaces. The focal length is 4.66 mm at f/3.2, with a half field
 ## System
 
 - Object at infinity.
-- Stop: 0.27 behind surface 6, the middle of the space.
+- Stop: 0.1 in front of surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 3.0 degrees.
+- Field: image heights up to 2.82.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -83,3 +83,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.187162). The
   patent means something else, or the number was misread.
+- Field: the patent prints 2Y = 5.64, the diagonal of the image.

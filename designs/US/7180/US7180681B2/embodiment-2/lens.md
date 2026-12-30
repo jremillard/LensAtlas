@@ -1,8 +1,8 @@
 # Zoom lens, 11 elements, 5.21 to 49.6 mm, f/1.63 to 2.37
 
-- lens: US7180681B2/embodiment-1-lens-table-2
+- lens: US7180681B2/embodiment-2
 - source: US7180681B2
-- example: Embodiment 1 lens table 2, in text.md
+- example: Embodiment 2, in text.md
 - type: zoom lens
 - elements: 11
 - surfaces: sphere, odd asphere
@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.21 to 49.6
 - f_number: 1.63 to 2.37
-- half_field_deg: 5.21 to 18.5
+- half_field_deg: 32 to 3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Fujinon Corporation from the patent "Varifocal lens with independent image plane
 position adjustment". It has 11 elements and 2 aspheric surfaces. The focal length is 5.21 to 49.6
-mm at f/1.63 to 2.37, with a half field of 5.21 to 18.5 degrees. The table gives 3 positions.
+mm at f/1.63 to 2.37, with a half field of 32 to 3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,9 +40,9 @@ mm at f/1.63 to 2.37, with a half field of 5.21 to 18.5 degrees. The table gives
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d19 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.21 | 1.63 | 5.21 | 0.48 | 18.501 | 5.22 | 4 | 0.875428 |
-| 2 | 27.4 | 2.08 | 0.48 | 13.14 | 5.841 | 1.509 | 7.713 | 0.87568 |
-| 3 | 49.6 | 2.37 | 18.501 | 16.534 | 2.446 | 5.292 | 3.93 | 0.878312 |
+| 1 | 5.21 | 1.63 | 32 | 0.48 | 18.501 | 5.22 | 4 | 0.875428 |
+| 2 | 27.4 | 2.08 | 6 | 13.14 | 5.841 | 1.509 | 7.713 | 0.87568 |
+| 3 | 49.6 | 2.37 | 3 | 16.534 | 2.446 | 5.292 | 3.93 | 0.878312 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -88,9 +88,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 5.21 | mm | 0.0208 | printed | lens table of Embodiment 1 lens table 2 in text.md |
-| f_2 | focal length | position 2 | 27.4 | mm | 0.11 | printed | lens table of Embodiment 1 lens table 2 in text.md |
-| f_3 | focal length | position 3 | 49.6 | mm | 0.198 | printed | lens table of Embodiment 1 lens table 2 in text.md |
+| f_1 | focal length | position 1 | 5.21 | mm | 0.0208 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 27.4 | mm | 0.11 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 49.6 | mm | 0.198 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -101,3 +101,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the second and the third lens group (surfaces 10 and 11).
+  Its distance is not printed.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.23 to 49.87
 - f_number: 1.68 to 2.46
-- half_field_deg: 5.23 to 20.42
+- half_field_deg: 31 to 3
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Fujinon Corporation from the patent "Varifocal lens with independent image plane
 position adjustment". It has 11 elements and 2 aspheric surfaces. The focal length is 5.23 to 49.87
-mm at f/1.68 to 2.46, with a half field of 5.23 to 20.42 degrees. The table gives 3 positions.
+mm at f/1.68 to 2.46, with a half field of 31 to 3 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,9 +40,9 @@ mm at f/1.68 to 2.46, with a half field of 5.23 to 20.42 degrees. The table give
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d19 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.23 | 1.68 | 5.23 | 0.48 | 20.42 | 5.302 | 4 | 0.877706 |
-| 2 | 27.55 | 2.14 | 0.48 | 14.787 | 6.113 | 1.514 | 7.788 | 0.877529 |
-| 3 | 49.87 | 2.46 | 20.42 | 18.602 | 2.298 | 5.366 | 3.936 | 0.877319 |
+| 1 | 5.23 | 1.68 | 31 | 0.48 | 20.42 | 5.302 | 4 | 0.877706 |
+| 2 | 27.55 | 2.14 | 6 | 14.787 | 6.113 | 1.514 | 7.788 | 0.877529 |
+| 3 | 49.87 | 2.46 | 3 | 18.602 | 2.298 | 5.366 | 3.936 | 0.877319 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,3 +101,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is between the second and the third lens group (surfaces 10 and 11).
+  Its distance is not printed.

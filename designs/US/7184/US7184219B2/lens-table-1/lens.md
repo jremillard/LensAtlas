@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 10.1
 - f_number: not given
 - half_field_deg: 47.3
@@ -31,7 +31,7 @@ degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 1100 from surface 1.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 47.3 degrees.
@@ -67,10 +67,10 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A10 |
-|---|---|---|---|---|
-| 1 | 0 | 1.3644E-05 | -1.0494E-08 | -2.0652E-15 |
-| 2 | 0 | 1.0026E-05 | -2.3509E-09 | 6.7618E-15 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 1.3644E-05 | -1.0494E-08 | 7.2586E-12 | -2.0652E-15 |
+| 2 | 0 | 1.0026E-05 | -2.3509E-09 | -1.2569E-11 | 6.7618E-15 |
 
 ## Expected results
 

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.14 to 32.04
 - f_number: 2.9 to 3.93
-- half_field_deg: not given
+- half_field_deg: 43.1 to 6.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Samsung Techwin Co., Ltd. from the patent "Zoom lens having a wide angle of view and
 a high zooming ratio and a camera employing the same". It has 15 elements and 4 aspheric surfaces.
-The focal length is 4.14 to 32.04 mm at f/2.9 to 3.93. The table gives 3 positions.
+The focal length is 4.14 to 32.04 mm at f/2.9 to 3.93, with a half field of 43.1 to 6.6 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +35,14 @@ The focal length is 4.14 to 32.04 mm at f/2.9 to 3.93. The table gives 3 positio
 - Object at infinity.
 - Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d20 | d24 | d28 | d30 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 4.14 | 2.9 | not given | 1 | 15.825 | 1 | 1.5 | 1.99 | 1.086686 |
-| 2 | 11.5 | 3.2 | not given | 13.635 | 4.981 | 2.301 | 7.142 | 2.066 | 1.073178 |
-| 3 | 32.04 | 3.93 | not given | 32.628 | 1 | 3.448 | 13.24 | 1 | 1.043545 |
+| 1 | 4.14 | 2.9 | 43.1 | 1 | 15.825 | 1 | 1.5 | 1.99 | 1.086686 |
+| 2 | 11.5 | 3.2 | 17.5 | 13.635 | 4.981 | 2.301 | 7.142 | 2.066 | 1.073178 |
+| 3 | 32.04 | 3.93 | 6.6 | 32.628 | 1 | 3.448 | 13.24 | 1 | 1.043545 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

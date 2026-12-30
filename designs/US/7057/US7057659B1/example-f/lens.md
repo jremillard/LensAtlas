@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 9 to 27 mm, f/2.8 to 4.07
+# Zoom lens, 7 elements, 9 to 27 mm, f/2.8 to 4.069
 
 - lens: US7057659B1/example-f
 - source: US7057659B1
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 9 to 27
-- f_number: 2.8 to 4.07
-- half_field_deg: 33.55 to 11.52
+- f_number: 2.8 to 4.069
+- half_field_deg: 33.547 to 11.515
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Corporation from the patent "Image pickup device and image pickup optical
 system". It has 7 elements and one aspheric surface. The focal length is 9 to 27 mm at f/2.8 to
-4.07, with a half field of 33.55 to 11.52 degrees. The table gives 3 positions.
+4.069, with a half field of 33.547 to 11.515 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,9 +39,9 @@ system". It has 7 elements and one aspheric surface. The focal length is 9 to 27
 
 | position | focal length | F-number | half field (deg) | d2 | d8 | d9 | d13 | d15 | d22 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 9 | 2.8 | 33.547 | 1 | 20.474 | 13.221 | 6.416 | 15.209 | 3.403344 |
-| 2 | 15.59 | 3.03 | 19.731 | 13.349 | 8.125 | 9.796 | 6.356 | 18.694 | 3.403324 |
-| 3 | 27 | 4.069 | 11.515 | 18.974 | 2.5 | 2 | 7.516 | 25.33 | 3.403184 |
+| 1 | 9 | 2.8 | 33.547 | 1 | 20.474 | 13.221 | 6.416 | 15.209 | 1.98754 |
+| 2 | 15.59 | 3.03 | 19.731 | 13.349 | 8.125 | 9.796 | 6.356 | 18.694 | 1.987528 |
+| 3 | 27 | 4.069 | 11.515 | 18.974 | 2.5 | 2 | 7.516 | 25.33 | 1.987447 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -70,7 +70,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 19 | infinity | 1 | 1.48749 / 70.23 |  |
 | 20 | infinity | 1 | air |  |
 | 21 | infinity | 0.8 | 1.51823 / 58.96 |  |
-| 22 | infinity | d22 | 1.71234 | to the image |
+| 22 | infinity | d22 | air | to the image |
 
 Materials are index / Abbe number.
 
