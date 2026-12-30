@@ -1,0 +1,86 @@
+# Camera lens, 11 elements, 8.01 mm, f/2.06
+
+- lens: US11333867B2/embodiment-2
+- source: US11333867B2
+- example: Embodiment 2, in text.md
+- type: camera lens
+- elements: 11
+- surfaces: sphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 8.01
+- f_number: 2.06
+- half_field_deg: 35
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by RICOH COMPANY, LTD. from the patent "Imaging lens and imaging device". It has 11
+elements with spherical surfaces only. The focal length is 8.01 mm at f/2.06, with a half field of
+35 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 35.0 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 18.925 | 1.21 | 2.001 / 29.12 | element 1 |
+| 2 | 10.146 | 3.61 | air |  |
+| 3 | -619.215 | 1.9 | 2.00069 / 25.46 | element 2 |
+| 4 | -37.213 | 1.77 | air |  |
+| 5 | 62.585 | 0.86 | 2.001 / 29.12 | element 3 |
+| 6 | 9.148 | 1.9 | air |  |
+| 7 | 1776.272 | 2.54 | 1.92119 / 23.96 | element 4 |
+| 8 | -16.285 | 0.38 | air |  |
+| 9 | -12.725 | 6.62 | 1.7725 / 49.62 | element 5 |
+| 10 | -33.582 | 0.1 | air |  |
+| 11 | 43.883 | 3.43 | 1.6516 / 58.62 | element 6 |
+| 12 | -14.039 | 2.21 | air |  |
+| 13 | infinity | 3.82 | air |  |
+| 14 | infinity | 1.7 | air |  |
+| 15 | infinity | 2.12 | air |  |
+| 16 | -7.411 | 0.7 | 1.54072 / 46.97 | element 7 |
+| 17 | 14.53 | 2.88 | 1.59282 / 68.62 | element 8 |
+| 18 | -9.692 | 0.91 | air |  |
+| 19 | 64.205 | 0.77 | 2.00069 / 25.46 | element 9 |
+| 20 | 16.206 | 0.63 | air |  |
+| 21 | 62.998 | 2.42 | 1.59282 / 68.62 | element 10 |
+| 22 | -18.027 | 0.1 | air |  |
+| 23 | 16.032 | 2.79 | 1.59282 / 68.62 | element 11 |
+| 24 | -62.808 | 11.612 | air |  |
+| 25 | infinity | 0.75 | 1.51633 / 64.14 |  |
+| 26 | infinity | 1.02643 | air | to the image |
+
+Materials are index / Abbe number.
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 8.01 | mm | 0.032 | printed | lens table of Embodiment 2 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it. No other printed number was compared by the program.
+- The space after surface 4, 24 of the patent is variable. The lens is given at one setting only,
+  the first that the patent prints.
