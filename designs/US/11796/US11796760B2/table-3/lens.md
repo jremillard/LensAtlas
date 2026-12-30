@@ -1,4 +1,4 @@
-# Camera lens, 5 elements
+# Camera lens, 5 elements, 19 mm, f/2.35
 
 - lens: US11796760B2/table-3
 - source: US11796760B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
+- focal_length_mm: 19
+- f_number: 2.35
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -32,8 +32,8 @@ has 5 elements and 10 aspheric surfaces. The patent prints no focal length; the 
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 4.2.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,21 +61,22 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 5 | -0.65434 | 3E-04 | 0 | 0 | 0 | 0 |
-| 6 | -1.10165 | 7.1E-04 | -2E-05 | 0 | 0 | 0 |
-| 7 | -99 | -1.44E-03 | 1.2E-04 | 0 | 0 | 0 |
-| 8 | 0.04811 | -3.32E-03 | 1E-05 | -1E-05 | 0 | 0 |
-| 9 | 0.03444 | -2.86E-03 | 1.9E-04 | -1E-05 | 0 | 0 |
-| 10 | 71.93392 | -2.88E-03 | 3.2E-04 | -2E-05 | 0 | 0 |
-| 11 | -0.24152 | -2.77E-03 | -6E-05 | 4E-05 | -1E-05 | 0 |
-| 12 | -0.0475 | -5.58E-03 | 3.4E-04 | 1E-04 | 2E-05 | -1E-05 |
-| 13 | -1.13402 | -5.56E-03 | 3E-04 | 9E-05 | 1E-05 | 0 |
-| 14 | -7.13739 | -3.58E-03 | -1E-05 | 4E-05 | 1E-05 | 0 |
+| 5 | -0.65434 | 0.0003 |  |  |  |  |
+| 6 | -1.10165 | 0.00071 | -2e-05 |  |  |  |
+| 7 | -99 | -0.00144 | 0.00012 |  |  |  |
+| 8 | 0.04811 | -0.00332 | 1e-05 | -1e-05 |  |  |
+| 9 | 0.03444 | -0.00286 | 0.00019 | -1e-05 |  |  |
+| 10 | 71.93392 | -0.00288 | 0.00032 | -2e-05 |  |  |
+| 11 | -0.24152 | -0.00277 | -6e-05 | 4e-05 | -1e-05 |  |
+| 12 | -0.0475 | -0.00558 | 0.00034 | 0.0001 | 2e-05 | -1e-05 |
+| 13 | -1.13402 | -0.00556 | 0.0003 | 9e-05 | 1e-05 |  |
+| 14 | -7.13739 | -0.00358 | -1e-05 | 4e-05 | 1e-05 |  |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 19 | mm | 0.11 | printed | last thickness of the lens table in text.md |
 | bf | paraxial focus from the last surface of the table |  | 1.174 | mm | 0.38 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -84,5 +85,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 19.1 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus
+  sharply at the image plane that the printed distances give.
+- Focal length: the table gives 19.1 mm and the patent prints 19. Real rays focus sharply at the
+  printed image plane.
+- The aspheric terms are printed with five decimals, which is too coarse for the 8th and higher
+  orders: real rays through the edge of the pupil do not focus.

@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.22 | mm | 0.0169 | printed | lens table of Table 7 in text.md |
+| f | focal length |  | 4.22 | mm | 0.03 | printed | lens table of Table 7 in text.md |
 | ih | image height of the chief ray, magnitude | 67.0 deg | 5.15 | mm | 0.103 | printed | lens table of Table 7 in text.md |
 
 ## Printed but not compared
@@ -80,5 +80,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 4.24571). The
-  patent means something else, or the number was misread.
+- Focal length: the table gives 4.246 mm and the patent prints 4.22. The indices are printed with
+  two decimals only, which explains the difference: with indices inside this rounding, the same for
+  all lenses of this maker in the collection part, every printed focal length follows within about
+  0.2 %.

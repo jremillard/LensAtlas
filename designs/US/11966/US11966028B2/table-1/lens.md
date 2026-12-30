@@ -5,13 +5,13 @@
 - example: Table 1, in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 3.73
 - f_number: 2.45
-- half_field_deg: not given
+- half_field_deg: 41.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by JIANGXI LIANYI OPTICS CO., LTD from the patent "Optical lens, camera
 module and front camera". It has 5 elements and 10 aspheric surfaces. The focal length is 3.73 mm at
-f/2.45.
+f/2.45, with a half field of 41.1 degrees.
 
 ## Conventions
 
@@ -31,56 +31,44 @@ f/2.45.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of 350 from surface 1.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 41.1 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1.610065 | 0.86016 | 1.54 / 55.9 | element 1, asphere |
-| 2 | 8.377256 | 0.030181 | air | asphere |
-| 3 | 10.27445 | 0.216748 | 1.67 / 19.2 | element 2, asphere |
-| 4 | 3.926787 | 0.256596 | air | asphere |
-| 5 | 3.699464 | 0.317756 | 1.64 / 23.5 | element 3, asphere |
-| 6 | 4.177242 | 0.380121 | air | asphere |
-| 7 | -7.83723 | 0.752174 | 1.54 / 55.9 | element 4, asphere |
-| 8 | -1.25456 | 0.505479 | air | asphere |
-| 9 | -1.35843 | 0.370323 | 1.53 / 55.6 | element 5, asphere |
-| 10 | 5.572868 | 0.3 | air | asphere |
-| 11 | infinity | 0.21 | 1.51 | cover glass |
-| 12 | infinity | 0.295438 | air | to the image |
+| 1 | infinity | -0.04 | air | stop |
+| 2 | 1.610065 | 0.86016 | 1.54 / 55.9 | 1 in the patent, element 1, asphere |
+| 3 | 8.377256 | 0.030181 | air | 2 in the patent, asphere |
+| 4 | 10.27445 | 0.216748 | 1.67 / 19.2 | 3 in the patent, element 2, asphere |
+| 5 | 3.926787 | 0.256596 | air | 4 in the patent, asphere |
+| 6 | 3.699464 | 0.317756 | 1.64 / 23.5 | 5 in the patent, element 3, asphere |
+| 7 | 4.177242 | 0.380121 | air | 6 in the patent, asphere |
+| 8 | -7.83723 | 0.752174 | 1.54 / 55.9 | 7 in the patent, element 4, asphere |
+| 9 | -1.25456 | 0.505479 | air | 8 in the patent, asphere |
+| 10 | -1.35843 | 0.370323 | 1.53 / 55.6 | 9 in the patent, element 5, asphere |
+| 11 | 5.572868 | 0.3 | air | 10 in the patent, asphere |
+| 12 | infinity | 0.21 | 1.51 | 11 in the patent, cover glass |
+| 13 | infinity | 0.338933 | air | 12 in the patent, to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | -0.39206 | -2.109E-02 | 1.36323E-01 | -3.7381E-01 | 2.36975E-01 | 1.496053E+00 | -5.75625E+00 | 9.948582E+00 |
-| 2 | -81.0571 | -1.4217E-01 | 1.49877E-01 | 3.3171E-02 | -9.1181E-01 | -8.491E-02 | 4.208622E+00 | 2.144105E+00 |
-| 3 | 0 | -1.359E-01 | 4.81958E-01 | -1.04684E+00 | 4.10585E-01 | 1.376978E+00 | 6.6312E-01 | -2.21877E+00 |
-| 4 | 6.204578 | -2.73E-02 | 2.0896E-01 | -4.1393E-01 | 7.09261E-01 | -1.25275E+00 | 2.33429E-01 | 5.370508E+00 |
-| 5 | 0.690906 | -1.7739E-01 | 8.0799E-02 | 2.349E-01 | -1.40717E+00 | 2.853683E+00 | -1.88136E+00 | -2.19131E+00 |
-| 6 | 0 | -1.6342E-01 | 1.33151E-01 | -1.8726E-01 | 1.456E-01 | -6.085E-02 | 9.6963E-02 | -1.5236E-01 |
-| 7 | -6.35652 | -1.1724E-01 | 1.00143E-01 | -7.307E-02 | 7.872E-03 | -9.65E-03 | 1.347E-02 | 8.068E-03 |
-| 8 | -0.55694 | 5.5402E-02 | 3.0638E-02 | 2.734E-03 | -1.67E-03 | 2.43E-05 | -4E-04 | -6.1E-05 |
-| 9 | -0.74975 | 8.6011E-02 | -5.66E-03 | 2.09E-04 | 6.94E-05 | -8.5E-06 | -9.3E-07 | 4.59E-07 |
-| 10 | 2.47542 | -5.458E-02 | 1.3861E-02 | -3.28E-03 | 3.57E-04 | -4.9E-06 | -2.5E-06 | -3.1E-07 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 1 | -8.64525E+00 | 3.023064E+00 |
-| 2 | -1.31916E+01 | 8.541888E+00 |
-| 3 | 2.0723E-02 | 7.68906E-01 |
-| 4 | -9.89845E+00 | 5.707015E+00 |
-| 5 | 4.210459E+00 | -1.95797E+00 |
-| 6 | 1.00958E-01 | -2.411E-02 |
-| 7 | -8.8E-03 | 1.694E-03 |
-| 8 | 1.25E-04 | -2.1E-05 |
-| 9 | -4.5E-08 | 1.76E-09 |
-| 10 | 1.43E-07 | -1E-08 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | -0.39206 | -0.02109 | 0.136323 | -0.37381 | 0.236975 | 1.496053 | -5.75625 | 9.948582 | -8.64525 | 3.023064 |
+| 3 | -81.0571 | -0.14217 | 0.149877 | 0.033171 | -0.91181 | -0.08491 | 4.208622 | 2.144105 | -13.1916 | 8.541888 |
+| 4 | 0 | -0.1359 | 0.481958 | -1.04684 | 0.410585 | 1.376978 | 0.66312 | -2.21877 | 0.020723 | 0.768906 |
+| 5 | 6.204578 | -0.0273 | 0.20896 | -0.41393 | 0.709261 | -1.25275 | 0.233429 | 5.370508 | -9.89845 | 5.707015 |
+| 6 | 0.690906 | -0.17739 | 0.080799 | 0.2349 | -1.40717 | 2.853683 | -1.88136 | -2.19131 | 4.210459 | -1.95797 |
+| 7 | 0 | -0.16342 | 0.133151 | -0.18726 | 0.1456 | -0.06085 | 0.096963 | -0.15236 | 0.100958 | -0.02411 |
+| 8 | -6.35652 | -0.11724 | 0.100143 | -0.07307 | 0.007872 | -0.00965 | 0.01347 | 0.008068 | -0.0088 | 0.001694 |
+| 9 | -0.55694 | 0.055402 | 0.030638 | 0.002734 | -0.00167 | 2.43e-05 | -0.0004 | -6.1e-05 | 0.000125 | -2.1e-05 |
+| 10 | -0.74975 | 0.086011 | -0.00566 | 0.000209 | 6.94e-05 | -8.5e-06 | -9.3e-07 | 4.59e-07 | -4.5e-08 | 1.76e-09 |
+| 11 | 2.47542 | -0.05458 | 0.013861 | -0.00328 | 0.000357 | -4.9e-06 | -2.5e-06 | -3.1e-07 | 1.43e-07 | -1e-08 |
 
 ## Expected results
 
@@ -97,3 +85,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The stop is a row of its own in front of the lens in the patent, 0.04 behind the vertex of the
+  first lens surface. It is surface 1 here, so every lens surface has a number that is higher by one
+  than in the patent.

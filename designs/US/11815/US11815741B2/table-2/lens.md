@@ -1,11 +1,11 @@
-# Camera lens, 8 elements, f/1.65
+# Camera lens, 8 elements, not given mm, f/1.65
 
 - lens: US11815741B2/table-2
 - source: US11815741B2
 - example: Table 2, in text.md
 - type: camera lens
 - elements: 8
-- surfaces: sphere, even asphere
+- surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Image capturing lens system".
-It has 8 elements and one aspheric surface. The patent prints no focal length; the table gives 6.347 mm at f/1.65.
+It has 8 elements with spherical surfaces only. The patent prints no focal length; the table gives
+6.347 mm at f/1.65.
 
 ## Conventions
 
@@ -48,7 +49,7 @@ It has 8 elements and one aspheric surface. The patent prints no focal length; t
 | 6 | 33.6101 | 0.2 | air |  |
 | 7 | 10.0026 | 2.7 | 1.772 / 49 | element 4 |
 | 8 | -14.1963 | 0.7 | air |  |
-| 9 | infinity | 1.8 | air | stop, asphere |
+| 9 | infinity | 1.8 | air | stop |
 | 10 | 6.8415 | 3.2591 | 1.534 / 56 | element 5 |
 | 11 | -6.8622 | 0.2 | air |  |
 | 12 | -5.2588 | 0.5 | 1.64 / 23 | element 6 |
@@ -64,10 +65,6 @@ It has 8 elements and one aspheric surface. The patent prints no focal length; t
 
 Materials are index / Abbe number.
 
-| surface | K | A12 |
-|---|---|---|
-| 9 | 0 | 2.325E+00 |
-
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -80,6 +77,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- The table was read by a program and not by a person. The patent prints no focal length for this
+  example. The lens was taken because real rays focus sharply at the image plane that the printed
+  distances give.
 - Focal length: 6.347 mm follows from the table. The entrance pupil is this divided by the printed
   F-number, 1.65.
+- An aspheric term of the stop, read by the program from a column that is not one, was removed.
+- The text of the patent has no table of aspheric terms, and with spherical surfaces real rays leave
+  a blur of 0.02 to 0.3 mm. The surfaces are probably aspheric, and their terms are missing here.

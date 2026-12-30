@@ -1,4 +1,4 @@
-# Camera lens, 5 elements, 19 mm
+# Camera lens, 5 elements, 19 mm, f/3.16
 
 - lens: US11796760B2/table-7
 - source: US11796760B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 19
-- f_number: not given
+- f_number: 3.16
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 5 elements and 10 aspheric surfaces. The focal length is 19 mm.
+has 5 elements and 10 aspheric surfaces. The focal length is 19 mm at f/3.16.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ has 5 elements and 10 aspheric surfaces. The focal length is 19 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 4.2.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -61,16 +61,16 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | -0.59765 | 2.7E-04 | 2E-05 | 0 | 0 |
-| 6 | 0 | 1.9E-03 | 3E-05 | -2E-05 | 0 |
-| 7 | 0 | 1.11E-03 | 9E-05 | -3E-05 | 0 |
-| 8 | 0 | -2.96E-03 | 3E-05 | -1E-05 | 0 |
-| 9 | 0 | 2.2E-04 | -1E-05 | -2E-05 | 0 |
-| 10 | 0 | -2.71E-03 | -1E-05 | -2E-05 | 0 |
-| 11 | 0 | -6.88E-03 | -3.3E-04 | 5E-05 | 0 |
-| 12 | 0 | -3.23E-03 | -1.9E-04 | 1E-04 | -1E-05 |
-| 13 | 0 | -7.77E-03 | 3.7E-04 | 5E-05 | 0 |
-| 14 | 0 | -8.05E-03 | 3.7E-04 | 3E-05 | 0 |
+| 5 | -0.59765 | 0.00027 | 2e-05 |  |  |
+| 6 | 0 | 0.0019 | 3e-05 | -2e-05 |  |
+| 7 | 0 | 0.00111 | 9e-05 | -3e-05 |  |
+| 8 | 0 | -0.00296 | 3e-05 | -1e-05 |  |
+| 9 | 0 | 0.00022 | -1e-05 | -2e-05 |  |
+| 10 | 0 | -0.00271 | -1e-05 | -2e-05 |  |
+| 11 | 0 | -0.00688 | -0.00033 | 5e-05 |  |
+| 12 | 0 | -0.00323 | -0.00019 | 0.0001 | -1e-05 |
+| 13 | 0 | -0.00777 | 0.00037 | 5e-05 |  |
+| 14 | 0 | -0.00805 | 0.00037 | 3e-05 |  |
 
 ## Expected results
 
@@ -87,3 +87,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The aspheric terms are printed with five decimals, which is too coarse for the 8th and higher
+  orders: real rays through the edge of the pupil do not focus.

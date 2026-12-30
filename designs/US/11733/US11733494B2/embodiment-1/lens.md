@@ -32,7 +32,7 @@ field of 39.6 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 39.6 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -41,52 +41,38 @@ field of 39.6 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 1.887 | 0.84 | 1.5267 / 76.6 | element 1, asphere |
-| 2 | 5.991 | 0.185 | air | asphere |
-| 3 | 4.801 | 0.28 | 1.67 / 19.39 | element 2, asphere |
-| 4 | 3.517 | 0.418 | air | asphere |
-| 5 | 70.648 | 0.437 | 1.5444 / 55.82 | element 3, asphere |
-| 6 | 21.926 | 0.15 | air | asphere |
-| 7 | 5.331 | 0.36 | 1.6153 / 25.94 | element 4, asphere |
-| 8 | 4.759 | 0.364 | air | asphere |
-| 9 | 6.52 | 0.779 | 1.5346 / 55.69 | element 5, asphere |
-| 10 | -2.252 | 0.38 | air | asphere |
-| 11 | -4.685 | 0.48 | 1.5444 / 55.82 | element 6, asphere |
-| 12 | 2.04 | 0.405 | air | asphere |
-| 13 | infinity | 0.21 | 1.5168 / 64.17 |  |
-| 14 | infinity | 0.402 | air | to the image |
+| 1 | infinity | -0.628 | air | stop |
+| 2 | 1.887 | 0.84 | 1.5267 / 76.6 | 1 in the patent, element 1, asphere |
+| 3 | 5.991 | 0.185 | air | 2 in the patent, asphere |
+| 4 | 4.801 | 0.28 | 1.67 / 19.39 | 3 in the patent, element 2, asphere |
+| 5 | 3.517 | 0.418 | air | 4 in the patent, asphere |
+| 6 | 70.648 | 0.437 | 1.5444 / 55.82 | 5 in the patent, element 3, asphere |
+| 7 | 21.926 | 0.15 | air | 6 in the patent, asphere |
+| 8 | 5.331 | 0.36 | 1.6153 / 25.94 | 7 in the patent, element 4, asphere |
+| 9 | 4.759 | 0.364 | air | 8 in the patent, asphere |
+| 10 | 6.52 | 0.779 | 1.5346 / 55.69 | 9 in the patent, element 5, asphere |
+| 11 | -2.252 | 0.38 | air | 10 in the patent, asphere |
+| 12 | -4.685 | 0.48 | 1.5444 / 55.82 | 11 in the patent, element 6, asphere |
+| 13 | 2.04 | 0.405 | air | 12 in the patent, asphere |
+| 14 | infinity | 0.21 | 1.5168 / 64.17 | 13 in the patent |
+| 15 | infinity | 0.402 | air | 14 in the patent, to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | -0.27157 | 3.9175E-03 | 6.3638E-03 | -1.3697E-02 | 2.5113E-02 | -2.9388E-02 | 2.1977E-02 | -1.0174E-02 |
-| 2 | 12.491 | -3.4572E-02 | 3.3043E-03 | 2.6891E-02 | -8.139E-02 | 1.2086E-01 | -1.0548E-01 | 5.3925E-02 |
-| 3 | 11.708 | -7.2713E-02 | 2.4244E-02 | -2.1859E-02 | 9.1397E-02 | -1.9528E-01 | 2.3018E-01 | -1.5648E-01 |
-| 4 | 6.29 | -5.6072E-02 | 4.6068E-02 | -1.8241E-01 | 6.4339E-01 | -1.2789E+00 | 1.5086E+00 | -1.047E+00 |
-| 5 | 70.184 | -4.6658E-02 | 3.9825E-02 | -1.7523E-01 | 3.1411E-01 | -3.6384E-01 | 2.4668E-01 | -7.866E-02 |
-| 6 | 62.898 | -1.1241E-01 | 8.1077E-02 | -4.5446E-02 | -1.2846E-01 | 2.5491E-01 | -2.2525E-01 | 1.1657E-01 |
-| 7 | -51.589 | -1.5418E-01 | 7.8907E-02 | -1.0288E-02 | -3.9723E-02 | -1.967E-02 | 8.403E-02 | -6.1833E-02 |
-| 8 | -96.387 | -5.1314E-02 | -1.1309E-01 | 2.3863E-01 | -2.8963E-01 | 1.8402E-01 | -7.4649E-02 | 1.7628E-02 |
-| 9 | -93.011 | 4.0608E-02 | -7.7681E-02 | 8.22E-02 | -5.9582E-02 | 2.7765E-02 | -8.2795E-03 | 1.5003E-03 |
-| 10 | -2.3071 | 7.3035E-02 | -6.0279E-02 | 4.6018E-02 | -2.0373E-02 | 5.0338E-03 | -7.3038E-04 | 6.1032E-05 |
-| 11 | 0.1047 | -1.1836E-01 | 4.4765E-02 | -6.2806E-03 | 3.8472E-04 | -1.0569E-05 | 1.2557E-05 | -1.8145E-06 |
-| 12 | -9.8866 | -8.0703E-02 | 3.9553E-02 | -1.4935E-02 | 4.0219E-03 | -7.3232E-04 | 9.2067E-05 | -6.9035E-06 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 1 | 2.659E-03 | -3.0691E-04 |
-| 2 | -1.4988E-02 | 1.7424E-03 |
-| 3 | 5.742E-02 | -8.8787E-03 |
-| 4 | 3.916E-01 | -6.2034E-02 |
-| 5 | 4.64E-03 | 4.4035E-03 |
-| 6 | -3.4226E-02 | 4.3801E-03 |
-| 7 | 1.8786E-02 | -2.126E-03 |
-| 8 | -2.2464E-03 | 1.1985E-04 |
-| 9 | -1.4816E-04 | 6.07E-06 |
-| 10 | -2.7049E-06 | 5.0036E-08 |
-| 11 | 1.1702E-07 | -2.8708E-09 |
-| 12 | 2.866E-07 | -3.0174E-09 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | -0.27157 | 0.0039175 | 0.0063638 | -0.013697 | 0.025113 | -0.029388 | 0.021977 | -0.010174 | 0.002659 | -0.00030691 |
+| 3 | 12.491 | -0.034572 | 0.0033043 | 0.026891 | -0.08139 | 0.12086 | -0.10548 | 0.053925 | -0.014988 | 0.0017424 |
+| 4 | 11.703 | -0.072713 | 0.024244 | -0.021859 | 0.091397 | -0.19528 | 0.23018 | -0.15648 | 0.05742 | -0.0088787 |
+| 5 | 6.29 | -0.056072 | 0.046068 | -0.18241 | 0.64339 | -1.2789 | 1.5086 | -1.047 | 0.3916 | -0.062034 |
+| 6 | 70.184 | -0.046658 | 0.039825 | -0.17523 | 0.31411 | -0.36384 | 0.24668 | -0.07866 | 0.00464 | 0.0044035 |
+| 7 | 62.898 | -0.11241 | 0.081077 | -0.045446 | -0.12846 | 0.25491 | -0.22525 | 0.11657 | -0.034226 | 0.0043801 |
+| 8 | -51.689 | -0.15418 | 0.078907 | -0.010288 | -0.039723 | -0.01967 | 0.08403 | -0.061833 | 0.018786 | -0.002126 |
+| 9 | -96.387 | -0.051314 | -0.11309 | 0.23863 | -0.28963 | 0.18402 | -0.074649 | 0.017628 | -0.0022464 | 0.00011985 |
+| 10 | -93.011 | 0.040608 | -0.077681 | 0.0822 | -0.059582 | 0.027765 | -0.0082795 | 0.0015003 | -0.00014816 | 6.07e-06 |
+| 11 | -2.3071 | 0.073035 | -0.060279 | 0.046018 | -0.020373 | 0.0050338 | -0.00073038 | 6.1032e-05 | -2.7049e-06 | 5.0036e-08 |
+| 12 | 0.1047 | -0.11836 | 0.044765 | -0.0062806 | 0.00038472 | -1.0569e-05 | 1.2557e-05 | -1.8145e-06 | 1.1702e-07 | -2.8708e-09 |
+| 13 | -9.8866 | -0.080703 | 0.039553 | -0.014935 | 0.0040219 | -0.00073232 | 9.2067e-05 | -6.9035e-06 | 2.866e-07 | -3.0174e-09 |
 
 ## Expected results
 
@@ -103,3 +89,9 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The stop is a row of its own in front of the lens in the patent, 0.628 behind the vertex of the
+  first lens surface. It is surface 1 here, so every lens surface has a number that is higher by one
+  than in the patent.
+- Real rays do not come to a focus off the axis (blur about 0.1 mm), while other embodiments of the
+  patent are sharp. Some aspheric terms are probably misprinted in the text; a page image is needed
+  to find them.

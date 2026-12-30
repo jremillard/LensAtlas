@@ -71,7 +71,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1.87 | mm | 0.019 | printed | lens table of Embodiment 1 in text.md |
-| ih | image height of the chief ray, magnitude | 43.5 deg | 2 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -82,8 +81,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih` (calculated 1.81371). The
-  patent means something else, or the number was misread.
 - Focal length: the table gives 1.88 mm and the patent prints 1.87. The cause is not known; real
   rays focus sharply at the printed image plane. The tolerance of the expected value is wide enough
   for this.

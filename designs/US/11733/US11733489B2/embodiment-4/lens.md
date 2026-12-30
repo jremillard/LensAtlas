@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 4.35 mm, f/2.1
+# Miniature camera lens, 5 elements, 4.29 mm, f/2.1
 
 - lens: US11733489B2/embodiment-4
 - source: US11733489B2
@@ -8,8 +8,8 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
-- focal_length_mm: 4.35
+- object: finite
+- focal_length_mm: 4.29
 - f_number: 2.1
 - half_field_deg: 38.53
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by NEWMAX TECHNOLOGY CO., LTD. from the patent "Five-piece infrared single
-wavelength lens system". It has 5 elements and 10 aspheric surfaces. The focal length is 4.35 mm at
+wavelength lens system". It has 5 elements and 10 aspheric surfaces. The focal length is 4.29 mm at
 f/2.1, with a half field of 38.53 degrees.
 
 ## Conventions
@@ -31,7 +31,7 @@ f/2.1, with a half field of 38.53 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 2000 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 38.535 degrees.
@@ -59,22 +59,22 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 3.8004 | 1.7605E-02 | -4.6804E-03 | 3.9942E-04 | 3.6836E-05 | -3.0842E-05 | 6.1779E-06 | -4.3813E-07 |
-| 2 | -0.075235 | 4.4391E-02 | 5.3929E-03 | -3.8366E-03 | 7.615E-04 | 1.4384E-03 | -9.2273E-04 | 1.9933E-04 |
-| 4 | 20.173 | 8.9612E-03 | -1.0051E-02 | 1.1991E-02 | -8.6366E-03 | 3.2395E-03 | -5.506E-04 | 2.9672E-05 |
-| 5 | -0.70524 | 3.715E-02 | -1.9357E-02 | 7.4354E-03 | -2.0596E-03 | 3.0196E-04 | -1.0752E-05 | -6.109E-07 |
-| 6 | 4.3796 | -7.564E-03 | -1.3425E-03 | 2.0917E-03 | -1.3933E-03 | 4.1796E-04 | -5.936E-05 | 3.3298E-06 |
-| 7 | -4.2584 | -1.5752E-02 | 1.3571E-02 | -4.1846E-03 | 4.1577E-04 | 1.3853E-04 | -5.0107E-05 | 4.9E-06 |
-| 8 | -5.8959 | 1.7611E-04 | 2.2411E-03 | -1.003E-04 | -4.3496E-05 | 0 | 0 | 0 |
-| 9 | -0.13007 | 3.9361E-04 | -1.4468E-03 | 3.2237E-04 | 3.5032E-05 | -1.0904E-05 | 0 | 0 |
-| 10 | -185.83 | -1.8686E-02 | -8.5804E-05 | 1.1579E-05 | 1.2675E-04 | -7.3809E-06 | -1.6901E-06 | 9.3205E-08 |
-| 11 | 157.26 | -1.57E-03 | -9.3068E-04 | 6.015E-04 | -8.5972E-05 | 2.9712E-06 | 1.3616E-06 | -2.0003E-07 |
+| 1 | 3.8004 | 0.017605 | -0.0046804 | 0.00039942 | 3.6836e-05 | -3.0842e-05 | 6.1779e-06 | -4.3813e-07 |
+| 2 | -0.075235 | 0.044391 | 0.0053929 | -0.0038366 | 0.0007615 | 0.0014384 | -0.00092273 | 0.00019933 |
+| 4 | 20.173 | 0.0089612 | -0.010051 | 0.011991 | -0.0086366 | 0.0032395 | -0.0005506 | 2.9672e-05 |
+| 5 | -0.70524 | 0.03715 | -0.019357 | 0.0074354 | -0.0020596 | 0.00030196 | -1.0752e-05 | -6.109e-07 |
+| 6 | 4.3796 | -0.007564 | -0.0013425 | 0.0020917 | -0.0013933 | 0.00041796 | -5.936e-05 | 3.3298e-06 |
+| 7 | -4.2584 | -0.015752 | 0.013571 | -0.0041846 | 0.00041577 | 0.00013853 | -5.0107e-05 | 4.9e-06 |
+| 8 | -5.8959 | 0.00017611 | 0.0022411 | -0.0001003 | -4.3496e-05 |  |  |  |
+| 9 | -0.13007 | 0.00039361 | -0.0014468 | 0.00032237 | 3.5032e-05 | -1.0904e-05 |  |  |
+| 10 | -185.83 | -0.018686 | -8.5804e-05 | 1.1579e-05 | 0.00012675 | -7.3809e-06 | -1.6901e-06 | 9.3205e-08 |
+| 11 | 157.26 | -0.00157 | -0.00093068 | 0.0006015 | -8.5972e-05 | 2.9712e-06 | 1.3616e-06 | -2.0003e-07 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.35 | mm | 0.0174 | printed | lens table of Embodiment 4 in text.md |
+| f | focal length |  | 4.29 | mm | 0.052 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -85,3 +85,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Focal length: the table gives 4.335 mm and the patent prints 4.29. Real rays focus sharply at the
+  printed image plane.

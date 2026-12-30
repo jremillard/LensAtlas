@@ -1,4 +1,4 @@
-# Camera lens, 8 elements
+# Camera lens, 8 elements, not given mm, f/1.64
 
 - lens: US11815741B2/table-1
 - source: US11815741B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.64
+- half_field_deg: 32.045
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Image capturing lens system".
-It has 8 elements with spherical surfaces only. The patent prints no focal length; the table gives 6.202 mm.
+It has 8 elements with spherical surfaces only. The patent prints no focal length; the table gives
+6.202 mm.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ It has 8 elements with spherical surfaces only. The patent prints no focal lengt
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 32.045 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -74,5 +75,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- The table was read by a program and not by a person. The patent prints no focal length for this
+  example. The lens was taken because real rays focus sharply at the image plane that the printed
+  distances give.
 - Focal length: 6.202 mm follows from the table.
+- The text of the patent has no table of aspheric terms, and with spherical surfaces real rays leave
+  a blur of 0.02 to 0.3 mm. The surfaces are probably aspheric, and their terms are missing here.

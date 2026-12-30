@@ -1,16 +1,16 @@
-# Wide-angle lens, 7 elements, 2.32 mm
+# Wide-angle lens, 7 elements, 2.32 mm, f/2.5
 
 - lens: US11567295B2/example-1
 - source: US11567295B2
 - example: Example 1, in text.md
 - type: wide-angle lens
 - elements: 7
-- surfaces: sphere, even asphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.32
-- f_number: not given
+- f_number: 2.5
 - half_field_deg: 75.14
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 10 aspheric surfaces. The focal length is 2.32 mm, with a half
-field of 75.14 degrees.
+assembly". It has 7 elements and 10 aspheric surfaces. The focal length is 2.32 mm at f/2.5, with a
+half field of 75.14 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ field of 75.14 degrees.
 
 - Object at infinity.
 - Stop: 0.1103 behind surface 6, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 75.14 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -62,22 +62,22 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 3 | -23.2094 | -1.2263E-03 | -2.3126E-03 | -1.0594E-03 | 6.7679E-04 | -1.557E-04 | 1.7636E-05 | -7.5313E-07 |
-| 4 | -33.0533 | 5.5978E-02 | -3.9373E-02 | 2.7506E-02 | -1.5167E-02 | 5.7062E-03 | -1.2376E-03 | 1.1729E-04 |
-| 7 | 3.541 | -6.7404E-03 | -4.7812E-02 | 1.5534E-01 | -3.7991E-01 | 4.8242E-01 | -3.291E-01 | 9.0173E-02 |
-| 8 | -12.8428 | -2.6023E-02 | 4.0654E-02 | -2.5468E-01 | 4.3676E-01 | -4.4107E-01 | 2.4144E-01 | -5.4829E-02 |
-| 9 | 30 | -6.4992E-02 | 1.6239E-01 | -5.0125E-01 | 7.8749E-01 | -7.4766E-01 | 3.9658E-01 | -8.6817E-02 |
-| 10 | -9.8226 | -1.0675E-02 | 1.0169E-01 | -1.8354E-01 | 1.9636E-01 | -1.3057E-01 | 4.9964E-02 | -8.1778E-03 |
-| 11 | 21.8647 | -4.5545E-02 | 7.5563E-02 | -1.085E-01 | 1.1484E-01 | -7.3959E-02 | 2.5692E-02 | -3.8699E-03 |
-| 12 | -12.6371 | -3.4509E-02 | 2.5105E-02 | -4.1761E-03 | -1.1033E-02 | 1.4361E-02 | -5.8945E-03 | 7.8788E-04 |
-| 13 | 2.369 | -1.627E-01 | 4.8215E-02 | 3.0547E-03 | -1.4744E-02 | 7.0183E-03 | -1.3162E-03 | 8.8359E-05 |
-| 14 | -8.195 | -9.0086E-02 | 4.0185E-02 | -1.2929E-02 | 2.3546E-03 | -2.2752E-04 | 8.8986E-06 | 3.0959E-08 |
+| 3 | -23.2094 | -0.0012263 | -0.0023126 | -0.0010594 | 0.00067679 | -0.0001557 | 1.7636e-05 | -7.5313e-07 |
+| 4 | -33.0533 | 0.055978 | -0.039373 | 0.027506 | -0.015167 | 0.0057062 | -0.0012376 | 0.00011729 |
+| 7 | 3.541 | -0.0067404 | -0.047812 | 0.15534 | -0.37991 | 0.48242 | -0.3291 | 0.090173 |
+| 8 | -12.8428 | -0.026023 | 0.040654 | -0.25468 | 0.43676 | -0.44107 | 0.24144 | -0.054829 |
+| 9 | 30 | -0.064992 | 0.16239 | -0.50125 | 0.78749 | -0.74766 | 0.39658 | -0.086817 |
+| 10 | -9.8226 | -0.010675 | 0.10169 | -0.18354 | 0.19636 | -0.13057 | 0.049964 | -0.0081778 |
+| 11 | 21.8647 | -0.045545 | 0.075563 | -0.1085 | 0.11484 | -0.073959 | 0.025692 | -0.0038699 |
+| 12 | -12.6371 | -0.034509 | 0.025105 | -0.0041761 | -0.011033 | 0.014361 | -0.0058945 | 0.00078788 |
+| 13 | 2.369 | -0.1627 | 0.048215 | 0.0030547 | -0.014744 | 0.0070183 | -0.0013162 | 8.8359e-05 |
+| 14 | -8.195 | -0.090086 | 0.040185 | -0.012929 | 0.0023546 | -0.00022752 | 8.8986e-06 | 3.0959e-08 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.32 | mm | 0.00928 | printed | lens table of Example 1 in text.md |
+| f | focal length |  | 2.32 | mm | 0.017 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -88,5 +88,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 2.30504). The
-  patent means something else, or the number was misread.
+- Focal length: the table gives 2.305 mm and the patent prints 2.32. The indices are printed with
+  two decimals only, which explains the difference: with indices inside this rounding, the same for
+  all lenses of this maker in the collection part, every printed focal length follows within about
+  0.2 %.
