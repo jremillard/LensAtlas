@@ -1,0 +1,74 @@
+# Triplet with a diffractive surface, embodiment 3, 50 mm, f/4
+
+- lens: US6101035A/embodiment-3
+- source: US6101035A
+- example: Embodiment 3, tables 4 and 11 in text.md
+- type: camera lens
+- elements: 3
+- surfaces: sphere, diffractive
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 50
+- f_number: 4
+- half_field_deg: 23.6
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A camera lens by Asahi (Pentax), from the patent "Triplet lens system with diffractive lens
+features". It is a simple triplet, positive, negative, positive. One of its faces also carries fine
+rings like a Fresnel lens, with steps of one wavelength. They bend the colors the other way round
+than glass does, so cheap plastic or ordinary glass is enough.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Diffractive surface: it adds the optical path φ(r) = C2 r^2 + C4 r^4 + C6 r^6 in mm at the
+  design wavelength of 587.56 nm, first order. At another wavelength λ the path is φ λ / 587.56. A
+  negative C2 focuses.
+
+## System
+
+- Object at infinity.
+- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 23.6 degrees.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 18.968 | 6.71 | 1.741 / 52.7 | element 1 |
+| 2 | 61.644 | 2.16 | air |  |
+| 3 | -51.536 | 1.2 | 1.52538 / 56.3 | element 2 |
+| 4 | 15.639 | 5.06 | air | diffractive |
+| 5 | 59.576 | 1.95 | 1.7 / 48.1 | element 3 |
+| 6 | -40.133 | 38.88 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | C2 | C4 | C6 |
+|---|---|---|---|
+| 4 | -1.480651E-03 | -1.514142E-06 | -3.067063E-09 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 50 | mm | 0.2 | printed | Embodiment 3, tables 4 and 11 in text.md |
+| bf | paraxial focus from the last surface |  | 38.88 | mm | 0.05 | printed | Embodiment 3, tables 4 and 11 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- Surface 4 is diffractive. Table 11 gives its terms in wavelengths: P2 -2.52, P4 -0.002577, P6
+  -5.22e-06. They are multiplied here by 0.58756 x 10^-3 mm.
+- The table was read by an AI from the text of the patent and traced before it was taken.
