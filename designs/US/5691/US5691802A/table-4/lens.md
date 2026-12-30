@@ -33,7 +33,7 @@ second group of lenses.
 
 - Object at a distance of 230.79 from surface 1.
 - Stop: surface 36.
-- Numerical aperture at the object 0.15.
+- Numerical aperture at the object 0.1419.
 - Field: object heights up to 72.
 - Image: surface 55, plane.
 
@@ -125,3 +125,5 @@ sends the light back into the material in front of it.
   the axis. The width of the rectangle is only drawn.
 - Stop: the plane between the two groups of the second half, where the text puts the aperture stop.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- **Corrected:** the numerical aperture at the object is 0.1419, not 0.15. The patent prints 0.6 at the
+  image, and the magnification that follows from the table is 0.2365, not exactly 1/4.
