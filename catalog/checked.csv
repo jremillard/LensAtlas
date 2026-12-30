@@ -33366,3 +33366,13 @@ US/7072/US7072121B2/embodiment-2,ok,,
 US/7072/US7072121B2/embodiment-3,ok,,
 US/7072/US7072121B2/embodiment-4,ok,,
 US/7072/US7072121B2/embodiment-5,ok,,
+US/6067/US6067196A/embodiment-21,ok,,"r2 = -9.131 for the printed -9.113 is right: all three focal lengths fit, and table 25 (0.084 and 0.113) as well; sharp off the axis"
+US/6081/US6081385A/comparable-example,ok,,all numbers compared with the text by program; sharp at half field too
+US/6081/US6081385A/embodiment-1,ok,,all numbers compared; sharp at half field
+US/6081/US6081385A/embodiment-2,corrected,Abbe number of element 11,23.82 was lost: a paragraph number stands between index and Abbe number in the text
+US/6081/US6081385A/embodiment-3,ok,,all numbers compared; sharp at half field
+US/6081/US6081385A/embodiment-4,ok,,all numbers compared; sharp at half field
+US/6081/US6081385A/embodiment-5,ok,,all numbers compared; sharp at half field
+US/6081/US6081385A/embodiment-6,ok,,A4 of surface 21 with 10^-4 is right: blur on the axis 0.012 instead of 0.79 mm at the long end
+US/6081/US6081385A/embodiment-7,corrected,"Abbe number of element 1, description",56.88 was lost in the same way; the patent says for a digital camera
+US/6081/US6081385A/embodiment-8,corrected,description,the patent says for a lens shutter camera
