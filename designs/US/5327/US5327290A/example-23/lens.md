@@ -49,7 +49,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 30.256 | 1.8 | 1.5168 / 64.2 | element 1, conic |
+| 1 | 30.256 | 1.8 | 1.5168 / 64.2 | element 1, asphere |
 | 2 | 365.873 | 0.92 | air |  |
 | 3 | -17.429 | 1 | 1.77551 / 37.9 | element 2 |
 | 4 | -88.659 | d4 | air |  |
@@ -58,7 +58,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | infinity | d7 | air | stop |
 | 8 | -38.699 | 4 | 1.7552 / 27.51 | element 4, asphere |
 | 9 | -32.368 | 6 | air |  |
-| 10 | -10.771 | 1.044 | 1.7495 / 50 | element 5 |
+| 10 | -10.771 | 1.044 | 1.7495 / 50 | element 5, asphere |
 | 11 | -34.595 | d11 | air | to the image |
 
 Materials are index / Abbe number.
@@ -68,6 +68,7 @@ Materials are index / Abbe number.
 | 1 | 1.5 | 0 | 0 | 0 | 0 | 0 |
 | 6 | -1 | 4.3878E-05 | 6.3853E-08 | -9.1277E-10 | -1.2947E-11 | 2.2813E-13 |
 | 8 | 0 | 4.3511E-05 | 9.2644E-08 | -1.6787E-10 | -3.8739E-11 | 4.1589E-13 |
+| 10 | 0 | 5.8142E-06 | 9.3781E-08 | -4.6268E-09 | 7.8204E-11 | 1.3156E-13 |
 
 ## Expected results
 

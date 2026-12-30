@@ -1,16 +1,16 @@
-# Camera lens, 4 elements, 1 mm
+# Camera lens, 4 elements, 1 mm, f/4.5
 
 - lens: US4035063A/embodiment-7
 - source: US4035063A
 - example: Embodiment 7, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 4.5
 - half_field_deg: 32
 - wavelength_um: 0.5876
 - reading: program
@@ -18,20 +18,22 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Compact wide-angle photographic lens
-system with a short overall length". It has 4 elements with spherical surfaces only. The focal
-length is 1 mm, with a half field of 32 degrees.
+system with a short overall length". It has 4 elements and 1 aspheric surface. The focal length is 1
+mm at f/4.5, with a half field of 32 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
@@ -47,9 +49,13 @@ length is 1 mm, with a half field of 32 degrees.
 | 6 | -0.1887 | 0.0435 | 1.51633 / 64.2 | element 4 |
 | 7 | -0.52266 | 0.0145 | air |  |
 | 8 | infinity | 0.058 | 1.51633 / 64.2 |  |
-| 9 | infinity | 0.44962 | air | to the image |
+| 9 | infinity | 0.44962 | air | to the image, asphere |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 9 | 0 | -1.257E-02 | -1.6272E+01 | 6.0204E+01 | 1.3853E+01 |
 
 ## Expected results
 
@@ -67,3 +73,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- F-number: printed as 1 : 45. The other embodiments have 1 : 4.5, which is used here.

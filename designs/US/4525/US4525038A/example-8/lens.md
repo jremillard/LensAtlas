@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 14.385
 - f_number: 1
-- half_field_deg: not given
+- half_field_deg: 85.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -29,9 +29,9 @@ only. The focal length is 14.385 mm at f/1.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 3 behind surface 8, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 85.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,3 +69,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
+- Stop: the patent prints dB = 3.0 and explains it as the distance from the surface before the stop.
+- Field: a fisheye lens; the patent prints a full angle of at most 170.8 degrees.

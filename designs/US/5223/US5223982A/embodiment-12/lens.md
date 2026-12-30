@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 5 | 1 | -2.2281E-01 | -1.2062E-02 | -5.432E-02 |
+| 5 | 0 | -2.2281E-01 | -1.2062E-02 | -5.432E-02 |
 
 ## Expected results
 

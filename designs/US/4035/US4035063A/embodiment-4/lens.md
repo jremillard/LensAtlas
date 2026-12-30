@@ -5,7 +5,7 @@
 - example: Embodiment 4, in text.md
 - type: camera lens
 - elements: 4
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,14 +18,16 @@
 ## Description
 
 A camera lens by Olympus Optical Co., Ltd. from the patent "Compact wide-angle photographic lens
-system with a short overall length". It has 4 elements with spherical surfaces only. The focal
-length is 1 mm at f/4.5, with a half field of 32 degrees.
+system with a short overall length". It has 4 elements and 1 aspheric surface. The focal length is 1
+mm at f/4.5, with a half field of 32 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
@@ -47,9 +49,13 @@ length is 1 mm at f/4.5, with a half field of 32 degrees.
 | 6 | -0.17875 | 0.0434 | 1.51633 / 64.2 | element 4 |
 | 7 | -0.54311 | 0.0145 | air |  |
 | 8 | infinity | 0.0579 | 1.51633 / 64.2 |  |
-| 9 | infinity | 0.448827 | air | to the image |
+| 9 | infinity | 0.448827 | air | to the image, asphere |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 9 | 0 | 2.833E-02 | -2.1007E+01 | 1.0556E+02 | 2.2669E+01 |
 
 ## Expected results
 
