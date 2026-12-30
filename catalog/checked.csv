@@ -37346,3 +37346,184 @@ US/8503/US8503092B2/example-3,ok,,
 US/8503/US8503092B2/example-4,ok,,
 US/8503/US8503092B2/example-6,ok,,
 US/8570/US8570664B2/table-6,corrected,stop,"the text puts the stop between the second and third group, the plane surface 12"
+US/8687/US8687292B2/embodiment-10,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8717/US8717685B2/embodiment-1,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8724/US8724237B2/embodiment-8,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8736/US8736978B2/embodiment-1,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8736/US8736978B2/embodiment-2,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8736/US8736978B2/embodiment-3,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8786/US8786964B2/embodiment-1,corrected,aspheric terms,columns without a number had shifted or doubled A14 and A16
+US/8786/US8786964B2/embodiment-2,corrected,aspheric terms,columns without a number had shifted or doubled A14 and A16
+US/8786/US8786964B2/embodiment-3,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8786/US8786964B2/embodiment-4,corrected,aspheric terms,columns without a number had shifted or doubled A14 and A16
+US/8786/US8786964B2/embodiment-5,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8786/US8786964B2/embodiment-6,corrected,aspheric terms,columns without a number had shifted or doubled A14 and A16
+US/8786/US8786964B2/embodiment-7,corrected,aspheric terms,columns without a number had shifted or doubled A14 and A16
+US/8786/US8786964B2/embodiment-8,corrected,aspheric terms,columns without a number had shifted or doubled A14 and A16
+US/8830/US8830594B1/embodiment-11,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8830/US8830594B1/embodiment-12,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8830/US8830594B1/embodiment-13,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8830/US8830594B1/embodiment-6,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8885/US8885268B2/embodiment-4,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8891/US8891183B2/embodiment-1,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8891/US8891183B2/embodiment-4,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8891/US8891183B2/embodiment-6,corrected,aspheric terms,columns without a number had shifted or doubled A16
+US/8743/US8743482B1/embodiment-4,corrected,A12 of surface 9,misprint found by ray trace and sister examples
+US/8687/US8687292B2/embodiment-8,corrected,"A10 of surface 10, aspheric terms",misprint found by ray trace and sister examples; A16 had been doubled on surfaces 3 to 7
+US/8643/US8643957B2/embodiment-1,corrected,field,HFOV 45.0 in the heading of table 1
+US/8817/US8817386B2/embodiment-1,corrected,A16,A16 row was lost
+US/8817/US8817386B2/embodiment-2,corrected,A16,A16 row was lost
+US/8659/US8659838B2/example-1,corrected,"type, field, image height of the chief ray, magnitude",
+US/8659/US8659838B2/example-2,corrected,"type, field, image height of the chief ray, magnitude",
+US/8659/US8659838B2/example-4,corrected,"type, field, aspheric terms, image height of the chief ray, magnitude",
+US/8659/US8659838B2/example-5,corrected,"type, field, image height of the chief ray, magnitude",
+US/8611/US8611024B2/example-2,corrected,"type, field",2w 217.6 in the table of values
+US/8817/US8817388B2/embodiment-2,corrected,"aspheric terms, aperture, surface 1 to the image, name",was table-4; had the aspheric terms of embodiment 1 (Table 5); now Table 6
+US/8625/US8625210B2/table-1,corrected,"aspheric terms, stop, aperture, field",terms A10 to A16 of surface 4 were lost
+US/8804/US8804254B2/embodiment-2,unclear,"object, type","aspheric terms misprinted in the patent, no certain repair"
+US/8804/US8804254B2/embodiment-3,corrected,"object, type",
+US/8804/US8804254B2/embodiment-4,corrected,"object, type, A6 of surface 7",
+US/8804/US8804254B2/embodiment-5,corrected,"object, type",
+US/8804/US8804254B2/embodiment-6,corrected,type,
+US/8908/US8908082B2/embodiment-1,corrected,"stop position, aperture",F-number from column (5) of Table 1
+US/8908/US8908082B2/embodiment-3,unclear,"stop position, aperture","F-number from column (5) of Table 1; not sharp on the axis, terms as printed"
+US/8908/US8908082B2/embodiment-4,unclear,"stop position, aperture","F-number from column (5) of Table 1; not sharp on the axis, terms as printed"
+US/8908/US8908082B2/embodiment-5,corrected,"stop position, aperture",F-number from column (5) of Table 1
+US/8908/US8908082B2/embodiment-6,corrected,"stop position, aperture",F-number from column (5) of Table 1
+US/8908/US8908082B2/embodiment-7,corrected,"stop position, aperture",F-number from column (5) of Table 1
+US/8908/US8908082B2/embodiment-9,corrected,"stop position, aperture",F-number from column (5) of Table 1
+US/8908/US8908082B2/embodiment-12,corrected,"stop position, aperture",F-number from column (5) of Table 1
+US/8953/US8953263B2/example-1,corrected,"aperture, field, stop, focal length","focal length, F-number and field stand in Table 3 / 7"
+US/8953/US8953263B2/example-2,corrected,"aspheric terms, aperture, field, stop, focal length","focal length, F-number and field stand in Table 3 / 7; ""A: 0.469-01"" had made the terms of surface 8 zero"
+US/8902/US8902516B2/example-1,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-2,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-3,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-4,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-5,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-8,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-9,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-10,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-14,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-16,unclear,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8902/US8902516B2/example-17,corrected,"aspheric terms, stop, field, aperture",stop is row 7; field 40 came from the prior art; terms and K read again from the text
+US/8964/US8964312B2/example-8,unclear,K,"K was 1 too small (1 subtracted twice); spaces of the other examples are misprinted (d12), so doubtful"
+US/8982/US8982474B2/example-3,corrected,"F-number, aperture",F-number stands in the text
+US/8724/US8724230B2/example-6,corrected,"aspheric terms, stop, object, aperture, image, field","A4 and A6 were lost; stop, object and image distance added"
+US/9001/US9001441B2/table-1,corrected,stop,"row 7 is a flare stop, the aperture stop is row 8"
+US/9001/US9001441B2/example-3,corrected,stop,"row 7 is a flare stop, the aperture stop is row 8"
+US/9001/US9001441B2/example-4,corrected,stop,"row 7 is a flare stop, the aperture stop is row 8"
+US/9001/US9001441B2/example-5,corrected,"surface 9 was missing, stop","row 7 is a flare stop, the aperture stop is row 8; a row was missing (space 0.7)"
+US/9001/US9001441B2/example-6,corrected,stop,"row 7 is a flare stop, the aperture stop is row 8"
+US/9001/US9001441B2/example-7,corrected,stop,"row 7 is a flare stop, the aperture stop is row 8"
+US/8767/US8767314B2/embodiment-1,corrected,stop,S7 (ST) is the stop
+US/8730/US8730588B2/example-2,corrected,aspheric terms,A12 of surface 23 was lost
+US/8982/US8982476B2/example-1,corrected,"stop, aspheric terms","stop is marked in the table; terms are of even powers 4 to 10, not 5 to 11"
+US/8982/US8982476B2/example-2,corrected,stop,stop is marked in the table
+US/8982/US8982476B2/example-4,corrected,stop,stop is marked in the table
+US/8982/US8982476B2/example-5,corrected,"stop, aspheric terms","stop is marked in the table; terms are of even powers from 4 on, not 4, 5, 6, 7"
+US/8982/US8982476B2/example-6,corrected,"stop, aspheric terms","stop is marked in the table; terms are of even powers from 4 on, not 4, 5, 6, 7"
+US/8824/US8824057B2/embodiment-1,corrected,stop,stop is marked in the table
+US/8824/US8824057B2/embodiment-2,corrected,stop,stop is marked in the table
+US/8824/US8824057B2/embodiment-3,corrected,stop,stop is marked in the table
+US/8824/US8824057B2/embodiment-4,corrected,stop,stop is marked in the table
+US/8891/US8891182B2/embodiment-4,corrected,stop,stop is marked in the table
+US/8941/US8941926B2/example-1,corrected,stop,stop is marked in the table
+US/8941/US8941926B2/example-2,corrected,stop,stop is marked in the table
+US/8941/US8941926B2/example-3,corrected,stop,stop is marked in the table
+US/8699/US8699145B2/example-3,corrected,name,was example-4; second table is of example 3
+US/8699/US8699145B2/example-4,corrected,name,was example-4-lens-table-4; 
+US/8599/US8599500B2/embodiment-3,ok,,
+US/8611/US8611017B2/embodiment-1,ok,,
+US/8611/US8611017B2/embodiment-4,ok,,
+US/8643/US8643957B2/embodiment-10,ok,,
+US/8643/US8643957B2/embodiment-3,ok,,
+US/8643/US8643957B2/embodiment-4,ok,,
+US/8643/US8643957B2/embodiment-5,ok,,
+US/8643/US8643957B2/embodiment-6,ok,,
+US/8643/US8643957B2/embodiment-7,ok,,
+US/8643/US8643957B2/embodiment-9,ok,,
+US/8687/US8687292B2/embodiment-1,ok,,
+US/8687/US8687292B2/embodiment-2,ok,,
+US/8687/US8687292B2/embodiment-4,ok,,
+US/8687/US8687292B2/embodiment-5,ok,,
+US/8687/US8687292B2/embodiment-7,ok,,
+US/8687/US8687292B2/embodiment-9,ok,,
+US/8699/US8699145B2/example-1,ok,,
+US/8699/US8699145B2/example-2,ok,,
+US/8717/US8717685B2/embodiment-10,ok,,
+US/8717/US8717685B2/embodiment-2,ok,,
+US/8717/US8717685B2/embodiment-3,ok,,
+US/8717/US8717685B2/embodiment-4,ok,,
+US/8717/US8717685B2/embodiment-5,ok,,
+US/8717/US8717685B2/embodiment-6,ok,,
+US/8717/US8717685B2/embodiment-7,ok,,
+US/8717/US8717685B2/embodiment-8,ok,,
+US/8717/US8717685B2/embodiment-9,ok,,
+US/8724/US8724237B2/embodiment-1,ok,,
+US/8724/US8724237B2/embodiment-2,ok,,
+US/8724/US8724237B2/embodiment-4,ok,,
+US/8724/US8724237B2/embodiment-5,ok,,
+US/8724/US8724237B2/embodiment-6,ok,,
+US/8724/US8724237B2/embodiment-7,ok,,
+US/8736/US8736978B2/embodiment-10,ok,,
+US/8736/US8736978B2/embodiment-6,ok,,
+US/8743/US8743477B2/embodiment-1,ok,,
+US/8743/US8743477B2/embodiment-2,ok,,
+US/8743/US8743477B2/embodiment-3,ok,,
+US/8743/US8743477B2/embodiment-4,ok,,
+US/8743/US8743477B2/embodiment-5,ok,,
+US/8743/US8743477B2/embodiment-6,ok,,
+US/8743/US8743477B2/embodiment-7,ok,,
+US/8743/US8743477B2/embodiment-8,ok,,
+US/8743/US8743482B1/embodiment-1,ok,,
+US/8743/US8743482B1/embodiment-3,ok,,
+US/8743/US8743482B1/embodiment-6,ok,,
+US/8743/US8743482B1/embodiment-7,ok,,
+US/8743/US8743482B1/embodiment-8,ok,,
+US/8743/US8743482B1/embodiment-9,ok,,
+US/8760/US8760769B2/example-1,ok,,
+US/8760/US8760769B2/example-2,ok,,
+US/8760/US8760769B2/example-3,ok,,
+US/8786/US8786714B2/embodiment-4,ok,,
+US/8786/US8786964B2/embodiment-9,ok,,
+US/8797/US8797658B2/embodiment-1,ok,,
+US/8797/US8797658B2/embodiment-2,ok,,
+US/8797/US8797658B2/embodiment-3,ok,,
+US/8797/US8797658B2/embodiment-4,ok,,
+US/8797/US8797658B2/embodiment-5,ok,,
+US/8797/US8797658B2/embodiment-6,ok,,
+US/8797/US8797658B2/embodiment-7,ok,,
+US/8797/US8797658B2/embodiment-8,ok,,
+US/8804/US8804250B2/example-1,ok,,
+US/8804/US8804250B2/example-2,ok,,
+US/8804/US8804250B2/example-3,ok,,
+US/8817/US8817386B2/embodiment-11,ok,,
+US/8817/US8817386B2/embodiment-3,ok,,
+US/8817/US8817386B2/embodiment-4,ok,,
+US/8817/US8817386B2/embodiment-6,ok,,
+US/8885/US8885268B2/embodiment-5,ok,,
+US/8885/US8885268B2/embodiment-6,ok,,
+US/8891/US8891183B2/embodiment-2,ok,,
+US/8891/US8891183B2/embodiment-3,ok,,
+US/8891/US8891183B2/embodiment-7,ok,,
+US/8902/US8902517B2/example-1,ok,,
+US/8902/US8902517B2/example-2,ok,,
+US/8902/US8902517B2/example-3,ok,,
+US/8908/US8908289B2/example-1,ok,,
+US/8908/US8908289B2/example-10,ok,,
+US/8908/US8908289B2/example-11,ok,,
+US/8908/US8908289B2/example-12,ok,,
+US/8908/US8908289B2/example-2,ok,,
+US/8908/US8908289B2/example-3,ok,,
+US/8908/US8908289B2/example-4,ok,,
+US/8908/US8908289B2/example-5,ok,,
+US/8908/US8908289B2/example-6,ok,,
+US/8908/US8908289B2/example-7,ok,,
+US/8908/US8908289B2/example-8,ok,,
+US/8908/US8908290B1/embodiment-1,ok,,
+US/8908/US8908290B1/embodiment-2,ok,,
+US/8908/US8908290B1/embodiment-4,ok,,
+US/8908/US8908290B1/embodiment-6,ok,,
+US/8908/US8908290B1/embodiment-7,ok,,
+US/8995/US8995064B2/example-2,ok,,
+US/8995/US8995064B2/example-3,ok,,
