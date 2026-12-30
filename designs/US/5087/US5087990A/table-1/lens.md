@@ -1,10 +1,10 @@
-# Optical disc lens or collimator, 4 elements, 7 mm, f/1.7
+# Optical disc lens or collimator, 3 elements, 7 mm, f/1.7
 
 - lens: US5087990A/table-1
 - source: US5087990A
 - example: Table 1, in text.md
 - type: optical disc lens or collimator
-- elements: 4
+- elements: 3
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
@@ -18,7 +18,7 @@
 ## Description
 
 An optical disc lens or collimator by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent
-"Collimator lens of erasable and re-recordable magneto-optical disk system". It has 4 elements with
+"Collimator lens of erasable and re-recordable magneto-optical disk system". It has 3 elements with
 spherical surfaces only. The focal length is 7 mm at f/1.7.
 
 ## Conventions

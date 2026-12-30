@@ -75,3 +75,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Table 3 prints the same lens for the second embodiment, with 8.81 mm instead of 8.84 mm for the
+  first lens. The focal length does not tell which is right.

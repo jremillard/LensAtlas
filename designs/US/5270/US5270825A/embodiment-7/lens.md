@@ -1,10 +1,10 @@
-# Telephoto lens, 11 elements, 18.285 to 28.252 mm, f/3.457 to 5.125
+# Telephoto lens, 6 elements, 18.285 to 28.252 mm, f/3.457 to 5.125
 
 - lens: US5270825A/embodiment-7
 - source: US5270825A
 - example: Embodiment 7, in text.md
 - type: telephoto lens
-- elements: 11
+- elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 2
@@ -17,7 +17,7 @@
 ## Description
 
 A telephoto lens by Olympus Optical Co., Ltd. from the patent "Imaging optical system having a moire
-elimination effect". It has 11 elements and 1 aspheric surface. The focal length is 18.285 to 28.252
+elimination effect". It has 6 elements and 1 aspheric surface. The focal length is 18.285 to 28.252
 mm at f/3.457 to 5.125. The table gives 2 positions.
 
 ## Conventions

@@ -1,10 +1,10 @@
-# Telephoto lens, 10 elements, 1 mm, f/2.1
+# Telephoto lens, 4 elements, 1 mm, f/2.1
 
 - lens: US5270825A/embodiment-5
 - source: US5270825A
 - example: Embodiment 5, in text.md
 - type: telephoto lens
-- elements: 10
+- elements: 4
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
@@ -18,7 +18,7 @@
 ## Description
 
 A telephoto lens by Olympus Optical Co., Ltd. from the patent "Imaging optical system having a moire
-elimination effect". It has 10 elements and 1 aspheric surface. The focal length is 1 mm at f/2.1,
+elimination effect". It has 4 elements and 1 aspheric surface. The focal length is 1 mm at f/2.1,
 with a half field of 6.505 degrees.
 
 ## Conventions

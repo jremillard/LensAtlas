@@ -1,10 +1,10 @@
-# Camera lens, 8 elements, 7.58 to 14.4 mm, f/2
+# Camera lens, 7 elements, 7.58 to 14.4 mm, f/2
 
 - lens: US5319405A/photographic-lens-200-1
 - source: US5319405A
 - example: First Numerical Example of Photographic Lens 200, in text.md
 - type: camera lens
-- elements: 8
+- elements: 7
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
@@ -17,7 +17,7 @@
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 8 elements with
+A camera lens by Canon Kabushiki Kaisha from the patent "Camera system". It has 7 elements with
 spherical surfaces only. The focal length is 7.58 to 14.4 mm at f/2, with a half field of 27.8 to
 15.5 degrees. The table gives 3 positions.
 
@@ -55,7 +55,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | -71.21 | d6 | air |  |
 | 7 | -35 | 1.8 | 1.51633 / 64.1 | element 4 |
 | 8 | 46.41 | d8 | air |  |
-| 9 | infinity | 1 | air |  |
+| 9 | infinity | 1 | air | stop |
 | 10 | 7.56 | 1.92 | 1.77250 / 49.6 | element 5 |
 | 11 | infinity | 1.08 | air |  |
 | 12 | -12.96 | 1.08 | 1.80518 / 25.4 | element 6 |

@@ -1,10 +1,10 @@
-# Viewfinder, 7 elements, 25 mm
+# Viewfinder, 5 elements, 25 mm
 
 - lens: US4614409A/embodiment-2
 - source: US4614409A
 - example: Embodiment 2, in text.md
 - type: viewfinder
-- elements: 7
+- elements: 5
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
@@ -17,7 +17,7 @@
 
 ## Description
 
-A viewfinder by Fuji Photo Optical Co., Ltd. from the patent "Finder optical system". It has 7 elements with spherical surfaces only. The focal length is 25 mm.
+A viewfinder by Fuji Photo Optical Co., Ltd. from the patent "Finder optical system". It has 5 elements with spherical surfaces only. The focal length is 25 mm.
 
 ## Conventions
 

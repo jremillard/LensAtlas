@@ -34,7 +34,7 @@ length is 29.61 mm at f/8.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the rear face of the cover glass, surface 8.
 
 ## Prescription
 
@@ -67,3 +67,6 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - Object distance: calculated from the printed magnification, -0.112, like the distance of the
   image.
+- This is Example 1 of the second embodiment, Table 4. The focal length is printed for the e line
+  (546 nm), the indices are for the d line; the table gives 29.6 mm at the d line. Surfaces 7 and 8
+  are the cover glass of the sensor.

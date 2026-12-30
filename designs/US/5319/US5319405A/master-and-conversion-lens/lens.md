@@ -45,7 +45,7 @@ spherical surfaces only. The focal length is 59.6 mm at f/5.96, with a half fiel
 | 5 | 58.69 | 0.68 | 1.58144 / 40.7 | element 3 |
 | 6 | 11.9 | 3.67 | 1.80610 / 40.9 | element 4 |
 | 7 | -26.53 | 1.04 | air |  |
-| 8 | infinity | 1.5 | air |  |
+| 8 | infinity | 1.5 | air | stop |
 | 9 | -71.67 | 1.64 | 1.68893 / 31.1 | element 5 |
 | 10 | -13.02 | 0.95 | air |  |
 | 11 | -11.68 | 0.7 | 1.88300 / 40.8 | element 6 |

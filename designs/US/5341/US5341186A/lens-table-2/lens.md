@@ -1,9 +1,9 @@
-# Viewfinder, 2 elements, 10.15 mm, f/1.13
+# Projection lens of a rangefinder, 2 elements, 10.15 mm, f/1.13
 
 - lens: US5341186A/lens-table-2
 - source: US5341186A
 - example: Lens table 2, in text.md
-- type: viewfinder
+- type: projection lens
 - elements: 2
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -12,19 +12,20 @@
 - focal_length_mm: 10.15
 - f_number: 1.13
 - half_field_deg: not given
-- wavelength_um: 0.5876
+- wavelength_um: 0.9
 - reading: program
 
 ## Description
 
-A viewfinder by Olympus Optical Co., Ltd. from the patent "Active autofocusing type rangefinder
-optical system". It has 2 elements and 2 aspheric surfaces. The focal length is 10.15 mm at f/1.13.
+A lens that sends out the light of an autofocus rangefinder, by Olympus Optical Co., Ltd. from the
+patent "Active autofocusing type rangefinder optical system". It has 2 elements and 2 aspheric
+surfaces. The focal length is 10.15 mm at f/1.13.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at 900 nm, the wavelength of the light source.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - The patent prints 1 + K. The table below has K.
@@ -60,7 +61,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 10.15 | mm | 0.0406 | printed | lens table of Lens table 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 5.66 | mm | 0.0226 | printed | lens table of Lens table 2 in text.md |
 
 ## Printed but not compared
 
@@ -71,5 +71,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 5.62309). The
-  patent means something else, or the number was misread.
+- The patent prints 5.66 mm to the light source. That is the best focus of the real rays at the full
+  aperture; the paraxial focus is at 5.623 mm.
+- The table runs from the far object to the light source (IRED), against the light.
