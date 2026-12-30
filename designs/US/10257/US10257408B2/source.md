@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [lens-table-11](lens-table-11/lens.md)
+- [example-3-tele-middle](example-3-tele-middle/lens.md)

@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 39.106 to 101.626 mm, f/4.6
+# Zoom lens, 7 elements, 39.106 to 101.626 mm, f/4.6 to 9.2
 
 - lens: US5576891A/embodiment-18
 - source: US5576891A
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 39.106 to 101.626
-- f_number: 4.6
-- half_field_deg: 14.15 to 6
+- f_number: 4.6 to 9.2
+- half_field_deg: 28.3 to 12
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens using a first lens group having a
 positive focal length and a second lens group having a negative focal length". It has 7 elements and
-2 aspheric surfaces. The focal length is 39.106 to 101.626 mm at f/4.6, with a half field of 14.15
-to 6 degrees. The table gives 3 positions.
+2 aspheric surfaces. The focal length is 39.106 to 101.626 mm at f/4.6 to 9.2, with a half field of
+28.3 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,16 +34,15 @@ to 6 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 |
 |---|---|---|---|---|---|
-| 1 | 39.106 | 4.6 | 14.15 | 16.54 | 6.98139 |
+| 1 | 39.106 | 4.6 | 28.3 | 16.54 | 6.981390 |
 | 2 | 63.063 | not given | not given | 7.87 | 31.732922 |
-| 3 | 101.626 | not given | 6 | 2.5 | 71.573246 |
+| 3 | 101.626 | 9.2 | 12 | 2.5 | 71.573246 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,7 +70,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 6 | -0.31061 | 1.00985E-05 | -2.65368E-08 | 7.22642E-09 | -6.36863E-11 |
+| 6 | -0.31061 | 1.00985E-05 | -2.65368E-07 | 7.22642E-09 | -6.36863E-11 |
 | 11 | 0.29985 | -6.08525E-06 | 8.98227E-08 | -1.0719E-09 | 2.45612E-12 |
 
 ## Expected results
@@ -88,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The aspheric term A6 of surface 6 is printed as -2.65368E-8. The picture is sharp at all three
+  positions only with -2.65368E-7, fifteen times better than as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

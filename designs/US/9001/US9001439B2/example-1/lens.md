@@ -31,7 +31,7 @@ aspheric surfaces. The focal length is 3.13 mm at f/2.8, with a half field of 80
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 7 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 80.7 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -54,7 +54,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 1 | 0 | -3.528E-04 | 2.507E-06 | -3.053E-08 | -1.32E-09 | 1.168E-09 |
+| 1 | 0 | -3.528E-04 | 2.507E-06 | -3.053E-08 | -1.32E-09 | 0 |
 | 2 | 0 | 5.781E-03 | -9.955E-05 | 1.217E-05 | 8.349E-06 | 1.168E-09 |
 | 3 | 0 | 7.208E-04 | -6.424E-04 | 0 | 0 | 0 |
 | 4 | 0 | 9.683E-03 | 8.629E-03 | 0 | 0 | 0 |

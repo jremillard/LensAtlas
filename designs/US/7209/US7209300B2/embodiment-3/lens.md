@@ -32,7 +32,7 @@ with spherical surfaces only. The focal length is 8.24 mm at f/1.4.
 - Object at a distance of 252.921 from surface 1.
 - Stop: 3.36 behind surface 9, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 5.95.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -58,7 +58,7 @@ with spherical surfaces only. The focal length is 8.24 mm at f/1.4.
 | 17 | 16.331 | 4.18 | 1.7725 / 49.6 | element 10 |
 | 18 | -184.409 | 1.5 | air |  |
 | 19 | infinity | 0.75 | 1.51633 / 64.1 |  |
-| 20 | infinity | 9.79892 | air | to the image |
+| 20 | infinity | 9.798921 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 8.24 | mm | 0.033 | printed | lens table of Embodiment 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 9.8 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
+| image | paraxial image behind the last surface of the table |  | 9.8 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 9.54354). The
-  patent means something else, or the number was misread.
 - Object distance: calculated from the printed magnification, -0.031, like the distance of the
   image.
+- The printed back focus belongs to the printed magnification, not to an object at infinity. It
+  agrees with the image distance.

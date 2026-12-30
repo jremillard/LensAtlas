@@ -32,7 +32,7 @@ at f/3.01 to 5.1. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -60,7 +60,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | 32.076 | 0.6 | 1.59849 / 51.34 | element 4 |
 | 10 | 8.636 | 1.13 | 1.84666 / 23.82 | element 5 |
 | 11 | 15.501 | d11 | air |  |
-| 12 | infinity | 0.1 | air |  |
+| 12 | infinity | 0.1 | air | stop |
 | 13 | 7.275 | 7.35 | 1.80451 / 46.34 | element 6 |
 | 14 | -11.933 | 0.14 | air |  |
 | 15 | -10.619 | 0.6 | 1.98547 / 19.23 | element 7 |
@@ -80,8 +80,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 2 | 0 | 8.13303E-06 | 6.55446E-09 | -1.38923E-10 | 0 |
-| 16 | 0 | 9.63921E-04 | 2.4366E-05 | 0 | 0 |
+| 2 | 0 | 8.13303E-06 | 6.55446E-09 | -1.38923E-10 | 3.75804E-12 |
+| 16 | 0 | 9.63921E-04 | 2.4366E-05 | 2.25877E-07 | 8.50646E-08 |
 | 21 | 0 | 7.84314E-06 | -9.3864E-07 | -1.06675E-07 | 0 |
 | 22 | 0 | 3.44265E-04 | 5.38542E-07 | -3.26559E-07 | 3.91953E-09 |
 
@@ -102,3 +102,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The text has the stop between the second and the third lens group. Surface 12 is the plane there.
+- The patent prints the labels A8 A8 for the last two terms of surface 2, and A4 A6 A4 A6 for the
+  four of surface 16. They are read as A8 A10 and A4 A6 A8 A10.

@@ -31,7 +31,7 @@ has 6 elements and 5 aspheric surfaces. The focal length is 4.881 mm at f/6.22.
 ## System
 
 - Object at infinity.
-- Stop: 0.0607 behind surface 6, the middle of the space.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

@@ -34,7 +34,7 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.6.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d16 | d18 |

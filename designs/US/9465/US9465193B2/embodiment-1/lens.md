@@ -32,7 +32,7 @@ has 5 elements and 9 aspheric surfaces. The focal length is 3.392 mm at f/2.45, 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 3 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 33.5 degrees.
 - Image plane at the printed distance, the last thickness.

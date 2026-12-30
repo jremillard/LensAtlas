@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 45.426
 - f_number: 2.88
-- half_field_deg: not given
+- half_field_deg: 33.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging apparatus". It has
-11 elements and 2 aspheric surfaces. The focal length is 45.426 mm at f/2.88.
+11 elements and 2 aspheric surfaces. The focal length is 45.426 mm at f/2.88, with a half field of
+33.4 degrees.
 
 ## Conventions
 
@@ -32,9 +33,9 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 33.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -67,15 +68,10 @@ A camera lens by FUJIFILM Corporation from the patent "Imaging lens and imaging 
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
-|---|---|---|---|---|---|---|---|---|
-| 16 | -1 | -1.9188974E-06 | -2.0138915E-07 | 2.3397334E-08 | 6.6841292E-10 | -1.0064739E-10 | -5.2934958E-13 | 1.8523759E-13 |
-| 17 | -1 | 9.1742045E-06 | -7.5344617E-07 | 8.2589798E-08 | -2.4229216E-09 | -1.4929255E-10 | 1.4997132E-11 | -2.5550288E-13 |
-
-| surface | A11 | A12 |
-|---|---|---|
-| 16 | -1.0287849E-16 | -1.1396272E-16 |
-| 17 | -1.4624103E-14 | 5.0254606E-16 |
+| surface | K | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 16 | 0 | -1.9188974E-06 | -2.0138915E-07 | 2.3397334E-08 | 6.6841292E-10 | -1.0064739E-10 | -5.2934958E-13 | 1.8523759E-13 | -1.0287849E-16 | -1.1396272E-16 |
+| 17 | 0 | 9.1742045E-06 | -7.5344617E-07 | 8.2589798E-08 | -2.4229216E-09 | -1.4929255E-10 | 1.4997132E-11 | -2.5550288E-13 | -1.4624103E-14 | 5.0254606E-16 |
 
 ## Expected results
 

@@ -18,4 +18,4 @@
 ## Lenses in this file
 
 - [data-4](data-4/lens.md)
-- [lens-table-4](lens-table-4/lens.md)
+- [data-3](data-3/lens.md)

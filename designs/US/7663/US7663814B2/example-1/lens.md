@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 14.03 mm
+# Camera lens, 6 elements, 14.03 mm, f/1.45
 
 - lens: US7663814B2/example-1
 - source: US7663814B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 14.03
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.45
+- half_field_deg: 12.84
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Fujinon Corporation from the patent "Imaging lens system and imaging apparatus". It
-has 6 elements with spherical surfaces only. The focal length is 14.03 mm.
+A camera lens by Fujinon Corporation from the patent "Imaging lens system and imaging apparatus".
+It has 6 elements with spherical surfaces only. The focal length is 14.03 mm at f/1.45, with a half
+field of 12.84 degrees.
 
 ## Conventions
 
@@ -29,9 +30,9 @@ has 6 elements with spherical surfaces only. The focal length is 14.03 mm.
 ## System
 
 - Object at infinity.
-- Stop: 2.62 behind surface 12, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 9.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 12.84 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -49,7 +50,7 @@ has 6 elements with spherical surfaces only. The focal length is 14.03 mm.
 | 9 | infinity | 0.2 | air |  |
 | 10 | 8.188 | 1.73 | 1.788 / 47.4 | element 5 |
 | 11 | 22.129 | 1.58 | 1.80518 / 25.4 | element 6 |
-| 12 | 283.412 | 5.24 | air | , to the image |
+| 12 | 283.412 | 5.24 | air | to the image |
 
 Materials are index / Abbe number.
 

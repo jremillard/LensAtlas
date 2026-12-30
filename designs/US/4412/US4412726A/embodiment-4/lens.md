@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.09375 behind surface 10, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 90.0 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

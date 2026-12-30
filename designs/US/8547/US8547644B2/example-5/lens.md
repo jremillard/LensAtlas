@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 18.2 to 37.73 mm, f/3.13 to 5.09
+# Zoom lens, 11 elements, 18.2 to 37.73 mm, f/3.13 to 5.76
 
 - lens: US8547644B2/example-5
 - source: US8547644B2
@@ -10,8 +10,8 @@
 - configurations: 5
 - object: infinity
 - focal_length_mm: 18.2 to 37.73
-- f_number: 3.13 to 5.09
-- half_field_deg: 36.89 to 19.9
+- f_number: 3.13 to 5.76
+- half_field_deg: 36.89 to 17.39
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus with
 zoom lens". It has 11 elements and 4 aspheric surfaces. The focal length is 18.2 to 37.73 mm at
-f/3.13 to 5.09, with a half field of 36.89 to 19.9 degrees. The table gives 5 positions.
+f/3.13 to 5.76, with a half field of 36.89 to 17.39 degrees. The table gives 5 positions.
 
 ## Conventions
 

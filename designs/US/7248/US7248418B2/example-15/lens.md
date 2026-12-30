@@ -33,9 +33,8 @@ at f/2.4 to 5, with a half field of 29.3 to 10.5 degrees. The table gives 3 posi
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 | d17 | d19 | d21 |
@@ -96,3 +95,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
+- Stop: the text says that it is on the object side of the third lens unit and gives no distance.
+- The focal length of position 2 is not printed.

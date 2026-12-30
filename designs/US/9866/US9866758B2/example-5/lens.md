@@ -63,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 13 | 43.567 | 0.1 | air |  |
 | 14 | 18.759 | 2.1 | 1.95906 / 17.5 | element 8 |
 | 15 | -194.297 | d15 | air |  |
-| 16 | 16 | d16 | air | stop |
+| 16 | infinity | d16 | air | stop |
 | 17 | 10.237 | 3.85 | 1.55332 / 71.7 | element 9, asphere |
 | 18 | -44.683 | 0.23 | air | asphere |
 | 19 | 26.181 | 0.6 | 1.804 / 46.6 | element 10 |
@@ -106,3 +106,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent also prints a third position with a focal length of 350 mm at F/8. With the printed,
+  rounded spaces it comes out at 343.5 mm, and the image is 1 mm behind the printed plane. It is
+  left out.

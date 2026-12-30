@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 4.63 to 20.9 mm, f/3.13 to 4.24
+# Zoom lens, 12 elements, 4.63 to 107 mm, f/3.13 to 7.1
 
 - lens: US9470878B2/embodiment-3
 - source: US9470878B2
@@ -7,19 +7,19 @@
 - elements: 12
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.63 to 20.9
-- f_number: 3.13 to 4.24
-- half_field_deg: 33.65 to 10.51
+- focal_length_mm: 4.63 to 107
+- f_number: 3.13 to 7.1
+- half_field_deg: 33.65 to 2.03
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus using
-the same". It has 12 elements and 4 aspheric surfaces. The focal length is 4.63 to 20.9 mm at f/3.13
-to 4.24, with a half field of 33.65 to 10.51 degrees. The table gives 2 positions.
+the same". It has 12 elements and 4 aspheric surfaces. The focal length is 4.63 to 107 mm at f/3.13
+to 7.1, with a half field of 33.65 to 2.03 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ to 4.24, with a half field of 33.65 to 10.51 degrees. The table gives 2 position
 ## System
 
 - Object at infinity.
-- Stop: 0.025 behind surface 3, the middle of the space.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -41,6 +41,7 @@ to 4.24, with a half field of 33.65 to 10.51 degrees. The table gives 2 position
 |---|---|---|---|---|---|---|---|
 | 1 | 4.63 | 3.13 | 33.65 | 0.89 | 14.64 | 7.04 | 2.87 |
 | 2 | 20.9 | 4.24 | 10.51 | 16.12 | 3.69 | 7.35 | 11.69 |
+| 3 | 107 | 7.1 | 2.03 | 26.6 | 0.48 | 33.89 | 4.83 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -87,9 +88,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.63 | mm | 0.0185 | printed | lens table of Embodiment 3 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 4.3 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
 | f_2 | focal length | position 2 | 20.9 | mm | 0.0836 | printed | lens table of Embodiment 3 in text.md |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 13.12 | mm | 0.0525 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 107 | mm | 0.5 | printed | lens table of Embodiment 3 in text.md |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 4.3 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 13.12 | mm | 0.05248 | printed | lens table of Embodiment 3 in text.md |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 6.26 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -100,3 +103,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Corrected: d19 at position 3.** The patent prints 39.89. It is 33.89: only so the spaces add up
+  to the printed length of 87.13 and the focal length is 107.

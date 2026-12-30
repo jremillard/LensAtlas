@@ -69,3 +69,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent prints a magnification of -0.086, so its object is near. The distance of the object is
+  not printed.

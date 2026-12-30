@@ -1,9 +1,9 @@
-# Zoom lens, 11 elements, 27.61 to 18.42 mm, f/3.61 to 7.09
+# Camera lens, 11 elements, 27.61 to 18.42 mm, f/3.61 to 7.09
 
 - lens: US9897775B2/example-3
 - source: US9897775B2
 - example: Example 3, in text.md
-- type: zoom lens
+- type: camera lens
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,16 @@
 - object: infinity
 - focal_length_mm: 27.61 to 18.42
 - f_number: 3.61 to 7.09
-- half_field_deg: 13.16 to 18.28
+- half_field_deg: 26.32 to 36.56
 - wavelength_um: 0.5876
 - reading: program
+- magnification: 0 to -1.2
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Optical system and imaging apparatus
+A camera lens by Canon Kabushiki Kaisha from the patent "Optical system and imaging apparatus
 including the same". It has 11 elements and 4 aspheric surfaces. The focal length is 27.61 to 18.42
-mm at f/3.61 to 7.09, with a half field of 13.16 to 18.28 degrees. The table gives 4 positions.
+mm at f/3.61 to 7.09, with a half field of 26.32 to 36.56 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -31,19 +32,18 @@ mm at f/3.61 to 7.09, with a half field of 13.16 to 18.28 degrees. The table giv
 
 ## System
 
-- Object at infinity.
-- Stop: 1.8 behind surface 2, the middle of the space.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Object: see the table.
+- Stop: surface 10.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d19 | d22 | d24 |
-|---|---|---|---|---|---|---|
-| 1 | 27.61 | 3.61 | 13.16 | 1.25 | 28.97 | 9.006446 |
-| 2 | 19.11 | not given | not given | 5.29 | 24.93 | -10.10467 |
-| 3 | 27.61 | not given | not given | 1.25 | 28.97 | 9.006446 |
-| 4 | 18.42 | 7.09 | 18.28 | 5.77 | 24.45 | -11.399825 |
+| position | focal length | F-number | half field (deg) | object distance | magnification | d19 | d22 | d24 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 27.61 | 3.61 | 26.32 | infinity | 0 | 1.25 | 28.97 | 9.0 |
+| 2 | 19.11 | 4.05 | 35.56 | 16.25 | -1 | 5.29 | 24.93 | 9 |
+| 3 | 27.61 | 7.45 | 26.32 | 450 | -0.0613 | 1.25 | 28.97 | 10.7 |
+| 4 | 18.42 | 7.09 | 36.56 | 12.26 | -1.2 | 5.77 | 24.45 | 10.7 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -60,7 +60,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 7 | -527.293 | 0.6 | 1.834 / 37.2 | element 4 |
 | 8 | 24.934 | 6.67 | air |  |
 | 9 | infinity | 1.9 | air |  |
-| 10 | infinity | 1.43 | air |  |
+| 10 | infinity | 1.43 | air | stop |
 | 11 | 18.294 | 4.87 | 1.497 / 81.5 | element 5 |
 | 12 | -18.294 | 2.82 | air |  |
 | 13 | -13.196 | 0.65 | 1.91082 / 35.3 | element 6 |
@@ -103,3 +103,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent calls positions 2 to 4 "1st finite", "2nd finite" and "3rd finite" and prints no object
+  distance. The distances and magnifications here are calculated from the printed image distance.
+  They come out as -1, -0.06 and -1.2.

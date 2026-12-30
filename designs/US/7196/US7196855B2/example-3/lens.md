@@ -1,25 +1,25 @@
-# Telephoto lens, 3 elements, 3.676 mm, f/2.82
+# Miniature camera lens, 3 elements, 3.676 mm, f/2.82
 
 - lens: US7196855B2/example-3
 - source: US7196855B2
 - example: Example 3, in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 3
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.676
 - f_number: 2.82
-- half_field_deg: 4
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Konica Corporation from the patent "Image-capturing lens, image-capturing device
-and image capturing unit". It has 3 elements and 6 aspheric surfaces. The focal length is 3.676 mm
-at f/2.82, with a half field of 4 degrees.
+A miniature camera lens by Konica Corporation from the patent "Image-capturing lens, image-capturing
+device and image capturing unit". It has 3 elements and 6 aspheric surfaces. The focal length is
+3.676 mm at f/2.82.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ at f/2.82, with a half field of 4 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.2 in front of surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 4.0 degrees.
+- Field: image heights up to 2.12.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -55,7 +55,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 1 | 0.764631 | -7.26845E-03 | -5.69191E-02 | 7.54296E-02 | -4.47161E-02 | -5.03649E-03 |
-| 2 | 1.98965 | 1.79067E-02 | -2.68448E-03 | -6.25013E-02 | 2.87093E-02 | 2.26546E-02 |
+| 2 | 1.98965 | 1.79067E-02 | -2.68448E-03 | -6.25013E-02 | 2.87093E-02 | 0 |
 | 3 | -4.49258 | -6.42404E-02 | 6.50987E-02 | -6.81812E-02 | -1.4691E-02 | 2.26546E-02 |
 | 4 | -0.334513 | 3.51242E-02 | 1.14274E-02 | -2.19831E-03 | -1.88745E-03 | 8.06597E-04 |
 | 5 | -3.31732 | 1.4348E-02 | -5.15036E-03 | -4.56345E-05 | -3.96209E-04 | 4.88822E-05 |
@@ -79,3 +79,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.215045). The
   patent means something else, or the number was misread.
+- Field: the patent prints 2Y = 4.24, the diagonal of the image.

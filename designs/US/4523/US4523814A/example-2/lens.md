@@ -37,8 +37,8 @@ with spherical surfaces only. The focal length is 28.801 to 132.316 mm. The tabl
 | position | focal length | F-number | half field (deg) | d6 | d13 | d17 | d31 |
 |---|---|---|---|---|---|---|---|
 | 1 | 28.801 | not given | not given | 1.2 | 19.21 | 17.82 | 37.161331 |
-| 2 | not given | not given | not given | 14.85 | 11.91 | 9.58 | 49.648793 |
-| 3 | not given | not given | not given | 31.88 | 5.27 | 2.42 | 65.673063 |
+| 2 | 49.996 | not given | not given | 14.85 | 11.91 | 9.58 | 49.648793 |
+| 3 | 103.041 | not given | not given | 31.88 | 5.27 | 2.42 | 65.673063 |
 | 4 | 132.316 | not given | not given | 42.18 | 3.2 | 0.8 | 58.727415 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.801 | mm | 0.115 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 49.996 | mm | 0.2 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 103.041 | mm | 0.412 | printed | lens table of Example 2 in text.md |
 | f_4 | focal length | position 4 | 132.316 | mm | 0.529 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared

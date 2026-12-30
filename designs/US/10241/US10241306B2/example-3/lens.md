@@ -5,7 +5,7 @@
 - example: Example 3, TABLE-US-00003 in text.md
 - type: telephoto lens
 - elements: 18
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A telephoto lens by OLYMPUS CORPORATION from the patent "Telephoto lens and image pickup apparatus
-using the same". It has 18 elements with spherical surfaces only. The focal length is 392.037 mm at
+using the same". It has 18 elements and one aspheric surface. The focal length is 392.037 mm at
 f/4.08, with a half field of 1.6 degrees.
 
 ## Conventions
@@ -39,7 +39,7 @@ f/4.08, with a half field of 1.6 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 264.623 | 11.1 | 1.48749 / 70.23 | element 1 |
+| 1 | 264.623 | 11.1 | 1.48749 / 70.23 | element 1, asphere |
 | 2 | 20014.598 | 47.691 | air |  |
 | 3 | 81.993 | 13 | 1.43875 / 94.66 | element 2 |
 | 4 | 311.789 | 44.61 | air |  |
@@ -71,6 +71,10 @@ f/4.08, with a half field of 1.6 degrees.
 | 30 | -47.248 | 34.684928 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 1 | 0 | 1E-10 | -5E-14 |
 
 ## Expected results
 

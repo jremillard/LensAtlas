@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 | 8 | 41.8909 | -1.0251E-01 | 1.949E-01 | -3.9944E-01 | 5.6242E-01 | -5.0459E-01 | 2.57E-01 | -4.8304E-02 |
 | 9 | -17.3934 | 4.4956E-02 | 1.6072E-02 | -1.2292E-01 | 2.7568E-01 | -4.0994E-01 | 4.1751E-01 | -2.6248E-01 |
 | 10 | -99 | -6.1389E-02 | 9.5492E-02 | -2.2769E-01 | 3.9449E-01 | -4.4044E-01 | 3.0184E-01 | -1.2058E-01 |
-| 11 | -0.4367 | -1.0607E-01 | 1.0349E-01 | -2.0175E-03 | 2.4589E-01 | -1.7386E-01 | 6.5443E-02 | -8.72E-03 |
+| 11 | -0.4367 | -1.0607E-01 | 1.0349E-01 | -2.0175E-01 | 2.4589E-01 | -1.7386E-01 | 6.5443E-02 | -8.72E-03 |
 | 12 | -40.3426 | -1.4512E-02 | 1.0552E-01 | -2.405E-01 | 2.4649E-01 | -1.7047E-01 | 8.2268E-02 | -2.7086E-02 |
 | 13 | 99 | -2.4107E-03 | 4.3092E-02 | -9.9079E-02 | 6.8377E-02 | -2.6074E-02 | 6.3205E-03 | -9.7991E-04 |
 | 14 | -23.5476 | 1.6185E-01 | -2.9198E-01 | 2.7043E-01 | -2.1172E-01 | 1.1418E-01 | -3.8306E-02 | 7.7026E-03 |
@@ -127,5 +127,6 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number.
 - **Doubtful value** `f_element2` (calculated -689.324): very weak meniscus with index printed to 2
   decimals; table gives -689 vs printed -662.87.
-- The focus on the axis is not sharp with the printed numbers and F-number. It gets sharp with A8 of
-  surface 11 a hundred times as large, so that term may be misprinted. The table has it as printed.
+- Misprint corrected: A8 of surface 11 (surface 10 in the patent) is printed as -2.0175E-03. The table
+  has -2.0175E-01. Only then is the focus on the axis sharp (0.0003 mm instead of 0.09 mm), and the
+  same term of eight of the other twelve embodiments is between -0.13 and -0.31.

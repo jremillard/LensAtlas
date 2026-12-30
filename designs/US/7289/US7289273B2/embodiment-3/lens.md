@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 3.231 to 8.454 mm, f/2.85 to 4.94
+# Zoom lens, 6 elements, 3.23138 to 8.45392 mm, f/2.8455 to 4.9351
 
 - lens: US7289273B2/embodiment-3
 - source: US7289273B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 3.231 to 8.454
-- f_number: 2.85 to 4.94
-- half_field_deg: 3
+- focal_length_mm: 3.23138 to 8.45392
+- f_number: 2.8455 to 4.9351
+- half_field_deg: 37.7 to 14.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens and electronic imaging apparatus
-having the same". It has 6 elements and 8 aspheric surfaces. The focal length is 3.231 to 8.454 mm
-at f/2.85 to 4.94, with a half field of 3 degrees. The table gives 3 positions.
+having the same". It has 6 elements and 8 aspheric surfaces. The focal length is 3.23138 to 8.45392
+mm at f/2.8455 to 4.9351, with a half field of 37.7 to 14.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/2.85 to 4.94, with a half field of 3 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d8 | d13 | d14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 3.23138 | 2.8455 | 3 | 4.59091 | 0.54016 | 0.51571 | -0.000123 |
-| 2 | 5.03143 | 3.5768 | not given | 2.31694 | 2.04018 | 0.49149 | -0.001995 |
-| 3 | 8.45392 | 4.9351 | not given | 0.62178 | 4.81213 | 0.51551 | 0.00152 |
+| 1 | 3.23138 | 2.8455 | 37.7 | 4.59091 | 0.54016 | 0.51571 | -0.000123 |
+| 2 | 5.03143 | 3.5768 | 24.6 | 2.31694 | 2.04018 | 0.49149 | -0.001995 |
+| 3 | 8.45392 | 4.9351 | 14.7 | 0.62178 | 4.81213 | 0.51551 | 0.00152 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

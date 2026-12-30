@@ -37,11 +37,11 @@ f/3.47 to 5.88, with a half field of 36.1 to 14.4 degrees. The table gives 3 pos
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d15 |
-|---|---|---|---|---|---|
-| 1 | 18.72 | 3.47 | 36.1 | 35.51 | 35.513206 |
-| 2 | 32.67 | 4.44 | 22.7 | 13.16 | 5.35 |
-| 3 | 53.14 | 5.88 | 14.4 | 1.6 | 13.2 |
+| position | focal length | F-number | half field (deg) | d6 | d15 | d16 |
+|---|---|---|---|---|---|---|
+| 1 | 18.72 | 3.47 | 36.1 | 35.51 | 0 | 35.513206 |
+| 2 | 32.67 | 4.44 | 22.7 | 13.16 | 5.35 | 43.87498 |
+| 3 | 53.14 | 5.88 | 14.4 | 1.6 | 13.2 | 56.15333 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -63,13 +63,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | -32.365 | 8.46 | 1.740769 / 27.8 | element 6 |
 | 13 | 18.054 | 0.74 | air |  |
 | 14 | 58.094 | 2.7 | 1.581439 / 40.8 | element 7 |
-| 15 | -23.519 | d15 | air | to the image |
+| 15 | -23.519 | d15 | air |  |
+| 16 | infinity | d16 | air | flare stop, to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A10 |
-|---|---|---|---|---|
-| 4 | 0 | -2.30054E-05 | -1.07741E-07 | -2.83514E-12 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 4 | 0 | -2.30054E-05 | -1.07741E-07 | 1.85961E-10 | -2.83514E-12 |
 
 ## Expected results
 

@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 100 mm, f/4
+# Camera lens, 6 elements, 100 mm, f/5.2
 
 - lens: US8611025B2/table-4
 - source: US8611025B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: 4
+- f_number: 5.2
 - half_field_deg: not given
 - wavelength_um: 0.5461
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Carl Zeiss Sports Optics GmbH from the patent "Optical system". It has 6 elements
-with spherical surfaces only. The focal length is 100 mm at f/4.
+with spherical surfaces only. The focal length is 100 mm at f/5.2.
 
 ## Conventions
 
@@ -66,4 +66,3 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.

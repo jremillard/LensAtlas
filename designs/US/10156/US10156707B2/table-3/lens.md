@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 4.63 to 34.92 mm, f/3.81 to 5.27
+# Zoom lens, 8 elements, 4.63 to 34.92 mm, f/3.81 to 6.84
 
 - lens: US10156707B2/table-3
 - source: US10156707B2
@@ -10,8 +10,8 @@
 - configurations: 4
 - object: infinity
 - focal_length_mm: 4.63 to 34.92
-- f_number: 3.81 to 5.27
-- half_field_deg: 42.09 to 25.49
+- f_number: 3.81 to 6.84
+- half_field_deg: 42.09 to 6.68
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, optical apparatus and method for
 manufacturing the zoom lens". It has 8 elements and 7 aspheric surfaces. The focal length is 4.63 to
-34.92 mm at f/3.81 to 5.27, with a half field of 42.09 to 25.49 degrees. The table gives 4
+34.92 mm at f/3.81 to 6.84, with a half field of 42.09 to 6.68 degrees. The table gives 4
 positions.
 
 ## Conventions
@@ -41,9 +41,9 @@ positions.
 | position | focal length | F-number | half field (deg) | d3 | d9 | d14 | d16 | d20 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 4.63 | 3.81236 | 42.0932 | 0.4 | 10.19987 | 4.7875 | 2.59965 | 0.600298 |
-| 2 | 9.1 | 6.83942 | 6.68168 | 1.58487 | 5.13906 | 9.2948 | 2.84966 | 0.600558 |
+| 2 | 9.1 | 5.26535 | 25.4927 | 1.58487 | 5.13906 | 9.2948 | 2.84966 | 0.600558 |
 | 3 | 17.7 | 6.06678 | 13.0185 | 7.5502 | 2.83506 | 11.17093 | 3.95153 | 0.600727 |
-| 4 | 34.92 | 5.26535 | 25.4927 | 12.12811 | 0.5704 | 14.0375 | 3.49965 | 0.600829 |
+| 4 | 34.92 | 6.83942 | 6.68168 | 12.12811 | 0.5704 | 14.0375 | 3.49965 | 0.600829 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -107,3 +107,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the F-numbers and half fields of positions 2 to 4 in the reverse order: 6.83942,
+  6.06678 and 5.26535, and 6.68168, 13.01848 and 25.49271 degrees. The printed image height of 4.05
+  mm fits only the order used here, which is also that of the other examples.

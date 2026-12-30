@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: finite
+- object: infinity
 - focal_length_mm: 30.9
 - f_number: 1.8
 - half_field_deg: 35.3
@@ -32,7 +32,7 @@ half field of 35.3 degrees.
 
 ## System
 
-- Object at a distance of 434.242 from surface 1.
+- Object at infinity.
 - Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.3 degrees.
@@ -58,7 +58,7 @@ half field of 35.3 degrees.
 | 14 | 152.02 | 2.65 | 1.6935 / 53.2 | 13 in the patent, element 8 |
 | 15 | -46.535 | 0.1 | air | 14 in the patent, asphere |
 | 16 | -287.024 | 3.84 | 1.7725 / 49.6 | 15 in the patent, element 9 |
-| 17 | -24.575 | 39.0679 | air | 16 in the patent, to the image |
+| 17 | -24.575 | 36.904585 | air | 16 in the patent, to the image |
 
 Materials are index / Abbe number.
 
@@ -82,6 +82,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -0.07, like the distance of the image.
 - The space after surface 8 of the patent is variable. The lens is given at one setting only, the
   first that the patent prints.

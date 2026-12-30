@@ -79,4 +79,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The table of the spaces is headed by the focal lengths 39.1, 53.7 and 73.7. They belong to
+  another example: the spaces give 37.99, 53.72 and 75.95, and this example prints 38 to 76.
 - The patent prints no focal length for position 2.

@@ -7,11 +7,11 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
+- configurations: 5
 - object: infinity
 - focal_length_mm: 6.05 to 23.46
 - f_number: 1.83 to 3.6
-- half_field_deg: 39.77 to 10.99
+- half_field_deg: 39.775 to 10.995
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Image pickup apparatus using zoom lens". It
 has 10 elements and 6 aspheric surfaces. The focal length is 6.05 to 23.46 mm at f/1.83 to 3.6, with
-a half field of 39.77 to 10.99 degrees. The table gives 3 positions.
+a half field of 39.77 to 10.99 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ a half field of 39.77 to 10.99 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,8 +40,10 @@ a half field of 39.77 to 10.99 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d4 | d15 | d18 | d20 |
 |---|---|---|---|---|---|---|---|
 | 1 | 6.05 | 1.83 | 39.775 | 32.23 | 4.94 | 3.64 | 2.636622 |
-| 2 | 11.88 | 2.36 | 21.545 | 10.76 | 11.98 | 5.07 | 2.633201 |
-| 3 | 23.46 | 3.6 | 10.995 | 2.04 | 31.53 | 3.53 | 2.610009 |
+| 2 | 8.49 | 2.04 | 29.505 | 19.19 | 7.27 | 4.55 | 2.640158 |
+| 3 | 11.88 | 2.36 | 21.545 | 10.76 | 11.98 | 5.07 | 2.633201 |
+| 4 | 16.7 | 2.75 | 15.53 | 3.46 | 17.25 | 7.45 | 2.627325 |
+| 5 | 23.46 | 3.6 | 10.995 | 2.04 | 31.53 | 3.53 | 2.610009 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -86,8 +88,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 6.05 | mm | 0.0242 | printed | lens table of Example 4 in text.md |
-| f_2 | focal length | position 2 | 11.88 | mm | 0.0475 | printed | lens table of Example 4 in text.md |
-| f_3 | focal length | position 3 | 23.46 | mm | 0.0938 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 8.49 | mm | 0.034 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 11.88 | mm | 0.0475 | printed | lens table of Example 4 in text.md |
+| f_4 | focal length | position 4 | 16.7 | mm | 0.0668 | printed | lens table of Example 4 in text.md |
+| f_5 | focal length | position 5 | 23.46 | mm | 0.0938 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 

@@ -71,6 +71,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The picture is sharp near the axis but less so towards the edge (blur 0.35 mm at 12 mm image
+  height). Perhaps an aspheric term is misprinted, but no change of one digit repairs it.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

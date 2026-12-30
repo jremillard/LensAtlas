@@ -1,4 +1,4 @@
-# Wide-angle lens, 4 elements, 1.05 mm
+# Wide-angle lens, 4 elements, 1.05 mm, f/2.8
 
 - lens: US8184384B2/example-3
 - source: US8184384B2
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.05
-- f_number: not given
-- half_field_deg: 65
+- f_number: 2.8
+- half_field_deg: 78.3
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by Fujifilm Corporation from the patent "Imaging lens and imaging apparatus". It
-has 4 elements and 5 aspheric surfaces. The focal length is 1.05 mm, with a half field of 65
-degrees.
+has 4 elements and 5 aspheric surfaces. The focal length is 1.05 mm at f/2.8, with a half field of
+78.3 degrees.
 
 ## Conventions
 
@@ -34,8 +34,8 @@ degrees.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 65.0 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 78.3 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,21 +56,13 @@ degrees.
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 4 | -1.9823 | -2.97E-02 | -2.53E-02 | 1.11E-02 | 6.84E-03 | 4.21E-03 | 6.15E-04 | -5.61E-04 |
-| 5 | 0 | -4.77E-02 | 4.85E-02 | -6.7E-03 | 7.86E-03 | -3.17E-03 | -1.61E-03 | -3.01E-04 |
-| 6 | 0 | -1.02E-01 | 1.76E-01 | 1.49E-01 | -1.33E-01 | -4.02E-01 | -5.34E-01 | -9.01E-02 |
-| 8 | 0 | -6.83E-02 | 1.65E-02 | 2.62E-02 | 2.56E-02 | -2.68E-03 | -3.16E-02 | -2.96E-02 |
-| 9 | 0 | -4.37E-02 | 9.31E-02 | -2.6E-02 | -2.54E-02 | 9.73E-03 | 6.93E-03 | 1.75E-03 |
-
-| surface | A10 |
-|---|---|
-| 4 | -8.12E-04 |
-| 5 | 4.18E-04 |
-| 6 | 2.22E+00 |
-| 8 | 4.65E-02 |
-| 9 | -2.08E-03 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | -0.9823 | -2.97E-02 | -2.53E-02 | 1.11E-02 | 6.84E-03 | 4.21E-03 | 6.15E-04 | -5.61E-04 | -8.12E-04 |
+| 5 | -1 | -4.77E-02 | 4.85E-02 | -6.7E-03 | 7.86E-03 | -3.17E-03 | -1.61E-03 | -3.01E-04 | 4.18E-04 |
+| 6 | -1 | -1.02E-01 | 1.76E-01 | 1.49E-01 | -1.33E-01 | -4.02E-01 | -5.34E-01 | -9.01E-02 | 2.22E+00 |
+| 8 | -1 | -6.83E-02 | 1.65E-02 | 2.62E-02 | 2.56E-02 | -2.68E-03 | -3.16E-02 | -2.96E-02 | 4.65E-02 |
+| 9 | -1 | -4.37E-02 | 9.31E-02 | -2.6E-02 | -2.54E-02 | 9.73E-03 | 6.93E-03 | 1.75E-03 | -2.08E-03 |
 
 ## Expected results
 
@@ -90,3 +82,4 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.90624). The
   patent means something else, or the number was misread.
 - The field is the one the patent names for the invention as a whole, not next to the table.
+- Asphere: the patent writes 1 - KA c² r², so K = KA - 1.

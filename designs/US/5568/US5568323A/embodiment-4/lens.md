@@ -92,9 +92,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 29 | mm | 0.116 | printed | lens table of Embodiment 4 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 39.76 | mm | 0.159 | printed | lens table of Embodiment 4 in text.md |
 | f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Embodiment 4 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 39.75 | mm | 0.159 | printed | lens table of Embodiment 4 in text.md |
 | f_3 | focal length | position 3 | 68 | mm | 0.272 | printed | lens table of Embodiment 4 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 39.75 | mm | 0.159 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -105,5 +103,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 47.1607),
-  `bf_3` (calculated 53.1698). The patent means something else, or the number was misread.
+- The patent prints the image distance of position 1, 39.75, for all three positions. The spaces and
+  focal lengths fit only if it grows as in this file, so the numbers of positions 2 and 3 are taken
+  as misprints.

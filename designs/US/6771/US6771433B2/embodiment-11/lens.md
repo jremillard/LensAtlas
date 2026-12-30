@@ -34,9 +34,8 @@ gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d16 | d18 |
@@ -72,19 +71,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 4 | 0 | -1.36732E-03 | -6.93407E-05 | -7.84082E-07 | 2.83825E-07 | -5.7812E-08 | -7.22128E-10 | 4.13152E-10 |
-| 8 | 0 | -4.08236E-04 | -7.60989E-06 | 7.45071E-07 | -9.85596E-08 | 0 | 0 | 0 |
-| 14 | 0 | 6.16408E-05 | 4.52472E-06 | 2.22316E-07 | -1.94698E-08 | 0 | 0 | 0 |
-| 15 | 0 | -2.41112E-04 | 0 | 1.88581E-05 | 4.92294E-08 | 0 | 0 | 0 |
-
-| surface | A18 |
-|---|---|
-| 4 | -1.85992E-11 |
-| 8 | 0 |
-| 14 | 0 |
-| 15 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | 0 | -1.36732E-03 | -6.93407E-05 | -7.84082E-07 | 2.83825E-07 | -5.7812E-08 | -7.22128E-10 | 4.13152E-10 | -1.85992E-11 |
+| 8 | 0 | -4.08236E-04 | -7.60989E-06 | 7.45071E-07 | -9.85596E-08 | 0 | 0 | 0 | 0 |
+| 14 | 0 | 6.16408E-05 | 4.52472E-06 | 2.22316E-07 | -1.94698E-08 | 0 | 0 | 0 | 0 |
+| 15 | 0 | -2.41112E-04 | 1.88581E-05 | -1.48017E-06 | 4.92294E-08 | 0 | 0 | 0 | 0 |
 
 ## Expected results
 
@@ -103,3 +95,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 15: the patent labels both the second and the third term A8. The first of them,
+  1.88581E-05, is A6.
+- The head of the table prints 4.83 for the shortest focal length. The table gives 4.33, the value
+  at the zoom data.

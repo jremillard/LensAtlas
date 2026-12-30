@@ -7,19 +7,20 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
 - focal_length_mm: 35.863
 - f_number: 1.45
 - half_field_deg: 31.63
 - wavelength_um: 0.5876
 - reading: program
+- magnification: 0 to -0.19454
 
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Wide-angle lens and imaging apparatus". It has
 10 elements and one aspheric surface. The focal length is 35.863 mm at f/1.45, with a half field of
-31.63 degrees.
+31.63 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,11 +33,19 @@ A camera lens by Nikon Corporation from the patent "Wide-angle lens and imaging 
 
 ## System
 
-- Object at infinity.
+- Object: see the table.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 31.63 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d5 | d9 | d18 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 35.863 | 1.45 | 31.63 | infinity | 0 | 7.35193 | 7.8648 | 38.02972 |
+| 2 | not given | not given | not given | 1058.1446 | -0.03333 | 6.26188 | 7.64679 | 39.33778 |
+| 3 | not given | not given | not given | 169.4204 | -0.19454 | 1.08512 | 6.61144 | 45.54988 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -46,11 +55,11 @@ A camera lens by Nikon Corporation from the patent "Wide-angle lens and imaging 
 | 2 | 37.5033 | 10.2832 | air |  |
 | 3 | -451.8992 | 15.85 | 1.5168 / 64.12 | element 2 |
 | 4 | 43.7784 | 9.5 | 1.816 / 46.62 | element 3 |
-| 5 | -104.9084 | 7.35193 | air |  |
+| 5 | -104.9084 | d5 | air |  |
 | 6 | infinity | 0 | air | stop |
 | 7 | 43.9953 | 10.3 | 1.882997 / 40.76 | element 4 |
 | 8 | -57.8881 | 2 | 1.71736 / 29.52 | element 5 |
-| 9 | 68.4103 | 7.8648 | air |  |
+| 9 | 68.4103 | d9 | air |  |
 | 10 | infinity | 6 | air |  |
 | 11 | -29.9403 | 3 | 1.772499 / 49.6 | element 6 |
 | 12 | -25.3086 | 2.3 | 1.80518 / 25.43 | element 7 |
@@ -59,7 +68,7 @@ A camera lens by Nikon Corporation from the patent "Wide-angle lens and imaging 
 | 15 | -1000 | 4 | 1.7481 / 52.28 | element 9 |
 | 16 | -55.7918 | 0.1 | air |  |
 | 17 | 283.4488 | 7.5 | 1.7481 / 52.28 | element 10 |
-| 18 | -31.6703 | 38.029812 | air | to the image |
+| 18 | -31.6703 | d18 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -71,8 +80,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 35.863 | mm | 0.143 | printed | lens table of Example 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 38.02972 | mm | 0.152 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 35.863 | mm | 0.143 | printed | lens table of Example 2 in text.md |
 | ih | image height of the chief ray, magnitude | 31.63 deg | 21.6 | mm | 0.432 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
@@ -84,5 +92,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 5, 9 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.

@@ -1,9 +1,9 @@
-# Telephoto lens, 3 elements, 5.29 mm, f/3.6
+# Miniature camera lens, 3 elements, 5.29 mm, f/3.6
 
 - lens: US7486328B2/example-5
 - source: US7486328B2
 - example: Example 5, in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 3
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.29
 - f_number: 3.6
-- half_field_deg: 3
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by Konica Minolta Opto, Inc. from the patent "Picture-taking lens, image pick-up
-unit and hand-held device". It has 3 elements and 6 aspheric surfaces. The focal length is 5.29 mm
-at f/3.6, with a half field of 3 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Picture-taking lens, image
+pick-up unit and hand-held device". It has 3 elements and 6 aspheric surfaces. The focal length is
+5.29 mm at f/3.6.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ at f/3.6, with a half field of 3 degrees.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 3.0 degrees.
+- Field: image heights up to 3.2.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -80,3 +80,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.836771). The
   patent means something else, or the number was misread.
+- Field: half of the image diagonal 2Y = 6.4 mm that the table prints.

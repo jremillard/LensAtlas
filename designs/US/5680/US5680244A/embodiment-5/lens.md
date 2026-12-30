@@ -8,17 +8,17 @@
 - surfaces: sphere, even asphere
 - materials: constant index
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: -500
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 23
 - wavelength_um: 0.78
 - reading: program
 
 ## Description
 
 A laser scanning lens by Minolta Co., Ltd. from the patent "Scanning optical system". It has 3
-elements and 2 aspheric surfaces. The focal length is -500 mm.
+elements and 2 aspheric surfaces. The focal length is -500 mm, with a half field of 23 degrees.
 
 ## Conventions
 
@@ -30,11 +30,11 @@ elements and 2 aspheric surfaces. The focal length is -500 mm.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Object at a distance of -176 from surface 1.
+- Stop: 24 in front of surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: 23 degrees.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -45,7 +45,7 @@ elements and 2 aspheric surfaces. The focal length is -500 mm.
 | 3 | 243.954 | 10 | 1.51118 | element 2 |
 | 4 | 121.323 | 40 | air |  |
 | 5 | 127.693 | 24 | 1.78571 | element 3 |
-| 6 | 485.215 | -717.949969 | air | asphere, to the image |
+| 6 | 485.215 | 401.358 | air | asphere, to the image |
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@ elements and 2 aspheric surfaces. The focal length is -500 mm.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | -500 | mm | 2 | printed | lens table of Embodiment 5 in text.md |
+| bf | paraxial image distance from the last surface |  | 401.358 | mm | 1.6 | printed | Table 5 in text.md, LB |
 
 ## Printed but not compared
 
@@ -64,5 +65,9 @@ elements and 2 aspheric surfaces. The focal length is -500 mm.
 
 ## Notes
 
+- A traced ray at the largest deflection angle, 23 degrees, meets the image plane at a height of
+  166.727, as printed.
+- The light arrives as a converging beam: it would come to a point S1 = 200 behind the deflection
+  surface, which is 24 in front of surface 1. The object distance is therefore negative.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

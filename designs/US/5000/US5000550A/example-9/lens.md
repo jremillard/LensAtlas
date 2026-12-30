@@ -5,7 +5,7 @@
 - example: Example 9, in text.md
 - type: zoom lens
 - elements: 13
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -40,7 +40,7 @@ a half field of 17.5 to 31 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d7 | d14 | d18 | d24 |
 |---|---|---|---|---|---|---|---|
 | 1 | 68 | 2.828 | 17.5 | 0.95 | 15.77 | 3.31 | 61.358428 |
-| 2 | not given | 2.828 | not given | 13.6 | 9.45 | 9.63 | 56.085423 |
+| 2 | 52.13 | 2.828 | not given | 13.6 | 9.45 | 9.63 | 56.085423 |
 | 3 | 36 | 2.828 | 31 | 38.35 | 3.13 | 15.95 | 50.801671 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -76,15 +76,16 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A7 |
-|---|---|---|---|---|
-| 1 | 0 | 8.9E-07 | 3.33E-12 | -2.68E-15 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | 8.9E-07 | -1.37E-09 | 3.33E-12 | -2.68E-15 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 68 | mm | 0.272 | printed | lens table of Example 9 in text.md |
+| f_2 | focal length | position 2 | 52.13 | mm | 0.209 | printed | lens table of Example 9 in text.md |
 | f_3 | focal length | position 3 | 36 | mm | 0.144 | printed | lens table of Example 9 in text.md |
 
 ## Printed but not compared
@@ -96,4 +97,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.

@@ -1,4 +1,4 @@
-# Zoom lens, 26 elements, 14.503 mm, f/2.75
+# Zoom lens, 26 elements, 14.503 to 34.808 mm, f/2.75
 
 - lens: US9606336B2/example-6
 - source: US9606336B2
@@ -7,18 +7,19 @@
 - elements: 26
 - surfaces: sphere, odd asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 14.503
+- focal_length_mm: 14.503 to 34.808
 - f_number: 2.75
-- half_field_deg: not given
+- half_field_deg: 48.6 to 23.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by FUJIFILM Corporation from the patent "Zoom lens and imaging apparatus". It has 26
-elements and one aspheric surface. The focal length is 14.503 mm at f/2.75.
+elements and 2 aspheric surfaces. The focal length is 14.503 to 34.808 mm at f/2.75, with a half
+field of 48.6 to 23.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +35,22 @@ elements and one aspheric surface. The focal length is 14.503 mm at f/2.75.
 - Object at infinity.
 - Stop: surface 29.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d9 | d15 | d19 | d23 | d25 | d28 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 14.503 | 2.75 | 48.6 | 1.999 | 3.72 | 1.5 | 3.097 | 31.053 | 21.337 |
+| 2 | 24.51 | 2.75 | 32.1 | 1.999 | 3.72 | 31.951 | 3.968 | 8.441 | 12.628 |
+| 3 | 34.808 | 2.75 | 23.8 | 1.999 | 3.72 | 47.943 | 2.812 | 4.417 | 1.816 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 833.2049 | 4.2 | 1.58313 / 59.38 | element 1 |
+| 1 | 833.2049 | 4.2 | 1.58313 / 59.38 | element 1, asphere |
 | 2 | 31.7636 | 17.9002 | air |  |
 | 3 | 127.691 | 3 | 1.72916 / 54.68 | element 2, asphere |
 | 4 | 34.3126 | 14.6813 | air |  |
@@ -49,26 +58,26 @@ elements and one aspheric surface. The focal length is 14.503 mm at f/2.75.
 | 6 | 45.566 | 9.2669 | 1.8061 / 40.92 | element 4 |
 | 7 | 578.7597 | 2.3162 | air |  |
 | 8 | 93.6917 | 7.8281 | 1.51742 / 52.43 | element 5 |
-| 9 | -256.4813 | 1.999 | air |  |
+| 9 | -256.4813 | d9 | air |  |
 | 10 | infinity | 11.3461 | 1.51742 / 52.43 | element 6 |
 | 11 | -44.76 | 3 | 1.80518 / 25.42 | element 7 |
 | 12 | -73.1209 | 0.1503 | air |  |
 | 13 | 96.2962 | 2.42 | 1.883 / 40.8 | element 8 |
 | 14 | 46.81 | 12.4094 | 1.497 / 81.54 | element 9 |
-| 15 | -180.2152 | 3.72 | air |  |
+| 15 | -180.2152 | d15 | air |  |
 | 16 | 951.658 | 6.3106 | 1.497 / 81.54 | element 10 |
 | 17 | -77.2853 | 0.1509 | air |  |
 | 18 | 163.9945 | 3.0654 | 1.51633 / 64.14 | element 11 |
-| 19 | infinity | 1.5 | air |  |
+| 19 | infinity | d19 | air |  |
 | 20 | 57.6292 | 2.0006 | 1.80519 / 25.4 | element 12 |
 | 21 | 37.7564 | 5.0473 | air |  |
 | 22 | -146.0915 | 1.2 | 1.62041 / 60.29 | element 13 |
-| 23 | 41.6554 | 3.097 | air |  |
+| 23 | 41.6554 | d23 | air |  |
 | 24 | 54.8186 | 3.0165 | 1.78472 / 25.68 | element 14 |
-| 25 | 265.6294 | 31.053 | air |  |
+| 25 | 265.6294 | d25 | air |  |
 | 26 | -43.8649 | 1.2 | 1.603 / 65.44 | element 15 |
 | 27 | 56.33 | 3.0813 | 1.8 / 29.84 | element 16 |
-| 28 | -477.8065 | 21.337 | air |  |
+| 28 | -477.8065 | d28 | air |  |
 | 29 | infinity | 1.3 | air | stop |
 | 30 | 83.3692 | 2.1698 | 1.80518 / 25.42 | element 17 |
 | 31 | 633.21 | 2.1715 | 1.804 / 46.58 | element 18 |
@@ -91,23 +100,18 @@ elements and one aspheric surface. The focal length is 14.503 mm at f/2.75.
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 3 | -1 | -7.36624463E-06 | -4.10988571E-06 | -7.39213084E-08 | -1.21995779E-09 | 1.87763145E-11 | 1.59589857E-11 | 1.64603963E-16 |
-
-| surface | A10 | A11 | A12 | A13 | A14 | A15 | A16 |
-|---|---|---|---|---|---|---|---|
-| 3 | -5.4926608E-14 | -2.53695199E-18 | 1.1655989E-16 | -1.40947481E-22 | -1.54783593E-19 | 5.05727148E-25 | 1.23414774E-22 |
-
-| surface | A17 | A18 | A19 | A20 |
-|---|---|---|---|---|
-| 3 | 1.65092551E-28 | -5.23355121E-26 | -8.12713794E-32 | 8.61685265E-30 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 | A13 | A14 | A15 | A16 | A17 | A18 | A19 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | -7.36624463E-06 | 6.48233272E-06 | -7.39213084E-08 | -1.96775959E-09 | 1.87763145E-11 | 1.19443930E-12 | 1.64603963E-16 | -3.50236069E-16 | -2.53695199E-18 | -4.38860761E-21 | -1.40947481E-22 | 1.29050477E-23 | 5.05727148E-25 | 8.41600054E-27 | 1.65092551E-28 | -8.29887329E-31 | -8.12713794E-32 | -1.81223806E-33 |
+| 3 | 0 | 0 | -4.10988571E-06 | 0 | -1.21995779E-09 | 0 | 1.59589857E-11 | 0 | -5.49266080E-14 | 0 | 1.16559890E-16 | 0 | -1.54783593E-19 | 0 | 1.23414774E-22 | 0 | -5.23355121E-26 | 0 | 8.61685265E-30 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 14.503 | mm | 0.058 | printed | lens table of Example 6 in text.md |
+| f_1 | focal length | position 1 | 14.503 | mm | 0.058 | printed | lens table of Example 6 in text.md |
+| f_2 | focal length | position 2 | 24.51 | mm | 0.098 | printed | lens table of Example 6 in text.md |
+| f_3 | focal length | position 3 | 34.808 | mm | 0.139 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -118,5 +122,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 9, 15, 19, 23, 25, 28 of the patent is variable. The lens is given at one
-  setting only, the first that the patent prints.

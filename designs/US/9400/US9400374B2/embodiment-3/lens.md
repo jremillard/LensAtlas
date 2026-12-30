@@ -1,4 +1,4 @@
-# Zoom lens, 28 elements, 9.8 mm, f/1.8
+# Zoom lens, 28 elements, 9.8 to 646.8 mm, f/1.8 to 3.25
 
 - lens: US9400374B2/embodiment-3
 - source: US9400374B2
@@ -7,19 +7,19 @@
 - elements: 28
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 4
 - object: infinity
-- focal_length_mm: 9.8
-- f_number: 1.8
-- half_field_deg: 29.3
+- focal_length_mm: 9.8 to 646.8
+- f_number: 1.8 to 3.25
+- half_field_deg: 29.3 to 0.49
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus
-including the same". It has 28 elements with spherical surfaces only. The focal length is 9.8 mm at
-f/1.8, with a half field of 29.3 degrees.
+including the same". It has 28 elements with spherical surfaces only. The focal length is 9.8 to
+646.8 mm at f/1.8 to 3.25, with a half field of 29.3 to 0.49 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -30,10 +30,19 @@ f/1.8, with a half field of 29.3 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 36 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 36.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 29.3 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d12 | d21 | d23 | d35 |
+|---|---|---|---|---|---|---|---|
+| 1 | 9.8 | 1.8 | 29.3 | 2.61 | 1.6 | 243.58 | 2.14 |
+| 2 | 13.5 | 1.8 | 22.17 | 30.97 | 3.85 | 210.2 | 4.91 |
+| 3 | 65.35 | 1.8 | 4.81 | 117.61 | 1.64 | 105.47 | 25.22 |
+| 4 | 646.8 | 3.25 | 0.49 | 160.16 | 1.6 | 1.22 | 86.96 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -50,7 +59,7 @@ f/1.8, with a half field of 29.3 degrees.
 | 9 | 258.092 | 19.76 | 1.43387 / 95.1 | element 5 |
 | 10 | 2373.511 | 0.25 | air |  |
 | 11 | 171.734 | 14.21 | 1.497 / 81.5 | element 6 |
-| 12 | 299.011 | 2.61 | air |  |
+| 12 | 299.011 | d12 | air |  |
 | 13 | 205.037 | 1.85 | 1.816 / 46.6 | element 7 |
 | 14 | 51.382 | 8.19 | air |  |
 | 15 | -199.814 | 1.76 | 1.765 / 52.3 | element 8 |
@@ -59,9 +68,9 @@ f/1.8, with a half field of 29.3 degrees.
 | 18 | 100.741 | 7.85 | 1.92286 / 21.3 | element 10 |
 | 19 | -67.278 | 0.78 | air |  |
 | 20 | -67.542 | 2.04 | 1.883 / 40.8 | element 11 |
-| 21 | 210.073 | 1.6 | air |  |
+| 21 | 210.073 | d21 | air |  |
 | 22 | 310.699 | 2.73 | 1.7725 / 49.6 | element 12 |
-| 23 | 1323.13 | 243.58 | air |  |
+| 23 | 1323.13 | d23 | air |  |
 | 24 | 483.432 | 8.6 | 1.5924 / 68.3 | element 13 |
 | 25 | -129.075 | 0.2 | air |  |
 | 26 | 211.548 | 11.12 | 1.48749 / 70.2 | element 14 |
@@ -73,7 +82,7 @@ f/1.8, with a half field of 29.3 degrees.
 | 32 | 61.503 | 15.77 | 1.497 / 81.5 | element 17 |
 | 33 | -916.634 | 0.2 | air |  |
 | 34 | 138.855 | 8.37 | 1.48749 / 70.2 | element 18 |
-| 35 | 1006.675 | 2.14 | air |  |
+| 35 | 1006.675 | d35 | air |  |
 | 36 | infinity | 4.5 | air | stop |
 | 37 | -68.512 | 1.8 | 1.816 / 46.6 | element 19 |
 | 38 | 57.005 | 0.2 | air |  |
@@ -101,8 +110,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 9.8 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 9.56 | mm | 0.0382 | printed | lens table of Embodiment 3 in text.md |
+| f_1 | focal length | position 1 | 9.8 | mm | 0.05 | printed | lens table of Embodiment 3 in text.md |
+| f_2 | focal length | position 2 | 13.5 | mm | 0.054 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 65.35 | mm | 0.261 | printed | lens table of Embodiment 3 in text.md |
+| f_4 | focal length | position 4 | 646.8 | mm | 2.59 | printed | lens table of Embodiment 3 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 9.56 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 9.56 | mm | 0.051 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -113,5 +126,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 12, 21, 23, 35 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- **Doubtful values:** `f_3` (calculated 65.0729), `f_4` (calculated 632.326).
+- The printed focal lengths of the lens groups fit indexes at the green e line (546 nm). The table
+  prints those at the d line, so the values at the long end differ a little.
+- The table prints a focal length of 1.50 for position 2, a misprint. The text and the zoom ratio of
+  1.38 give 13.50.

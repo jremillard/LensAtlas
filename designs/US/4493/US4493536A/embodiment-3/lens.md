@@ -66,3 +66,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- **Doubtful: the back focus.** The patent prints L.B. = 129.07. The table gives 127.07 with the
+  printed focal length, so 129.07 is probably a misprint. It is not among the expected results.

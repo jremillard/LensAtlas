@@ -32,7 +32,7 @@ and 7 aspheric surfaces. The focal length is 5.14 to 24.51 mm at f/4 to 6, with 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

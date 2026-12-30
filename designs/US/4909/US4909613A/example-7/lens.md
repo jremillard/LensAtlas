@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 6 | 0 | 4.11843E-06 | 2.99534E-08 | -4.31082E-10 |
-| 13 | 0 | 3.04853E-06 | -1.30204E-07 | -1.66599E-09 |
+| 13 | 0 | 3.04853E-06 | 1.30204E-07 | -1.66599E-09 |
 
 ## Expected results
 
@@ -95,3 +95,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Misprint: the patent prints the term A6 of surface 13 with a minus sign, -1.30204E-07. Example 3,
+  almost the same lens, has +1.30471E-07. With the plus sign the rays at the edge of the pupil meet
+  at the focus within 0.02 mm, with the minus sign they miss it by 0.2 mm to 0.6 mm.

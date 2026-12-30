@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 6.053 to 29.958 mm, f/3.94 to 5.9
+# Zoom lens, 14 elements, 6.05251 to 29.95844 mm, f/3.9438 to 5.9
 
 - lens: US8446678B2/example-5
 - source: US8446678B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.053 to 29.958
-- f_number: 3.94 to 5.9
-- half_field_deg: not given
+- focal_length_mm: 6.05251 to 29.95844
+- f_number: 3.9438 to 5.9
+- half_field_deg: 36.1 to 7.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Corporation from the patent "Image forming optical system and electronic
 image pickup apparatus equipped with same". It has 14 elements and 9 aspheric surfaces. The focal
-length is 6.053 to 29.958 mm at f/3.94 to 5.9. The table gives 3 positions.
+length is 6.05251 to 29.95844 mm at f/3.9438 to 5.9, with a half field of 36.1 to 7.2 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +33,16 @@ length is 6.053 to 29.958 mm at f/3.94 to 5.9. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 15 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d9 | d14 | d17 | d22 | d24 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.05251 | 3.9438 | not given | 0.59715 | 8.86423 | 7.17325 | 3.54306 | 5.38194 |
-| 2 | 13.53423 | 4.359 | not given | 5.39994 | 4.06909 | 4.71443 | 4.86863 | 6.51275 |
-| 3 | 29.95844 | 5.9 | not given | 8.16582 | 1.29558 | 0.69992 | 13.89888 | 1.49945 |
+| 1 | 6.05251 | 3.9438 | 36.1 | 0.59715 | 8.86423 | 7.17325 | 3.54306 | 5.38194 |
+| 2 | 13.53423 | 4.359 | 16 | 5.39994 | 4.06909 | 4.71443 | 4.86863 | 6.51275 |
+| 3 | 29.95844 | 5.9 | 7.2 | 8.16582 | 1.29558 | 0.69992 | 13.89888 | 1.49945 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

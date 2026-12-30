@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 2 elements, 1.91 mm, f/3.2
+# Miniature camera lens, 2 elements, 1.91 mm, f/3.2
 
 - lens: US7428109B2/embodiment-2
 - source: US7428109B2
 - example: Embodiment 2, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 2
 - surfaces: even asphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-An optical disc lens or collimator by Sony Corporation from the patent "Image pickup lens system and
-image pickup apparatus". It has 2 elements and 4 aspheric surfaces. The focal length is 1.91 mm at
-f/3.2, with a half field of 34.5 degrees.
+A miniature camera lens by Sony Corporation from the patent "Image pickup lens system and image
+pickup apparatus". It has 2 elements and 4 aspheric surfaces. The focal length is 1.91 mm at f/3.2,
+with a half field of 34.5 degrees.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ f/3.2, with a half field of 34.5 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -41,7 +41,7 @@ f/3.2, with a half field of 34.5 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | 0.13 | air |  |
+| 1 | infinity | 0.13 | air | stop |
 | 2 | 2.2594 | 0.98 | 1.53 / 55.7 | element 1, asphere |
 | 3 | -0.5232 | 0.34 | air | asphere |
 | 4 | -0.3053 | 0.53 | 1.59 / 29.9 | element 2, asphere |

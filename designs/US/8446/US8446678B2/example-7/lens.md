@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 6.055 to 29.96 mm, f/3.95 to 4.56
+# Zoom lens, 11 elements, 6.05519 to 29.95973 mm, f/3.95 to 4.5607
 
 - lens: US8446678B2/example-7
 - source: US8446678B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.055 to 29.96
-- f_number: 3.95 to 4.56
-- half_field_deg: not given
+- focal_length_mm: 6.05519 to 29.95973
+- f_number: 3.95 to 4.5607
+- half_field_deg: 36.7 to 7.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Corporation from the patent "Image forming optical system and electronic
 image pickup apparatus equipped with same". It has 11 elements and 7 aspheric surfaces. The focal
-length is 6.055 to 29.96 mm at f/3.95 to 4.56. The table gives 3 positions.
+length is 6.05519 to 29.95973 mm at f/3.95 to 4.5607, with a half field of 36.7 to 7.4 degrees. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +33,16 @@ length is 6.055 to 29.96 mm at f/3.95 to 4.56. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d16 | d19 |
 |---|---|---|---|---|---|---|---|
-| 1 | 6.05519 | 3.95 | not given | 0.59892 | 9.68983 | 6.29785 | 3.9918 |
-| 2 | 13.53459 | 4.1928 | not given | 5.4578 | 4.83359 | 3.8781 | 6.40883 |
-| 3 | 29.95973 | 4.5607 | not given | 8.88569 | 1.40293 | 1.99695 | 8.29263 |
+| 1 | 6.05519 | 3.95 | 36.7 | 0.59892 | 9.68983 | 6.29785 | 3.9918 |
+| 2 | 13.53459 | 4.1928 | 16.3 | 5.4578 | 4.83359 | 3.8781 | 6.40883 |
+| 3 | 29.95973 | 4.5607 | 7.4 | 8.88569 | 1.40293 | 1.99695 | 8.29263 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

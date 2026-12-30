@@ -5,20 +5,20 @@
 - example: Example 7, in text.md
 - type: miniature camera lens
 - elements: 5
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.28
 - f_number: 2.1
-- half_field_deg: 35
+- half_field_deg: 45.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 5 elements and
-12 aspheric surfaces. The focal length is 4.28 mm at f/2.1, with a half field of 35 degrees.
+12 aspheric surfaces. The focal length is 4.28 mm at f/2.1, with a half field of 45.1 degrees.
 
 ## Conventions
 
@@ -31,16 +31,16 @@ A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35.0 degrees.
+- Half field: 45.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | -0.102 | air |  |
+| 1 | infinity | -0.102 | air | stop |
 | 2 | 3.2842 | 0.818 | 1.544 / 55.86 | element 1, asphere |
 | 3 | -9.6583 | 0.036 | air | asphere |
 | 4 | 55.6585 | 0.24 | 1.65 / 21.54 | element 2, asphere |
@@ -66,12 +66,12 @@ Materials are index / Abbe number.
 | 5 | -69.29084 | -6.309049E-02 | 1.40001E-01 | -1.275706E-01 | -4.069779E-02 | 7.295884E-02 | -2.286493E-02 | 0 |
 | 6 | 10.45556 | -1.924024E-01 | 1.570928E-01 | -4.914867E-01 | 8.935888E-01 | -9.030658E-01 | 4.589625E-01 | -9.007752E-02 |
 | 7 | 0 | -1.355444E-01 | 1.450521E-01 | -2.649665E-01 | 2.744884E-01 | -1.639022E-01 | 5.470187E-02 | -7.614422E-03 |
-| 8 | -3.892236 | -6.068542E-02 | 2.657478E-01 | -4.106977E-01 | 3.249729E-01 | -1.386872E-01 | 3.099866E-02 | 0 |
-| 9 | -1.938466 | -3.946559E-02 | 8.078422E-02 | -1.175648E-01 | 8.819294E-02 | -3.343953E-02 | 6.446302E-03 | 0 |
-| 10 | 0 | 1.706918E-01 | -1.614523E-01 | 4.207507E-02 | 9.213148E-03 | -8.020499E-03 | 1.681096E-03 | 0 |
-| 11 | 0 | 2.424001E-01 | -2.537293E-01 | 1.223533E-01 | -3.37054E-02 | 5.332736E-03 | -4.474849E-04 | 0 |
-| 12 | -0.2914147 | -1.350359E-01 | 2.311406E-02 | -3.826427E-03 | 1.336893E-03 | -2.767996E-04 | 2.574756E-05 | 0 |
-| 13 | -4.427122 | -7.13591E-02 | 2.072399E-02 | -3.647396E-03 | 2.992617E-04 | -7.23199E-07 | -1.462691E-06 | 0 |
+| 8 | -3.892236 | -6.068542E-02 | 2.657478E-01 | -4.106977E-01 | 3.249729E-01 | -1.386872E-01 | 3.099866E-02 | -2.886353E-03 |
+| 9 | -1.938466 | -3.946559E-02 | 8.078422E-02 | -1.175648E-01 | 8.819294E-02 | -3.343953E-02 | 6.446302E-03 | -5.056244E-04 |
+| 10 | 0 | 1.706918E-01 | -1.614523E-01 | 4.207507E-02 | 9.213148E-03 | -8.020499E-03 | 1.681096E-03 | -1.169896E-04 |
+| 11 | 0 | 2.424001E-01 | -2.537293E-01 | 1.223533E-01 | -3.37054E-02 | 5.332736E-03 | -4.474849E-04 | 1.538052E-05 |
+| 12 | -0.2914147 | -1.350359E-01 | 2.311406E-02 | -3.826427E-03 | 1.336893E-03 | -2.767996E-04 | 2.574756E-05 | -8.930800E-07 |
+| 13 | -4.427122 | -7.13591E-02 | 2.072399E-02 | -3.647396E-03 | 2.992617E-04 | -7.23199E-07 | -1.462691E-06 | 6.654238E-08 |
 
 ## Expected results
 
@@ -88,4 +88,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The field is the one the patent names for the invention as a whole, not next to the table.
+- A16 of surface 8 is printed as "-2.886353E-.03"; the point before the 03 is a misprint.

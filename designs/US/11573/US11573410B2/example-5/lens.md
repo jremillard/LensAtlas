@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 9.76 to 237.53
 - f_number: 1.85 to 4.1
-- half_field_deg: 14.7 to 0.67
+- half_field_deg: 14.7 to 0.665
 - wavelength_um: 0.5876
 - reading: program
 
@@ -20,7 +20,7 @@
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Lens apparatus, image pickup apparatus,
 method of correcting change in focal position, and storage medium". It has 10 elements and one
 aspheric surface. The focal length is 9.76 to 237.53 mm at f/1.85 to 4.1, with a half field of 14.7
-to 0.67 degrees. The table gives 2 positions.
+to 0.665 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ to 0.67 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

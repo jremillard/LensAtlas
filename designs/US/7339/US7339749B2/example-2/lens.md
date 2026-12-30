@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 6.45 mm, f/2.81
+# Zoom lens, 6 elements, 6.45 to 18.59 mm, f/2.81 to 5
 
 - lens: US7339749B2/example-2
 - source: US7339749B2
@@ -7,19 +7,19 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 6.45
-- f_number: 2.81
-- half_field_deg: not given
+- focal_length_mm: 6.45 to 18.59
+- f_number: 2.81 to 5
+- half_field_deg: 30.433 to 10.748
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation and Olympus Imaging Corp. from the patent "Zoom lens and imaging
-system incorporating it". It has 6 elements and 4 aspheric surfaces. The focal length is 6.45 mm at
-f/2.81.
+system incorporating it". It has 6 elements and 4 aspheric surfaces. The focal length is 6.45 to
+18.59 mm at f/2.81 to 5, with a half field of 30.43 to 10.75 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,8 +34,16 @@ f/2.81.
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d4 | d10 | d12 |
+|---|---|---|---|---|---|---|
+| 1 | 6.45 | 2.81 | 30.433 | 14.86 | 5.34 | 1.91 |
+| 2 | 11 | 3.63 | 17.942 | 6.76 | 9.49 | 2.31 |
+| 3 | 18.59 | 5 | 10.748 | 2.07 | 16.94 | 3 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -44,15 +52,15 @@ f/2.81.
 | 1 | 89.04 | 1.5 | 1.8061 / 40.73 | element 1 |
 | 2 | 5.91 | 1.98 | air | asphere |
 | 3 | 9 | 2.3 | 1.84666 / 23.78 | element 2 |
-| 4 | 17.81 | 14.86 | air |  |
+| 4 | 17.81 | d4 | air |  |
 | 5 | infinity | 0.15 | air | stop |
 | 6 | 8.87 | 2.08 | 1.58223 / 59.46 | element 3, asphere |
 | 7 | -22.02 | 0.15 | air | asphere |
 | 8 | 7.51 | 2.6 | 1.72916 / 54.68 | element 4 |
 | 9 | -7.78 | 0.7 | 1.64769 / 33.79 | element 5 |
-| 10 | 3.88 | 5.34 | air |  |
+| 10 | 3.88 | d10 | air |  |
 | 11 | -200 | 2.2 | 1.52542 / 55.78 | element 6 |
-| 12 | -9.255 | 1.91 | air | asphere |
+| 12 | -9.255 | d12 | air | asphere |
 | 13 | infinity | 0.77 | 1.54771 / 62.84 |  |
 | 14 | infinity | 0.8 | air |  |
 | 15 | infinity | 0.5 | 1.51633 / 64.14 |  |
@@ -63,15 +71,17 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 2 | 0.2174 | -4.19E-04 | -8.48E-07 | -1.32E-06 | 5.87E-08 | -1.93E-09 |
-| 6 | -0.7397 | -2.03E-04 | 1.55E-05 | -4.53E-07 | -1.63E-08 | 0 |
-| 7 | -0.2624 | 6.05E-05 | 2.04E-05 | -5.18E-07 | -1.63E-08 | 0 |
+| 6 | -0.7397 | -2.03E-04 | 1.55E-05 | -4.53E-07 | 0 | 0 |
+| 7 | -0.2624 | 6.05E-05 | 2.04E-05 | -5.18E-07 | 0 | 0 |
 | 12 | -1.0722 | 2.72E-04 | -1.15E-05 | 6.22E-07 | -1.63E-08 | 0 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.45 | mm | 0.0258 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 6.45 | mm | 0.0258 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 11 | mm | 0.044 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 18.59 | mm | 0.0744 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -82,5 +92,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 10, 12 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

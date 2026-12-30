@@ -62,8 +62,8 @@ degrees.
 |---|---|---|---|---|---|---|---|---|
 | 3 | -0.18769 | -6.3089E-05 | -1.8101E-05 | 3.967E-06 | -4.1549E-07 | 2.5257E-08 | -9.1236E-10 | 1.9234E-11 |
 | 4 | 25.84 | 1.5472E-04 | 1.0812E-05 | -1.8402E-06 | 2.2945E-07 | -1.775E-08 | 8.9122E-10 | -2.8425E-11 |
-| 13 | 0 | -1.3427E-03 | -2.4857E-05 | -6.9004E-08 | 7.6778E-07 | -1.3077E-07 | 1.1284E-08 | -5.507E-10 |
-| 14 | 0 | -1.0814E-03 | -2.1229E-05 | 5.5042E-06 | -3.5547E-07 | 1.5014E-08 | -3.761E-10 | 5.4377E-12 |
+| 13 | 0 | -0.0013427 | -2.4857E-05 | -6.9004E-08 | 7.6778E-07 | -1.3077E-07 | 1.1284E-08 | -5.507E-10 |
+| 14 | 0 | -0.0010814 | -2.1229E-05 | 5.5042E-06 | -3.5547E-07 | 1.5014E-08 | -3.761E-10 | 5.4377E-12 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -90,3 +90,4 @@ degrees.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The aspheric table was missing or wrong here and was added from the text of the patent.

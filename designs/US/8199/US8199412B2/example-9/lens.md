@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.13 to 24.367
 - f_number: 3.99 to 5.97
-- half_field_deg: 37.64 to 8.62
+- half_field_deg: 37.64 to 8.625
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and image pickup apparatus equipped
 with same". It has 11 elements and 8 aspheric surfaces. The focal length is 5.13 to 24.367 mm at
-f/3.99 to 5.97, with a half field of 37.64 to 8.62 degrees. The table gives 5 positions.
+f/3.99 to 5.97, with a half field of 37.64 to 8.625 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -32,18 +32,17 @@ f/3.99 to 5.97, with a half field of 37.64 to 8.62 degrees. The table gives 5 po
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Stop: surface 13.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d12 | d13 | d21 | d23 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 5.13 | 3.99 | 37.64 | 1.05 | 8.13 | 9.29 | 2.37 | 3.1 |
-| 2 | 6.9 | not given | 29.135 | 2.58 | 6.6 | 7.76 | 4.12 | 2.88 |
-| 3 | 10.69 | not given | 18.765 | 5.31 | 3.87 | 6.34 | 5.17 | 3.24 |
-| 4 | 16.97 | not given | 12.11 | 7.19 | 1.99 | 3.81 | 7.91 | 3.04 |
+| 2 | 6.9 | 4.63 | 29.135 | 2.58 | 6.6 | 7.76 | 4.12 | 2.88 |
+| 3 | 10.69 | 5.25 | 18.765 | 5.31 | 3.87 | 6.34 | 5.17 | 3.24 |
+| 4 | 16.97 | 4.72 | 12.11 | 7.19 | 1.99 | 3.81 | 7.91 | 3.04 |
 | 5 | 24.367 | 5.97 | 8.625 | 8.23 | 0.95 | 0.95 | 10.15 | 3.66 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -114,3 +113,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 6.96364). The
   patent means something else, or the number was misread.
+- **Doubtful: the middle values.** The table gives a focal length of 6.96 at position 2, the patent
+  prints 6.9.

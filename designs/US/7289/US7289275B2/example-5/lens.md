@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.56 to 21
 - f_number: 2.99 to 6
-- half_field_deg: 14.8 to 4.2
+- half_field_deg: 29.6 to 8.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
 having the system". It has 7 elements and one aspheric surface. The focal length is 5.56 to 21 mm at
-f/2.99 to 6, with a half field of 14.8 to 4.2 degrees. The table gives 3 positions.
+f/2.99 to 6, with a half field of 29.6 to 8.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,16 @@ f/2.99 to 6, with a half field of 14.8 to 4.2 degrees. The table gives 3 positio
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.56 | 2.99 | 14.8 | 20.48 | 4.1 | 4.77 | 0.498703 |
+| 1 | 5.56 | 2.99 | 29.6 | 20.48 | 4.1 | 4.77 | 0.498703 |
 | 2 | 17.43 | not given | not given | 3.38 | 19.88 | 3.89 | 0.491212 |
-| 3 | 21 | 6 | 4.2 | 2.03 | 24.36 | 3.61 | 0.478492 |
+| 3 | 21 | 6 | 8.4 | 2.03 | 24.36 | 3.61 | 0.478492 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,3 +90,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints "2w = 29.6 to 8.4" for this example. These must be the half fields: with them
+  the image height is about 3 mm as in examples 11 to 14, where the printed 2w is the full field.

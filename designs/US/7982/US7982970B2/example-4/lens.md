@@ -32,7 +32,7 @@ to 4.31, with a half field of 28.9 to 5.27 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: 0.76 behind surface 21, the middle of the space.
+- Stop: surface 22.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -84,12 +84,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A8 | A10 |
-|---|---|---|---|---|
-| 11 | 0.375709 | -6.87536E-07 | -3.34517E-09 | 5.46744E-11 |
-| 17 | -0.319546 | -3.44312E-05 | 3.09698E-09 | 0 |
-| 23 | -1.71905 | -3.34666E-05 | -2.66243E-07 | 9.10758E-09 |
-| 25 | -0.0990052 | 1.19499E-05 | -6.88274E-09 | 7.59089E-11 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 11 | 0.375709 | -6.87536E-07 | -2.74594E-07 | -3.34517E-09 | 5.46744E-11 |
+| 17 | -0.319546 | -3.44312E-05 | -5.38007E-07 | 3.09698E-09 | 0 |
+| 23 | -1.71905 | -3.34666E-05 | 2.77369E-06 | -2.66243E-07 | 9.10758E-09 |
+| 25 | -0.0990052 | 1.19499E-05 | 3.10778E-07 | -6.88274E-09 | 7.59089E-11 |
 
 ## Expected results
 
@@ -111,3 +111,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- In the text the values of A6 stand one line below their labels.

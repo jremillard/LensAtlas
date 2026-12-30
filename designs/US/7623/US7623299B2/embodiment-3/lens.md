@@ -100,3 +100,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints spaces for two more focal lengths, 17.45 and 39.02 mm. With them the lens gives
+  18.96 and 33.51 mm and the image moves, so only the wide position is given here. No single
+  misprint explains it.

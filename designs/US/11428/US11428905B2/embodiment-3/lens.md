@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 6.588 mm, f/1
+# Miniature camera lens, 7 elements, 6.588 mm, f/1.95
 
 - lens: US11428905B2/embodiment-3
 - source: US11428905B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.588
-- f_number: 1
+- f_number: 1.95
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 7 elements and 14 aspheric surfaces. The focal length is 6.588 mm at f/1.
+has 7 elements and 14 aspheric surfaces. The focal length is 6.588 mm at f/1.95.
 
 ## Conventions
 

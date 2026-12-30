@@ -7,7 +7,7 @@
 - elements: 24
 - surfaces: sphere
 - materials: model glass
-- configurations: 3
+- configurations: 6
 - object: infinity
 - focal_length_mm: 204 to 392
 - f_number: 4.08
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 24 elements with
-spherical surfaces only. The focal length is 204 to 392 mm at f/4.08. The table gives 3 positions.
+spherical surfaces only. The focal length is 204 to 392 mm at f/4.08. The table gives 3 positions,
+each for a far and for the closest object.
 
 ## Conventions
 
@@ -28,17 +29,20 @@ spherical surfaces only. The focal length is 204 to 392 mm at f/4.08. The table 
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: surface 29.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d1 | d16 | d23 | d28 | d47 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 204 | 4.08 | not given | 4 | 6.67272 | 24.24142 | 44.83193 | 85.009092 |
-| 2 | 300 | 4.08 | not given | 28.12323 | 48.23853 | 13.66375 | 13.8438 | 85.008825 |
-| 3 | 392 | 4.08 | not given | 28.12323 | 69.05568 | 3.51157 | 3.17881 | 85.008893 |
+| position | object distance | focal length | F-number | d9 | d14 | d16 | d23 | d28 | d47 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | infinity | 204 | 4.08 | 72.98056 | 28.12323 | 6.67272 | 24.24142 | 44.83193 | 85.01905 |
+| 2 | infinity | 300 | 4.08 | 72.98056 | 28.12323 | 48.23853 | 13.66375 | 13.8438 | 85.01905 |
+| 3 | infinity | 392 | 4.08 | 72.98056 | 28.12323 | 69.05568 | 3.51157 | 3.17881 | 85.01905 |
+| 4 | 1564.4436 | not given | not given | 99.07534 | 2.02845 | 6.67272 | 24.24142 | 44.83193 | 85.01905 |
+| 5 | 1564.4436 | not given | not given | 99.07534 | 2.02845 | 48.23853 | 13.66375 | 13.8438 | 85.01905 |
+| 6 | 1564.4436 | not given | not given | 99.07534 | 2.02845 | 69.05568 | 3.51157 | 3.17881 | 85.01905 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -46,7 +50,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | infinity | d1 | 1.5168 / 64.12 |  |
+| 1 | infinity | 4 | 1.5168 / 64.12 |  |
 | 2 | infinity | 1.2 | air |  |
 | 3 | 374.1092 | 5.3 | 1.80384 / 33.89 | element 1 |
 | 4 | 154.7822 | 19 | 1.49782 / 82.56 | element 2 |
@@ -54,12 +58,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 158.3504 | 11.5 | 1.49782 / 82.56 | element 3 |
 | 7 | 579.5842 | 0.2 | air |  |
 | 8 | 194.6656 | 11 | 1.49782 / 82.56 | element 4 |
-| 9 | 1705.8611 | 72.98056 | air |  |
+| 9 | 1705.8611 | d9 | air |  |
 | 10 | -303.7329 | 2.9 | 1.788 / 47.38 | element 5 |
 | 11 | 144.5685 | 9 | air |  |
 | 12 | -316.2813 | 4 | 1.84666 / 23.78 | element 6 |
 | 13 | -206.3012 | 2.9 | 1.603 / 65.47 | element 7 |
-| 14 | 461.6225 | 28.12323 | air |  |
+| 14 | 461.6225 | d14 | air |  |
 | 15 | -1259.1676 | 5.4 | 1.84042 / 43.35 | element 8 |
 | 16 | -127.2577 | d16 | air |  |
 | 17 | -401.4289 | 1.9 | 1.6968 / 55.52 | element 9 |
@@ -106,6 +110,9 @@ Materials are index / Abbe number.
 | bf_2 | paraxial focus from the last surface of the table | position 2 | 85.01904 | mm | 0.34 | printed | lens table of Example 3 in text.md |
 | f_3 | focal length | position 3 | 392 | mm | 1.57 | printed | lens table of Example 3 in text.md |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 85.01906 | mm | 0.34 | printed | lens table of Example 3 in text.md |
+| magnification_4 | magnification | position 4 | -0.15011 |  | 0.0006 | printed | Table 3 in text.md, focused at the closest distance |
+| magnification_5 | magnification | position 5 | -0.22075 |  | 0.00088 | printed | Table 3 in text.md, focused at the closest distance |
+| magnification_6 | magnification | position 6 | -0.28845 |  | 0.0012 | printed | Table 3 in text.md, focused at the closest distance |
 
 ## Printed but not compared
 
@@ -113,6 +120,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Positions 1 to 3 are for an object at infinity, positions 4 to 6 for the closest distance. The
+  patent prints the magnification there, not a focal length.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

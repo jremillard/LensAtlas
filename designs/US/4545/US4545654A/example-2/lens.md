@@ -63,6 +63,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Example 2 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 30.092 | mm | 0.12 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -72,3 +73,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The back focus is the printed overall length 92.989 less the sum of the thicknesses, 62.897.

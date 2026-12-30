@@ -77,7 +77,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 26 | 62.947 | 4.67 | 1.48749 / 70.2 | 25 in the patent, element 15 |
 | 27 | -62.947 | 0.3 | air | 26 in the patent |
 | 28 | -500 | 4.77 | 1.58636 / 60.9 | 27 in the patent, element 16, asphere |
-| 29 | -65.096 | d29 | air | 28 in the patent, asphere, to the image |
+| 29 | -65.096 | d29 | air | 28 in the patent, to the image, asphere |
 
 Materials are index / Abbe number.
 
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 | 6 | 0 | 1.7834E-05 | -2.4983E-08 | 8.4108E-11 |
 | 20 | 0 | -6.7065E-06 | -2.73E-08 | 0 |
 | 28 | 0 | -2.0218E-05 | -2.73E-08 | 1.0251E-10 |
-| 29 | 0 | -1.691E-07 | -4.1153E-09 | 1.4111E-10 |
+| 29 | 0 | -1.691E-07 | -4.1153E-10 | 1.4111E-10 |
 
 ## Expected results
 
@@ -110,3 +110,6 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, F-number,
   number of surfaces.
+- A6 of surface 29: the patent prints -4.1153e-09. With that number rays don't focus. With
+  -4.1153e-10 they do, at all positions, so the printed number is a misprint and -4.1153e-10 is
+  used.

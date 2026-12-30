@@ -5,7 +5,7 @@
 - example: Example 11, in text.md
 - type: zoom lens
 - elements: 15
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -40,7 +40,7 @@ with a half field of 46.4 to 32.3 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d8 | d13 | d19 | d28 |
 |---|---|---|---|---|---|---|---|
 | 1 | 20.6 | 2.8 | 46.4 | 17.43 | 2.33 | 5.9 | 39.595913 |
-| 2 | not given | 2.8 | not given | 7.7 | 4.79 | 3.44 | 44.308287 |
+| 2 | 27.22 | 2.8 | not given | 7.2 | 4.79 | 3.44 | 44.784058 |
 | 3 | 34.1 | 2.8 | 32.3 | 1.16 | 7.31 | 0.92 | 50.126783 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -80,7 +80,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | 0 | 5.46544E-06 | -7.56212E-10 | 6.88622E-13 | 2.33118E-15 |
 
@@ -89,6 +89,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 20.6 | mm | 0.0824 | printed | lens table of Example 11 in text.md |
+| f_2 | focal length | position 2 | 27.22 | mm | 0.109 | printed | lens table of Example 11 in text.md |
 | f_3 | focal length | position 3 | 34.1 | mm | 0.136 | printed | lens table of Example 11 in text.md |
 
 ## Printed but not compared
@@ -100,4 +101,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The space 8 at the middle position is printed as 7.7. 7.2 is used: with it the focal length is
+  27.20 (27.22 is printed) and the image distance has grown by 5.19 (5.21 is printed). With 7.7
+  they are 26.84 and 4.71.
 - The patent prints no focal length for position 2.

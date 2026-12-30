@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 14.4 to 23.3
 - f_number: 2.91
-- half_field_deg: not given
+- half_field_deg: 57.332 to 41.9705
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Magnification-variable optical system, optical
 apparatus, and method for manufacturing magnification-variable optical system". It has 17 elements
-and 4 aspheric surfaces. The focal length is 14.4 to 23.3 mm at f/2.91. The table gives 4 positions.
+and 4 aspheric surfaces. The focal length is 14.4 to 23.3 mm at f/2.91, with a half field of 57.332
+to 41.9705 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -35,15 +36,15 @@ and 4 aspheric surfaces. The focal length is 14.4 to 23.3 mm at f/2.91. The tabl
 - Object at infinity.
 - Stop: surface 18.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d13 | d17 | d26 | d31 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 14.4 | 2.91 | not given | 22.3946 | 5.3794 | 4.7709 | 2.8531 | 0.5 |
-| 2 | 18 | 2.91 | not given | 11.102 | 5.665 | 3.2409 | 3.5619 | 5.5016 |
-| 3 | 20 | 2.91 | not given | 6.8926 | 5.5441 | 2.617 | 3.8286 | 8.0722 |
-| 4 | 23.3 | 2.91 | not given | 1.5 | 5.7924 | 1.4986 | 4.1689 | 12.9278 |
+| 1 | 14.4 | 2.91 | 57.332 | 22.3946 | 5.3794 | 4.7709 | 2.8531 | 0.5 |
+| 2 | 18 | 2.91 | 49.954 | 11.102 | 5.665 | 3.2409 | 3.5619 | 5.5016 |
+| 3 | 20 | 2.91 | 46.614 | 6.8926 | 5.5441 | 2.617 | 3.8286 | 8.0722 |
+| 4 | 23.3 | 2.91 | 41.9705 | 1.5 | 5.7924 | 1.4986 | 4.1689 | 12.9278 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,7 +92,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
 | 1 | 0 | -8.22269E-06 | 2.29849E-08 | -3.24259E-11 | 2.63839E-14 | -1.1616E-17 | 2.1674E-21 |
-| 2 | 1 | -9.13167E-07 | -9.42128E-09 | 8.71937E-11 | 1.90838E-13 | -1.1957E-15 | 1.2675E-18 |
+| 2 | -1 | -9.13167E-07 | -9.42128E-09 | 8.71937E-11 | 1.90838E-13 | -1.1957E-15 | 1.2675E-18 |
 | 4 | 1 | 4.11958E-06 | 9.92408E-09 | 1.20069E-11 | -2.46956E-13 | 1.4144E-15 | -2.3099E-18 |
 | 31 | 0 | 1.54778E-05 | -8.95438E-09 | 3.82731E-10 | -2.13552E-12 | 4.7864E-15 | 0 |
 
@@ -113,3 +114,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- K: the patent prints a number that is K + 1. The file had 1 on surface 2, the patent prints 0, so
+  K = -1.

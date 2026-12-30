@@ -61,9 +61,9 @@ has 10 elements and one aspheric surface. The focal length is 100 mm at f/1.4, w
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A8 |
-|---|---|---|---|
-| 5 | 0 | -4.23969E-08 | -6.07905E-14 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 5 | 0 | -4.23969E-08 | 7.11165E-12 | -6.07905E-14 |
 
 ## Expected results
 
@@ -80,3 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The term A6 is printed with the letter B, the letter of A4, a second time. It stands in the place
+  of C.

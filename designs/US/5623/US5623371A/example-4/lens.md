@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: finite
+- object: infinity
 - focal_length_mm: 51.25
 - f_number: 2.85
 - half_field_deg: 23.11
@@ -30,7 +30,7 @@ degrees.
 
 ## System
 
-- Object at a distance of 77.5951 from surface 1.
+- Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.11 degrees.
@@ -57,7 +57,7 @@ degrees.
 | 15 | -57.9973 | 5.5 | 1.58144 / 40.77 | element 8 |
 | 16 | -20.9649 | 0.554 | air |  |
 | 17 | -20.6841 | 1.9 | 1.834 / 37.17 | element 9 |
-| 18 | -35.4807 | 88.4183 | air | to the image |
+| 18 | -35.4807 | 38.500582 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -73,10 +73,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent also prints the spaces for close objects: d8 5.3326, d14 53.2742 at the magnification
+  -0.974.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -0.974, like the distance of the
-  image.
 - The space after surface 8, 14 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.

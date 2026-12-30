@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 20.3
 - f_number: 2.55
-- half_field_deg: 19
+- half_field_deg: 35.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Ricoh Company, Ltd. from the patent "Image-forming lens, and camera device and
 portable information terminal device with the image-forming lens". It has 9 elements and 2 aspheric
-surfaces. The focal length is 20.3 mm at f/2.55, with a half field of 19 degrees.
+surfaces. The focal length is 20.3 mm at f/2.55, with a half field of 35.6 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ surfaces. The focal length is 20.3 mm at f/2.55, with a half field of 19 degrees
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 19.0 degrees.
+- Half field: 35.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -62,10 +62,15 @@ surfaces. The focal length is 20.3 mm at f/2.55, with a half field of 19 degrees
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A16 | A18 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 2 | 0.395 | -4.702E-05 | 7.378E-07 | -4.847E-08 | 8.724E-10 | -7.929E-12 | 0 | 0 |
-| 16 | 0 | 7.896E-05 | -1.45E-06 | 7.39E-08 | -1.951E-09 | 3.221E-11 | 1.815E-15 | -4.343E-18 |
+| 16 | 0 | 7.896E-05 | -1.45E-06 | 7.39E-08 | -1.951E-09 | 3.221E-11 | -3.238E-13 | 1.815E-15 |
+
+| surface | A18 |
+|---|---|
+| 2 | 0 |
+| 16 | -4.343E-18 |
 
 ## Expected results
 
@@ -85,3 +90,4 @@ Materials are index / Abbe number.
 - The field is the one the patent names for the invention as a whole, not next to the table.
 - The space after surface 8, 16 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- The half field is the one the text names for this example.

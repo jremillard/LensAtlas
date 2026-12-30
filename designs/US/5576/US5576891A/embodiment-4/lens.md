@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 39.012 to 101.586 mm, f/4.6
+# Zoom lens, 7 elements, 39.012 to 101.586 mm, f/4.6 to 9.2
 
 - lens: US5576891A/embodiment-4
 - source: US5576891A
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 39.012 to 101.586
-- f_number: 4.6
+- f_number: 4.6 to 9.2
 - half_field_deg: 28.4 to 12
 - wavelength_um: 0.5876
 - reading: program
@@ -19,8 +19,8 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens using a first lens group having a
 positive focal length and a second lens group having a negative focal length". It has 7 elements and
-one aspheric surface. The focal length is 39.012 to 101.586 mm at f/4.6, with a half field of 28.4
-to 12 degrees. The table gives 3 positions.
+one aspheric surface. The focal length is 39.012 to 101.586 mm at f/4.6 to 9.2, with a half field of
+28.4 to 12 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,16 +34,15 @@ to 12 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 9.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d9 | d15 |
 |---|---|---|---|---|---|
-| 1 | 39.012 | 4.6 | 28.4 | 16.44 | 7.447376 |
-| 2 | 62.923 | not given | not given | 7.84 | 31.87622 |
-| 3 | 101.586 | not given | 12 | 2.5 | 71.330673 |
+| 1 | 39.012 | 4.6 | 28.4 | 16.44 | 7.450425 |
+| 2 | 62.923 | not given | not given | 7.84 | 31.900875 |
+| 3 | 101.586 | 9.2 | 12 | 2.5 | 71.434719 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -62,7 +61,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | infinity | d9 | air | stop |
 | 10 | -55.016 | 2.84 | 1.70154 / 41.15 | element 5 |
 | 11 | -20.78 | 2.6 | air |  |
-| 12 | -19.08 | 1.5 | 1.743 / 49.22 | element 6 |
+| 12 | -19.08 | 1.5 | 1.7433 / 49.22 | element 6 |
 | 13 | -990.983 | 3.65 | air |  |
 | 14 | -16.991 | 1.5 | 1.5168 / 64.2 | element 7 |
 | 15 | -42.013 | d15 | air | to the image |
@@ -87,6 +86,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- With the printed aspheric terms of surface 6 the picture is not sharp. With the signs of both A6
+  and A10 changed it is, at all three positions. Two signs are not proven by this alone, so the
+  printed values stay.
+- The index of element 6 is printed as 1.74300. With 1.74330, the glass of twelve other embodiments,
+  all three focal lengths come out to all digits.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

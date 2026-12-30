@@ -1,4 +1,4 @@
-# Wide-angle lens, 7 elements, 1.64 mm
+# Wide-angle lens, 7 elements, 1.64 mm, f/2.6
 
 - lens: US11940601B2/example-2
 - source: US11940601B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.64
-- f_number: not given
+- f_number: 2.6
 - half_field_deg: 77.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A wide-angle lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 12 aspheric surfaces. The focal length is 1.64 mm, with a half
-field of 77.5 degrees.
+assembly". It has 7 elements and 12 aspheric surfaces. The focal length is 1.64 mm at f/2.6, with a
+half field of 77.5 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ field of 77.5 degrees.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 77.5 degrees.
 - Image plane at the printed distance, the last thickness.
 

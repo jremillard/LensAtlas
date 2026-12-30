@@ -32,7 +32,7 @@ of 30.7 to 10.9 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 11.3782). The
   patent means something else, or the number was misread.
+- Stop: the text says that the mount on the object side of the single positive lens of the third
+  group (surface 7) is the stop.

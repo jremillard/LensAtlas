@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.07 to 25.39
 - f_number: 3.57 to 5.1
-- half_field_deg: not given
+- half_field_deg: 41 to 8.775
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus using the
 same". It has 12 elements and 7 aspheric surfaces. The focal length is 5.07 to 25.39 mm at f/3.57 to
-5.1. The table gives 3 positions.
+5.1, with a half field of 41 to 8.775 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ same". It has 12 elements and 7 aspheric surfaces. The focal length is 5.07 to 2
 - Object at infinity.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d19 | d22 | d24 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 5.07 | 3.57 | not given | 0.62 | 9.57 | 5.28 | 1.2 | 1.5 | 6.39 |
-| 2 | 11.09 | 3.96 | not given | 5.96 | 4.22 | 2.89 | 3.59 | 2.97 | 4.94 |
-| 3 | 25.39 | 5.1 | not given | 9.7 | 0.5 | 2 | 4.46 | 7.33 | 0.59 |
+| 1 | 5.07 | 3.57 | 41 | 0.62 | 9.57 | 5.28 | 1.2 | 1.5 | 6.39 |
+| 2 | 11.09 | 3.96 | 18.755 | 5.96 | 4.22 | 2.89 | 3.59 | 2.97 | 4.94 |
+| 3 | 25.39 | 5.1 | 8.775 | 9.7 | 0.5 | 2 | 4.46 | 7.33 | 0.59 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|
 | 5 | 0 | -2.40535E-05 | 3.26252E-09 | -1.7881E-08 | 3.53604E-10 |
 | 6 | 0 | 2.30715E-06 | 5.89656E-08 | -2.10203E-08 | 3.56766E-10 |
-| 13 | 0 | -3.36249E-04 | 7.37961E-06 | -5.03569E-07 | 1.34142E-07 |
+| 13 | 0 | -3.36249E-04 | 7.37961E-06 | -5.03569E-07 | 0 |
 | 14 | 0 | 7.55392E-04 | 4.14745E-05 | -7.71406E-07 | 1.34142E-07 |
 | 15 | 0 | 1.16498E-03 | 4.46239E-05 | 4.42626E-07 | 2.14083E-07 |
 | 23 | 0 | 9.85556E-05 | 7.62351E-06 | -1.3805E-07 | -2.22912E-08 |

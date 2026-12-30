@@ -8,10 +8,11 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 8.368
 - f_number: 3
 - half_field_deg: 46.7
+- magnification: -0.0134
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +20,7 @@
 
 A projection lens by Fuji Photo Optical Co., Ltd. from the patent "Wide-angle projection lens and a
 projection-type image display device". It has 11 elements and 2 aspheric surfaces. The focal length
-is 8.368 mm at f/3, with a half field of 46.7 degrees.
+is 8.368 mm at f/3, with a half field of 46.7 degrees. It is used at a magnification of -0.0134.
 
 ## Conventions
 
@@ -32,11 +33,11 @@ is 8.368 mm at f/3, with a half field of 46.7 degrees.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 592.07 from surface 1.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 46.7 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane: the last thickness is calculated, the paraxial image of the object.
 
 ## Prescription
 
@@ -66,7 +67,7 @@ is 8.368 mm at f/3, with a half field of 46.7 degrees.
 | 22 | infinity | 23 | 1.51633 / 64.1 |  |
 | 23 | infinity | 2.75 | air |  |
 | 24 | infinity | 3 | 1.51633 / 64.1 |  |
-| 25 | infinity | -0.08502 | air | to the image |
+| 25 | infinity | 0.026989 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -90,3 +91,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The object distance is printed. The magnification and the last thickness are calculated from it.

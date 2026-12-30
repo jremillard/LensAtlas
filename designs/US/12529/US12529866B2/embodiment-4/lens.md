@@ -33,7 +33,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: 1.945 behind surface 4, the middle of the space.
+- Stop: surface 23.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.

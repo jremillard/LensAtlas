@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.8 to 23.06
 - f_number: 3.4 to 6
-- half_field_deg: 87.83 to 8.98
+- half_field_deg: 43.915 to 8.985
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus using the
-same". It has 9 elements and 8 aspheric surfaces. The focal length is 4.8 to 23.06 mm at f/3.4 to 6,
-with a half field of 87.83 to 8.98 degrees. The table gives 3 positions.
+same". It has 9 elements and 9 aspheric surfaces. The focal length is 4.8 to 23.06 mm at f/3.4 to 6,
+with a half field of 43.915 to 8.985 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ with a half field of 87.83 to 8.98 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 | d16 |
 |---|---|---|---|---|---|---|
-| 1 | 4.8 | 3.4 | 87.83 | 14.79 | 1.04 | 3.72 |
+| 1 | 4.8 | 3.4 | 43.915 | 14.79 | 1.04 | 3.72 |
 | 2 | 10.5 | 5.45 | 19.89 | 5.23 | 7.19 | 3.31 |
 | 3 | 23.06 | 6 | 8.985 | 0.6 | 19.57 | 3.2 |
 
@@ -76,14 +76,15 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0 | 0 | -2.32974E-06 | -4.19826E-10 | -6.64788E-08 |
-| 2 | -1.139 | 3.53617E-04 | 5.77702E-06 | -2.02136E-07 | -6.64788E-08 |
-| 6 | 0 | 5.42425E-07 | 3.28207E-05 | 1.17839E-06 | -6.64788E-08 |
-| 8 | 0 | 9.21096E-04 | 1.24749E-04 | 5.68482E-06 | -6.64788E-08 |
-| 11 | 0 | 5.71317E-04 | -1.5456E-04 | 1.62938E-05 | -6.64788E-08 |
+| 1 | 0 | 2.30462E-04 | -2.32974E-06 | -4.19826E-10 | 0 |
+| 2 | -1.139 | 3.53617E-04 | 5.77702E-06 | -2.02136E-07 | 0 |
+| 6 | 0 | 5.42425E-07 | 3.28207E-05 | 1.17839E-06 | 0 |
+| 8 | 0 | 9.21096E-04 | 1.24749E-04 | 5.68482E-06 | 0 |
+| 11 | 0 | 5.71317E-04 | -1.5456E-04 | 1.62938E-05 | 0 |
 | 13 | 0 | -1.04005E-04 | 4.87637E-06 | 8.2671E-07 | -6.64788E-08 |
-| 16 | 0 | 1.5E-04 | -3E-06 | 4.54491E-06 | -2.68616E-07 |
-| 17 | 0 | -6.95258E-04 | -1.67444E-04 | 4.54491E-06 | -2.68616E-07 |
+| 16 | 0 | 1.5E-04 | -3E-06 | 0 | 0 |
+| 17 | 0 | -6.95258E-04 | -1.67444E-04 | 4.54491E-06 | 0 |
+| 18 | 0 | -5.77585E-05 | -1.78396E-04 | 1.08789E-05 | -2.68616E-07 |
 
 ## Expected results
 

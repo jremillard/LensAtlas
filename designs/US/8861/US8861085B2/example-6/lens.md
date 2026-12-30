@@ -32,7 +32,7 @@ length is 24.5 mm at f/2.86, with a half field of 41.45 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 41.45 degrees.
 - Image plane at the printed distance, the last thickness.

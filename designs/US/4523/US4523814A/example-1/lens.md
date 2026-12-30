@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 28.805 to 132.342 mm
+# Zoom lens, 16 elements, 28.806 to 132.342 mm
 
 - lens: US4523814A/example-1
 - source: US4523814A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 4
 - object: infinity
-- focal_length_mm: 28.805 to 132.342
+- focal_length_mm: 28.806 to 132.342
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Zoom lens". It has 16 elements
-with spherical surfaces only. The focal length is 28.805 to 132.342 mm. The table gives 4 positions.
+with spherical surfaces only. The focal length is 28.806 to 132.342 mm. The table gives 4 positions.
 
 ## Conventions
 
@@ -36,9 +36,9 @@ with spherical surfaces only. The focal length is 28.805 to 132.342 mm. The tabl
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d17 | d31 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.805 | not given | not given | 1.2 | 18.58 | 17.82 | 37.419757 |
-| 2 | not given | not given | not given | 15.42 | 11.54 | 10.03 | 49.573678 |
-| 3 | not given | not given | not given | 34.47 | 5.36 | 2.54 | 63.238208 |
+| 1 | 28.806 | not given | not given | 1.2 | 18.58 | 17.82 | 37.419757 |
+| 2 | 50.037 | not given | not given | 15.42 | 11.54 | 10.03 | 49.573678 |
+| 3 | 103.062 | not given | not given | 34.47 | 5.36 | 2.54 | 63.238208 |
 | 4 | 132.342 | not given | not given | 44.58 | 3.2 | 0.8 | 57.701081 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -85,7 +85,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 28.805 | mm | 0.115 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 28.806 | mm | 0.115 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 50.037 | mm | 0.2 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 103.062 | mm | 0.412 | printed | lens table of Example 1 in text.md |
 | f_4 | focal length | position 4 | 132.342 | mm | 0.529 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
@@ -97,3 +99,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
 - The patent prints no focal length for position 2 and 3.
+- The head of the table prints 28.805 for the shortest focal length, the table of positions 28.806.

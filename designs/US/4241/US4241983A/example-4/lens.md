@@ -66,3 +66,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- The patent prints a total length of 86.33 from surface 1 to the image plane. The table gives 85.88
+  to the paraxial focus. The same small difference is in all examples of the patent.

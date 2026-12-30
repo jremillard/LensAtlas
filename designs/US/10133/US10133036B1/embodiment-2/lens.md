@@ -1,24 +1,25 @@
-# Miniature camera lens, 7 elements, 3.894 mm, f/1.9
+# Miniature camera lens, 7 elements, 3.877 mm, f/1.901
 
 - lens: US10133036B1/embodiment-2
 - source: US10133036B1
 - example: Embodiment 2, in text.md
 - type: miniature camera lens
 - elements: 7
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.894
-- f_number: 1.9
-- half_field_deg: not given
+- focal_length_mm: 3.877
+- f_number: 1.901
+- half_field_deg: 39.66
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.894 mm at f/1.9.
+7 elements and 14 aspheric surfaces. The focal length is 3.877 mm at f/1.901, with a half field of
+39.66 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera op
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.212 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.66 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,7 +72,7 @@ Materials are index / Abbe number.
 | 8 | -92.073 | -1.0661E-01 | 1.1987E-01 | -1.3912E-01 | 2.161E-02 | 1.7183E-01 | -1.591E-01 | 4.7792E-02 |
 | 9 | -22.46 | -3.2541E-01 | 3.2465E-01 | -3.5264E-01 | 3.2293E-01 | -2.5675E-01 | 1.4599E-01 | -3.7873E-02 |
 | 10 | -96.723 | -2.205E-01 | 2.3855E-02 | 2.0178E-01 | -3.3305E-01 | 2.6604E-01 | -1.0249E-01 | 1.5018E-02 |
-| 11 | -3.7854 | -1.4975E-02 | -1.2296E-01 | 1.404E-01 | -1.2311E-01 | 6.4204E-02 | -1.7203E-02 | 1E+00 |
+| 11 | -3.7854 | -1.4975E-02 | -1.2296E-01 | 1.404E-01 | -1.2311E-01 | 6.4204E-02 | -1.7203E-02 | 1.8116E-03 |
 | 12 | -15.454 | 8.5008E-02 | -5.1084E-03 | -4.8233E-02 | 2.9438E-02 | -8.0377E-03 | 1.0609E-03 | -5.551E-05 |
 | 13 | 1.7935 | -2.4156E-01 | 1.9582E-01 | -8.9216E-02 | 2.5484E-02 | -4.3184E-03 | 3.9637E-04 | -1.5186E-05 |
 | 14 | -16.53 | -1.5174E-01 | 9.8472E-02 | -4.6048E-02 | 1.2952E-02 | -2.1027E-03 | 1.8207E-04 | -6.4229E-06 |
@@ -80,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.894 | mm | 0.0156 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 3.877 | mm | 0.0155 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -91,3 +92,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A16 of surface 11 is printed as "1 8116E-03"; the point is missing.
+- The patent prints the same aspheric numbers for embodiments 1 and 2, although their radii differ.
+  So one of the two tables is probably a copy by mistake.

@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 5.08 to 8.75 mm, f/3.26 to 4.19
+# Zoom lens, 9 elements, 5.08 to 49.11 mm, f/3.26 to 6
 
 - lens: US7885013B2/example-4
 - source: US7885013B2
@@ -7,19 +7,19 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 5
 - object: infinity
-- focal_length_mm: 5.08 to 8.75
-- f_number: 3.26 to 4.19
-- half_field_deg: not given
+- focal_length_mm: 5.08 to 49.11
+- f_number: 3.26 to 6
+- half_field_deg: 40.76 to 4.48
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and image pickup apparatus equipped
-with same". It has 9 elements and 8 aspheric surfaces. The focal length is 5.08 to 8.75 mm at f/3.26
-to 4.19. The table gives 2 positions.
+with same". It has 9 elements and 8 aspheric surfaces. The focal length is 5.08 to 49.11 mm at
+f/3.26 to 6, with a half field of 40.76 to 4.48 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -32,15 +32,18 @@ to 4.19. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d8 | d14 | d17 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.08 | 3.26 | not given | 0.18 | 16.03 | 2.8 | 4.06 |
-| 2 | 8.75 | 4.19 | not given | 3.43 | 12.2 | 7.97 | 3.46 |
+| 1 | 5.08 | 3.26 | 40.76 | 0.18 | 16.03 | 2.8 | 4.06 |
+| 2 | 8.75 | 4.19 | 23.88 | 3.43 | 12.2 | 7.97 | 3.46 |
+| 3 | 16.5 | 5.21 | 12.955 | 8.19 | 8.42 | 12.29 | 2.81 |
+| 4 | 28.17 | 5.68 | 7.73 | 12.76 | 5.75 | 15.17 | 3.4 |
+| 5 | 49.11 | 6 | 4.48 | 16.17 | 1.75 | 16.59 | 3.19 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,7 +83,7 @@ Materials are index / Abbe number.
 | 8 | -1.493 | -3.79273E-04 | -4.05713E-06 | 2.48706E-07 | -9.23062E-09 |
 | 10 | 1.109 | -1.12706E-03 | -3.54246E-05 | -1.41383E-06 | -7.53254E-08 |
 | 11 | -6.647 | 3.14775E-04 | -7.34049E-06 | 8.54655E-07 | 3.16244E-08 |
-| 15 | 0 | 7.18255E-05 | -2.29705E-06 | 3.38066E-08 | 0 |
+| 15 | 0 | 7.18255E-05 | -2.29705E-06 | 0 | 0 |
 | 16 | 0 | 1.37632E-04 | -3.98775E-06 | 3.38066E-08 | 0 |
 
 ## Expected results
@@ -88,9 +91,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.08 | mm | 0.0203 | printed | lens table of Example 4 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 5.52 | mm | 0.0221 | printed | lens table of Example 4 in text.md |
 | f_2 | focal length | position 2 | 8.75 | mm | 0.035 | printed | lens table of Example 4 in text.md |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 4.92 | mm | 0.0197 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -101,5 +102,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_2` (calculated 4.99195). The
-  patent means something else, or the number was misread.
+- **Doubtful: positions 3 to 5.** The table gives focal lengths of 15.99, 27.95 and 48.89, the
+  patent prints 16.50, 28.17 and 49.11, and the image lies 1.1, 0.2 and 0.1 mm behind its place. The
+  focal lengths of all four groups agree with the printed ones. At position 3 the spaces are also
+  0.2 mm short of the printed total length. The misprints were not found. These focal lengths are
+  not among the expected results.

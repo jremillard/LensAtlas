@@ -5,7 +5,7 @@
 - example: Embodiment 4, in text.md
 - type: viewfinder
 - elements: 3
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -38,13 +38,18 @@ plane blocks of glass, so the light path is unfolded.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | -266.02 | 1 | 1.4914 / 57.9 |  |
-| 2 | 20 | 4 | air |  |
+| 2 | 20 | 4 | air | asphere |
 | 3 | 75.198 | 24.5 | 1.4914 / 57.9 |  |
-| 4 | -39.4 | 1.1 | air |  |
+| 4 | -39.4 | 1.1 | air | asphere |
 | 5 | infinity | 1.2 | 1.515 / 51.45 |  |
 | 6 | infinity |  | air |  |
 
 Materials are index / Abbe number.
+
+| surface | K |
+|---|---|
+| 2 | -0.6 |
+| 4 | -4.5 |
 
 ## Expected results
 
@@ -65,3 +70,5 @@ Materials are index / Abbe number.
 - The patent's table does not say where the eye is; 15 mm behind the last surface is a choice. It
   changes the last digit of the values only.
 - The table was read by a program and not by a person.
+- The aspheric table was missing here and was added from the text of the patent. The patent prints
+  epsilon, which is 1 + K.

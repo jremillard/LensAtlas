@@ -7,19 +7,19 @@
 - elements: 15
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 100 to 300
 - f_number: 5.6
-- half_field_deg: 12.2 to 4.12
+- half_field_deg: 12.2 to 4.125
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of reduced total length". It has 15
-elements with spherical surfaces only. The focal length is 100 to 300 mm at f/5.6, with a half field
-of 12.2 to 4.12 degrees. The table gives 2 positions.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens of reduced total length". It has
+15 elements with spherical surfaces only. The focal length is 100 to 300 mm at f/5.6, with a half
+field of 12.2 to 4.125 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,13 +32,14 @@ of 12.2 to 4.12 degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d13 | d24 |
 |---|---|---|---|---|---|---|---|
 | 1 | 100 | 5.6 | 12.2 | 4.8981 | 38.3929 | 26.6852 | 73.171755 |
-| 2 | 300 | 5.6 | 4.125 | 59.9983 | 0.0678 | 9.9101 | 73.175781 |
+| 2 | 200 | 5.6 | not given | 46.2258 | 19.2287 | 4.5217 | 73.173139 |
+| 3 | 300 | 5.6 | 4.125 | 59.9983 | 0.0678 | 9.9101 | 73.175781 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,7 +79,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 100 | mm | 0.4 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 300 | mm | 1.2 | printed | lens table of Table 1 in text.md |
+| f_2 | focal length | position 2 | 200 | mm | 0.8 | printed | lens table of Table 1 in text.md |
+| f_3 | focal length | position 3 | 300 | mm | 1.2 | printed | lens table of Table 1 in text.md |
 
 ## Printed but not compared
 

@@ -17,9 +17,9 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Wide-angle zoom lens". It has 15 elements and
-2 aspheric surfaces. The focal length is 17.5 to 34.08 mm at f/2.9, with a half field of 51.05 to
-32.4 degrees. The table gives 3 positions.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Wide-angle zoom lens". It has 15 elements
+and 2 aspheric surfaces. The focal length is 17.5 to 34.08 mm at f/2.9, with a half field of 51.05
+to 32.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -37,11 +37,11 @@ A zoom lens by Canon Kabushiki Kaisha from the patent "Wide-angle zoom lens". It
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d11 | d18 | d27 |
-|---|---|---|---|---|---|---|---|
-| 1 | 17.5 | 2.9 | 51.05 | 18.82 | 0.84 | 7.63 | 40.060328 |
-| 2 | 27.45 | 2.9 | not given | 5.15 | 5.69 | 2.77 | 10.51 |
-| 3 | 34.08 | 2.9 | 32.4 | 1.1 | 8.46 | 0 | 17.66 |
+| position | focal length | F-number | half field (deg) | d6 | d11 | d18 | d27 | d28 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 17.5 | 2.9 | 51.05 | 18.82 | 0.84 | 7.63 | 0 | 40.060328 |
+| 2 | 27.45 | 2.9 | not given | 5.15 | 5.69 | 2.77 | 10.51 | 40.071945 |
+| 3 | 34.08 | 2.9 | 32.4 | 1.1 | 8.46 | 0 | 17.66 | 40.096815 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,14 +75,15 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 24 | 25.52 | 1.38 | air |  |
 | 25 | 37.67 | 6.92 | 1.497 / 81.6 | element 14 |
 | 26 | -37.4 | 1.6 | 1.81474 / 37 | element 15 |
-| 27 | -51.716 | d27 | air | asphere, to the image |
+| 27 | -51.716 | d27 | air | asphere |
+| 28 | infinity | d28 | air | flare stop, to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 |
-|---|---|---|---|---|---|---|
-| 1 | 0 | 8.292E-06 | -2.909E-09 | 6.879E-12 | -4.299E-15 | 8.092E-18 |
-| 27 | 0 | 1.019E-05 | 1.828E-08 | -1.763E-10 | 2.251E-12 | -1.051E-14 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
+|---|---|---|---|---|---|---|---|
+| 1 | 0 | 8.292E-06 | -2.909E-09 | 6.879E-12 | -4.299E-15 | 8.092E-18 | 0 |
+| 27 | 0 | 1.019E-05 | 1.828E-08 | -1.763E-10 | 2.251E-12 | -1.051E-14 | 1.909E-17 |
 
 ## Expected results
 
@@ -101,3 +102,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Surface 28 is a flare stop behind the lens. Its distance from the last lens changes with the
+  zoom. The distance from there to the image is not printed and is calculated.

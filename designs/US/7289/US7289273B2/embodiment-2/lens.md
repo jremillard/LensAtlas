@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 3.275 to 8.467 mm, f/2.83 to 4.82
+# Zoom lens, 5 elements, 3.27459 to 8.46658 mm, f/2.8347 to 4.8166
 
 - lens: US7289273B2/embodiment-2
 - source: US7289273B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 3.275 to 8.467
-- f_number: 2.83 to 4.82
-- half_field_deg: 3
+- focal_length_mm: 3.27459 to 8.46658
+- f_number: 2.8347 to 4.8166
+- half_field_deg: 37.8 to 14.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens and electronic imaging apparatus
-having the same". It has 5 elements and 7 aspheric surfaces. The focal length is 3.275 to 8.467 mm
-at f/2.83 to 4.82, with a half field of 3 degrees. The table gives 3 positions.
+having the same". It has 5 elements and 7 aspheric surfaces. The focal length is 3.27459 to 8.46658
+mm at f/2.8347 to 4.8166, with a half field of 37.8 to 14.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ at f/2.83 to 4.82, with a half field of 3 degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d2 | d7 | d12 | d13 |
 |---|---|---|---|---|---|---|---|
-| 1 | 3.27459 | 2.8347 | 3 | 4.59902 | 0.5783 | 0.58496 | 0.000146 |
-| 2 | 5.06808 | 3.5042 | not given | 2.33423 | 2.0221 | 0.57612 | -0.002987 |
-| 3 | 8.46658 | 4.8166 | not given | 0.65744 | 4.71846 | 0.58491 | 0.00376 |
+| 1 | 3.27459 | 2.8347 | 37.8 | 4.59902 | 0.5783 | 0.58496 | 0.000146 |
+| 2 | 5.06808 | 3.5042 | 24.9 | 2.33423 | 2.0221 | 0.57612 | -0.002987 |
+| 3 | 8.46658 | 4.8166 | 14.7 | 0.65744 | 4.71846 | 0.58491 | 0.00376 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

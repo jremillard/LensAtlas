@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.4 to 86.13
 - f_number: 2.85 to 5.41
-- half_field_deg: 38.41 to 19.2
+- half_field_deg: 38.41 to 2.58
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus having
 the same". It has 12 elements and 2 aspheric surfaces. The focal length is 4.4 to 86.13 mm at f/2.85
-to 5.41, with a half field of 38.41 to 19.2 degrees. The table gives 6 positions.
+to 5.41, with a half field of 38.41 to 2.58 degrees. The table gives 6 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ to 5.41, with a half field of 38.41 to 19.2 degrees. The table gives 6 positions
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,11 +40,11 @@ to 5.41, with a half field of 38.41 to 19.2 degrees. The table gives 6 positions
 | position | focal length | F-number | half field (deg) | d5 | d13 | d15 | d22 | d24 | d26 | d28 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 4.4 | 2.85 | 38.41 | 0.7 | 31.32 | 3.74 | 2.17 | 4.31 | 6.21 | 0.994343 |
-| 2 | 14.6 | 4.41 | 19.205 | 23.51 | 10.24 | 1.5 | 4.59 | 2.92 | 13.33 | 0.984737 |
-| 3 | 105 | 6 | 19.205 | 62.17 | 1.53 | 1.5 | 5.45 | 25.85 | 8.71 | 1.001036 |
-| 4 | 5.78 | 3.14 | 38.41 | 4.61 | 24.26 | 2.92 | 2.66 | 4.31 | 7.33 | 1.002864 |
-| 5 | 40.51 | 5.22 | 19.205 | 47.46 | 3.4 | 1.55 | 5.22 | 4.92 | 19.24 | 0.98845 |
-| 6 | 86.13 | 5.41 | 19.205 | 60.69 | 1.5 | 1.68 | 5.21 | 18.74 | 13.37 | 0.988236 |
+| 2 | 14.6 | 4.41 | 14.86 | 23.51 | 10.24 | 1.5 | 4.59 | 2.92 | 13.33 | 0.984737 |
+| 3 | 105 | 6 | 2.11 | 62.17 | 1.53 | 1.5 | 5.45 | 25.85 | 8.71 | 1.001036 |
+| 4 | 5.78 | 3.14 | 33.82 | 4.61 | 24.26 | 2.92 | 2.66 | 4.31 | 7.33 | 1.002864 |
+| 5 | 40.51 | 5.22 | 5.46 | 47.46 | 3.4 | 1.55 | 5.22 | 4.92 | 19.24 | 0.98845 |
+| 6 | 86.13 | 5.41 | 2.58 | 60.69 | 1.5 | 1.68 | 5.21 | 18.74 | 13.37 | 0.988236 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

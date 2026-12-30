@@ -63,9 +63,9 @@ has 11 elements and one aspheric surface. The focal length is 100 mm at f/1.4, w
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A8 |
-|---|---|---|---|
-| 5 | 0 | -7.718E-08 | -6.291E-14 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 5 | 0 | -7.718E-08 | 3.568E-11 | -6.291E-14 |
 
 ## Expected results
 

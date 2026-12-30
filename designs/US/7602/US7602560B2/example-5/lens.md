@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 3 elements, 2.8 mm, f/2.88
+# Miniature camera lens, 3 elements, 2.8 mm, f/2.88
 
 - lens: US7602560B2/example-5
 - source: US7602560B2
 - example: Example 5, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 3
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.8
 - f_number: 2.88
-- half_field_deg: 6
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pickup lens,
-image pickup apparatus and mobile terminal". It has 3 elements and 6 aspheric surfaces. The focal
-length is 2.8 mm at f/2.88, with a half field of 6 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pickup lens, image
+pickup apparatus and mobile terminal". It has 3 elements and 6 aspheric surfaces. The focal length
+is 2.8 mm at f/2.88.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ length is 2.8 mm at f/2.88, with a half field of 6 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: -0.14 in front of surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 6.0 degrees.
+- Field: image heights up to 1.75.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -79,3 +79,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.163981). The
   patent means something else, or the number was misread.
+- Stop: the patent lists the diaphragm first, 0.14 mm behind the vertex of surface 1. The number is
+  negative because of that.
+- Field: half of the image diagonal 2Y = 3.5 mm that the table prints.

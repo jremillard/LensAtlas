@@ -7,12 +7,12 @@
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: finite
+- configurations: 2
+- object: infinity and finite
 - focal_length_mm: 15.4
 - f_number: 2.86
 - half_field_deg: 90
-- magnification: -0.03333
+- magnification: -0.0333
 - wavelength_um: 0.5876
 - reading: program
 
@@ -20,7 +20,7 @@
 
 A fisheye lens by Nikon Corporation from the patent "Fisheye lens having a short distance
 compensating function". It has 8 elements with spherical surfaces only. The focal length is 15.4 mm
-at f/2.86, with a half field of 90 degrees.
+at f/2.86, with a half field of 90 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -30,11 +30,19 @@ at f/2.86, with a half field of 90 degrees.
 
 ## System
 
-- Object at a distance of 453.33 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: 90.0 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- The object distance from surface 1 changes: see the table.
+- Stop: 1.47 behind surface 8, the middle of the space.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
+- Image plane: the last thickness is the paraxial image of the object.
+
+| position | focal length | F-number | half field (deg) | object distance | magnification | d14 | d17 |
+|---|---|---|---|---|---|---|---|
+| 1 | 15.4 | 2.86 | 90 | infinity | 0 | 0.05 | 37.999449 |
+| 2 | not given | not given | not given | 453.6264 | -0.0333 | 0.3253 | 38.510656 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -53,10 +61,10 @@ at f/2.86, with a half field of 90 degrees.
 | 11 | 20.191 | 3.9 | 1.4645 / 65.8 | element 5 |
 | 12 | 21.788 | 1.65 | air |  |
 | 13 | -76.172 | 2.8 | 1.4645 / 65.8 | element 6 |
-| 14 | -17.891 | 0 | air |  |
+| 14 | -17.891 | d14 | air |  |
 | 15 | 42.043 | 7.36 | 1.48749 / 70.4 | element 7 |
 | 16 | -13.281 | 1 | 1.86074 / 23 | element 8 |
-| 17 | -21.946 | 38.5135 | air | to the image |
+| 17 | -21.946 | d17 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -64,8 +72,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 15.4 | mm | 0.0616 | printed | lens table of Embodiment 5 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 37.9996 | mm | 0.152 | printed | lens table of Embodiment 5 in text.md |
+| f_1 | focal length | position 1 | 15.4 | mm | 0.0616 | printed | lens table of Embodiment 5 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 37.9996 | mm | 0.152 | printed | lens table of Embodiment 5 in text.md |
+| m_2 | magnification, object at the given distance | position 2 | -0.0333 |  | 0.000333 | printed | lens table of Embodiment 5 in text.md |
+| bf_2 | image distance from the last surface of the table | position 2 | 38.5108 | mm | 0.154 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -76,7 +86,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Object distance: calculated from the printed magnification, -0.03333, like the distance of the
-  image.
-- The space after surface 14 of the patent is variable. The lens is given at one setting only, the
-  first that the patent prints.
+- Position 2 is the near setting. Object distance, magnification and spaces are printed.
+- Stop: the text says that the stop lies between the fourth lens and the filter, without a distance.

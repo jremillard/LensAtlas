@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 16.48 to 48.5
 - f_number: 3.52 to 6.31
-- half_field_deg: 44 to 15.88
+- half_field_deg: 44 to 15.875
 - wavelength_um: 0.5876
 - reading: program
 
@@ -20,7 +20,7 @@
 A zoom lens by Nikon Corporation from the patent "Variable magnification optical system, optical
 equipment, and method for producing variable magnification optical system". It has 10 elements and 5
 aspheric surfaces. The focal length is 16.48 to 48.5 mm at f/3.52 to 6.31, with a half field of 44
-to 15.88 degrees. The table gives 3 positions.
+to 15.875 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ to 15.88 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: 1.05 behind surface 9, the middle of the space.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 12.262 | 1 | 1.83441 / 37.28 | element 4, asphere |
 | 7 | 7.4723 | 3.3 | 1.755 / 52.33 | element 5 |
 | 8 | 37.8448 | 1.5 | air |  |
-| 9 | 9 | 2.1 | air |  |
+| 9 | infinity | 2.1 | air | stop |
 | 10 | 10.8585 | 0.7 | 1.953747 / 32.32 | element 6 |
 | 11 | 7.48 | 4 | 1.496997 / 81.61 | element 7 |
 | 12 | 48.788 | 1.4 | air |  |
@@ -103,3 +103,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 13.7999). The
   patent means something else, or the number was misread.
+- Surface 9 is the plane stop. The file had its number, 9, as radius.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 7.31 to 86.4
 - f_number: 2.7 to 5.43
-- half_field_deg: 39.57 to 3.73
+- half_field_deg: 39.57 to 3.725
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 16 elements and one
 aspheric surface. The focal length is 7.31 to 86.4 mm at f/2.7 to 5.43, with a half field of 39.57
-to 3.73 degrees. The table gives 3 positions.
+to 3.725 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -28,6 +28,7 @@ to 3.73 degrees. The table gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -86,7 +87,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 22 | 2.3115 | 2.8377E-05 | -8.3876E-08 | 2.1857E-09 | -1.9709E-11 |
+| 22 | 1.3115 | 2.8377E-05 | -8.3876E-08 | 2.1857E-09 | -1.9709E-11 |
 
 ## Expected results
 

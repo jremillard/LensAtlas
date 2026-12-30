@@ -1,24 +1,25 @@
-# Camera lens, 13 elements, 5.11 mm, f/3.87
+# Zoom lens, 13 elements, 5.11 to 48.95 mm, f/3.87 to 6.81
 
 - lens: US8427757B2/example-4
 - source: US8427757B2
 - example: Example 4, in text.md
-- type: camera lens
+- type: zoom lens
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 5.11
-- f_number: 3.87
-- half_field_deg: 40.81
+- focal_length_mm: 5.11 to 48.95
+- f_number: 3.87 to 6.81
+- half_field_deg: 40.815 to 4.19
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Olympus Imaging Corp. from the patent "Image pickup apparatus". It has 13 elements
-and 8 aspheric surfaces. The focal length is 5.11 mm at f/3.87, with a half field of 40.81 degrees.
+A zoom lens by Olympus Imaging Corp. from the patent "Image pickup apparatus". It has 13 elements
+and 8 aspheric surfaces. The focal length is 5.11 to 48.95 mm at f/3.87 to 6.81, with a half field
+of 40.815 to 4.19 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,10 +32,18 @@ and 8 aspheric surfaces. The focal length is 5.11 mm at f/3.87, with a half fiel
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 40.815 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d8 | d13 | d16 | d19 |
+|---|---|---|---|---|---|---|---|
+| 1 | 5.11 | 3.87 | 40.815 | 1 | 15 | 6.95 | 4.21 |
+| 2 | 15.64 | 5.66 | 12.995 | 9.54 | 6.46 | 3.21 | 7.95 |
+| 3 | 48.95 | 6.81 | 4.19 | 15.54 | 0.46 | 2.61 | 8.55 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -47,18 +56,18 @@ and 8 aspheric surfaces. The focal length is 5.11 mm at f/3.87, with a half fiel
 | 5 | -225.129 | 1.57 | 1.7432 / 49.34 | element 2, asphere |
 | 6 | -21.735 | 0.2 | air | asphere |
 | 7 | 14.371 | 2.83 | 1.497 / 81.54 | element 3, asphere |
-| 8 | -43.962 | 1 | air |  |
+| 8 | -43.962 | d8 | air |  |
 | 9 | -8.095 | 0.3 | 1.902 / 25.1 | element 4, asphere |
 | 10 | 9.41 | 0.5 | air | asphere |
 | 11 | 14.021 | 2.18 | 1.94595 / 17.98 | element 5 |
 | 12 | -7.657 | 0.3 | 1.883 / 40.76 | element 6 |
-| 13 | 14.8 | 15 | air |  |
+| 13 | 14.8 | d13 | air |  |
 | 14 | 10.105 | 1.58 | 1.61881 / 63.85 | element 7, asphere |
 | 15 | -62.641 | 0.2 | air | asphere |
-| 16 | infinity | 6.95 | air | stop |
+| 16 | infinity | d16 | air | stop |
 | 17 | 14.907 | 3 | 1.497 / 81.54 | element 8, asphere |
 | 18 | -5.525 | 0.3 | 1.85026 / 32.27 | element 9 |
-| 19 | -8.743 | 4.21 | air |  |
+| 19 | -8.743 | d19 | air |  |
 | 20 | -90.671 | 0.3 | 2.00069 / 25.46 | element 10 |
 | 21 | 4.354 | 2.71 | 1.51633 / 64.14 | element 11 |
 | 22 | 57.22 | 5.6 | air |  |
@@ -87,7 +96,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.11 | mm | 0.0204 | printed | lens table of Example 4 in text.md |
+| f_1 | focal length | position 1 | 5.11 | mm | 0.0204 | printed | lens table of Example 4 in text.md |
+| f_2 | focal length | position 2 | 15.64 | mm | 0.0626 | printed | lens table of Example 4 in text.md |
+| f_3 | focal length | position 3 | 48.95 | mm | 0.196 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 
@@ -98,5 +109,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 8, 13, 16, 19 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- **Doubtful values** `f_2`, `f_3` (calculated 15.4356 and 48.7386). At the two longer focal
+  lengths the table gives 15.44 and 48.74 instead of 15.64 and 48.95, and an image up to 0.6 behind
+  the printed place. The focal lengths of the groups and the sum of the spaces agree with the
+  patent, so the spaces themselves are not exact.

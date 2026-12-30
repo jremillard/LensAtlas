@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 205 to 389.99
 - f_number: 4.12
-- half_field_deg: 4.31 to 2.27
+- half_field_deg: 6.02 to 3.18
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image pickup apparatus
 having the same". It has 24 elements with spherical surfaces only. The focal length is 205 to 389.99
-mm at f/4.12, with a half field of 4.31 to 2.27 degrees. The table gives 2 positions.
+mm at f/4.12, with a half field of 6.02 to 3.18 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -30,15 +30,15 @@ mm at f/4.12, with a half field of 4.31 to 2.27 degrees. The table gives 2 posit
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 30 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 30.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d18 | d25 |
 |---|---|---|---|---|---|---|
-| 1 | 205 | 4.12 | 4.31 | 43.02 | 25.57 | 38.33 |
-| 2 | 389.99 | 4.12 | 2.27 | 78.02 | 3.1 | 25.8 |
+| 1 | 205 | 4.12 | 6.02 | 43.02 | 25.57 | 38.33 |
+| 2 | 389.99 | 4.12 | 3.18 | 78.02 | 3.1 | 25.8 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -112,5 +112,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 15.4468). The
-  patent means something else, or the number was misread.

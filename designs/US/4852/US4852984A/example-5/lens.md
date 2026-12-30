@@ -1,4 +1,4 @@
-# Camera lens, 10 elements, 100 mm, f/14
+# Camera lens, 10 elements, 100 mm, f/1.4
 
 - lens: US4852984A/example-5
 - source: US4852984A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 100
-- f_number: 14
+- f_number: 1.4
 - half_field_deg: 14.8
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Canon Kabushiki Kaisha from the patent "Telephoto lens of large aperture ratio". It
-has 10 elements with spherical surfaces only. The focal length is 100 mm at f/14, with a half field
+has 10 elements with spherical surfaces only. The focal length is 100 mm at f/1.4, with a half field
 of 14.8 degrees.
 
 ## Conventions
@@ -74,3 +74,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Misprint: the patent prints the F-number as 1:14. All other examples up to number 8 have 1:1.2 or
+  1:1.4, so 1.4 is used.

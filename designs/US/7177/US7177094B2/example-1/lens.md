@@ -1,4 +1,4 @@
-# Zoom lens, 8 elements, 6.005 to 14.499 mm, f/2.85 to 4.53
+# Zoom lens, 8 elements, 6.00491 to 14.49908 mm, f/2.8494 to 4.5331
 
 - lens: US7177094B2/example-1
 - source: US7177094B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.005 to 14.499
-- f_number: 2.85 to 4.53
-- half_field_deg: not given
+- focal_length_mm: 6.00491 to 14.49908
+- f_number: 2.8494 to 4.5331
+- half_field_deg: 32.7 to 13.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens, and electronic imaging system using
-the same". It has 8 elements and 3 aspheric surfaces. The focal length is 6.005 to 14.499 mm at
-f/2.85 to 4.53. The table gives 3 positions.
+the same". It has 8 elements and 3 aspheric surfaces. The focal length is 6.00491 to 14.49908 mm at
+f/2.8494 to 4.5331, with a half field of 32.7 to 13.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ f/2.85 to 4.53. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d8 | d14 | d16 |
 |---|---|---|---|---|---|---|
-| 1 | 6.00491 | 2.8494 | not given | 14.5976 | 1.9999 | 5.46534 |
-| 2 | 9.33131 | 3.6391 | not given | 7.77126 | 7.34104 | 6.96338 |
-| 3 | 14.49908 | 4.5331 | not given | 1.49983 | 5.91654 | 14.64643 |
+| 1 | 6.00491 | 2.8494 | 32.7 | 14.5976 | 1.9999 | 5.46534 |
+| 2 | 9.33131 | 3.6391 | 21.4 | 7.77126 | 7.34104 | 6.96338 |
+| 3 | 14.49908 | 4.5331 | 13.9 | 1.49983 | 5.91654 | 14.64643 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -97,3 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Half field: the row is labelled 2ω in the patent, but the list of symbols says "half angle of
+  view", and the values fit the half angle.

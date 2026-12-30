@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 36 to 68.8
-- f_number: not given
+- f_number: 3.55
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nippon Kogaku K. K. from the patent "Zoom lens comprising two groups of lenses". It
-has 8 elements with spherical surfaces only. The focal length is 36 to 68.8 mm. The table gives 3
-positions.
+has 8 elements with spherical surfaces only. The focal length is 36 to 68.8 mm at f/3.55. The table
+gives 3 positions.
 
 ## Conventions
 
@@ -31,15 +31,15 @@ positions.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d15 |
 |---|---|---|---|---|---|
-| 1 | 36 | not given | not given | 33.896 | 44.329007 |
-| 2 | 51.6 | not given | not given | 12.893 | 54.814753 |
-| 3 | 68.8 | not given | not given | 0.776 | 66.375842 |
+| 1 | 36 | 3.55 | not given | 33.896 | 44.329007 |
+| 2 | 51.6 | 3.55 | not given | 12.893 | 54.814753 |
+| 3 | 68.8 | 3.55 | not given | 0.776 | 66.375842 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,3 +82,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture: the patent prints one F-number, 3.55, for the whole zoom range.

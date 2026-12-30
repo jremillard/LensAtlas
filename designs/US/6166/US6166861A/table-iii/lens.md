@@ -29,7 +29,7 @@ elements with spherical surfaces only. The focal length is 20 mm, with a half fi
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 15.5 behind surface 10, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 32.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -63,5 +63,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table runs from the image that the objective makes to the eye. The stop is the eye point: the
+  eye relief of 15.5 mm is printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
