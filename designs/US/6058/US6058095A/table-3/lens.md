@@ -70,4 +70,6 @@ Materials are index / Abbe number. No Abbe number is printed for the disc and fo
 
 - How the table was proven: both focal lengths follow, and all rays of the full aperture meet within
   1 µm of the axis on the printed image plane.
+- Table 14 of the patent (eleventh embodiment, NA 0.80) is the same lens with a smaller beam. Its
+  space of 0.30 in place of 0.1 before the disc is a misprint: the focus would miss by 0.2 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

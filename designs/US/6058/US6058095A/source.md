@@ -30,6 +30,5 @@
 - [table-11](table-11/lens.md)
 - [table-12](table-12/lens.md)
 - [table-13](table-13/lens.md)
-- [table-14](table-14/lens.md)
 - [table-15](table-15/lens.md)
 - [table-16](table-16/lens.md)
