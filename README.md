@@ -26,16 +26,16 @@ There are **32,236 lenses** from 7,756 sources.
 | &emsp;6 elements | 1,489 | 2 | 1,487 | 6 | 0.84 to 25 |
 | &emsp;7 elements | 823 | 0 | 823 | 7 | 1.5 to 9.6 |
 | &emsp;8 elements or more | 497 | 0 | 497 | 8 to 11 | 2.2 to 10 |
-| **Zoom lenses for cameras** | 10,582 | 2,763 | 7,819 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 5,259 | 1,754 | 3,505 | 1 to 32 | 0.47 to 1,700 |
-| &emsp;3x to 6x | 2,636 | 601 | 2,035 | 3 to 30 | 0.4 to 980 |
+| **Zoom lenses for cameras** | 10,584 | 2,763 | 7,821 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 5,260 | 1,754 | 3,506 | 1 to 32 | 0.47 to 1,700 |
+| &emsp;3x to 6x | 2,637 | 601 | 2,036 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,409 | 151 | 1,258 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,278 | 257 | 1,021 | 7 to 37 | 0.73 to 2,945 |
-| **Camera lenses, normal field** | 4,342 | 2,180 | 2,162 | 1 to 45 | 0.12 to 3,000 |
+| **Camera lenses, normal field** | 4,340 | 2,180 | 2,160 | 1 to 45 | 0.12 to 3,000 |
 | &emsp;F-number not given | 224 | 116 | 108 | 1 to 23 | 1 to 250 |
 | &emsp;f/2 or faster | 1,622 | 782 | 840 | 2 to 32 | 0.12 to 300 |
 | &emsp;f/2 to f/4 | 2,004 | 968 | 1,036 | 1 to 37 | 0.19 to 400 |
-| &emsp;slower than f/4 | 492 | 314 | 178 | 1 to 45 | 1 to 3,000 |
+| &emsp;slower than f/4 | 490 | 314 | 176 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,605 | 325 | 2,280 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,500 | 120 | 1,380 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field over 120 degrees | 1,105 | 205 | 900 | 2 to 23 | 0.23 to 103 |
@@ -82,7 +82,7 @@ There are **32,236 lenses** from 7,756 sources.
 | mirrors | 1,386 |
 | tilted or decentered parts | 796 |
 | several zoom or focus positions | 12,278 |
-| object at a finite distance | 4,815 |
+| object at a finite distance | 4,823 |
 | infrared, beyond 2 um | 138 |
 | extreme ultraviolet | 114 |
 
