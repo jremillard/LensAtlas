@@ -17,7 +17,7 @@
 
 ## Lenses in this file
 
-- [lens-table-3](lens-table-3/lens.md)
-- [lens-table-5](lens-table-5/lens.md)
-- [lens-table-8](lens-table-8/lens.md)
-- [lens-table-9](lens-table-9/lens.md)
+- [data-2](data-2/lens.md)
+- [data-4](data-4/lens.md)
+- [data-6](data-6/lens.md)
+- [data-7](data-7/lens.md)

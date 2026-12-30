@@ -11,14 +11,14 @@
 - object: infinity
 - focal_length_mm: 0.94
 - f_number: 2
-- half_field_deg: 90
+- half_field_deg: 108
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A wide-angle lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 5 elements and 6
-aspheric surfaces. The focal length is 0.94 mm at f/2, with a half field of 90 degrees.
+aspheric surfaces. The focal length is 0.94 mm at f/2, with a half field of 108 degrees.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ aspheric surfaces. The focal length is 0.94 mm at f/2, with a half field of 90 d
 ## System
 
 - Object at infinity.
-- Stop: 0.5284 behind surface 6, the middle of the space.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 90.0 degrees.
+- Half field: 108 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

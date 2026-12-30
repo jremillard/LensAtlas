@@ -32,7 +32,7 @@ mm at f/4.12, with a half field of 41.18 to 17.67 degrees. The table gives 3 pos
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -50,39 +50,39 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 56.084 | 2.39 | 1.64 / 60.1 | element 1 |
-| 2 | 23.954 | 12.15 | air |  |
+| 2 | 23.954 | 12.15 | air | |
 | 3 | -250.581 | 2 | 1.741 / 52.6 | element 2 |
 | 4 | 31.004 | 6 | 1.8081 / 22.8 | element 3 |
-| 5 | 45.851 | d5 | air |  |
-| 6 | 26.002 | 1.42 | 1.874 / 35.3 | element 4, asphere |
+| 5 | 45.851 | d5 | air | |
+| 6 | 26.002 | 1.42 | 1.874 / 35.3 | element 4 |
 | 7 | 13.692 | 8.44 | 1.816 / 46.6 | element 5 |
-| 8 | -193.145 | 4.32 | air |  |
+| 8 | -193.145 | 4.32 | air | |
 | 9 | 31.938 | 2.46 | 1.8515 / 40.8 | element 6 |
-| 10 | 139.412 | d10 | air |  |
+| 10 | 139.412 | d10 | air | |
 | 11 | 135.58 | 0.8 | 1.5927 / 35.3 | element 7 |
 | 12 | 16.446 | d12 | air | asphere |
 | 13 | infinity | 0.1 | air | stop |
 | 14 | 23.592 | 1.65 | 1.43875 / 94.9 | element 8 |
-| 15 | 128.239 | 1.98 | air |  |
+| 15 | 128.239 | 1.98 | air | |
 | 16 | -24.98 | 1.12 | 1.741 / 52.6 | element 9, asphere |
 | 17 | 19.504 | 4.59 | 1.43875 / 94.9 | element 10 |
-| 18 | -16.386 | d18 | air |  |
+| 18 | -16.386 | d18 | air | |
 | 19 | 44.545 | 6.34 | 1.53775 / 74.7 | element 11 |
-| 20 | -34.913 | 0.2 | air |  |
+| 20 | -34.913 | 0.2 | air | |
 | 21 | -78.92 | 1.5 | 1.53775 / 74.7 | element 12 |
-| 22 | -59.065 | d22 | air |  |
+| 22 | -59.065 | d22 | air | |
 | 23 | -159.676 | 1.09 | 1.72916 / 54.7 | element 13 |
-| 24 | 23.468 | 8.57 | air |  |
+| 24 | 23.468 | 8.57 | air | |
 | 25 | 50.846 | 5.35 | 1.874 / 35.3 | element 14 |
-| 26 | -499.293 | d26 | air | to the image |
+| 26 | -499.293 | d26 | air | asphere, to the image |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 6 | 0 | 1.08912E-06 | -1.69239E-08 | 4.92999E-11 | -5.25597E-14 |
 | 12 | 0 | 6.09055E-05 | 5.60809E-08 | 1.15563E-08 | -3.57588E-11 |
-| 16 | 0 | 3.57559E-05 | -4.4735E-09 | 6.77547E-09 | -4.71633E-11 |
+| 16 | 0 | 3.57559E-05 | -4.47350E-09 | 6.77547E-09 | -4.71633E-11 |
+| 26 | 0 | 1.08912E-06 | -1.69239E-08 | 4.92999E-11 | -5.25597E-14 |
 
 ## Expected results
 

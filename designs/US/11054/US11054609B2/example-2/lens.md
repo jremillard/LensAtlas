@@ -70,3 +70,5 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Stop: the pupil is at the observer's eye, 20.3 behind surface 15 as printed in the patent. The
+  lens is traced towards the eye with parallel light, so this place is not used.
