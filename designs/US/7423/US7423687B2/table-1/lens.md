@@ -32,7 +32,7 @@ f/1.6 to 1.8. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 21.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 5.5.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d20 | d37 |

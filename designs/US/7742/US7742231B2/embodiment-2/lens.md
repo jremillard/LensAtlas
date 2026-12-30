@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 1 to 2.83 mm
+# Zoom lens, 10 elements, 1 to 2.83 mm, f/3.77 to 4.6
 
 - lens: US7742231B2/embodiment-2
 - source: US7742231B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 2.83
-- f_number: not given
+- f_number: 3.77 to 4.6
 - half_field_deg: 28.88 to 10.29
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and imaging apparatus". It has 10
-elements and 5 aspheric surfaces. The focal length is 1 to 2.83 mm, with a half field of 28.88 to
-10.29 degrees. The table gives 3 positions.
+elements and 5 aspheric surfaces. The focal length is 1 to 2.83 mm at f/3.77 to 4.6, with a half
+field of 28.88 to 10.29 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ elements and 5 aspheric surfaces. The focal length is 1 to 2.83 mm, with a half 
 ## System
 
 - Object at infinity.
-- Stop: 0.0675 behind surface 13, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 14.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d17 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | not given | 28.875 | 0.0767 | 0.879 | 0.9999 | 0.2309 | 0.318524 |
-| 2 | 1.68 | not given | 17.11 | 0.5401 | 0.4156 | 0.6574 | 0.5734 | 0.318545 |
-| 3 | 2.83 | not given | 10.285 | 0.8798 | 0.076 | 0.3029 | 0.9279 | 0.318895 |
+| 1 | 1 | 3.77 | 28.875 | 0.0767 | 0.879 | 0.9999 | 0.2309 | 0.318524 |
+| 2 | 1.68 | 4.04 | 17.11 | 0.5401 | 0.4156 | 0.6574 | 0.5734 | 0.318545 |
+| 3 | 2.83 | 4.6 | 10.285 | 0.8798 | 0.076 | 0.3029 | 0.9279 | 0.318895 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -61,7 +61,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | 1.1627 | 0.147 | 1.92286 / 20.88 | element 5 |
 | 11 | 6.73 | d11 | air |  |
 | 12 | 1.8578 | 0.223 | 1.76802 / 49.23 | element 6, asphere |
-| 13 | -3.7822 | 0.135 | air | , asphere |
+| 13 | -3.7822 | 0.135 | air | asphere |
 | 14 | infinity | d14 | air |  |
 | 15 | 1.6721 | 0.327 | 1.58313 / 59.456 | element 7, asphere |
 | 16 | -0.827 | 0.073 | 1.90366 / 31.31 | element 8 |
@@ -75,13 +75,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 5 | 0 | -2.78342E-02 | 9.77047E-02 |
-| 6 | 0 | 1.16633E-02 | 1.08727E-01 |
-| 12 | 0 | -1.1012E-04 | -7.4614E-01 |
-| 13 | 0 | 7.08374E-02 | -7.94034E-01 |
-| 15 | 0 | -2.74041E-02 | -1.06751E-01 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 5 | 0 | -2.78342E-02 | 9.77047E-02 | -4.46409E-01 | 6.33757E-01 |
+| 6 | 0 | 1.16633E-02 | 1.08727E-01 | -5.09389E-01 | 7.58994E-01 |
+| 12 | 0 | -1.1012E-04 | -7.4614E-01 | 4.74398E+00 | -1.05679E+01 |
+| 13 | 0 | 7.08374E-02 | -7.94034E-01 | 5.05537E+00 | -1.14476E+01 |
+| 15 | 0 | -2.74041E-02 | -1.06751E-01 | 1.10198E+00 | -2.367E+00 |
 
 ## Expected results
 

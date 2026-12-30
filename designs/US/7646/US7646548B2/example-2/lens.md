@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 2.81 to 25.84 mm
+# Zoom lens, 12 elements, 2.81 to 25.84 mm, f/1.76 to 2.48
 
 - lens: US7646548B2/example-2
 - source: US7646548B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 2.81 to 25.84
-- f_number: not given
+- f_number: 1.76 to 2.48
 - half_field_deg: 30.02 to 3.25
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Sony Corporation from the patent "Zoom lens and image capturing apparatus". It has 12
-elements and 3 aspheric surfaces. The focal length is 2.81 to 25.84 mm, with a half field of 30.02
-to 3.25 degrees. The table gives 3 positions.
+elements and 3 aspheric surfaces. The focal length is 2.81 to 25.84 mm at f/1.76 to 2.48, with a
+half field of 30.02 to 3.25 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ to 3.25 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 13.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d16 | d19 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2.81 | not given | 30.02 | 0.5 | 14.3 | 7.68 | 1 | 0.80234 |
-| 2 | 7.31 | not given | 11.405 | 7.465 | 7.335 | 4.087 | 4.593 | 0.802153 |
-| 3 | 25.84 | not given | 3.255 | 13.2 | 1.6 | 3.61 | 5.07 | 0.802237 |
+| 1 | 2.81 | 1.76 | 30.02 | 0.5 | 14.3 | 7.68 | 1 | 0.80234 |
+| 2 | 7.31 | 2.11 | 11.405 | 7.465 | 7.335 | 4.087 | 4.593 | 0.802153 |
+| 3 | 25.84 | 2.48 | 3.255 | 13.2 | 1.6 | 3.61 | 5.07 | 0.802237 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

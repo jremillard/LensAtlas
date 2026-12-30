@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.4 to 52
 - f_number: 3.66 to 6
-- half_field_deg: 40.37
+- half_field_deg: 40.37 to 15.08
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens, imaging device and method for
 manufacturing the zoom lens". It has 12 elements and one aspheric surface. The focal length is 18.4
-to 52 mm at f/3.66 to 6, with a half field of 40.37 degrees. The table gives 3 positions.
+to 52 mm at f/3.66 to 6, with a half field of 40.37 to 15.08 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -36,14 +36,14 @@ to 52 mm at f/3.66 to 6, with a half field of 40.37 degrees. The table gives 3 p
 - Stop: surface 17.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Half field: see the table.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d11 | d22 |
 |---|---|---|---|---|---|---|---|
 | 1 | 18.40007 | 3.66 | 40.37 | 0.79731 | 4.43546 | 15.72774 | 14.76587 |
-| 2 | 31.99983 | not given | 20.185 | 5.94803 | 4.0617 | 6.29491 | 24.109008 |
-| 3 | 52.00012 | 6 | 40.37 | 26.60122 | 5.95917 | 2.048 | 26.720597 |
+| 2 | 31.99983 | not given | not given | 5.94803 | 4.0617 | 6.29491 | 24.109008 |
+| 3 | 52.00012 | 6 | 15.08 | 26.60122 | 5.95917 | 2.048 | 26.720597 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

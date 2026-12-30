@@ -31,9 +31,9 @@ lens". It has 3 elements and 6 aspheric surfaces. The focal length is 3.5 mm at 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 2 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 2.24.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -49,7 +49,7 @@ lens". It has 3 elements and 6 aspheric surfaces. The focal length is 3.5 mm at 
 | 7 | 5.206 | 0.73 | 1.5831 / 59.4 | element 3, asphere |
 | 8 | 2.638 | 0.18 | air | asphere |
 | 9 | infinity | 0.15 | 1.5163 / 64.1 |  |
-| 10 | infinity | 0.1 | 2.5 |  |
+| 10 | infinity | 0.1 | air |  |
 | 11 | infinity | 0.5 | 1.4714 / 65.2 |  |
 | 12 | infinity | 0.09 | air | to the image |
 
@@ -80,5 +80,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 0.146787). The
-  patent means something else, or the number was misread.
