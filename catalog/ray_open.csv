@@ -741,6 +741,10 @@ US/10386/US10386611B2/embodiment-3,f_element1,-36.553,-36.878518,0.89 %,yes
 US/10386/US10386611B2/embodiment-3,f_element3,-9.724,-9.8134528,0.92 %,yes
 US/10386/US10386611B2/embodiment-3,f_element4,-13.109,-13.229307,0.92 %,yes
 US/10386/US10386611B2/embodiment-3,sharpness (only the outer rays),,,light spots up to 119 um inside the field,no
+US/10386/US10386617B2/example-1,f,397.04,392.956464,-1.03 %,yes
+US/10386/US10386617B2/example-4,f,397.04,393.153091,-0.98 %,yes
+US/10386/US10386617B2/example-5,f,397.04,392.792493,-1.07 %,yes
+US/10386/US10386617B2/example-6,f,397.04,392.317554,-1.19 %,yes
 US/10401/US10401544B2/example-3,sharpness (only the outer rays),,,light spots up to 588 um inside the field,no
 US/10401/US10401600B2/data-1,focal length of surfaces 19 to 20,-20.12,-20.2402,-0.59 %,no
 US/10401/US10401600B2/data-1,ih_1,5.5,5.20874492,-5.30 %,yes
@@ -891,11 +895,11 @@ US/10502/US10502937B2/example-11,sharpness (only the outer rays),,,light spots u
 US/10502/US10502937B2/example-13,sharpness (only the outer rays),,,light spots up to 1.16e+03 um inside the field,no
 US/10502/US10502937B2/example-5,sharpness (only the outer rays),,,light spots up to 363 um inside the field,no
 US/10502/US10502937B2/example-6,sharpness (only the outer rays),,,light spots up to 324 um inside the field,no
-US/10527/US10527963B2/table-9,f,73.26,73.9393397,0.93 %,no
 US/10520/US10520705B2/embodiment-7,sharpness (only the outer rays),,,light spots up to 264 um inside the field,no
 US/10527/US10527822B2/embodiment-3,sharpness (only the outer rays),,,light spots up to 216 um inside the field,no
 US/10527/US10527832B2/figure-16,light through the lens (only the outer rays),,,light of 1 of 4 places in the field does not get through,no
 US/10527/US10527832B2/figure-2,light through the lens (only the outer rays),,,light of 1 of 4 places in the field does not get through,no
+US/10527/US10527963B2/table-9,f,73.26,73.9393397,0.93 %,no
 US/10534/US10534159B2/example-1,sharpness (only the outer rays),,,light spots up to 179 um inside the field,no
 US/10539/US10539761B2/table-5,sharpness (only the outer rays),,,light spots up to 131 um inside the field,no
 US/10539/US10539761B2/table-9,sharpness (only the outer rays),,,light spots up to 302 um inside the field,no
@@ -1396,7 +1400,6 @@ US/10914/US10914918B2/embodiment-3,light through the lens,,,light of 1 of 4 plac
 US/10914/US10914919B2/embodiment-4,f_element6,366.05,403.546138,10.24 %,yes
 US/10914/US10914920B2/table-5,sharpness (only the outer rays),,,light spots up to 202 um inside the field,no
 US/10915/US10915997B2/example-3,light through the lens,,,light of 1 of 4 places in the field does not get through,no
-US/10921/US10921557B2/table-11,sharpness (only the outer rays),,,light spots up to 169 um inside the field,no
 US/10921/US10921561B2/embodiment-13,f,3.95,3.89920322,-1.29 %,yes
 US/10921/US10921561B2/embodiment-13,light through the lens (only the outer rays),,,light of 1 of 4 places in the field does not get through,no
 US/10921/US10921561B2/table-1,f,4.22,4.16428299,-1.32 %,yes
@@ -4405,16 +4408,11 @@ US/12292/US12292554B2/example-9,sharpness,,,light spots up to 2.89e+03 um inside
 US/12298/US12298240B2/example-1-camera,sharpness,,,light spots up to 3.3e+03 um inside the field,no
 US/12298/US12298479B2/embodiment-1,f_element2,-102.18,-100.74947,-1.40 %,yes
 US/12298/US12298479B2/embodiment-1,light through the lens (only the outer rays),,,light of 1 of 4 places in the field does not get through,no
-US/12298/US12298593B2/example-1,bf,19.7682,21.0888581,6.68 %,yes
-US/12298/US12298593B2/example-1,sharpness (only the outer rays),,,light spots up to 2.46e+03 um inside the field,no
-US/12298/US12298593B2/example-11,bf,21.65029,23.1580442,6.96 %,yes
-US/12298/US12298593B2/example-11,ih,22.1,23.1478450,4.74 %,yes
 US/12298/US12298593B2/example-2,bf,19.27514,20.0895720,4.23 %,yes
 US/12298/US12298593B2/example-3,bf,18.86209,20.1630964,6.90 %,yes
 US/12298/US12298593B2/example-4,bf,21.03884,22.3835410,6.39 %,yes
 US/12298/US12298593B2/example-5,bf,22.38833,23.6862531,5.80 %,yes
 US/12298/US12298593B2/example-6,ih,21.6,22.1000172,2.31 %,yes
-US/12298/US12298593B2/example-8,bf,53.1934,16.9457233,-68.14 %,yes
 US/12306/US12306384B2/embodiment-1,sharpness (only the outer rays),,,light spots up to 153 um inside the field,no
 US/12306/US12306384B2/embodiment-2,sharpness (only the outer rays),,,light spots up to 199 um inside the field,no
 US/12306/US12306384B2/embodiment-4,sharpness (only the outer rays),,,light spots up to 150 um inside the field,no
@@ -6155,7 +6153,7 @@ US/4854/US4854682A/embodiment-5,f_1,39.4,39.1548598,-0.62 %,yes
 US/4854/US4854682A/embodiment-5,f_2,63,61.6391031,-2.16 %,yes
 US/4854/US4854684A/example-2,f_3,2.85,2.83307579,-0.59 %,yes
 US/4854/US4854684A/example-3,f_3,2.86,2.84847899,-0.40 %,yes
-US/4863/US4863249A/table,sharpness,,,light spots up to 258 um inside the field,yes
+US/4863/US4863249A/table,sharpness,,,light spots up to 13.4 um inside the field,yes
 US/4867/US4867546A/embodiment-6,f_element1,-2.002,-2.0222392,1.01 %,yes
 US/4871/US4871240A/embodiment-2-67-mm,f,67.1,66.7607948,-0.51 %,yes
 US/4871/US4871240A/embodiment-2-97-mm,f,96.7,96.2719104,-0.44 %,yes
@@ -6563,6 +6561,7 @@ US/5434/US5434636A/example-4,light through the lens (terms with few digits),,,li
 US/5442/US5442484A/embodiment-25,focal length of surfaces 1 to 6,-84.86,-85.8697,-1.18 %,no
 US/5442/US5442484A/embodiment-25,focal length of surfaces 7 to 8,135.66,140.478,-3.43 %,no
 US/5448/US5448411A/example-1-panorama,angular_magnification_3,0.76,0.75119138,-1.16 %,no
+US/5450/US5450244A/example,sharpness,,,light spots up to 200 um inside the field,no
 US/5471/US5471271A/embodiment-1-ordinary,gamma_2,0.53,0.52416752,-1.10 %,no
 US/5471/US5471271A/embodiment-2-ordinary,gamma_2,0.53,0.52448064,-1.04 %,no
 US/5471/US5471271A/embodiment-3-ordinary,angular_magnification_1,0.42,0.40407413,-3.79 %,yes
@@ -6759,7 +6758,6 @@ US/5687/US5687028A/embodiment-3,bf_1,9.28,11.2804996,21.56 %,yes
 US/5687/US5687028A/embodiment-3,bf_2,23.76,25.7433101,8.35 %,yes
 US/5687/US5687028A/embodiment-3,bf_3,66.29,68.3160655,3.06 %,yes
 US/5687/US5687413A/embodiment-6-viewfinder,Abbe number of surface 24 (index 1.58423),3.49,30.49,773.6 %,no
-US/5691/US5691802A/table-4,na_image,0.6,0.63429387,5.72 %,yes
 US/5691/US5691835A/embodiment-3,sharpness,,,light spots up to 3.12e+04 um inside the field,no
 US/5691/US5691835A/embodiment-4,sharpness,,,light spots up to 1.1e+04 um inside the field,no
 US/5691/US5691835A/embodiment-5,sharpness,,,light spots up to 1.14e+04 um inside the field,no
@@ -6779,8 +6777,6 @@ US/5699/US5699202A/table-3,sharpness (only the outer rays),,,light spots up to 1
 US/5699/US5699202A/table-5,sharpness (only the outer rays),,,light spots up to 13.1 um inside the field,no
 US/5699/US5699202A/table-8,sharpness (only the outer rays),,,light spots up to 9.79 um inside the field,no
 US/5701/US5701199A/embodiment-4,angular_magnification_1,0.4,0.39378275,-1.55 %,no
-US/5703/US5703721A/example-2,sharpness,,,light spots up to 212 um inside the field,yes
-US/5703/US5703721A/example-3,sharpness,,,light spots up to 212 um inside the field,no
 US/5710/US5710661A/table-2,light through the lens,,,light of 3 of 4 places in the field does not get through,no
 US/5710/US5710661A/table-5,light through the lens (only the outer rays),,,light of 1 of 4 places in the field does not get through,no
 US/5719/US5719708A/embodiment-4,f_2,22.133,21.9968903,-0.61 %,yes
@@ -6824,6 +6820,7 @@ US/5751/US5751496A/embodiment-3,sharpness (only the outer rays),,,light spots up
 US/5751/US5751496A/embodiment-4,sharpness (only the outer rays),,,light spots up to 28.4 um inside the field,no
 US/5754/US5754346A/example-20,sharpness (only the outer rays),,,light spots up to 26.7 um inside the field,no
 US/5754/US5754346A/example-7,sharpness (only the outer rays),,,light spots up to 21.1 um inside the field,no
+US/5757/US5757535A/scanning-optics,light through the lens,,,light of 3 of 4 places in the field does not get through,no
 US/5757/US5757556A/example-1,f_3,56.29,56.0106685,-0.50 %,yes
 US/5760/US5760957A/embodiment-2,focal length of surfaces 14 to 30,24.536,23.8425,2.91 %,no
 US/5760/US5760967A/example-10,sharpness (only the outer rays),,,light spots up to 115 um inside the field,no
@@ -6955,6 +6952,15 @@ US/5946/US5946505A/embodiment-1,bf,82.14,NaN,not settled,yes
 US/5956/US5956185A/example-6,sharpness (only the outer rays),,,light spots up to 1.35e+03 um inside the field,no
 US/5956/US5956185A/example-7,sharpness (only the outer rays),,,light spots up to 625 um inside the field,no
 US/5956/US5956185A/example-8,sharpness (only the outer rays),,,light spots up to 1.62e+03 um inside the field,no
+US/5959/US5959785A/embodiment-2,magnification,-0.189,-0.1859724,-1.60 %,no
+US/5959/US5959785A/embodiment-3,magnification,-0.189,-0.1860443,-1.56 %,no
+US/5959/US5959785A/embodiment-4,magnification,-0.189,-0.1858335,-1.68 %,no
+US/5959/US5959785A/embodiment-5,magnification,-0.189,-0.1861461,-1.51 %,no
+US/5959/US5959785A/embodiment-6,magnification,-0.189,-0.1860755,-1.55 %,no
+US/5959/US5959785A/embodiment-7,magnification,-0.189,-0.1859813,-1.60 %,no
+US/5959/US5959785A/embodiment-8,magnification,-0.189,-0.1858658,-1.66 %,no
+US/5959/US5959785A/embodiment-9,magnification,-0.189,-0.1861327,-1.52 %,no
+US/5959/US5959785A/table-1,magnification,-0.189,-0.1861603,-1.50 %,no
 US/5963/US5963376A/example-1,sharpness,,,light spots up to 353 um inside the field,no
 US/5963/US5963376A/example-5,sharpness (only the outer rays),,,light spots up to 57.9 um inside the field,no
 US/5963/US5963376A/example-7,sharpness (only the outer rays),,,light spots up to 59 um inside the field,no
@@ -7074,10 +7080,7 @@ US/6097/US6097547A/example-1,sharpness (only the outer rays),,,light spots up to
 US/6097/US6097547A/example-2,sharpness (only the outer rays),,,light spots up to 485 um inside the field,no
 US/6097/US6097547A/example-7,light through the lens,,,light of 1 of 4 places in the field does not get through,no
 US/6101/US6101042A/embodiment-2,sharpness (only the outer rays),,,light spots up to 3.15e+03 um inside the field,no
-US/6101/US6101044A/embodiment-1,sharpness,,,light spots up to 74.6 um inside the field,no
-US/6101/US6101044A/embodiment-2,sharpness,,,light spots up to 62.5 um inside the field,no
-US/6101/US6101044A/embodiment-3,sharpness,,,light spots up to 47.3 um inside the field,no
-US/6101/US6101044A/embodiment-4,sharpness,,,light spots up to 66.1 um inside the field,no
+US/6101/US6101044A/embodiment-1,sharpness,,,light spots up to 44.8 um inside the field,no
 US/6104/US6104537A/example-5,sharpness,,,light spots up to 9.45 um inside the field,yes
 US/6104/US6104537A/example-6,sharpness,,,light spots up to 13.4 um inside the field,no
 US/6104/US6104537A/example-7,sharpness,,,light spots up to 20.1 um inside the field,no
@@ -7149,8 +7152,8 @@ US/6201/US6201561B1/example-9,sharpness,,,light spots up to 2.47e+03 um inside t
 US/6212/US6212017B1/embodiment-1,sharpness (only the outer rays),,,light spots up to 1.15e+03 um inside the field,no
 US/6212/US6212017B1/embodiment-3,sharpness (only the outer rays),,,light spots up to 1.1e+03 um inside the field,no
 US/6212/US6212017B1/embodiment-4,sharpness (only the outer rays),,,light spots up to 441 um inside the field,no
-US/6215/US6215597B1/table-1,light through the lens,,,light of 9 of 12 places in the field does not get through,no
-US/6215/US6215597B1/table-3,light through the lens (terms with few digits),,,light of 9 of 12 places in the field does not get through,no
+US/6215/US6215597B1/table-1,sharpness,,,light spots up to 118 um inside the field,no
+US/6215/US6215597B1/table-3,sharpness (terms with few digits),,,light spots up to 123 um inside the field,no
 US/6215/US6215600B1/example-2,sharpness (only the outer rays),,,light spots up to 564 um inside the field,no
 US/6226/US6226130B1/example-1,f_3,15.42,15.3005081,-0.77 %,yes
 US/6226/US6226130B1/example-10,f_3,15.41,15.3193648,-0.59 %,yes
@@ -7544,6 +7547,7 @@ US/6829/US6829106B2/embodiment-5,f_2,74.78,75.1717795,0.52 %,yes
 US/6829/US6829106B2/embodiment-5,f_3,129.62,130.388320,0.59 %,yes
 US/6829/US6829106B2/embodiment-5,f_4,170.11,171.443357,0.78 %,yes
 US/6829/US6829284B2/example-3,sharpness,,,light spots up to 1.38e+05 um inside the field,no
+US/6830/US6830332B2/example-2,bf,18.256,18.2287615,-0.15 %,no
 US/6833/US6833963B2/embodiment-3,f_4,216.01,215.094155,-0.42 %,no
 US/6839/US6839183B2/embodiment-2,sharpness (only the outer rays),,,light spots up to 116 um inside the field,no
 US/6844/US6844984B2/table-3,f_1,19.2,19.2653121,0.34 %,yes
@@ -7666,8 +7670,6 @@ US/7016/US7016119B2/embodiment-3,sharpness (only the outer rays),,,light spots u
 US/7019/US7019910B2/table-2,f,3.174603,3.20172642,0.85 %,yes
 US/7019/US7019910B2/table-6,f,3.174603,3.19191185,0.55 %,yes
 US/7019/US7019912B2/embodiment-2,bf_2,1.01,1.04371232,3.34 %,no
-US/7021/US7021770B2/example-2,hx,553.5,15.4574021,-97.21 %,no
-US/7021/US7021770B2/example-2,sharpness,,,light spots up to 8.81e+03 um inside the field,no
 US/7023/US7023624B2/embodiment-1,f_3,9.57,9.49247851,-0.81 %,yes
 US/7023/US7023624B2/embodiment-2,f_2,4.44,4.45904448,0.43 %,no
 US/7023/US7023624B2/embodiment-3,f_2,4.32,4.28854607,-0.73 %,yes
@@ -7735,6 +7737,7 @@ US/7075/US7075729B2/embodiment-1,f_2,26.7,26.9907162,1.09 %,no
 US/7075/US7075730B2/embodiment-2,f_2,15.5,15.3129376,-1.21 %,yes
 US/7075/US7075730B2/embodiment-6,Abbe number of surface 21 (index 1.48749),96,70.2,-26.9 %,no
 US/7079/US7079325B2/example-3,Abbe number of surface 7 (index 1.62004),39.29,36.3,-7.6 %,no
+US/7085/US7085064B2/data-4,ih,0.927,0.94578710,2.03 %,no
 US/7085/US7085069B2/embodiment-1,sharpness (only the outer rays),,,light spots up to 164 um inside the field,no
 US/7085/US7085069B2/embodiment-6,sharpness (only the outer rays),,,light spots up to 167 um inside the field,no
 US/7085/US7085071B2/data-5,sharpness (only the outer rays),,,light spots up to 71.2 um inside the field,no
@@ -7830,7 +7833,6 @@ US/7385/US7385766B2/table-1,f_2,3.014,2.95516600,-1.95 %,yes
 US/7385/US7385766B2/table-1,f_3,14.1,13.1019876,-7.08 %,yes
 US/7403/US7403341B2/data-14,light through the lens,,,light of 2 of 12 places in the field does not get through,no
 US/7408/US7408703B2/example-1-lenses,sharpness,,,light spots up to 9.32 um inside the field,no
-US/7408/US7408703B2/example-1-mirrors,f12,34.4,-34.384987,-0.04 %,no
 US/7408/US7408703B2/example-1-mirrors,sharpness,,,light spots up to 507 um inside the field,no
 US/7408/US7408703B2/example-2-lenses,sharpness,,,light spots up to 6.17 um inside the field,no
 US/7411/US7411741B2/example-1,bf_1,0.39,0.40436782,3.68 %,yes
@@ -8870,7 +8872,6 @@ US/8369/US8369021B2/example-1,bf_3,5.4,5.11536759,-5.27 %,yes
 US/8369/US8369021B2/example-11,bf_1,0.5,5.00009871,900.02 %,yes
 US/8369/US8369021B2/example-11,bf_2,0.5,5.00015793,900.03 %,yes
 US/8369/US8369021B2/example-11,bf_3,0.5,5.00030597,900.06 %,yes
-US/8379/US8379317B2/embodiment-4,ih_1,3.56,1.57990438,-55.62 %,no
 US/8390/US8390938B2/example-2,bf_3,4.27,4.32527072,1.29 %,yes
 US/8400/US8400719B2/example-11,sharpness (only the outer rays),,,light spots up to 589 um inside the field,no
 US/8405/US8405914B2/example-2,sharpness (only the outer rays),,,light spots up to 80.3 um inside the field,no
@@ -9275,7 +9276,6 @@ US/8654/US8654450B2/table-16,sharpness (only the outer rays),,,light spots up to
 US/8654/US8654450B2/table-19,sharpness (only the outer rays),,,light spots up to 446 um inside the field,no
 US/8654/US8654451B2/example-4,sharpness (only the outer rays),,,light spots up to 262 um inside the field,no
 US/8654/US8654457B2/example-10,light through the lens (only the outer rays),,,light of 1 of 4 places in the field does not get through,no
-US/8662/US8662679B2/example-1,sharpness,,,light spots up to 1.39e+03 um inside the field,no
 US/8665/US8665528B2/example-1,bf_1,0.52,0.50042080,-3.77 %,yes
 US/8665/US8665528B2/example-1,bf_2,0.52,0.50070841,-3.71 %,yes
 US/8665/US8665528B2/example-1,bf_3,0.52,0.50890880,-2.13 %,yes
@@ -9713,7 +9713,7 @@ US/8934/US8934047B2/embodiment-5,ih_1,5.5,5.24881045,-4.57 %,yes
 US/8934/US8934176B2/example-11,ih_1,7.96,7.31627927,-8.09 %,yes
 US/8934/US8934176B2/example-11,ih_2,7.96,7.71367779,-3.09 %,yes
 US/8934/US8934176B2/example-12,f_3,29.1,29.3744752,0.94 %,yes
-US/8934/US8934176B2/example-4,ih,7.962,7.29965357,-8.32 %,yes
+US/8934/US8934176B2/example-4,ih,7.962,7.31610488,-8.11 %,yes
 US/8934/US8934176B2/example-9,bf_2,9.3225,29.3385184,214.71 %,yes
 US/8934/US8934179B2/embodiment-2,f_element2,-3.939,-3.9807135,1.06 %,yes
 US/8934/US8934179B2/embodiment-3,f_element2,-3.733,-3.7713069,1.03 %,yes
@@ -9911,7 +9911,6 @@ US/9019/US9019622B2/example-3,ih_3,3.9,4.05003845,3.85 %,yes
 US/9019/US9019622B2/example-3,ih_4,3.9,4.05001540,3.85 %,yes
 US/9019/US9019623B2/example-1,sharpness (only the outer rays),,,light spots up to 5.01e+03 um inside the field,no
 US/9030/US9030761B2/embodiment-5,f_element3,-136.81,-130.66038,-4.50 %,yes
-US/9036/US9036265B2/example-1,ih_1,21.64,15.4467714,-28.62 %,no
 US/9036/US9036266B2/example-5,bf_1,1.93,1.91942929,-0.55 %,yes
 US/9036/US9036266B2/example-5,bf_2,1.93,1.91539124,-0.76 %,yes
 US/9036/US9036266B2/example-5,bf_3,1.93,1.91319188,-0.87 %,yes
@@ -10070,6 +10069,7 @@ US/9148/US9148575B2/example-3,sharpness (only the outer rays),,,light spots up t
 US/9151/US9151935B2/example-3,ih_1,21.64,21.0803000,-2.59 %,yes
 US/9151/US9151935B2/example-3,ih_2,21.64,22.1482327,2.35 %,yes
 US/9151/US9151935B2/example-3,ih_3,21.64,22.3912148,3.47 %,yes
+US/9151/US9151937B2/table-2,m,-0.99,-0.9838311,-0.62 %,no
 US/9151/US9151937B2/table-6,sharpness,,,light spots up to 145 um inside the field,no
 US/9154/US9154705B2/example-6,f_3,276.93,278.061124,0.41 %,yes
 US/9158/US9158095B2/example-1,sharpness (terms with few digits),,,light spots up to 52.1 um inside the field,no
