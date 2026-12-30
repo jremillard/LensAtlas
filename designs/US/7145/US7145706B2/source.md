@@ -18,5 +18,4 @@
 ## Lenses in this file
 
 - [embodiment-2-eyepiece](embodiment-2-eyepiece/lens.md)
-- [embodiment-3-eyepiece](embodiment-3-eyepiece/lens.md)
 - [embodiment-3-whole](embodiment-3-whole/lens.md)
