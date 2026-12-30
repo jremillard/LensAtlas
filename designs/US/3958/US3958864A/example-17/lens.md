@@ -49,7 +49,7 @@ a half field of 38.5 degrees.
 | 6 | 0.6547 | 0.32675 | air |  |
 | 7 | 1.0664 | 0.31445 | 1.744 | element 4 |
 | 8 | -0.8614 | 0.06994 | 1.58 | element 5 |
-| 9 | 12.562 | 0.07663 | air |  |
+| 9 | 12.362 | 0.07663 | air |  |
 | 10 | -6.894 | 0.10818 | 1.57 | element 6 |
 | 11 | -1.9554 | 0.17054 | air |  |
 | 12 | -0.9923 | 0.22051 | 1.733 | element 7 |
@@ -79,6 +79,9 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
+- Radius R4b' (surface 9) is printed as 12.562 in the description and 12.362 in claim 19. With
+  12.362 the focal length is 1.00000 and the image distance 1.3448, both as printed; with 12.562
+  they are 0.9993 and 1.3430.
 - Asphere: surface 15; the text gives the coefficients of the front surface of this lens in a table
   of its own, behind the lens tables. The sagitta is c_1 H² + c_2 H⁴ + c_3 H⁶ and so on, where c_1
   is the reciprocal of twice the vertex radius. That is a parabola with added terms, so K is -1 and

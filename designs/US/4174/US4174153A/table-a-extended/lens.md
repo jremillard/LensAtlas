@@ -27,7 +27,7 @@ adjustment". It has 17 elements with spherical surfaces only. The focal length i
 ## System
 
 - Object at infinity.
-- Stop: surface 22.
+- Stop: surface 23.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -57,8 +57,8 @@ adjustment". It has 17 elements with spherical surfaces only. The focal length i
 | 19 | 74.746 | 2.706 | 1.62 / 60.33 | element 11 |
 | 20 | -113.16 | 1.23 | air |  |
 | 21 | infinity | 6.15 | 1.517 / 64.17 | element 12 |
-| 22 | infinity | 1.845 | air | stop |
-| 23 | infinity | 2.214 | air |  |
+| 22 | infinity | 1.845 | air |  |
+| 23 | infinity | 2.214 | air | stop |
 | 24 | 36.455 | 3.505 | 1.62 / 60.33 | element 13 |
 | 25 | -116.115 | 0.123 | air |  |
 | 26 | 19.468 | 3.506 | 1.62 / 60.33 | element 14 |

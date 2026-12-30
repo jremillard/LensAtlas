@@ -49,8 +49,8 @@ with a half field of 35.5 degrees.
 | 8 | -0.91 | 0.35 | 1.638 | element 5 |
 | 9 | -1.73 | 0.135 | air |  |
 | 10 | -0.91 | 0.07 | 1.84 | element 6 |
-| 11 | 1.45 | 0.05 | air |  |
-| 12 | -3.35 | 0.1755 | 1.71 | element 7 |
+| 11 | 1.45 | 0.06 | air |  |
+| 12 | -3.35 | 0.165 | 1.71 | element 7 |
 | 13 | -0.78 | 0.002 | air |  |
 | 14 | infinity | 0.128 | 1.758 | element 8 |
 | 15 | -1.40126 | 1.2614 | air | to the image |
@@ -70,7 +70,8 @@ Materials are the refractive index. The patent prints no Abbe numbers.
 
 ## Notes
 
-- The thickness d6 (surface 12) is missing in the text. 0.1755 is calculated from the printed focal
-  length; the image distance is then 1.2605, printed 1.2614.
+- The thickness d6 (surface 12) is missing in the description; claim 4 has 0.165. The space s56
+  (surface 11) is printed as 0.050 in the description and 0.060 in the claim. With the two values of
+  the claim the focal length is 1.00000 and the image distance 1.2614, both as printed.
 - Stop: the patent says that this space may contain the diaphragm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

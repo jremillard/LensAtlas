@@ -28,7 +28,7 @@ table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 20.
+- Stop: surface 21.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -61,8 +61,8 @@ table gives 2 positions.
 | 17 | 74.746 | 2.706 | 1.62 / 60.33 | element 10 |
 | 18 | -113.16 | 1.23 | air |  |
 | 19 | infinity | 6.15 | 1.517 / 64.17 | element 11 |
-| 20 | infinity | 1.845 | air | stop |
-| 21 | infinity | 2.214 | air |  |
+| 20 | infinity | 1.845 | air |  |
+| 21 | infinity | 2.214 | air | stop |
 | 22 | 36.455 | 3.505 | 1.62 / 60.33 | element 12 |
 | 23 | -116.115 | 0.123 | air |  |
 | 24 | 19.468 | 3.506 | 1.62 / 60.33 | element 13 |

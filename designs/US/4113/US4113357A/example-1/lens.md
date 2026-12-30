@@ -67,7 +67,6 @@ Materials are index / Abbe number.
 | f_a | focal length of the first group | surfaces 1 to 5 | 39.6667 | mm | 0.15 | printed | text.md, table |
 | f_b | focal length of the diverging group | surfaces 6 to 10 | -17.6667 | mm | 0.06 | printed | text.md, table |
 | f_c | focal length of the third group | surfaces 11 to 12 | 44.5378 | mm | 0.15 | printed | text.md, table |
-| image_2 | image distance from the last surface | position 2 | 44.70987 | mm | 0.1 | printed | text.md, Example 1: the printed distance of 1162 mm from the film to the object |
 
 ## Printed but not compared
 
@@ -79,6 +78,7 @@ Materials are index / Abbe number.
   1.5; d10 (1.277) is shorter by the same amount, and with 19.018 the light comes together on the
   film.
 - Position 2: the diverging group is moved about 1.5 mm backward for a magnification of about 1/10
-  (0.0953 in the trace). The film is 1162 mm away from the object, as printed.
+  (0.0953 in the trace). The film is 1162 mm away from the object, as printed; the light comes
+  together there within 0.02 mm.
 - Focusing moves the diverging group (surfaces 6 to 10) backward.
 - The table was read by an AI from the text of the patent and traced before it was taken.
