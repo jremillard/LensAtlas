@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 8.994 to 25.562 mm, f/2
+# Zoom lens, 13 elements, 8.994 to 71.51 mm, f/2
 
 - lens: US5719708A/embodiment-2
 - source: US5719708A
@@ -7,19 +7,19 @@
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 8.994 to 25.562
+- focal_length_mm: 8.994 to 71.51
 - f_number: 2
-- half_field_deg: 25.63 to 8.84
+- half_field_deg: 25.63 to 3.31
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 13 elements and
-4 aspheric surfaces. The focal length is 8.994 to 25.562 mm at f/2, with a half field of 25.63 to
-8.84 degrees. The table gives 2 positions.
+4 aspheric surfaces. The focal length is 8.994 to 71.51 mm at f/2, with a half field of 25.63 to
+3.31 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,8 +39,9 @@ A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It 
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d18 | d25 |
 |---|---|---|---|---|---|---|---|
-| 1 | 8.994 | 2 | 25.63 | 1.5 | 32.4969 | 8.563 | 9.43862 |
-| 2 | 25.562 | 2 | 8.84 | 19.176 | 14.8189 | 4.611 | 12.874342 |
+| 1 | 8.994 | 2 | 25.63 | 1.5 | 32.4969 | 8.6539 | 9.432211 |
+| 2 | 25.562 | 2 | 8.84 | 19.176 | 14.8189 | 5.2209 | 12.868376 |
+| 3 | 71.508 | 2 | 3.31 | 31.9687 | 2.0017 | 9.4008 | 8.694032 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -78,7 +79,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 10 | 0 | -7.3387E-05 | -2.9033E-08 | 0 |
+| 10 | 0 | -7.3387E-05 | -2.9033E-08 | 5.7428E-09 |
 | 11 | 0 | -5.3619E-05 | 1.3503E-07 | 8.0688E-09 |
 | 13 | 0 | -2.2486E-05 | -4.2657E-08 | 4.8546E-10 |
 | 19 | 0 | -1.0085E-04 | -2.2825E-07 | -3.6735E-09 |
@@ -89,6 +90,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.994 | mm | 0.036 | printed | lens table of Embodiment 2 in text.md |
 | f_2 | focal length | position 2 | 25.562 | mm | 0.102 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 71.508 | mm | 0.36 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -96,6 +98,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text of the patent prints the exponent of A8 at surface 10 without its minus sign, a fault of
+  the text. It is read as negative.
+- The patent also prints a last space D3' for each position, for an object at a finite distance. The
+  spaces here are for an object at infinity.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -11,7 +11,6 @@
 - object: infinity
 - focal_length_mm: 72.5 to 48.3
 - f_number: 2.97 to 2.5
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,14 +31,14 @@ positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d16 | d25 |
 |---|---|---|---|---|---|---|---|
-| 1 | 72.5 | 2.97 | not given | 3 | 27.02 | 9 | 9.979676 |
-| 2 | 59 | 2.67 | not given | 14.021 | 13.556 | 18 | 9.979274 |
-| 3 | 48.3 | 2.5 | not given | 27.381 | 2.5 | 23 | 9.979151 |
+| 1 | 72.5 | 2.97 | not given | 3 | 27.02 | 9 | 10.012841 |
+| 2 | 59 | 2.67 | not given | 14.021 | 13.556 | 18 | 10.012438 |
+| 3 | 48.3 | 2.5 | not given | 27.381 | 2.5 | 23 | 10.012315 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -65,8 +64,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 16 | 56.233 | d16 | air |  |
 | 17 | -697.141 | 3 | 1.80518 / 25.43 | element 10 |
 | 18 | 266.732 | 12 | 1.62041 / 60.29 | element 11 |
-| 19 | -59.3 | 0.1 | air |  |
-| 20 | 259.666 | 7 | 1.62041 / 12 | element 12 |
+| 19 | -59.377 | 0.1 | air |  |
+| 20 | 259.666 | 7 | 1.62041 / 60.29 | element 12 |
 | 21 | -218.211 | 0.1 | air |  |
 | 22 | 68.286 | 9 | 1.62041 / 60.29 | element 13 |
 | 23 | 474.59 | 5 | air |  |
@@ -89,6 +88,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text of the patent prints "-59.3.77" for radius 19. With -59.377 all three focal lengths
+  follow to the last printed digit. It also prints 6.029 as the Abbe number of element 12. All other
+  elements of index 1.62041 have 60.29, so 60.29 is used.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

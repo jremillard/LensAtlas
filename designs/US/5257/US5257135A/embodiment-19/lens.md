@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|
 | 2 | 0 | -1.4892E-07 | -7.9441E-09 | -6.7699E-12 | 0 | 0 |
 | 3 | 0 | -2.3461E-06 | 6.4955E-09 | 2.6292E-12 | 0 | 0 |
-| 4 | 0 | -2.3299E-07 | 2.6581E-08 | 0 | 0 | 0 |
+| 4 | 0 | -2.3299E-07 | 2.6581E-08 | -6.097E-12 | 0 | 0 |
 | 5 | 0 | 1.7919E-05 | -1.3684E-07 | 4.6166E-10 | 1.3383E-12 | 2.2808E-15 |
 | 7 | 0 | -4.0149E-05 | 1.3416E-07 | 1.1024E-09 | -7.7077E-12 | 0 |
 | 8 | 0 | -5.9924E-05 | 1.2559E-07 | -1.4616E-09 | -2.6664E-12 | 0 |
@@ -92,6 +92,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text of the patent prints the exponent of A8 at surface 4 as "10^31 11". It is read as 10^-11.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

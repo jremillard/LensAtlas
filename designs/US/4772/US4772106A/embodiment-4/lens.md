@@ -11,15 +11,14 @@
 - object: infinity
 - focal_length_mm: 41.2 to 58.2
 - f_number: 4.6 to 6.6
-- half_field_deg: 0.84
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact zoom lens system". It has 5
-elements and one aspheric surface. The focal length is 41.2 to 58.2 mm at f/4.6 to 6.6, with a half
-field of 0.84 degrees. The table gives 2 positions.
+elements and one aspheric surface. The focal length is 41.2 to 58.2 mm at f/4.6 to 6.6. The table
+gives 2 positions.
 
 ## Conventions
 
@@ -34,12 +33,12 @@ field of 0.84 degrees. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d11 |
 |---|---|---|---|---|---|
-| 1 | 41.2 | 4.6 | 0.84 | 11.389 | 13.00195 |
+| 1 | 41.2 | 4.6 | not given | 11.389 | 13.00195 |
 | 2 | 58.2 | 6.6 | not given | 0.658 | 34.491902 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

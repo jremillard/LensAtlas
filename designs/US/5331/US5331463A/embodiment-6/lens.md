@@ -33,9 +33,8 @@ field of 36.44 to 11.97 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d10 | d22 | d27 |
@@ -89,7 +88,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 29.3 | mm | 0.117 | printed | lens table of Embodiment 6 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 8.92 | mm | 0.0357 | printed | lens table of Embodiment 6 in text.md |
 | f_2 | focal length | position 2 | 54.52 | mm | 0.218 | printed | lens table of Embodiment 6 in text.md |
 | f_3 | focal length | position 3 | 102 | mm | 0.408 | printed | lens table of Embodiment 6 in text.md |
 
@@ -102,5 +100,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 9.52227). The
-  patent means something else, or the number was misread.

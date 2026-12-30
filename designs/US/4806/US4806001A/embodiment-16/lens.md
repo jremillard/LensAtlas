@@ -1,4 +1,4 @@
-# Endoscope objective, 6 elements, 1 mm
+# Endoscope objective, 6 elements, 1 mm, f/2.998
 
 - lens: US4806001A/embodiment-16
 - source: US4806001A
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: not given
+- f_number: 2.998
 - half_field_deg: 60.4
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 An endoscope objective by Olympus Optical Co., Ltd. from the patent "Objective for an endoscope". It
-has 6 elements and 2 aspheric surfaces. The focal length is 1 mm, with a half field of 60.4 degrees.
+has 6 elements and 2 aspheric surfaces. The focal length is 1 mm at f/2.998, with a half field of
+60.4 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ has 6 elements and 2 aspheric surfaces. The focal length is 1 mm, with a half fi
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 60.398 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 60.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -69,7 +70,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 16 in text.md |
-| bf | paraxial focus from the last surface with power |  | 3.358 | mm | 0.0134 | printed | lens table of Embodiment 16 in text.md |
 
 ## Printed but not compared
 
@@ -77,7 +77,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints IH = 1.2469 for the height of the image at 60.398 degrees. The calculated height
+  is 1.2074 for an object at infinity and 1.2534 for one 10 mm away. An endoscope works close to the
+  object, but the text prints no distance, so the height is not compared.
+- The F-number is printed as "NNo = 2.998".
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.0768). The
-  patent means something else, or the number was misread.

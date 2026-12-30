@@ -1,4 +1,4 @@
-# Zoom lens, 11 elements, 1 to 1.167 mm, f/3.5
+# Zoom lens, 11 elements, 1 to 1.477 mm, f/3.5
 
 - lens: US4159865A/embodiment-i
 - source: US4159865A
@@ -7,19 +7,19 @@
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 1 to 1.167
+- focal_length_mm: 1 to 1.477
 - f_number: 3.5
-- half_field_deg: 21.5 to 15.85
+- half_field_deg: 43 to 31.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system". It has 11 elements and one
-aspheric surface. The focal length is 1 to 1.167 mm at f/3.5, with a half field of 21.5 to 15.85
-degrees. The table gives 2 positions.
+aspheric surface. The focal length is 1 to 1.477 mm at f/3.5, with a half field of 43 to 31.7
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,8 +39,9 @@ degrees. The table gives 2 positions.
 
 | position | focal length | F-number | half field (deg) | d8 | d22 |
 |---|---|---|---|---|---|
-| 1 | 1 | 3.5 | 21.5 | 0.8868 | 1.532387 |
-| 2 | 1.1667 | 3.5 | 15.85 | 0.5009 | 1.659951 |
+| 1 | 1 | 3.5 | 43 | 0.8868 | 1.532387 |
+| 2 | 1.1667 | 3.5 | not given | 0.5009 | 1.659951 |
+| 3 | 1.4774 | 3.5 | 31.7 | 0.04167 | 1.88103 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,6 +84,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment I in text.md |
 | f_2 | focal length | position 2 | 1.1667 | mm | 0.006 | printed | lens table of Embodiment I in text.md |
+| f_3 | focal length | position 3 | 1.4774 | mm | 0.029 | printed | lens table of Embodiment I in text.md |
 
 ## Printed but not compared
 
@@ -90,6 +92,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent calls 43 to 31.7 degrees the image angle, but they are the half field: only so the
+  image has nearly the same height at both ends (0.93 and 0.91). In the other embodiments they are
+  printed as the half angle.
+- At position 3 the focal length calculated from the table is 1.6 % shorter than the printed 1.4774.
+  The same is true for the other embodiment, so the printed spaces are kept.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

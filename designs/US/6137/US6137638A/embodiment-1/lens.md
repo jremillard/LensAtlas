@@ -1,14 +1,14 @@
 # Zoom projection lens, 12 elements, 34.08 to 42.6 mm, f/2.02 to 2.29
 
-- lens: US6137638A/lens-table-501
+- lens: US6137638A/embodiment-1
 - source: US6137638A
-- example: Lens table 501, in text.md
+- example: Embodiment 1 (Lens Data No. 1), in text.md
 - type: zoom projection lens
 - elements: 12
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 34.08 to 42.6
 - f_number: 2.02 to 2.29
 - half_field_deg: 25.8
@@ -29,7 +29,7 @@ projector apparatus". It has 12 elements with spherical surfaces only. The focal
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 3000 from surface 1.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
@@ -77,9 +77,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 34.08 | mm | 0.136 | printed | lens table of Lens table 501 in text.md |
-| f_2 | focal length | position 2 | 38.1 | mm | 0.152 | printed | lens table of Lens table 501 in text.md |
-| f_3 | focal length | position 3 | 42.6 | mm | 0.17 | printed | lens table of Lens table 501 in text.md |
+| f_1 | focal length | position 1 | 34.08 | mm | 0.136 | printed | lens table of Embodiment 1 (Lens Data No. 1) in text.md |
+| f_2 | focal length | position 2 | 38.1 | mm | 0.152 | printed | lens table of Embodiment 1 (Lens Data No. 1) in text.md |
+| f_3 | focal length | position 3 | 42.6 | mm | 0.17 | printed | lens table of Embodiment 1 (Lens Data No. 1) in text.md |
 
 ## Printed but not compared
 
@@ -87,6 +87,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the spaces are for an image 3 m in front of the lens. With that distance the
+  calculated image of position 1 is at the printed place within 0.002 mm.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

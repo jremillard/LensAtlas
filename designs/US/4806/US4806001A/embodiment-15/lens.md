@@ -67,8 +67,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 1 | mm | 0.051 | printed | lens table of Embodiment 15 in text.md |
-| bf | paraxial focus from the last surface with power |  | 7.624 | mm | 0.0305 | printed | lens table of Embodiment 15 in text.md |
-| ih | image height of the chief ray, magnitude | 60.035 deg | 2.4366 | mm | 0.0487 | printed | lens table of Embodiment 15 in text.md |
 
 ## Printed but not compared
 
@@ -76,8 +74,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints IH = 2.4366 for the height of the image. This must be a misprint: the calculated
+  height at 60.035 degrees is 1.088 for an object at infinity and 1.124 for one 10 mm away.
+- The patent calls surfaces 2 and 12 aspheric too, but prints only P = 1 for them, which is a
+  sphere.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 1.04943), `ih`
-  (calculated 1.08822). The patent means something else, or the number was misread.

@@ -31,7 +31,7 @@ aspheric surfaces. The focal length is 22.5 to 215 mm at f/4.6 to 7.2. The table
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -100,6 +100,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text says that the third lens unit begins with the aperture. That is the plane surface 14 of
+  the table.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
