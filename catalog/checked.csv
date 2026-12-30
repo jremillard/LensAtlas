@@ -35703,3 +35703,67 @@ US/6088/US6088169A/embodiment-2,ok,,
 US/6310/US6310732B1/example-1,ok,,
 US/6362/US6362924B1/embodiment-2,ok,,
 US/6362/US6362924B1/embodiment-3,ok,,
+US/10712/US10712524B2/example-1,corrected,yes,stop is marked in the table; indices are for the d line
+US/10712/US10712524B2/example-2,corrected,yes,"space after surface 19 is 0.80, was 0; A16 of surfaces 3 and 4 was missing; stop; d line; f and back focus now fit"
+US/12372/US12372741B2/table-1,ok,,
+US/12372/US12372741B2/table-10,ok,,
+US/12372/US12372741B2/table-11,ok,,
+US/12372/US12372741B2/table-2,ok,,
+US/12372/US12372741B2/table-3,ok,,
+US/12372/US12372741B2/table-4,ok,,
+US/12372/US12372741B2/table-5,ok,,
+US/12372/US12372741B2/table-6,ok,,
+US/12372/US12372741B2/table-7,ok,,
+US/12372/US12372741B2/table-8,ok,,
+US/12372/US12372741B2/table-9,ok,,
+US/12504/US12504610B2/example-1,corrected,yes,F-numbers added
+US/5880/US5880890A/table-2,ok,,
+US/5880/US5880890A/table-4,ok,,
+US/5991/US5991088A/example-1,ok,,
+US/5991/US5991088A/example-2,ok,,
+US/5991/US5991088A/example-3,ok,,
+US/5991/US5991088A/example-4,ok,,
+US/5991/US5991088A/example-5,ok,,
+US/6008/US6008947A/example-1,ok,,
+US/6008/US6008947A/example-2,ok,,
+US/6008/US6008947A/example-3,ok,,
+US/6008/US6008947A/example-4,ok,,
+US/6008/US6008947A/example-5,ok,,
+US/6008/US6008947A/example-6,ok,,
+US/6008/US6008947A/example-7,ok,,
+US/6008/US6008947A/example-8,ok,,
+US/6008/US6008947A/example-9,ok,,
+US/6084/US6084706A/relay-1-2,ok,,
+US/6152/US6152872A/objective,ok,,
+US/6152/US6152872A/relay,ok,,
+US/6646/US6646797B2/example-1,ok,,"numbers equal the text; blur of 0.6 to 1.5 um off the axis, no single wrong digit found that explains it"
+US/6646/US6646797B2/example-2,ok,,"numbers equal the text; blur of 0.9 to 1.3 um off the axis, no single wrong digit found that explains it"
+US/6646/US6646797B2/example-3,ok,,
+US/6646/US6646797B2/example-4,ok,,
+US/6646/US6646797B2/example-5,ok,,
+US/7164/US7164543B2/example-2,corrected,yes,three zoom positions instead of one; the spaces were those for 1.5 m; back focus now fits
+US/7164/US7164543B2/example-3,corrected,yes,three zoom positions instead of one; the spaces were those for 1.5 m; back focus now fits
+US/7164/US7164543B2/example-5,corrected,yes,three zoom positions; the spaces were those for 1.5 m
+US/7164/US7164543B2/table-1,corrected,yes,three zoom positions instead of one; the spaces were those for 1.5 m; back focus now fits
+US/7227/US7227693B2/embodiment-3,ok,,
+US/7233/US7233447B2/embodiment-1,corrected,yes,note on the place of the stop
+US/7233/US7233447B2/embodiment-2,corrected,yes,note on the place of the stop
+US/7365/US7365916B2/example-2,corrected,yes,space after the stop is 1.00; asphere of surface 2 was missing; two false terms on surface 1; image distances now as printed
+US/7457/US7457053B2/embodiment-1,ok,,
+US/7457/US7457053B2/embodiment-2,ok,,
+US/7626/US7626771B2/example-5,corrected,yes,d line instead of 0.4358; printed back focus copied from example 1 (total length proves it); stop
+US/7808/US7808725B2/example-1,corrected,yes,"object at 1000 mm, not infinity; last layer is glass; other focus settings in the notes"
+US/7808/US7808725B2/example-2,corrected,yes,"object at 1000 mm, not infinity; last layer is glass; other focus settings in the notes"
+US/7808/US7808725B2/example-3,corrected,yes,"object at 1000 mm, not infinity; last layer is glass; other focus settings in the notes"
+US/7808/US7808725B2/example-4,corrected,yes,"object at 1000 mm; last layer is glass; focal length 9.526, was 9.545"
+US/7830/US7830615B2/embodiment-3,corrected,yes,misprint: n1 1.88830 is 1.88300 as in embodiments 1 and 2; f and image now fit. Embodiment 4 of the patent has the same misprint
+US/9086/US9086525B2/embodiment-1,corrected,yes,the printed space is for an object at infinity
+US/9086/US9086525B2/embodiment-4,ok,,
+US/9086/US9086525B2/embodiment-5,ok,,
+US/9429/US9429736B2/embodiment-1,corrected,yes,all 12 aspheres were missing; printed with three decimals only
+US/9429/US9429736B2/embodiment-2,corrected,yes,all 12 aspheres were missing; printed with three decimals only
+US/9429/US9429736B2/embodiment-4,corrected,yes,all 12 aspheres were missing; printed with three decimals only
+US/RE29/USRE29856E/alignment,ok,,
+US/RE29/USRE29856E/printing,ok,,
+US/RE40/USRE40582E/example-6,corrected,yes,misprint: A10 is positive (rays focus to 0.006 instead of 0.23 mm). Same lens as example 8
+US/RE40/USRE40582E/example-8,corrected,yes,A10 was missing; field from the text. Same lens as example 6

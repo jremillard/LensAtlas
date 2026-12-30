@@ -43,9 +43,9 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 10,153 | 28% | 2,959 | 1894 to 2026 |
-| Conic constant, on any surface | 16,515 | 46% | 4,038 | 1974 to 2026 |
-| Even powers of r | 23,547 | 66% | 5,371 | 1975 to 2026 |
+| Spheres and planes, nothing else | 10,150 | 28% | 2,958 | 1894 to 2026 |
+| Conic constant, on any surface | 16,518 | 46% | 4,039 | 1974 to 2026 |
+| Even powers of r | 23,550 | 66% | 5,372 | 1975 to 2026 |
 | Odd powers of r | 1,554 | 4% | 422 | 1983 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
@@ -87,7 +87,7 @@ polynomials, Zernike terms and off-axis conics.
 | 2000 to 2004 | 1,089 | 14 | 2,271 | 43 | 551 | 0 | 387 | 4,355 |
 | 2005 to 2009 | 495 | 19 | 1,860 | 103 | 129 | 0 | 132 | 2,738 |
 | 2010 to 2014 | 536 | 5 | 2,927 | 182 | 9 | 0 | 10 | 3,669 |
-| 2015 to 2019 | 726 | 8 | 4,188 | 659 | 21 | 0 | 59 | 5,661 |
+| 2015 to 2019 | 723 | 8 | 4,191 | 659 | 21 | 0 | 59 | 5,661 |
 | 2020 to 2024 | 523 | 4 | 3,526 | 249 | 15 | 3 | 114 | 4,434 |
 | since 2025 | 266 | 0 | 1,336 | 143 | 0 | 24 | 35 | 1,804 |
 
@@ -109,10 +109,10 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | 1990 to 1994 | 700 | 739 | 240 | 27 | 4 | 2 | r<sup>10</sup> | r<sup>40</sup> | 2 |
 | 1995 to 1999 | 823 | 1,486 | 270 | 52 | 37 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
 | 2000 to 2004 | 1,127 | 1,337 | 499 | 59 | 42 | 3 | r<sup>10</sup> | r<sup>26</sup> | 3 |
-| 2005 to 2009 | 463 | 1,196 | 376 | 97 | 64 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
+| 2005 to 2009 | 462 | 1,197 | 376 | 97 | 64 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 402 | 1,259 | 846 | 557 | 61 | 2 | r<sup>10</sup> | r<sup>40</sup> | 6 |
-| 2015 to 2019 | 596 | 1,011 | 1,160 | 1,795 | 364 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
-| 2020 to 2024 | 218 | 449 | 403 | 1,213 | 1,512 | 111 | r<sup>16</sup> | r<sup>30</sup> | 12 |
+| 2015 to 2019 | 596 | 1,011 | 1,163 | 1,795 | 364 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
+| 2020 to 2024 | 218 | 449 | 402 | 1,214 | 1,512 | 111 | r<sup>16</sup> | r<sup>30</sup> | 12 |
 | since 2025 | 68 | 242 | 304 | 201 | 385 | 338 | r<sup>16</sup> | r<sup>30</sup> | 8 |
 
 <!-- end of orders -->
@@ -148,7 +148,7 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | Nikon | 1,406 | r<sup>10</sup> | 0 | 35 | 66% |
 | Panasonic | 642 | r<sup>12</sup> | 0 | 0 | 53% |
 | Ricoh | 640 | r<sup>10</sup> | 1 | 2 | 65% |
-| Samsung | 434 | r<sup>10</sup> | 50 | 0 | 90% |
+| Samsung | 437 | r<sup>10</sup> | 50 | 0 | 90% |
 | Hoya and Pentax | 411 | r<sup>8</sup> | 0 | 12 | 44% |
 | Kantatsu | 351 | r<sup>16</sup> | 0 | 0 | 95% |
 | Sony | 336 | r<sup>10</sup> | 0 | 21 | 44% |

@@ -31,8 +31,8 @@ There are **35,768 lenses** from 8,200 sources.
 | &emsp;3x to 6x | 2,876 | 653 | 2,223 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,617 | 190 | 1,427 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,323 | 273 | 1,050 | 7 to 37 | 0.73 to 31,804 |
-| **Camera lenses, normal field** | 4,921 | 2,357 | 2,564 | 1 to 45 | 0.12 to 3,000 |
-| &emsp;F-number not given | 293 | 136 | 157 | 1 to 23 | 0.8 to 250 |
+| **Camera lenses, normal field** | 4,921 | 2,354 | 2,567 | 1 to 45 | 0.12 to 3,000 |
+| &emsp;F-number not given | 293 | 133 | 160 | 1 to 23 | 0.8 to 250 |
 | &emsp;f/2 or faster | 1,711 | 816 | 895 | 1 to 32 | 0.12 to 300 |
 | &emsp;f/2 to f/4 | 2,330 | 1,059 | 1,271 | 1 to 37 | 0.19 to 400 |
 | &emsp;slower than f/4 | 587 | 346 | 241 | 1 to 45 | 1 to 3,000 |
@@ -70,7 +70,7 @@ There are **35,768 lenses** from 8,200 sources.
 
 | what they have | lenses |
 |---|---:|
-| even aspheres | 22,206 |
+| even aspheres | 22,209 |
 | odd aspheres | 1,344 |
 | conics | 627 |
 | Forbes polynomials | 27 |
@@ -81,8 +81,8 @@ There are **35,768 lenses** from 8,200 sources.
 | gradient index | 731 |
 | mirrors | 1,525 |
 | tilted or decentered parts | 929 |
-| several zoom or focus positions | 13,912 |
-| object at a finite distance | 5,739 |
+| several zoom or focus positions | 13,916 |
+| object at a finite distance | 5,742 |
 | infrared, beyond 2 um | 149 |
 | extreme ultraviolet | 114 |
 
