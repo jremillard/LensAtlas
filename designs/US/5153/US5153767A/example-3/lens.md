@@ -26,7 +26,7 @@ tilted facet does no harm. The table runs from the turning mirror to the drum.
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
 - Toroid: the first radius is in the YZ plane (along the scan line), the second in the XZ plane.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 780 nm.
 
 ## System
 

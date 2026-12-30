@@ -24,7 +24,7 @@ the picture. All lenses are single. From the patent "Lens system for optical bea
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at 632.8 nm.
 
 ## System
 

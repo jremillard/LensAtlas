@@ -25,7 +25,7 @@ glass, whose index changes along the axis. From Ricoh.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index is at the e line (546.1 nm).
 - Index of the gradients with the columns term and value: n(r, z) = sum of N_ij r^i z^j. The term
   N20 is the coefficient of r², N01 the one of z. r is the distance from the axis, z is measured
   from the vertex of the surface where the glass begins, positive to the right.
