@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 3.813 mm, f/2.309
+# Miniature camera lens, 7 elements, 3.799 mm, f/2.3
 
 - lens: US10288848B1/embodiment-2
 - source: US10288848B1
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.813
-- f_number: 2.309
+- focal_length_mm: 3.799
+- f_number: 2.3
 - half_field_deg: 38.25
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 3.813 mm at f/2.309, with a half field of
+7 elements and 14 aspheric surfaces. The focal length is 3.799 mm at f/2.3, with a half field of
 38.25 degrees.
 
 ## Conventions
@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.813 | mm | 0.0153 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 3.799 | mm | 0.0167 | printed | lens table of Embodiment 2 in text.md |
 | ih | image height of the chief ray, magnitude | 38.25 deg | 2.994 | mm | 0.0898 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
@@ -93,3 +93,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The focal length 3.813 mm of the first reading belongs to another embodiment. The table of values
+  prints 3.799 mm for embodiment 2; the lens table gives 3.813 mm.
+- The F-number 2.3 is the one printed for embodiment 2 in the table that compares the embodiments.

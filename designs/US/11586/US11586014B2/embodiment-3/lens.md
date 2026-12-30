@@ -1,4 +1,4 @@
-# Miniature camera lens, 4 elements, 2.168 mm, f/1.95
+# Miniature camera lens, 4 elements, 2.16 mm, f/1.949
 
 - lens: US11586014B2/embodiment-3
 - source: US11586014B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.168
-- f_number: 1.95
+- focal_length_mm: 2.16
+- f_number: 1.949
 - half_field_deg: 40
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd from the patent "Camera optical
-lens". It has 4 elements and 8 aspheric surfaces. The focal length is 2.168 mm at f/1.95, with a
+lens". It has 4 elements and 8 aspheric surfaces. The focal length is 2.16 mm at f/1.949, with a
 half field of 40 degrees.
 
 ## Conventions
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.168 | mm | 0.00867 | printed | lens table of Embodiment 3 in text.md |
+| f | focal length |  | 2.16 | mm | 0.0109 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -80,3 +80,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The focal length 2.168 mm of the first reading belongs to another embodiment. The table of values
+  prints 2.16 mm for embodiment 3; the lens table gives 2.170 mm.
+- The F-number 1.949 is the one printed for embodiment 3 in the table that compares the embodiments.

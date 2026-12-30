@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.942 mm, f/2.8
+# Miniature camera lens, 6 elements, 5.931 mm, f/2.8
 
 - lens: US11460669B2/embodiment-3
 - source: US11460669B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.942
+- focal_length_mm: 5.931
 - f_number: 2.8
 - half_field_deg: 24.2
 - wavelength_um: 0.5876
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
 including six lenses of +- +- refractive powers". It has 6 elements and 12 aspheric surfaces. The
-focal length is 5.942 mm at f/2.8, with a half field of 24.2 degrees.
+focal length is 5.931 mm at f/2.8, with a half field of 24.2 degrees.
 
 ## Conventions
 
@@ -77,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.942 | mm | 0.0238 | printed | lens table of Embodiment 3 in text.md |
+| f | focal length |  | 5.931 | mm | 0.0391 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -91,3 +91,5 @@ Materials are index / Abbe number.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
 - F-number: the patent prints only the entrance pupil diameter.
 - Surface 12: the patent prints K = -2.9865E+15. It makes the surface nearly flat outside the axis.
+- The focal length 5.942 mm of the first reading belongs to another embodiment. The table of values
+  prints 5.931 mm for embodiment 3; the lens table gives 5.965 mm.

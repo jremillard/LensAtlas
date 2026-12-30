@@ -1,4 +1,4 @@
-# Miniature camera lens, 9 elements, 5.264 mm, f/1.58
+# Miniature camera lens, 9 elements, 5.255 mm, f/1.58
 
 - lens: US11885934B2/embodiment-3
 - source: US11885934B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.264
+- focal_length_mm: 5.255
 - f_number: 1.58
 - half_field_deg: 40
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by Raytech Optical (Changzhou) Co., Ltd. from the patent "Camera optical
-lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.264 mm at f/1.58, with a
+lens". It has 9 elements and 18 aspheric surfaces. The focal length is 5.255 mm at f/1.58, with a
 half field of 40 degrees.
 
 ## Conventions
@@ -110,7 +110,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.264 | mm | 0.0211 | printed | lens table of Embodiment 3 in text.md |
+| f | focal length |  | 5.255 | mm | 0.021 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 
@@ -123,3 +123,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The focal length 5.264 mm of the first reading belongs to another embodiment. The table of values
+  prints 5.255 mm for embodiment 3; the lens table gives 5.261 mm.

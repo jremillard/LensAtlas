@@ -46,19 +46,17 @@ surfaces cancel the color errors.
 | 2 | 9.0906 | 5.5 | 1.5592 / 53.9 | element 1, diffractive, asphere |
 | 3 | -27.0268 | 4.9 | air |  |
 | 4 | 4.7619 | 3 | 1.7725 / 49.6 | element 2 |
-| 5 | 18.7624 | 0.904998 | air | diffractive, asphere |
+| 5 | 18.7624 | 0.926896 | air |  |
 
 Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 2 | 0 | -1.8541E-04 | -2.4785E-06 |
-| 5 | 0 | 1.9516E-04 | 1.9467E-04 |
+| 2 | 0 | -2.1619E-04 | -1.0554E-06 |
 
-| surface | C2 | C4 |
-|---|---|---|
-| 2 | -2.5004294E-03 | -5.9405422E-06 |
-| 5 | -2.3656679E-04 | -2.2137923E-03 |
+| surface | C2 | C4 | C6 |
+|---|---|---|---|
+| 2 | -2.3015125E-03 | -4.7697700E-05 | 2.4400147E-06 |
 
 ## Expected results
 
@@ -72,6 +70,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Only surface 2 has aspheric terms and grooves. Earlier the terms of example 4 stood here by mistake.
 - Stop: the eye point, 15 mm in front of the lens.
 - That the phase is in radians is not said. It is proven: read so, the focal lengths of examples 2
   to 4 come out within 0.001 mm.

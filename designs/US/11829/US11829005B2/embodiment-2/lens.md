@@ -1,8 +1,8 @@
 # Wide-angle lens, 8 elements, 2.757 mm, f/2.4
 
-- lens: US11829005B2/embodiment-1
+- lens: US11829005B2/embodiment-2
 - source: US11829005B2
-- example: Embodiment 1, TABLE-US-00004 in text.md
+- example: Embodiment 2, TABLE-US-00004 in text.md
 - type: wide-angle lens
 - elements: 8
 - surfaces: sphere, even asphere
