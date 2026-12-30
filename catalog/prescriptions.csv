@@ -20202,6 +20202,7 @@ US/5867/US5867326A/table-ii,1999-02-02,even asphere,even asphere,1,10,4,4 6 8 10
 US/5867/US5867326A/table-iii,1999-02-02,spheres only,sphere,0,,,,
 US/5867/US5867326A/table-v,1999-02-02,spheres only,sphere,0,,,,
 US/5870/US5870133A/embodiment-1,1999-02-09,other,cylinder or toroid,0,,,,
+US/5870/US5870133A/embodiment-2,1999-02-09,freeform,"even asphere, XY polynomial, cylinder or toroid",2,18,17,2 3 4 5 6 7 8 9 10 12 14 16 18,
 US/5870/US5870228A/table-6,1999-02-09,even asphere,"conic, even asphere",3,14,6,4 6 8 10 12 14,-1.4
 US/5870/US5870230A/embodiment-1,1999-02-09,spheres only,sphere,0,,,,
 US/5870/US5870231A/embodiment-1,1999-02-09,spheres only,sphere,0,,,,
@@ -22604,6 +22605,7 @@ US/6201/US6201561B1/example-1,2001-03-13,other,"conic, anamorphic asphere",2,10,
 US/6201/US6201561B1/example-2,2001-03-13,other,"conic, anamorphic asphere",2,10,4,4 6 8 10,2.21872e+06
 US/6201/US6201561B1/example-3,2001-03-13,other,"conic, anamorphic asphere",2,10,4,4 6 8 10,-3.75689e+06
 US/6201/US6201561B1/example-4,2001-03-13,other,"conic, anamorphic asphere",2,10,4,4 6 8 10,1.61623e+07
+US/6201/US6201561B1/example-5,2001-03-13,other,"conic, anamorphic asphere",2,10,4,4 6 8 10,-7.73905e+06
 US/6201/US6201561B1/example-6,2001-03-13,other,"conic, anamorphic asphere",2,10,4,4 6 8 10,128
 US/6201/US6201561B1/example-7,2001-03-13,other,"conic, anamorphic asphere",2,10,4,4 6 8 10,1.63e+09
 US/6201/US6201561B1/example-8,2001-03-13,other,"conic, anamorphic asphere",2,10,4,4 6 8 10,2.69217e+06
@@ -25665,6 +25667,7 @@ US/6816/US6816236B2/embodiment-2,2004-11-09,spheres only,sphere,0,,,,
 US/6816/US6816236B2/embodiment-3,2004-11-09,spheres only,sphere,0,,,,
 US/6816/US6816236B2/embodiment-4,2004-11-09,spheres only,sphere,0,,,,
 US/6816/US6816293B2/embodiment-1,2004-11-09,freeform,"conic, even asphere, XY polynomial, cylinder or toroid, diffractive",4,10,8,2 3 4 5 6 8 10,-85.2087
+US/6816/US6816293B2/embodiment-2,2004-11-09,freeform,"conic, even asphere, XY polynomial, cylinder or toroid, diffractive",4,10,8,2 3 4 5 6 8 10,-56.0992
 US/6816/US6816293B2/embodiment-3,2004-11-09,freeform,"conic, even asphere, XY polynomial, cylinder or toroid, diffractive",4,10,8,2 3 4 5 6 8 10,-46.2791
 US/6816/US6816293B2/embodiment-5,2004-11-09,freeform,"conic, even asphere, XY polynomial, cylinder or toroid, diffractive",4,10,10,2 3 4 5 6 8 10,-41.0368
 US/6816/US6816293B2/embodiment-6,2004-11-09,freeform,"conic, even asphere, XY polynomial, cylinder or toroid, diffractive",4,10,10,2 3 4 5 6 8 10,-71.1436
