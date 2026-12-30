@@ -17798,6 +17798,13 @@ US/5903/US5903400A/embodiment-2,1999-05-11,spheres only,sphere,0,,,,
 US/5905/US5905596A/table-1,1999-05-18,spheres only,sphere,0,,,,
 US/5905/US5905596A/table-2,1999-05-18,spheres only,sphere,0,,,,
 US/5905/US5905596A/table-3,1999-05-18,spheres only,sphere,0,,,,
+US/5905/US5905597A/embodiment-1,1999-05-18,other,cylinder or toroid,0,,,,
+US/5905/US5905597A/embodiment-2,1999-05-18,other,cylinder or toroid,0,,,,
+US/5905/US5905597A/embodiment-3,1999-05-18,freeform,biconic,0,,,,
+US/5905/US5905597A/embodiment-4,1999-05-18,other,cylinder or toroid,0,,,,
+US/5905/US5905597A/embodiment-5,1999-05-18,other,cylinder or toroid,0,,,,
+US/5905/US5905597A/embodiment-6,1999-05-18,other,cylinder or toroid,0,,,,
+US/5905/US5905597A/embodiment-7,1999-05-18,other,cylinder or toroid,0,,,,
 US/5907/US5907416A/table-1,1999-05-25,spheres only,sphere,0,,,,
 US/5909/US5909307A/embodiment-1,1999-06-01,spheres only,sphere,0,,,,
 US/5909/US5909307A/embodiment-2,1999-06-01,spheres only,sphere,0,,,,
@@ -17884,6 +17891,14 @@ US/5920/US5920435A/table-7,1999-07-06,spheres only,sphere,0,,,,
 US/5920/US5920435A/table-8,1999-07-06,spheres only,sphere,0,,,,
 US/5920/US5920436A/example-1,1999-07-06,spheres only,sphere,0,,,,
 US/5923/US5923478A/embodiment-3,1999-07-13,other,"even asphere, gradient index",4,12,5,4 6 8 10 12,
+US/5923/US5923479A/example-1,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
+US/5923/US5923479A/example-2,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
+US/5923/US5923479A/example-3,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
+US/5923/US5923479A/example-4,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
+US/5923/US5923479A/example-5,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
+US/5923/US5923479A/example-6,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
+US/5923/US5923479A/example-7,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
+US/5923/US5923479A/example-8,1999-07-13,even asphere,"conic, even asphere",1,10,4,4 6 8 10,-1
 US/5926/US5926316A/example-1,1999-07-20,spheres only,sphere,0,,,,
 US/5926/US5926316A/example-2,1999-07-20,spheres only,sphere,0,,,,
 US/5926/US5926321A/table-1,1999-07-20,even asphere,"conic, even asphere",4,10,4,4 6 8 10,-111184
@@ -17955,6 +17970,7 @@ US/5940/US5940218A/example-6,1999-08-17,other,"conic, anamorphic asphere",3,6,2,
 US/5940/US5940218A/example-7,1999-08-17,other,"conic, anamorphic asphere",3,6,2,4 6,-27.3218
 US/5940/US5940218A/example-8,1999-08-17,other,"conic, anamorphic asphere",3,6,2,4 6,-29.5063
 US/5940/US5940218A/example-9,1999-08-17,other,"conic, anamorphic asphere",3,6,2,4 6,-0.894536
+US/5940/US5940219A/example-1,1999-08-17,even asphere,even asphere,4,10,4,4 6 8 10,
 US/5940/US5940220A/embodiment-1,1999-08-17,spheres only,sphere,0,,,,
 US/5940/US5940220A/embodiment-2,1999-08-17,spheres only,sphere,0,,,,
 US/5940/US5940221A/example-1,1999-08-17,even asphere,even asphere,4,10,4,4 6 8 10,
@@ -18216,6 +18232,12 @@ US/5978/US5978150A/embodiment-7,1999-11-02,spheres only,sphere,0,,,,
 US/5978/US5978150A/embodiment-8,1999-11-02,spheres only,sphere,0,,,,
 US/5978/US5978150A/table-18,1999-11-02,spheres only,sphere,0,,,,
 US/5978/US5978151A/embodiment-1,1999-11-02,even asphere,"conic, even asphere",5,12,5,4 6 8 10 12,-0.4601
+US/5978/US5978152A/example-1,1999-11-02,even asphere,"conic, even asphere",4,6,2,4 6,-6.26902
+US/5978/US5978152A/example-2,1999-11-02,even asphere,"conic, even asphere",4,6,2,4 6,-5.49224
+US/5978/US5978152A/example-3,1999-11-02,even asphere,"conic, even asphere",4,6,2,4 6,-1.0329
+US/5978/US5978152A/example-4,1999-11-02,even asphere,"conic, even asphere",4,6,2,4 6,-0.988732
+US/5978/US5978152A/example-5,1999-11-02,even asphere,"conic, even asphere",4,8,3,4 6 8,-7.30379
+US/5978/US5978152A/second-embodiment,1999-11-02,even asphere,"conic, even asphere",4,6,2,4 6,-6.04953
 US/5978/US5978154A/embodiment-1,1999-11-02,other,"even asphere, gradient index",4,12,5,4 6 8 10 12,
 US/5978/US5978154A/embodiment-2,1999-11-02,other,"even asphere, gradient index",3,16,7,4 6 8 10 12 14 16,
 US/5978/US5978154A/embodiment-3,1999-11-02,other,"even asphere, gradient index",3,12,5,4 6 8 10 12,
@@ -18320,6 +18342,7 @@ US/5995/US5995295A/embodiment-5,1999-11-30,other,gradient index,0,,,,
 US/5995/US5995295A/embodiment-6,1999-11-30,other,gradient index,0,,,,
 US/5995/US5995295A/embodiment-7,1999-11-30,other,"even asphere, gradient index",1,8,3,4 6 8,
 US/5995/US5995296A/lens-table-502,1999-11-30,even asphere,"conic, even asphere",2,10,4,4 6 8 10,-3.451
+US/5995/US5995297A/embodiment-4,1999-11-30,even asphere,"conic, even asphere",2,10,4,4 6 8 10,220.6
 US/5995/US5995298A/embodiment-1,1999-11-30,even asphere,"conic, even asphere",2,10,4,4 6 8 10,13.692
 US/5995/US5995298A/embodiment-2,1999-11-30,even asphere,"conic, even asphere",1,10,4,4 6 8 10,11.3569
 US/5995/US5995298A/embodiment-3,1999-11-30,even asphere,"conic, even asphere",1,10,4,4 6 8 10,13.9561

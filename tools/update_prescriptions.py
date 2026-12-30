@@ -37,6 +37,7 @@ WORDS = {
     "cylinder": "cylinder or toroid",
     "toroid or cylinder": "cylinder or toroid",
     "toroid": "cylinder or toroid",
+    "biconic": "biconic",
     "anamorphic asphere": "anamorphic asphere",
     "toroid with asphere": "cylinder or toroid",
     "biconic with XY polynomial": "biconic",
