@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 5.95 to 28.09 mm, f/3.17 to 5.25
+# Zoom lens, 10 elements, 5.95 to 28.09 mm, f/2.9 to 5.33
 
 - lens: US7777967B2/embodiment-4
 - source: US7777967B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.95 to 28.09
-- f_number: 3.17 to 5.25
-- half_field_deg: 39.42 to 9.68
+- f_number: 2.9 to 5.33
+- half_field_deg: 39.23 to 9.55
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera device and personal digital
 assistant". It has 10 elements and 5 aspheric surfaces. The focal length is 5.95 to 28.09 mm at
-f/3.17 to 5.25, with a half field of 39.42 to 9.68 degrees. The table gives 3 positions.
+f/2.9 to 5.33, with a half field of 39.23 to 9.55 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,15 @@ f/3.17 to 5.25, with a half field of 39.42 to 9.68 degrees. The table gives 3 po
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d17 | d19 | d23 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.95 | 3.17 | 39.42 | 33.41 | 1 | 1.64 | 3.09 | 0.997797 |
+| 1 | 5.95 | 2.9 | 39.23 | 33.41 | 1 | 1.64 | 3.09 | 0.997797 |
 | 2 | 12.9 | not given | not given | 11.37 | 2.26 | 1.61 | 11.78 | 0.980703 |
-| 3 | 28.09 | 5.25 | 9.68 | 1.03 | 5.97 | 2.63 | 28.21 | 1.005123 |
+| 3 | 28.09 | 5.33 | 9.55 | 1.03 | 5.97 | 2.63 | 28.21 | 1.005123 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

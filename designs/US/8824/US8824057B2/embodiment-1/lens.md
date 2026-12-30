@@ -32,15 +32,14 @@ table gives 3 positions.
 
 - Object at infinity.
 - Stop: not marked. Surface 20 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d19 | d24 |
 |---|---|---|---|---|---|---|---|
 | 1 | 51.232 | 2.87 | 7.77 | 2.06 | 21.105581 | 22.336643 | 6 |
-| 2 | 76.363 | not given | 5.285 | 16.910997 | 15.711455 | 12.579772 | 6.3 |
+| 2 | 76.363 | 2.89 | 5.285 | 16.910997 | 15.711455 | 12.579772 | 6.3 |
 | 3 | 145.394 | 2.85 | 2.8 | 31.761994 | 2.005624 | 12.145747 | 5.588859 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.

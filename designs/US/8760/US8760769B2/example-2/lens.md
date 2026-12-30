@@ -1,4 +1,4 @@
-# Zoom lens, 5 elements, 4.485 mm, f/2.6
+# Zoom lens, 5 elements, 4.485 to 17.467 mm, f/2.605 to 5.241
 
 - lens: US8760769B2/example-2
 - source: US8760769B2
@@ -7,18 +7,19 @@
 - elements: 5
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 4.485
-- f_number: 2.6
-- half_field_deg: 31.98
+- focal_length_mm: 4.485 to 17.467
+- f_number: 2.605 to 5.241
+- half_field_deg: 31.98 to 9.11
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Optical Logic Inc. from the patent "Zoom lens". It has 5 elements and 8 aspheric
-surfaces. The focal length is 4.485 mm at f/2.6, with a half field of 31.98 degrees.
+surfaces. The focal length is 4.485 to 17.467 mm at f/2.605 to 5.241, with a half field of 31.98 to
+9.11 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,8 +34,16 @@ surfaces. The focal length is 4.485 mm at f/2.6, with a half field of 31.98 degr
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 31.98 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d4 | d8 | d13 |
+|---|---|---|---|---|---|---|
+| 1 | 4.485 | 2.605 | 31.98 | 1 | 16.3 | 3.2 |
+| 2 | 11.11 | 4.034 | 14.15 | 6.595 | 3.727 | 10.177 |
+| 3 | 17.467 | 5.241 | 9.11 | 3.17 | 1.583 | 15.747 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -43,16 +52,16 @@ surfaces. The focal length is 4.485 mm at f/2.6, with a half field of 31.98 degr
 | 1 | 18.252 | 0.8 | 1.5247 / 56.2 | element 1, asphere |
 | 2 | 8.793 | 5.13 | air | asphere |
 | 3 | infinity | 10.1 | 1.713 / 53.9 |  |
-| 4 | infinity | 1 | air |  |
+| 4 | infinity | d4 | air |  |
 | 5 | 15.773 | 1.5 | 1.585 / 29 | element 2, asphere |
 | 6 | -143.706 | 0.7 | air | asphere |
 | 7 | -9.022 | 0.7 | 1.618 / 63.4 | element 3 |
-| 8 | 21.266 | 16.3 | air |  |
+| 8 | 21.266 | d8 | air |  |
 | 9 | infinity | 0.15 | air | stop |
 | 10 | 3.837 | 2.4 | 1.497 / 81.6 | element 4, asphere |
 | 11 | -14.744 | 0.07 | air | asphere |
 | 12 | 8.788 | 0.7 | 1.585 / 29 | element 5, asphere |
-| 13 | 4.171 | 3.2 | air | asphere |
+| 13 | 4.171 | d13 | air | asphere |
 | 14 | infinity | 0.3 | 1.51633 / 64.1 |  |
 | 15 | infinity | 6.9336 | air | to the image |
 
@@ -73,8 +82,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.485 | mm | 0.0179 | printed | lens table of Example 2 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 10.331 | mm | 0.0413 | printed | lens table of Example 2 in text.md |
+| f_1 | focal length | position 1 | 4.485 | mm | 0.0179 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 11.11 | mm | 0.0444 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 17.467 | mm | 0.0699 | printed | lens table of Example 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 6.9336 | mm | 0.03 | printed | lens table of Example 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 6.9336 | mm | 0.03 | printed | lens table of Example 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 6.9336 | mm | 0.03 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -85,5 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 4, 8, 13 of the patent is variable. The lens is given at one setting only,
-  the first that the patent prints.
+- The positions were added in the second check: the printed focal length follows from the spaces at
+  each of them.
