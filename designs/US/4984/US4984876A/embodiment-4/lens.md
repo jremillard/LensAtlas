@@ -7,7 +7,7 @@
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 17.8 to 7.2
 - f_number: 1.63
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 8 elements
-with spherical surfaces only. The focal length is 17.8 to 7.2 mm at f/1.63. The table gives 2
+with spherical surfaces only. The focal length is 17.8 to 7.2 mm at f/1.63. The table gives 3
 positions.
 
 ## Conventions
@@ -32,13 +32,14 @@ positions.
 - Object at infinity.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d19 |
 |---|---|---|---|---|---|---|
-| 1 | 17.8 | 1.63 | not given | 10.38 | 2.8 | 0.2355849 |
-| 2 | 7.2 | 1.63 | not given | 1 | 14.555 | 0.2352246 |
+| 1 | 17.8 | 1.63 | not given | 10.38 | 2.8 | 0.235585 |
+| 2 | not given | 1.63 | not given | 5.53 | 10.728 | 0.235306 |
+| 3 | 7.2 | 1.63 | not given | 1 | 14.555 | 0.235225 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,7 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 17.8 | mm | 0.0712 | printed | lens table of Embodiment 4 in text.md |
-| f_2 | focal length | position 2 | 7.2 | mm | 0.051 | printed | lens table of Embodiment 4 in text.md |
+| f_3 | focal length | position 3 | 7.2 | mm | 0.051 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -85,5 +86,5 @@ Materials are index / Abbe number.
   length follows from it. No other printed number was compared by the program.
 - The patent also prints a middle position, 5.53 and 10.728 for the spaces 4 and 8, but not its
   focal length. It is left out here.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 9.1995).
-  Probably a misprint for 9.2, the value of embodiments 2 and 3.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 9.1995). The
+  patent means something else, or the number was misread.

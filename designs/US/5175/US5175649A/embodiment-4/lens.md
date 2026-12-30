@@ -7,7 +7,7 @@
 - elements: 6
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 10 to 20
 - f_number: 4 to 5
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 6 elements with
 spherical surfaces only. The focal length is 10 to 20 mm at f/4 to 5, with a half field of 23 to 12
-degrees. The table gives 2 positions.
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 5.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d12 | d14 |
 |---|---|---|---|---|---|---|
 | 1 | 10 | 4 | 23 | 16.492 | 4.894 | 1.16613 |
-| 2 | 20 | 5 | 12 | 1 | 11.932 | 1.094429 |
+| 2 | not given | not given | not given | 7.639 | 7.71 | 1.145939 |
+| 3 | 20 | 5 | 12 | 1 | 11.932 | 1.094429 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -68,7 +70,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10 | mm | 0.051 | printed | lens table of Embodiment 4 in text.md |
-| f_2 | focal length | position 2 | 20 | mm | 0.08 | printed | lens table of Embodiment 4 in text.md |
+| f_3 | focal length | position 3 | 20 | mm | 0.08 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 
@@ -84,5 +86,5 @@ Materials are index / Abbe number.
 - Stop: the patent marks this surface as the pupil.
 - Focal length: the patent prints "10 ~ 10 mm". The tele end is 20 mm, as the spaces and the field
   show.
-- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 19.87). The
-  spaces of the tele end give 19.87 mm.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 19.87). The
+  patent means something else, or the number was misread.

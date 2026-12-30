@@ -7,7 +7,7 @@
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 4.51 to 12.89
 - f_number: 2.5 to 4.5
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom optical system". It has 7 elements
-and 3 aspheric surfaces. The focal length is 4.51 to 12.89 mm at f/2.5 to 4.5. The table gives 2
+and 3 aspheric surfaces. The focal length is 4.51 to 12.89 mm at f/2.5 to 4.5. The table gives 3
 positions.
 
 ## Conventions
@@ -33,14 +33,16 @@ positions.
 
 - Object at infinity.
 - Stop: surface 7.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d19 |
 |---|---|---|---|---|---|---|
 | 1 | 4.51 | 2.5 | not given | 11.76305 | 3 | 1.682798 |
-| 2 | 12.89 | 4.5 | not given | 2 | 12.77399 | 1.688877 |
+| 2 | not given | not given | not given | 4.51981 | 7.85398 | 1.706691 |
+| 3 | 12.89 | 4.5 | not given | 2 | 12.77399 | 1.688877 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -81,7 +83,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.51 | mm | 0.018 | printed | lens table of Embodiment 3 in text.md |
-| f_2 | focal length | position 2 | 12.89 | mm | 0.0516 | printed | lens table of Embodiment 3 in text.md |
+| f_3 | focal length | position 3 | 12.89 | mm | 0.0516 | printed | lens table of Embodiment 3 in text.md |
 
 ## Printed but not compared
 

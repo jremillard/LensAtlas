@@ -7,7 +7,7 @@
 - elements: 8
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 21.7 to 11.2
 - f_number: 1.72 to 1.44
@@ -19,7 +19,7 @@
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Zoom lens system". It has 8 elements
 with spherical surfaces only. The focal length is 21.7 to 11.2 mm at f/1.72 to 1.44. The table gives
-2 positions.
+3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ with spherical surfaces only. The focal length is 21.7 to 11.2 mm at f/1.72 to 1
 
 - Object at infinity.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d19 |
 |---|---|---|---|---|---|---|
 | 1 | 21.7 | 1.72 | not given | 12.879 | 3.3 | 2.346402 |
-| 2 | 11.2 | 1.44 | not given | 1 | 12.801 | 2.346085 |
+| 2 | not given | not given | not given | 6.587 | 9.815 | 2.346197 |
+| 3 | 11.2 | 1.44 | not given | 1 | 12.801 | 2.346085 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,7 +75,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 21.7 | mm | 0.0868 | printed | lens table of Embodiment 8 in text.md |
-| f_2 | focal length | position 2 | 11.2 | mm | 0.051 | printed | lens table of Embodiment 8 in text.md |
+| f_3 | focal length | position 3 | 11.2 | mm | 0.051 | printed | lens table of Embodiment 8 in text.md |
 
 ## Printed but not compared
 

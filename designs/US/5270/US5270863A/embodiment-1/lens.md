@@ -7,7 +7,7 @@
 - elements: 5
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 10 to 16
 - f_number: 4.5 to 5.5
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 5 elements with
 spherical surfaces only. The focal length is 10 to 16 mm at f/4.5 to 5.5, with a half field of 23 to
-14.5 degrees. The table gives 2 positions.
+14.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -31,14 +31,16 @@ spherical surfaces only. The focal length is 10 to 16 mm at f/4.5 to 5.5, with a
 
 - Object at infinity.
 - Stop: surface 3.
-- Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d2 | d8 | d10 | d12 |
 |---|---|---|---|---|---|---|---|
 | 1 | 10 | 4.5 | 23 | 7.825 | 2.893 | 4.166 | 1.143571 |
-| 2 | 16 | 5.5 | 14.5 | 2.043 | 5.136 | 7.734 | 1.14247 |
+| 2 | not given | not given | not given | 5.119 | 4.508 | 5.256 | 1.143099 |
+| 3 | 16 | 5.5 | 14.5 | 2.043 | 5.136 | 7.734 | 1.14247 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -66,7 +68,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
-| f_2 | focal length | position 2 | 16 | mm | 0.064 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 16 | mm | 0.064 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
