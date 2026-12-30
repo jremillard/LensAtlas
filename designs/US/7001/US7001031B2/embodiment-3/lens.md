@@ -40,7 +40,7 @@ glass at the start joins the three colors.
 ## System
 
 - Object at a distance of 11 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 100000 in front of surface 1. The text calls the side of the chip substantially telecentric, so the middle rays start parallel to the axis.
 - Numerical aperture at the object 0.2.
 - Fields, object height in mm as (x, y): (0, 0), (0, 5.35), (0, -5.35), (7.1, 0), (7.1, 5.35),
   (7.1, -5.35).
@@ -114,7 +114,7 @@ Materials are index / Abbe number.
 - The patent gives the angles of the mirrors, counted counterclockwise, and does not say on which
   side y grows. With y growing to the other side the picture is blurred by hundreds of mm, with
   the side taken here it is sharp to 2 mm. So the angles have the other sign here.
-- Stop: the text says that it lies between the second and the third mirror and gives no place.
+- The text says that the stop lies between the second and the third mirror and gives no place.
 - Traced with light parallel to the axis in the middle of each beam: the points meet on the screen
   within 1.0 to 1.3 mm (rms diameter) at the full aperture. The magnification is 98.8 across and
   98.3 along y.
