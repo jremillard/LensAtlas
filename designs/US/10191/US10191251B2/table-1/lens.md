@@ -5,7 +5,7 @@
 - example: Table 1, TABLE-US-00001 in text.md
 - type: wide-angle lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -27,6 +27,9 @@ aspheric surfaces. The focal length is 3.984 mm at f/2, with a half field of 51.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: it adds the optical path C2 r² + C4 r⁴ in mm at the reference wavelength λ0,
+  first order. At another wavelength λ the path is multiplied by λ / λ0. The patent writes the phase
+  as (2π/λ0) (C1 r² + C2 r⁴) and does not print λ0; 0.5876 um is taken. A negative C2 focuses.
 
 ## System
 
@@ -47,7 +50,7 @@ aspheric surfaces. The focal length is 3.984 mm at f/2, with a half field of 51.
 | 5 | infinity | 1.688 | air | stop |
 | 6 | 6.640 | 1.763 | 1.44 / 94.95 | element 3 |
 | 7 | -7.810 | 2.462 | air |  |
-| 8 | -9.774 | 0.3 | 1.64 / 23.97 | element 4, asphere |
+| 8 | -9.774 | 0.3 | 1.64 / 23.97 | element 4, asphere, diffractive |
 | 9 | 9.104 | 0.45 | air | asphere |
 | 10 | 6.431 | 1.531 | 1.53 / 55.75 | element 5, asphere |
 | 11 | -6.024 | 6.186 | air | asphere |
@@ -67,6 +70,10 @@ Materials are index / Abbe number.
 | 10 | -3.68 | -4.799E-03 | 1.797E-04 | -1.512E-05 | 5.706E-07 |
 | 11 | 2.024 | 4.021E-04 | -4.327E-05 | 0 | 0 |
 
+| surface | C2 | C4 |
+|---|---|---|
+| 8 | -9.580E-04 | -3.751E-05 |
+
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -81,7 +88,8 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals. With 1.517 for 1.52 / 64.17, 1.535 for 1.53 /
-  55.75, 1.635 for 1.64 / 23.97 the focal length is 3.981 mm and the rays meet; with the printed
-  ones it is 4.062 mm. These finer indices are those of common plastics and glasses with the same
-  Abbe number, our choice.
+- The patent rounds the indices to two decimals. With them and the diffractive terms the focal
+  length is 4.017 mm instead of the 3.984 mm printed; the image plane is met within 0.02. Without
+  the diffractive terms the rays meet 0.1 too far behind.
+- The patent also prints the focal length at 850 nm (3.981 for the first, 3.876 for the second lens)
+  and an image circle of 7.54.

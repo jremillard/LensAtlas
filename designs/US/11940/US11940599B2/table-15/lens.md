@@ -1,24 +1,25 @@
-# Wide-angle lens, 7 elements, 19.36 mm
+# Telephoto lens, 7 elements, 19.36 mm, f/4.841
 
 - lens: US11940599B2/table-15
 - source: US11940599B2
 - example: Table 15, TABLE-US-00015 in text.md
-- type: wide-angle lens
+- type: telephoto lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 19.36
-- half_field_deg: 45.575
+- f_number: 4.841
+- half_field_deg: 7.568
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A wide-angle lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system".
-It has 7 elements and 10 aspheric surfaces. The focal length is 19.36 mm, with a half field of
-45.575 degrees.
+A telephoto lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system".
+It has 7 elements and 10 aspheric surfaces. The focal length is 19.36 mm at f/4.841, with a half
+field of 7.568 degrees.
 
 ## Conventions
 
@@ -32,8 +33,8 @@ It has 7 elements and 10 aspheric surfaces. The focal length is 19.36 mm, with a
 
 - Object at infinity.
 - Stop: surface 11.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 45.575 degrees.
+- F-number 4.841 (focal length divided by entrance pupil diameter).
+- Half field: 7.568 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +89,5 @@ Materials are index / Abbe number.
 - Rays in the inner 75 percent of the aperture meet within 28 micrometers (rms). Rays at the edge of
   the full aperture do not meet: the aspheric terms are printed with few digits or the aperture is
   smaller in use.
+- Table 23 prints the F-number, the full field and the image height 2.60. The 91.15 degrees there
+  are the angle 2θ of the prism, not the field.

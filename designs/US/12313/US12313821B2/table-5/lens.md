@@ -35,7 +35,7 @@ degrees.
 - Stop: surface 1.
 - F-number 2.4 (focal length divided by entrance pupil diameter).
 - Half field: 23.27 degrees.
-- Image: surface 15, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -54,8 +54,7 @@ degrees.
 | 11 | 3.59453 | 0.483 | 1.5444 / 55.82 | element 6, asphere |
 | 12 | 3.21210 | 0.3 | air | asphere |
 | 13 | infinity | 0.21 | 1.5168 / 64.20 | filter or cover glass |
-| 14 | infinity | 4.428953 | air |  |
-| 15 | infinity |  |  | image |
+| 14 | infinity | 4.431 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -89,6 +88,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 3.147 for the last distance. There the rays do not meet: they come together 4.429
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.
+- The last distance is the length A of the next table for taking pictures. When the lens is drawn
+  in, A is 0.500, total length 7.169; that setting gives no picture. The program had taken the
+  effective radius for A.

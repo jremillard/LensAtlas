@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 11.9 mm, f/1.85
+# Camera lens, 6 elements, 11.89 mm, f/1.85
 
 - lens: US9594232B2/table-3
 - source: US9594232B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 11.9
+- focal_length_mm: 11.89
 - f_number: 1.85
 - half_field_deg: 32.9
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by ABILITY ENTERPRISE CO., LTD. from the patent "Optical lens". It has 6 elements and
-12 aspheric surfaces. The focal length is 11.9 mm at f/1.85, with a half field of 32.9 degrees.
+12 aspheric surfaces. The focal length is 11.89 mm at f/1.85, with a half field of 32.9 degrees.
 
 ## Conventions
 
@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 11.9 | mm | 0.159 | printed | TABLE-US-00003 or the text next to it |
+| f | focal length |  | 11.89 | mm | 0.159 | printed | TABLE-US-00003 or the text next to it |
 | ih | image height of the chief ray, magnitude | 32.9 deg | 8 | mm | 0.16 | printed | TABLE-US-00003 or the text next to it |
 
 ## Printed but not compared
@@ -89,3 +89,6 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- Table 7 prints EFL 10.62 for this lens and 11.89 for the third one. The lens tables give 12.0 and
+  10.6, and image height and half field agree with that: the two numbers have changed places in
+  Table 7.

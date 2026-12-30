@@ -31,7 +31,7 @@ A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "
 - Object at infinity.
 - Stop: 0.05 in front of surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: image heights up to 1.86.
+- Field: not given.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,3 +88,4 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- No field and no image height are printed.

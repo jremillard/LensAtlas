@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 35.8
 - f_number: 2.85
+- half_field_deg: 16.785
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,7 +31,7 @@ system and image pickup apparatus". It has 18 elements. The focal length is 35.8
 - Object at infinity.
 - Stop: surface 18.
 - F-number 2.85 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 16.785 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

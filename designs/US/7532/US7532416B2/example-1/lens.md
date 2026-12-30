@@ -10,13 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.013
+- half_field_deg: 33.463
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Panasonic Corporation from the patent "Imaging lens, imaging unit and
-optical device". It has 3 elements and 6 aspheric surfaces. The focal length is 5.013 mm.
+optical device". It has 3 elements and 6 aspheric surfaces. The focal length is 5.013 mm, with a
+half field of 33.463 degrees.
 
 ## Conventions
 
@@ -31,7 +33,7 @@ optical device". It has 3 elements and 6 aspheric surfaces. The focal length is 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Half field: 33.463 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

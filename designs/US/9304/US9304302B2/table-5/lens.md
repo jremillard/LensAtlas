@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 2.14
 - f_number: 2
+- half_field_deg: 57
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by NIDEC SANKYO CORPORATION from the patent "Wide-angle lens". It has 3
-elements and 6 aspheric surfaces. The focal length is 2.14 mm at f/2.
+elements and 6 aspheric surfaces. The focal length is 2.14 mm at f/2, with a half field of 57
+degrees.
 
 ## Conventions
 
@@ -32,7 +34,7 @@ elements and 6 aspheric surfaces. The focal length is 2.14 mm at f/2.
 - Object at infinity.
 - Stop: surface 5.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 57 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

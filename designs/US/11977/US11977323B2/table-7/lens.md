@@ -35,7 +35,7 @@ f/2.72, with a half field of 31.13 degrees.
 - Stop: surface 9.
 - F-number 2.72 (focal length divided by entrance pupil diameter).
 - Half field: 31.13 degrees.
-- Image: surface 26, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -65,8 +65,7 @@ f/2.72, with a half field of 31.13 degrees.
 | 22 | -59.334 | 3.87 | 1.49724 / 81.6 | element 12 |
 | 23 | -29.232 | 8.77 | air |  |
 | 24 | -21.535 | 1 | 1.57470 / 49.5 | element 13 |
-| 25 | -144.181 | 20.797696 | air |  |
-| 26 | infinity |  |  | image |
+| 25 | -144.181 | 20.80 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -90,6 +89,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 29.29 for the last distance. There the rays do not meet: they come together
-  20.6937 behind the last surface, and that distance is used here. The printed one may belong to
-  another focus setting or be a misprint.
+- The last distance is the printed back focus BF 20.80. The number at the end of the table row,
+  29.29, is the effective diameter.

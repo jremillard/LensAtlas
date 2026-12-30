@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.38
 - wavelength_um: 0.5876
 - reading: program
@@ -28,7 +28,7 @@ It has 6 elements and 12 aspheric surfaces. The focal length is 1.38 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 29.56 from surface 1.
 - Stop: 0.0304 in front of surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given.
@@ -74,7 +74,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.38 | mm | 0.00558 | printed | TABLE-US-00007 or the text next to it |
+| f1 | focal length of element 1 (surfaces 1 to 2) | alone in air | -6.61 | mm | 0.0397 | printed | TABLE-US-00009 |
+| f2 | focal length of element 2 (surfaces 3 to 4) | alone in air | 2.29 | mm | 0.0137 | printed | TABLE-US-00009 |
+| f3 | focal length of element 3 (surfaces 5 to 6) | alone in air | 2.81 | mm | 0.0169 | printed | TABLE-US-00009 |
+| f4 | focal length of element 4 (surfaces 7 to 8) | alone in air | -1.58 | mm | 0.0095 | printed | TABLE-US-00009 |
+| f5 | focal length of element 5 (surfaces 9 to 10) | alone in air | 1.14 | mm | 0.0068 | printed | TABLE-US-00009 |
+| f6 | focal length of element 6 (surfaces 11 to 12) | alone in air | -3.96 | mm | 0.0238 | printed | TABLE-US-00009 |
 
 ## Printed but not compared
 
@@ -84,3 +89,11 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- This is the camera that looks at the eye through the display optics; only its own six lenses are
+  given here. The display optics in front (three lenses with folded light path in the display
+  direction) are printed in the same table, but the unit of their aspheric terms is not. The printed
+  focal length, 1.68, is that of the whole system, not of this camera. The focal length of the
+  camera, 1.38 mm, is calculated.
+- The object distance is calculated: the eye is 12.000 in front of the display optics, and these
+  make a virtual image of it 29.56 in front of surface 1. The rays then meet within 0.04 of the
+  printed image plane.

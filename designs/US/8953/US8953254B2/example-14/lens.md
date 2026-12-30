@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 1.2
 - f_number: 2
+- half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Sony Corporation from the patent "Image pickup lens and image pickup
-unit". It has 6 elements and 12 aspheric surfaces. The focal length is 1.2 mm at f/2.
+unit". It has 6 elements and 12 aspheric surfaces. The focal length is 1.2 mm at f/2, with a half
+field of 38 degrees.
 
 ## Conventions
 
@@ -30,9 +32,9 @@ unit". It has 6 elements and 12 aspheric surfaces. The focal length is 1.2 mm at
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.082 behind surface 1, as printed in the patent.
 - F-number 2 (focal length divided by entrance pupil diameter).
-- Field: not given.
+- Half field: 38 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -69,7 +71,7 @@ Materials are index / Abbe number.
 | 9 | 10.249 | 6.9918E-01 | 3.8789E+00 | -1.9715E+01 | -2.3611E+00 | 1.2132E+02 | -1.9089E+02 | -1.8788E+02 | 1.1327E+02 | 1.3734E+03 | -1.4328E+03 | 0 | 0 |
 | 10 | 0 | -9.1388E-01 | 1.104E+01 | -1.3792E+01 | -2.984E+01 | 2.9165E+01 | 4.6843E+01 | 2.0327E+01 | -3.6439E+01 | -1.9132E+02 | 1.6758E+02 | 0 | 0 |
 | 11 | -12 | 0 | -4.0942E+00 | 0 | 1.4991E+01 | 0 | -1.6541E+01 | 0 | -8.2848E+00 | 0 | 1.5871E+01 | 9.5813E-01 | 0 |
-| 12 | -4.4287 | -5.9503E-01 | -3.0076E+00 | 9.1644E+00 | -9.5689E+00 | 9.516E-01 | 0 | -4.7568E+00 | -2.8969E+00 | -1.2154E+01 | 5.3503E+00 | 0 | 0 |
+| 12 | -4.4287 | -5.9503E-01 | -3.0076E+00 | 9.1644E+00 | -9.5689E+00 | 9.516E-01 | -4.7568E+00 | 1.6317E+01 | -2.8969E+00 | -1.2154E+01 | 5.3503E+00 | 0 | 0 |
 
 ## Expected results
 
@@ -85,3 +87,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
+- In the last row of the aspheric table A8 of surface 12 was missing here and A9 had its value. With
+  both terms the rays at 30 degrees meet within 1 micrometer instead of about 60.

@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.19
 - wavelength_um: 0.5876
 - reading: program
@@ -28,11 +28,11 @@ It has 6 elements and 12 aspheric surfaces. The focal length is 1.19 mm.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 28.47 from surface 1.
 - Stop: 0.0324 in front of surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given.
-- Image: surface 15, plane.
+- Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
@@ -51,8 +51,7 @@ It has 6 elements and 12 aspheric surfaces. The focal length is 1.19 mm.
 | 11 | -0.4227 | 0.5605 | 1.647 / 19.24 | element 6, asphere |
 | 12 | -0.4125 | 0.01 | air | asphere |
 | 13 | infinity | 0.21 | 1.510 / 64.17 | filter or cover glass |
-| 14 | infinity | 0.390367 | air |  |
-| 15 | infinity |  |  | image |
+| 14 | infinity | 0.47 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -75,7 +74,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.19 | mm | 0.00618 | printed | TABLE-US-00003 or the text next to it |
+| f1 | focal length of element 1 (surfaces 1 to 2) | alone in air | -2.19 | mm | 0.0131 | printed | TABLE-US-00009 |
+| f2 | focal length of element 2 (surfaces 3 to 4) | alone in air | 2.32 | mm | 0.0139 | printed | TABLE-US-00009 |
+| f3 | focal length of element 3 (surfaces 5 to 6) | alone in air | 2.03 | mm | 0.0122 | printed | TABLE-US-00009 |
+| f4 | focal length of element 4 (surfaces 7 to 8) | alone in air | -2.41 | mm | 0.0145 | printed | TABLE-US-00009 |
+| f5 | focal length of element 5 (surfaces 9 to 10) | alone in air | 1.19 | mm | 0.0071 | printed | TABLE-US-00009 |
+| f6 | focal length of element 6 (surfaces 11 to 12) | alone in air | 1.17 | mm | 0.007 | printed | TABLE-US-00009 |
 
 ## Printed but not compared
 
@@ -85,6 +89,11 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The table prints 0.47 for the last distance. There the rays do not meet: they come together 0.3904
-  behind the last surface, and that distance is used here. The printed one may belong to another
-  focus setting or be a misprint.
+- This is the camera that looks at the eye through the display optics; only its own six lenses are
+  given here. The display optics in front (three lenses with folded light path in the display
+  direction) are printed in the same table, but the unit of their aspheric terms is not. The printed
+  focal length, 1.17, is that of the whole system, not of this camera. The focal length of the
+  camera, 1.19 mm, is calculated.
+- The object distance is calculated: the eye is 12.000 in front of the display optics, and these
+  make a virtual image of it 28.47 in front of surface 1. The rays then meet within 0.04 of the
+  printed image plane.
