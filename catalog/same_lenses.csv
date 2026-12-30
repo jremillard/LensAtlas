@@ -1007,3 +1007,42 @@ US/5986/US5986820A/example-7,US/5745/US5745300A/example-7,,left out
 US/6031/US6031561A/lens-70,US/5835/US5835280A/lens-70,,left out
 US/6055/US6055105A/example-5,US/6055/US6055105A/example-8,aspheric terms differ,kept
 US/6924/US6924936B2/table-2,US/6924/US6924936B2/table-3,air spaces differ,kept
+US/8830/US8830595B2/table-16,US/10209/US10209490B2/table-16,more digits,left out
+US/9869/US9869923B2/lens-table-1,US/20160313/US20160313535A1/example-1,,left out
+US/6295/US6295155B1/table-1,US/6295/US6295155B1/embodiment-1,,left out
+US/7522/US7522346B2/example-7,US/6728/US6728482B2/example-2,,left out
+US/7522/US7522346B2/example-10,US/6728/US6728482B2/example-5,sign of two aspheric terms of surfaces 6 and 15 differs,left out
+US/7164/US7164542B2/embodiment-1,US/6771/US6771433B2/embodiment-1,an Abbe number and the sign of A6 of surface 15 differ,left out
+US/7561/US7561342B2/example-2,US/7164/US7164543B2/example-2,one zoom position only,left out
+US/7561/US7561342B2/example-3,US/7164/US7164543B2/example-3,one zoom position only,left out
+US/7561/US7561342B2/example-5,US/7164/US7164543B2/example-5,one zoom position only,left out
+US/7561/US7561342B2/table-1,US/7164/US7164543B2/table-1,one zoom position only,left out
+US/7230/US7230772B2/embodiment-4,US/7248/US7248416B2/table-5,,left out
+US/7230/US7230772B2/table-1,US/7508/US7508594B2/table-3,a term of surface 1 is 7.546E-11 against 7.546E-15,left out
+US/7230/US7230772B2/table-6,US/7248/US7248416B2/table-9,,left out
+US/7242/US7242533B2/example-4,US/7242/US7242533B2/example-5,place of the plane surface differs,kept
+US/7372/US7372635B2/example-5,US/7453/US7453650B2/embodiment-4,,left out
+US/7450/US7450314B2/example-3,US/7450/US7450314B2/example-13,aspheric terms of surfaces 1 to 4 lost in reading,left out
+US/7450/US7450314B2/example-14,US/7450/US7450314B2/example-4,,left out
+US/7450/US7450314B2/example-15,US/7450/US7450314B2/example-5,,left out
+US/8165/US8165463B2/embodiment-5,US/7522/US7522347B2/embodiment-5,,left out
+US/8165/US8165463B2/embodiment-2,US/7535/US7535652B2/embodiment-2,,left out
+US/7841/US7841785B2/example-1,US/8000/US8000038B2/example-1,,left out
+US/7841/US7841785B2/example-3,US/8000/US8000038B2/example-3,,left out
+US/7841/US7841785B2/example-4,US/8000/US8000038B2/example-12,same lens with two more plane surfaces inside,kept
+US/8456/US8456564B2/table-27,US/8000/US8000037B2/table-23,fewer digits,left out
+US/8456/US8456564B2/table-29,US/8000/US8000037B2/table-25,fewer digits,left out
+US/8456/US8456564B2/table-31,US/8000/US8000037B2/table-27,fewer digits,left out
+US/8611/US8611017B2/embodiment-8,US/8767/US8767311B2/embodiment-8,,left out
+US/8982/US8982474B2/example-1,US/8705/US8705180B2/embodiment-1,an index is 1.6963 against 1.6968,left out
+US/8982/US8982474B2/example-4,US/8705/US8705180B2/embodiment-4,,left out
+US/9110/US9110275B2/example-1,US/8792/US8792047B2/example-2,,left out
+US/8830/US8830595B2/table-13,US/9519/US9519122B2/table-13,more digits,left out
+US/11474/US11474330B2/example-1,US/10185/US10185126B2/example-1,,left out
+US/10444/US10444474B2/embodiment-1,US/10228/US10228544B2/embodiment-1,one more plane surface,left out
+US/11899/US11899182B2/table-1,US/11231/US11231561B2/table-1,a thickness is 1.281 against 1.283,left out
+US/12754/US12754403B2/example-1,US/12461/US12461348B2/example-1,a radius is 21.263 against 21.236 and two aspheric terms are missing,left out
+US/7474/US7474472B2/example-15,US/7808/US7808721B2/example-6,two spaces differ,left out
+US/11054/US11054611B2/embodiment-2,US/11914/US11914110B2/embodiment-2,size differs,kept
+US/8659/US8659838B2/example-6,US/8427/US8427569B2/example-2,more digits,left out
+US/8659/US8659838B2/example-3,US/8427/US8427569B2/example-9,more digits,left out

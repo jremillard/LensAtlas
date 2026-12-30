@@ -1,0 +1,88 @@
+# Miniature camera lens, 7 elements, f/1.8
+
+- lens: US10139598B1/embodiment-1
+- source: US10139598B1
+- example: Embodiment 1, in text.md
+- type: miniature camera lens
+- elements: 7
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: not given
+- f_number: 1.8
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Camera optical lens". It has
+7 elements and 8 aspheric surfaces. The patent prints no focal length; the table gives 3.98 mm at f/1.8.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not given. Use surface 1. No expected value depends on it.
+- Entrance pupil diameter 2.211.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 1.643 | 0.617 | 1.5435 / 56.09 | element 1, asphere |
+| 2 | 4.427 | 0.07 | air | asphere |
+| 3 | 4.238 | 0.196 | 1.6614 / 20.41 | element 2, asphere |
+| 4 | 2.81 | 0.239 | air | asphere |
+| 5 | 7.588 | 0.296 | 1.5435 / 56.09 | element 3, asphere |
+| 6 | -13.437 | 0.077 | air | asphere |
+| 7 | -10.783 | 0.302 | 1.5435 / 56.09 | element 4, asphere |
+| 8 | -35.517 | 0.281 | air | asphere |
+| 9 | 4.476 | 0.297 | 1.6355 / 23.97 | element 5 |
+| 10 | 3.89 | 0.238 | air |  |
+| 11 | -71.948 | 0.17 | 1.847 / 56.09 | element 6 |
+| 12 | -3.332 | 0.628 | air |  |
+| 13 | -5.572 | 0.247 | 1.5348 / 55.72 | element 7 |
+| 14 | 1.884 | 0.3 | air |  |
+| 15 | infinity | 0.21 | 1.5168 / 64.17 |  |
+| 16 | infinity | 0.395 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | -0.33053 | -1.6336E-03 | 3.8867E-02 | -9.4718E-02 | 1.7233E-01 | -1.7672E-01 | 9.6654E-02 | -2.2257E-02 |
+| 2 | 12.752 | -1.4419E-01 | 1.3176E-01 | -1.1783E-02 | -1.8737E-01 | 2.2506E-01 | -1.1572E-01 | 2.0822E-02 |
+| 3 | 13.834 | -2.4882E-01 | 2.4819E-01 | -3.1171E-02 | -2.981E-01 | 3.1035E-01 | -1.0344E-01 | -1.5138E-03 |
+| 4 | 6.8667 | -1.6789E-01 | 1.4576E-01 | -3.2439E-02 | -5.4853E-02 | -3.5759E-01 | 6.4996E-01 | -3.2581E-01 |
+| 5 | 52.359 | -6.4736E-02 | -3.131E-02 | 3.0341E-01 | -1.3927E+00 | 2.5091E+00 | -2.2134E+00 | 7.7654E-01 |
+| 6 | 0 | -2.1914E-02 | -2.6972E-02 | -4.8457E-03 | -6.9702E-04 | -3.2415E-03 | 1.6851E-03 | 5.9607E-03 |
+| 7 | 0 | -2.4017E-02 | -1.0469E-03 | 4.7381E-03 | 6.6446E-03 | 1.4116E-03 | -4.1867E-04 | -3.5434E-05 |
+| 8 | 87.085 | -9.7858E-02 | 1.1621E-01 | -1.5202E-01 | 5.6626E-03 | 1.6525E-01 | -1.6007E-01 | 4.99E+00 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| bf | paraxial focus from the last surface of the table |  | 0.395 | mm | 0.08 | printed | last thickness of the lens table in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- Focal length: 3.98 mm follows from the table. The entrance pupil is this divided by the printed
+  F-number, 1.8.

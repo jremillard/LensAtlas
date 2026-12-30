@@ -1,0 +1,20 @@
+# Wide-angle optical system and endoscope
+
+- source: US9563040B2
+- kind: patent
+- country: US
+- number: 9563040
+- inventor: Masayuki Mizusawa
+- owner: Olympus Corporation
+- published: 2017-02-07
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9563040)
+
+## Lenses in this file
+
+- [example-4](example-4/lens.md)

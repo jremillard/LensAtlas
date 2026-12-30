@@ -1,0 +1,96 @@
+# Camera lens, 12 elements, 7.99 mm
+
+- lens: US7458735B2/example-2
+- source: US7458735B2
+- example: Example 2, in text.md
+- type: camera lens
+- elements: 12
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 7.99
+- f_number: not given
+- half_field_deg: not given
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A camera lens by Konica Minolta Photo Imaging, Inc. from the patent "Image-taking lens unit". It has
+12 elements and 6 aspheric surfaces. The focal length is 7.99 mm.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Field: not given in the lens table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 47.775 | 0.8 | 1.92286 / 20.9 | element 1 |
+| 2 | 20.558 | 2.45 | air |  |
+| 3 | infinity | 14 | 1.883 / 40.8 |  |
+| 4 | infinity | 0.1 | air |  |
+| 5 | 36.725 | 1.91 | 1.63854 / 55.5 | element 2 |
+| 6 | -42.803 | 0.1 | air |  |
+| 7 | 21.43 | 1.657 | 1.497 / 81.6 | element 3 |
+| 8 | 286.719 | 0.649 | air |  |
+| 9 | -382.266 | 0.8 | 1.7725 / 49.8 | element 4 |
+| 10 | 7.035 | 2 | air | asphere |
+| 11 | -7.645 | 0.7 | 1.5168 / 64.2 | element 5 |
+| 12 | 12.557 | 1.502 | 1.84666 / 23.8 | element 6 |
+| 13 | -59.208 | 11.166 | air |  |
+| 14 | infinity | 1 | air | stop |
+| 15 | 7.807 | 2.332 | 1.58913 / 61.3 | element 7, asphere |
+| 16 | -8.642 | 0.7 | 1.835 / 43 | element 8 |
+| 17 | -24.972 | 5.77 | air |  |
+| 18 | 9.133 | 3.44 | 1.48749 / 70.4 | element 9 |
+| 19 | -5.326 | 0.7 | 1.8061 / 33.3 | element 10 |
+| 20 | 54.405 | 4.24 | air |  |
+| 21 | -15.211 | 2.803 | 1.607 / 27 | element 11, asphere |
+| 22 | -18.73 | 0.8 | air | asphere |
+| 23 | 19.006 | 2.65 | 1.53048 / 55.7 | element 12, asphere |
+| 24 | 467.395 | 3.47 | air | asphere |
+| 25 | infinity | 0.5 | 1.5168 / 64.2 |  |
+| 26 | infinity | 1.034352 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 10 | 0 | -6.77992E-05 | 9.60588E-07 | 4.13441E-08 | -4.62627E-09 |
+| 15 | 0 | -1.29121E-04 | 9.18473E-07 | -7.2781E-08 | 3.0674E-09 |
+| 21 | 0 | -1.39665E-03 | 1.32784E-05 | 1.22729E-06 | 2.16702E-08 |
+| 22 | 0 | -9.70325E-04 | 1.64975E-05 | 3.44137E-08 | 1.71822E-08 |
+| 23 | 0 | -3.77574E-05 | 8.90186E-06 | -1.92777E-06 | 4.71924E-08 |
+| 24 | 0 | 2.99131E-04 | 1.06399E-05 | -2.72717E-06 | 6.27614E-08 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 7.99 | mm | 0.032 | printed | lens table of Example 2 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it. No other printed number was compared by the program.
+- The space after surface 8, 13, 22 of the patent is variable. The lens is given at one setting
+  only, the first that the patent prints.
