@@ -27,7 +27,8 @@ with spherical surfaces only. The focal length is 100 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 6. No expected value depends on it.
+- Stop: 11.31 behind surface 6, the middle of the space. The text puts the diaphragm between these
+  two surfaces.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -65,5 +66,4 @@ Materials are index / Abbe number.
 - The table prints the glasses one after the other beside the first six surfaces. They belong to the
   six elements in order: surfaces 1, 3, 5, 7, 8 and 10. So read, the focal length comes out as
   printed, and so does the table of the paraxial ray.
-- The diaphragm lies between the two inner concave surfaces.
 - The table was read by an AI from the text of the patent and traced before it was taken.

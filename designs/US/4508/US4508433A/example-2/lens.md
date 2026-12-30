@@ -27,7 +27,7 @@ elements with spherical surfaces only. The focal length is 92.71 mm. The table g
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given. Use surface 5. No expected value depends on it.
+- Stop: not given. Use surface 7. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
@@ -70,6 +70,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the diaphragm between the two movable groups, in the space behind surface 6. It
+  keeps its distance from the film. Its place is not printed.
 - The table prints the spaces D6 and D11 only for the magnification of 0.5, so only this position is
   given here. The object and image distances are calculated from the printed magnification.
 - At infinity the focal length is 100, F/4, with an image angle of 12.35 degrees.

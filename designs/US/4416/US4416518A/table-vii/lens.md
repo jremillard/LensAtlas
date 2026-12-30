@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 15 mm, f/2
+# Zoom lens, 9 elements, 15 mm, f/1.8
 
 - lens: US4416518A/table-vii
 - source: US4416518A
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 15
-- f_number: 2
-- wavelength_um: 0.5876
+- f_number: 1.8
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -23,7 +23,7 @@ single lens. It is one position of an eightfold zoom for small film formats and 
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index and Abbe number are at the e line (546.1 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -78,9 +78,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent does not name the wavelength of the indices. They are those of the e line: 1.622857
+  with the Abbe number 60.11 is the glass SK16, which has 1.62286 and 60.1 there, and 1.62041 at the
+  d line.
+- Aperture: F/1.8 is printed in the claims, with this table.
 - The patent gives a zoom range of 7.5 to 60 mm; the table is for 15 mm, the other positions are
   only a drawing.
-- The F-number 2 is the upper end of the range 1.5 to 2 in the claims.
 - C is the curvature at the vertex, lambda the conic constant K, and epsilon 2 to 5 are the terms of
   the powers 4, 6, 8 and 10. The formula itself is an image in the text; with this reading the focal
   length, the image distance and the sharpness come out right.

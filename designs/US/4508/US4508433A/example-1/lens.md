@@ -30,7 +30,7 @@ field of 6.175 degrees. The table gives 2 positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given. Use surface 5. No expected value depends on it.
+- Stop: not given. Use surface 8. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image of
@@ -75,6 +75,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the diaphragm between the two movable groups, in the space behind surface 7. It
+  keeps its distance from the film. Its place is not printed.
 - The table prints the spaces D7 and D12 only for the magnification of 1. The object distance there,
   160.128, and the image distance, 57.9275, are calculated from the printed magnification.
 - The spaces for infinity are not printed. They are calculated from three facts of the text: the

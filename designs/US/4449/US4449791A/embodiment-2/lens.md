@@ -91,6 +91,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The claim prints the radius of surface 21 as 348.245. The table is kept; the focal lengths do not
+  decide it.
 - The lens copies at a changing magnification. The patent prints the magnification and the image
   distance; the object distance is calculated from the magnification.
 - The printed aperture ratio 1:5.9 to 1:20.1 is the effective one on the image side.

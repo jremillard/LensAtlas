@@ -79,6 +79,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The claim prints the Abbe number of the third element as 25.8. The table is kept.
 - The text calls its tables a substantial description: the numbers are rounded. The table gives the
   focal lengths 70.6, 132.5, 192.9 (printed 72, 134.9, 195.8) and the lengths from the first surface
   to the image 168.1, 173.0, 162.9 (printed 169.47, 174.25, 163.89).

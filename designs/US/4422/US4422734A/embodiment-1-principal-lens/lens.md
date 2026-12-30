@@ -27,7 +27,7 @@ auxiliary lens". It has 4 elements with spherical surfaces only. The focal lengt
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 7. No expected value depends on it.
+- Stop: 4.213 behind surface 7, as printed in the patent. It lies behind the last lens.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -58,6 +58,5 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The aperture lies behind this lens, 4.213 mm behind surface 7.
 - The principal lens of the second embodiment is the same.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -100,6 +100,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Claim 16 prints the radius of surface 24 as -16.860. With it the focal lengths are 35.79, 58.97
+  and 101.96; the -16.360 of the description gives the printed ones.
 - The five groups move separately in general. The third and the fifth group move together.
 - The index of the glass behind surface 27 is printed as 1.59813. Used here: 1.59183, two digits
   changed round. With it the focal length of the last group is 38.121 (printed 38.120), and the

@@ -30,7 +30,7 @@ positions.
 - Object at infinity.
 - Stop: not given. Use surface 14. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Field: image heights up to 0.7284.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | d8 | d18 |
@@ -78,6 +78,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the text names a frame of 24 x 36 mm for a focal length of 29.7 mm at the short end. Half
+  the diagonal, 21.63 mm, is 0.7284 in the units of the table.
 - The table prints the index of a glass one line lower, beside the second surface of each element.
   So read, the focal lengths, back focal lengths and the focal length of the front group come out as
   printed.

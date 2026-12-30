@@ -29,7 +29,8 @@ system". It has 5 elements and 1 aspheric surface. The focal length is 100 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 7. No expected value depends on it.
+- Stop: 9.708 behind surface 7, the middle of the space. The text puts the diaphragm between these
+  two lenses.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -71,6 +72,4 @@ Materials are index / Abbe number.
   of the powers 4, 6 and 8 divided by 100, the focal length. The text prints how far the asphere
   departs from the sphere at 0.7 and 0.5 times the radius: 1.82 and 0.32 thousandths of the focal
   length; with this reading it comes out so in all three examples (1.82 and 0.32).
-- The diaphragm stands between the third and the last lens, behind surface 7. Its exact place is not
-  given.
 - The table was read by an AI from the text of the patent and traced before it was taken.

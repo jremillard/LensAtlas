@@ -73,7 +73,7 @@ table gives 3 positions.
 | 25 | -26 | 0.2 | air |  |
 | 26 | -365.9 | 1 | 1.8061 / 40.9 | element 16 |
 | 27 | 26.112 | 7.5 | 1.62299 / 58.2 | element 17 |
-| 28 | -60.838 | 0.2 | air |  |
+| 28 | -60.828 | 0.2 | air |  |
 | 29 | 41.996 | 7 | 1.62299 / 58.2 | element 18 |
 | 30 | 94.554 | d30 | air | to the image |
 
@@ -100,6 +100,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The radius of surface 28 is printed as -60.838 in the description and as -60.828 in claim 17. Used
+  here: -60.828. With it the focal lengths are 36.038, 57.527 and 103.033 and the image distances
+  55.000, 58.010 and 62.010, closer to the printed ones than with -60.838 (36.042, 57.533, 103.045).
 - The five groups move separately in general. The third and the fifth group move together, and the
   fourth group stands still.
 - The index of the glass behind surface 9 is printed as 177.250: 1.77250.

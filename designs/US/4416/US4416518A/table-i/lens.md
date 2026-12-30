@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 7.95 mm, f/2
+# Zoom lens, 9 elements, 7.95 mm, f/1.8
 
 - lens: US4416518A/table-i
 - source: US4416518A
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.95
-- f_number: 2
-- wavelength_um: 0.5876
+- f_number: 1.8
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
@@ -23,7 +23,7 @@ single lens. It is one position of an eightfold zoom for small film formats and 
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Refractive index and Abbe number are at the e line (546.1 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -32,7 +32,7 @@ single lens. It is one position of an eightfold zoom for small film formats and 
 - Object at infinity.
 - Stop: not given. Use surface 10. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 3.5.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -78,9 +78,16 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Claim 5 prints two numbers of the table with two digits changed round: the thickness of element 5
+  as 3.452 and the index of element 6 as 1.654317. The table is kept; focal length and image
+  distance do not decide it.
+- Field: the text gives an image with a diagonal of 7 mm for this lens.
+- The patent does not name the wavelength of the indices. They are those of the e line: 1.622857
+  with the Abbe number 60.11 is the glass SK16, which has 1.62286 and 60.1 there, and 1.62041 at the
+  d line.
+- Aperture: F/1.8 is printed in the claims, with this table.
 - The patent gives a zoom range of 7.95 to 63.5 mm; the spaces of the other positions are only a
   drawing.
-- The F-number 2 is the upper end of the range 1.5 to 2 in the claims.
 - C is the curvature at the vertex, lambda the conic constant K, and epsilon 2 to 5 are the terms of
   the powers 4, 6, 8 and 10. The formula itself is an image in the text; with this reading the focal
   length, the image distance and the sharpness come out right.

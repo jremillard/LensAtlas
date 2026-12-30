@@ -18,3 +18,4 @@
 ## Lenses in this file
 
 - [preferred-embodiment](preferred-embodiment/lens.md)
+- [both-sides-of-the-plate](both-sides-of-the-plate/lens.md)

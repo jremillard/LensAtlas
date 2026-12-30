@@ -35,7 +35,8 @@ that focuses the lens.
 ## System
 
 - Object: see the table. The distances count from surface 1.
-- Stop: not given. Use surface 6. No expected value depends on it.
+- Stop: 1.36632 behind surface 4, the middle of the space. The text puts the iris and the shutter in the
+  central air space, in front of the sliding plate.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image: surface 13, plane.
