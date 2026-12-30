@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.45
 - f_number: 1.89
-- half_field_deg: not given
+- half_field_deg: 35.16
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,9 +32,9 @@ length is 6.45 mm at f/1.89.
 ## System
 
 - Object at infinity.
-- Stop: 0.078 behind surface 2, the middle of the space.
+- Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 35.16 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -42,7 +42,7 @@ length is 6.45 mm at f/1.89.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 3.048 | 1.229 | 1.544 / 56.09 | element 1, asphere |
-| 2 | -47.254 | 0.156 | air | asphere |
+| 2 | -47.254 | 0.156 | air | stop, asphere |
 | 3 | 5.723 | 0.505 | 1.643 / 22.4 | element 2, asphere |
 | 4 | 2.863 | 0.494 | air | asphere |
 | 5 | -100 | 0.59 | 1.544 / 56.09 | element 3, asphere |
@@ -85,3 +85,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The half field is from Table 13 of the patent, which lists all five embodiments.

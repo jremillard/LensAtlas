@@ -80,6 +80,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 14.3714). The
   patent means something else, or the number was misread.
-- The patent prints A10 of surface 2 as -7.124E-08. With -7.124e-10 the image of a point is 0.3 um
-  wide per mm of focal length in place of 9, so the printed number is a misprint. The table has the
-  corrected number.
+- A10 of surface 2 is printed with the power E-08. The power E-10 is used here: real rays then focus
+  over the whole field, and with E-08 they do not.

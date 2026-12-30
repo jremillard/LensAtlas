@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.94
+- half_field_deg: 34.46
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +31,9 @@ electronic apparatus employing the same". It has 6 elements and 12 aspheric surf
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 34.46 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +41,7 @@ electronic apparatus employing the same". It has 6 elements and 12 aspheric surf
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 2.784 | 1.209 | 1.531 / 55.75 | element 1, asphere |
-| 2 | 44.569 | 0.165 | air | asphere |
+| 2 | 44.569 | 0.165 | air | stop, asphere |
 | 3 | 6.848 | 0.4 | 1.651 / 21.54 | element 2, asphere |
 | 4 | 3.391 | 1.176 | air | asphere |
 | 5 | 18.892 | 0.591 | 1.636 / 23.91 | element 3, asphere |
@@ -86,3 +86,4 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 6.861 mm follows from the table.
+- F-number and half field are from Table 12 of the patent, which lists all five embodiments.

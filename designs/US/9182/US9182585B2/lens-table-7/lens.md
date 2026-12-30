@@ -8,10 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
+- f_number: 3.763
+- half_field_deg: 80.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -28,10 +28,10 @@ elements with spherical surfaces only. The focal length is 1 mm.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Object at a distance of 21 from surface 1.
+- Stop: surface 16.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 80.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -53,7 +53,7 @@ elements with spherical surfaces only. The focal length is 1 mm.
 | 13 | -63.3015 | 0.8867 | 1.92286 / 18.9 | element 5 |
 | 14 | -2.8981 | 0.4139 | 2.0033 / 28.27 | element 6 |
 | 15 | 8.3149 | 0.0331 | air |  |
-| 16 | infinity | 0.0497 | air |  |
+| 16 | infinity | 0.0497 | air | stop |
 | 17 | infinity | 0.7858 | 1.48749 / 70.23 | element 7 |
 | 18 | -2.3952 | 0.0828 | air |  |
 | 19 | 3.6431 | 1.2605 | 1.48749 / 70.23 | element 8 |

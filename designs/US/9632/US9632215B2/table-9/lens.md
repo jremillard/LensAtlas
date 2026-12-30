@@ -5,21 +5,20 @@
 - example: Table 9, in text.md
 - type: camera lens
 - elements: 6
-- surfaces: even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.4
 - f_number: 1.8
-- half_field_deg: 35
+- half_field_deg: 35.0
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Lens module". It has 6
-elements with 12 aspheric surfaces. The focal length is 4.4 mm at f/1.8, with a half field of 35
-degrees.
+elements with aspheric surfaces. The focal length is 4.4 mm at f/1.8.
 
 ## Conventions
 
@@ -34,14 +33,14 @@ degrees.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 35 degrees.
+- Half field: 35.0 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 2.8637138 | 0.23 | 1.5441 / 56.092784 | element 1, asphere |
+| 1 | 2.8637138 | 0.23 | 1.5441 / 56.092784 | element 1, stop, asphere |
 | 2 | 2.877446 | 0.1694916 | air | asphere |
 | 3 | 2.215542 | 0.7797962 | 1.5441 / 56.092784 | element 2, asphere |
 | 4 | -5.170679 | 0.06 | air | asphere |
@@ -53,7 +52,7 @@ degrees.
 | 10 | -1.76099 | 0.1504279 | air | asphere |
 | 11 | 4.5897101 | 0.4257628 | 1.5441 / 56.092784 | element 6, asphere |
 | 12 | 1.0176819 | 0.3859835 | air | asphere |
-| 13 | infinity | 0.21 | 1.516798 / 64.1983 | filter |
+| 13 | infinity | 0.21 | 1.516798 / 64.1983 |  |
 | 14 | infinity | 0.5992088 | air |  |
 | 15 | infinity | 0.0007647 | air | to the image |
 
@@ -92,9 +91,9 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- The first column of the table of aspheric terms (Table 10) is printed one line too low: its first
-  number, 2.8637138, repeats the radius of surface 1. The numbers after it are taken as K, A4 and
-  A6; with them the lens is sharp on the axis within 1.2 um per mm of focal length, and with the
-  printed lines it is not.
-- The empty cells of A12 in Table 10 are not marked. The three numbers of the first block belong to
-  surfaces 5, 6 and 7: only this choice is sharp.
+- The front surface of the first lens stands in the line "Iris" of table 9. In the column of surface
+  1 of table 10 the radius is repeated as the conic constant and the numbers stand one line too low;
+  read this way, real rays focus. The text does not show to which surfaces the four terms of A8 and
+  A10 and the first two of A12 belong. With A8 and A10 at
+  surfaces 3 to 6 and A12 at surfaces 5 and 6 the lens is sharp on the axis within 1.2 um per mm of
+  focal length.

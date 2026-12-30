@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, f/1.9
+# Miniature camera lens, 6 elements, f/2
 
 - lens: US9547151B2/embodiment-3
 - source: US9547151B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: not given
-- f_number: 1.9
-- half_field_deg: not given
+- f_number: 2
+- half_field_deg: 33.67
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Imaging lens system and
-electronic apparatus employing the same". It has 6 elements and 12 aspheric surfaces. The patent prints no focal length; the table gives 6.83 mm at f/1.9.
+electronic apparatus employing the same". It has 6 elements and 12 aspheric surfaces. The patent prints no focal length; the table gives 6.83 mm at f/2.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ electronic apparatus employing the same". It has 6 elements and 12 aspheric surf
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter 3.597.
-- Field: not given in the lens table.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 33.67 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +41,7 @@ electronic apparatus employing the same". It has 6 elements and 12 aspheric surf
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 2.982 | 1.3 | 1.605 / 57.44 | element 1, asphere |
-| 2 | 62.275 | 0.175 | air | asphere |
+| 2 | 62.275 | 0.175 | air | stop, asphere |
 | 3 | 8.833 | 0.5 | 1.643 / 22.4 | element 2, asphere |
 | 4 | 3.427 | 0.823 | air | asphere |
 | 5 | -496.112 | 0.8 | 1.544 / 56.09 | element 3, asphere |
@@ -87,3 +87,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 6.83 mm follows from the table. The entrance pupil is this divided by the printed
   F-number, 1.899.
+- F-number and half field are from Table 12 of the patent, which lists all five embodiments.

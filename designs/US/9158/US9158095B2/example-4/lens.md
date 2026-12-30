@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.64
-- f_number: not given
+- f_number: 2.9
 - half_field_deg: 31.4
 - wavelength_um: 0.5876
 - reading: program
@@ -32,8 +32,8 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -42,7 +42,7 @@ degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 1.266 | 0.734 | 1.51 / 57.3 | element 1, asphere |
-| 2 | infinity | 0.5 | 1.52 / 64.2 |  |
+| 2 | infinity | 0.5 | 1.52 / 64.2 | stop |
 | 3 | infinity | 0.05 | 1.51 / 57 | element 2 |
 | 4 | 3.142 | 0.609 | air | asphere |
 | 5 | 60.544 | 0.835 | 1.59 / 30 | element 3, asphere |

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: not given
 - f_number: 1.9
-- half_field_deg: not given
+- half_field_deg: 33.55
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +31,9 @@ electronic apparatus employing the same". It has 6 elements and 9 aspheric surfa
 ## System
 
 - Object at infinity.
-- Stop: 0.1025 behind surface 2, the middle of the space.
+- Stop: surface 2.
 - Entrance pupil diameter 3.592.
-- Field: not given in the lens table.
+- Half field: 33.55 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -41,7 +41,7 @@ electronic apparatus employing the same". It has 6 elements and 9 aspheric surfa
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 3.039 | 1.3 | 1.544 / 56.09 | element 1, asphere |
-| 2 | 94.747 | 0.205 | air | asphere |
+| 2 | 94.747 | 0.205 | air | stop, asphere |
 | 3 | 5.238 | 0.5 | 1.643 / 22.4 | element 2, asphere |
 | 4 | 2.738 | 0.552 | air | asphere |
 | 5 | 27.918 | 0.8 | 1.544 / 56.09 | element 3, asphere |
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 6.818 mm follows from the table. The entrance pupil is this divided by the printed
   F-number, 1.898.
+- The half field is from Table 13 of the patent, which lists all five embodiments.

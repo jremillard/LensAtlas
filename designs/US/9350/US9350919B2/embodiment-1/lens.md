@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.64 to 6.14
 - f_number: 1.23 to 1.83
-- half_field_deg: 70.6
+- half_field_deg: 70.6 to 28
 - wavelength_um: 0.5876
 - reading: program
 
@@ -40,8 +40,8 @@ and 4 aspheric surfaces. The focal length is 2.64 to 6.14 mm at f/1.23 to 1.83, 
 | position | focal length | F-number | half field (deg) | d7 | d8 | d17 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 2.64 | 1.23 | 70.6 | 15.76 | 4.53 | 2.18 | 1.103342 |
-| 2 | 4.39 | 1.48 | 35.3 | 6.9 | 2.33 | 4.38 | 1.107166 |
-| 3 | 6.14 | 1.83 | 70.6 | 4.35 | 0.13 | 6.58 | 1.108253 |
+| 2 | 4.39 | 1.48 | 39.8 | 6.9 | 2.33 | 4.38 | 1.107166 |
+| 3 | 6.14 | 1.83 | 28 | 4.35 | 0.13 | 6.58 | 1.108253 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

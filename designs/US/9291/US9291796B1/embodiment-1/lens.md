@@ -32,7 +32,7 @@ has 4 elements and 8 aspheric surfaces. The focal length is 2.471 mm at f/2.4, w
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.06 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 42.55 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -81,6 +81,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
-- The patent prints A8 of surface 6 as -3.94E-03. With -0.394 the image of a point is 2.7 um wide
-  per mm of focal length in place of 214, so the printed number is a misprint. The table has the
-  corrected number.
+- A8 of surface 6 is printed with the power E-03. The power E-01 is used here: real rays then focus
+  over the whole field, and with E-03 they do not.

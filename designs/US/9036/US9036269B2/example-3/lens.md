@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 0.89
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 112.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,7 +34,7 @@ apparatus". It has 5 elements and 8 aspheric surfaces. The focal length is 0.89 
 - Object at infinity.
 - Stop: 0.15 behind surface 6, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 112.1 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: not given
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 68.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,8 +32,8 @@ It has 6 elements and 12 aspheric surfaces. The patent prints no focal length; t
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Aperture: 1.68 mm diameter at the stop.
+- Half field: 68.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,9 +62,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | 1 | -2.4546 | -1.4689E-02 | 1.8974E-03 | -1.0635E-04 | 3.3025E-06 | 0 | 0 |
 | 2 | -1.0121 | -6.0816E-04 | -8.9044E-05 | 4.1185E-05 | 3.8514E-04 | 0 | 0 |
-| 3 | 13.69 | -1.2196E-02 | 1.2422E-02 | -1.5645E-04 | -3.1952E-03 | 0 | 0 |
-| 4 | -19.04 | 2.0861E-02 | 4.1589E-02 | -2.1677E-02 | -8.8396E-03 | 9.4406E-04 | 0 |
-| 5 | 90 | 5.2776E-02 | -5.5889E-02 | 2.1256E-02 | -2.9422E-02 | 3.2519E-03 | 0 |
+| 3 | 13.69 | -1.2196E-02 | 1.2422E-02 | -1.5645E-04 | -3.1952E-03 | 9.4406E-04 | 0 |
+| 4 | -19.04 | 2.0861E-02 | 4.1589E-02 | -2.1677E-02 | -8.8396E-03 | 3.2519E-03 | 0 |
+| 5 | 90 | 5.2776E-02 | -5.5889E-02 | 2.1256E-02 | -2.9422E-02 | 0 | 0 |
 | 6 | 39.791 | -1.7665E-01 | 9.4758E-02 | -6.1702E-02 | 1.2806E-02 | 0 | 0 |
 | 8 | -4.4477 | -4.5326E-02 | 2.2416E-02 | -1.6128E-02 | 5.2871E-03 | 0 | 0 |
 | 9 | -0.32573 | 2.2606E-01 | -3.2396E-01 | 2.7331E-01 | -1.128E-01 | 1.9077E-02 | 0 |
@@ -87,5 +87,3 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 2.208 mm follows from the table.
-- The empty cells of A12 in the table of aspheric terms are not marked. The numbers are placed on
-  the surfaces where the lens is sharpest; other places are nearly as sharp.

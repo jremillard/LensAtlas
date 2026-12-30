@@ -30,7 +30,7 @@ elements with spherical surfaces only. The focal length is 6.058 mm at f/1.84, w
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 35.3 degrees.
 - Image plane at the printed distance, the last thickness.

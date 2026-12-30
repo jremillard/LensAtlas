@@ -1,4 +1,4 @@
-# Camera lens, 13 elements, 85.383 mm, f/1.84
+# Camera lens, 13 elements, 85.383 mm, f/1.835
 
 - lens: US9645353B2/table-2
 - source: US9645353B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 85.383
-- f_number: 1.84
-- half_field_deg: 14.16
+- f_number: 1.835
+- half_field_deg: 14.313
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Tamron Co., Ltd. from the patent "Optical system and image pickup apparatus". It
-has 13 elements with spherical surfaces only. The focal length is 85.383 mm at f/1.84, with a half
+has 13 elements with spherical surfaces only. The focal length is 85.383 mm at f/1.835.84, with a half
 field of 14.16 degrees.
 
 ## Conventions
@@ -32,7 +32,7 @@ field of 14.16 degrees.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 14.157 degrees.
+- Half field: 14.313 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 0.897
 - f_number: 2.98
-- half_field_deg: not given
+- half_field_deg: 110.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,9 +32,9 @@ apparatus". It has 5 elements and 6 aspheric surfaces. The focal length is 0.897
 ## System
 
 - Object at infinity.
-- Stop: 0.11182 behind surface 6, the middle of the space.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 110.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

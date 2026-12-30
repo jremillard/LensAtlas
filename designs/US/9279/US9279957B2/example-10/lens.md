@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.428
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.6
+- half_field_deg: 29.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -34,8 +34,8 @@ mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 29.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,6 +86,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** real rays do not meet with the printed terms; without A14 of surface 4
-  (printed 3.3513814E-01) they do, so that number is probably a misprint. The printed number is
-  kept.

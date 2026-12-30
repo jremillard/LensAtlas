@@ -33,7 +33,7 @@ and 5 aspheric surfaces. The focal length is 5.15 to 14.56 mm. The table gives 3
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 4.07.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d15 |
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The positions were added in the second check: the printed focal length follows from the spaces at
   each of them.
+- A16 of surfaces 9, 13 and 15 is printed as 0 in Table 6. An earlier version of this file had the
+  value of surface 5 there.
