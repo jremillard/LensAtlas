@@ -35,13 +35,13 @@ at f/3.5 to 4.6, with a half field of 52.9 to 34.5 degrees. The table gives 3 po
 - Stop: surface 12.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table for every position.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d17 | d22 |
 |---|---|---|---|---|---|---|---|
 | 1 | 10.3 | 3.5 | 52.9 | 22.07 | 1 | 11.08 | 36.529728 |
-| 2 | not given | not given | not given | 11.66 | 6.92 | 5.16 | 44.159531 |
+| 2 | 15.5 | not given | not given | 11.66 | 6.92 | 5.16 | 44.159531 |
 | 3 | 19.8 | 4.6 | 34.5 | 6.92 | 10.47 | 1.61 | 51.775181 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 10.3 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 15.5 | mm | 0.062 | printed | lens table of Embodiment 2 in text.md |
 | f_3 | focal length | position 3 | 19.8 | mm | 0.0792 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
@@ -96,4 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no focal length for position 2.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 15.3129). The
+  patent means something else, or the number was misread.

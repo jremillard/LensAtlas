@@ -1,4 +1,4 @@
-# Miniature camera lens, 2 elements, 3.511 mm
+# Miniature camera lens, 2 elements, 3.511 mm, f/2.8
 
 - lens: US7035018B2/embodiment-3
 - source: US7035018B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.511
-- f_number: not given
-- half_field_deg: 24.9
+- f_number: 2.8
+- half_field_deg: 33.6
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A miniature camera lens by Fujinon Corporation from the patent "Imaging lens". It has 2 elements and
-4 aspheric surfaces. The focal length is 3.511 mm, with a half field of 24.9 degrees.
+4 aspheric surfaces. The focal length is 3.511 mm at f/2.8, with a half field of 33.6 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ A miniature camera lens by Fujinon Corporation from the patent "Imaging lens". I
 ## System
 
 - Object at infinity.
-- Stop: 0.32 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 24.9 degrees.
+- Stop: 0.4 behind surface 2, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 33.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

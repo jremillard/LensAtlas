@@ -29,7 +29,7 @@ elements with spherical surfaces only. The focal length is 20.1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 18.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -55,7 +55,7 @@ elements with spherical surfaces only. The focal length is 20.1 mm.
 | 15 | 33.497 | 6.63 | air |  |
 | 16 | 57.461 | 5.5 | 1.78481 / 25.76 | element 9 |
 | 17 | -128.64 | 18.588 | air |  |
-| 18 | infinity | 20.39 | air |  |
+| 18 | infinity | 20.39 | air | stop |
 | 19 | -51.955 | 2.6 | 1.69104 / 54.71 | element 10 |
 | 20 | 165.48 | 7 | 1.49702 / 81.54 | element 11 |
 | 21 | -35.227 | 0.8 | air |  |

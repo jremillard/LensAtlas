@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 1 to 12.6 mm, f/1.85 to 2
+# Zoom lens, 18 elements, 1 to 12.6 mm, f/1.85
 
 - lens: US7064903B2/example-1
 - source: US7064903B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 12.6
-- f_number: 1.85 to 2
-- half_field_deg: not given
+- f_number: 1.85
+- half_field_deg: 33.05
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Lens device and shooting system". It has 18
-elements with spherical surfaces only. The focal length is 1 to 12.6 mm at f/1.85 to 2. The table
-gives 3 positions.
+elements with spherical surfaces only. The focal length is 1 to 12.6 mm at f/1.85, with a half field
+of 33.05 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +34,14 @@ gives 3 positions.
 - Stop: surface 18.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d14 | d17 | d36 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1.85 | not given | 0.07 | 4.95 | 0.22 | 0.636786 |
+| 1 | 1 | 1.85 | 33.05 | 0.07 | 4.95 | 0.22 | 0.636786 |
 | 2 | 3.25 | not given | not given | 3.17 | 1.41 | 0.65 | 0.651125 |
-| 3 | 12.6 | 2 | not given | 4.92 | 0.16 | 0.15 | 0.635219 |
+| 3 | 12.6 | not given | not given | 4.92 | 0.16 | 0.15 | 0.635219 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -105,8 +105,11 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 12.6801). The
-  patent means something else, or the number was misread.
 - Index: the patent does not say for which light it is. The glasses are in the glass catalogs with
   this index at the e line (546.1 nm), none at the d line: 1.81265 / 25.4 is the glass with 1.80519
   at the d line.
+- The patent prints the full fields 66.1, 5.4 and 1.94 degrees and the focal lengths 1, 3.25 and
+  12.6. The fields 5.4 and 1.94 do not belong to these focal lengths: with the image height of the
+  first position they fit about 13 and 36. They were left out.
+- **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 12.6801). The
+  patent means something else, or the number was misread.

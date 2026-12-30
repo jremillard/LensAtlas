@@ -11,7 +11,7 @@
 - object: finite
 - focal_length_mm: 84.532
 - f_number: 5.01
-- half_field_deg: not given
+- half_field_deg: 19
 - magnification: -0.2362
 - wavelength_um: 0.5461
 - reading: program
@@ -20,7 +20,7 @@
 
 A reproduction lens by Ricoh Company, Ltd. from the patent "Lens for reading an original, method and
 apparatus for reading an original, and image forming apparatus". It has 5 elements and one aspheric
-surface. The focal length is 84.532 mm at f/5.01.
+surface. The focal length is 84.532 mm at f/5.01, with a half field of 19 degrees.
 
 ## Conventions
 
@@ -36,7 +36,7 @@ surface. The focal length is 84.532 mm at f/5.01.
 - Object at a distance of 406.451 from surface 1.
 - Stop: surface 6.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 19 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -77,3 +77,7 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Object distance: calculated from the printed magnification, -0.2362, like the distance of the
   image.
+- Field: the patent prints the half angle and an object height Y of 152.4.
+- The patent also prints a contact glass of 3.2 in front of the object side and a cover glass of 1.0
+  (both 1.51872 at the e line) in front of the sensor, but not their distances. They are left out
+  here.

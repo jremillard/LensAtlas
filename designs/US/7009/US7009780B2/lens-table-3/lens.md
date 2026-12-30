@@ -36,13 +36,13 @@ half field of 37.17 to 11.85 degrees. The table gives 3 positions.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d5 | d13 | d18 | d19 | d27 | d34 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 14.69 | 2.85 | 37.17 | 1 | 7.94 | 6.09 | 10.45 | 29.21 | 1.300092 |
-| 2 | 28.1 | not given | not given | 16.33 | 3.7 | 1.37 | 6.44 | 39.43 | 1.35952 |
-| 3 | 53.09 | 3.57 | 11.85 | 31.63 | 1.46 | 1 | 1 | 51.02 | 1.277555 |
+| position | focal length | F-number | half field (deg) | d5 | d13 | d18 | d19 | d27 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 14.69 | 2.85 | 37.17 | 1 | 7.94 | 6.09 | 10.45 | 29.21 |
+| 2 | 28.1 | not given | not given | 16.33 | 3.7 | 1.37 | 6.44 | 39.43 |
+| 3 | 53.09 | 3.57 | 11.85 | 31.63 | 1.46 | 1 | 1 | 51.02 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,7 +83,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 31 | infinity | 2.8 | 1.54771 / 62.84 |  |
 | 32 | infinity | 0.5 | air |  |
 | 33 | infinity | 0.762 | 1.5231 / 54.49 |  |
-| 34 | infinity | d34 | air | to the image |
+| 34 | infinity | 1.3189 | air | to the image |
 
 Materials are index / Abbe number.
 
