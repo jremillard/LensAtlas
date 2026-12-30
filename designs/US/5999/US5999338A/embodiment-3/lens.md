@@ -78,3 +78,7 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - Stop: the text says that it is between the third and the fourth lens.
+- Index: the patent says that the index is at the d line, but all 6 materials are known glasses or
+  plastics that have this index at the e line (546.1 nm), and none fits the d line. For example,
+  1.51825 is the glass or plastic with 1.51633 at the d line. So the line named in the patent is
+  probably wrong. It is kept here as printed.

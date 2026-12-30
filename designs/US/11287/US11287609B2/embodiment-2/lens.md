@@ -98,7 +98,11 @@ Materials are index / Abbe number.
   of 4.00 mm at f = 4.728 mm; it looks like a misprint of a value near 80 degrees, but the right
   digits are not certain, so no field angle is given.
 - Field: the text prints this height.
-- Edge of the field: with the printed numbers no ray through the center of the stop gets there.
-  Rays that enter at more than 37.5 degrees are totally reflected at surface 15, and the largest
-  image height reached is 3.71 mm. No single misprint was found that explains it, so the table
-  stays as printed.
+- Edge of the field: with the printed numbers no ray through the center of the stop gets there. Rays
+  that enter at more than 37.5 degrees are totally reflected at surface 15, and the largest image
+  height reached is 3.71 mm. No single misprint was found that explains it, so the table stays as
+  printed.
+- Index: the patent says that the index is at the d line, but 5 of the 7 materials are known glasses
+  or plastics that have this index at 555 nm, and none fits the d line. For example, 1.5183 is the
+  glass or plastic with 1.51680 at the d line. So the line named in the patent is probably wrong. It
+  is kept here as printed.

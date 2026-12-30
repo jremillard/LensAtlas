@@ -11,27 +11,27 @@ from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 from rayoptics.raytr import trace
 from rayoptics.raytr.traceerror import TraceError
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 546.074  # nm
 STOP = 1  # not given in the patent
 EPD = 5.05 / 1.92
 HALF_FIELD = 44.0
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
-    (1.909, 0.718, (1.546, 56)),  # 1: stop
+ROWS = [  # radius (0 is flat), thickness, index at the e line
+    (1.909, 0.718, 1.546),  # 1: stop
     (6.5707, 0.061, None),
-    (6.0017, 0.22, (1.689, 18.2)),
+    (6.0017, 0.22, 1.689),
     (3.8216, 0.239, None),
-    (20.2062, 0.307, (1.537, 55.7)),  # 5
+    (20.2062, 0.307, 1.537),  # 5
     (-25.9245, 0.249, None),
-    (-35.0542, 0.271, (1.679, 19.2)),
+    (-35.0542, 0.271, 1.679),
     (87.4355, 0.378, None),
-    (15.0, 0.274, (1.641, 24)),
+    (15.0, 0.274, 1.641),
     (5.9264, 0.334, None),  # 10
-    (7.1068, 0.729, (1.57, 37.4)),
+    (7.1068, 0.729, 1.57),
     (-3.0279, 0.531, None),
-    (-18.5005, 0.38, (1.537, 55.7)),
+    (-18.5005, 0.38, 1.537),
     (1.846, 0.237, None),
-    (0.0, 0.11, (1.519, 64.2)),  # 15
+    (0.0, 0.11, 1.519),  # 15
     (0.0, 0.763, None),
 ]
 
@@ -66,7 +66,7 @@ def build(table, epd, angle=0.0, first=1):
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
     for number, (radius, thickness, glass) in enumerate(table, start=first):
-        sm.add_surface([radius, thickness, *(glass or ())])
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == STOP:
             sm.set_stop()
         if number in ASPHERES:

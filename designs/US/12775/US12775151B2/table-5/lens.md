@@ -132,3 +132,7 @@ Materials are index / Abbe number.
 - **Doubtful value** `ih` (no ray gets through): no ray gets through at this field.
 - Rays near the edge of the pupil do not reach the focus with the printed numbers and F-number. The
   aspheric terms are printed with few digits, and rounding alone can cause this.
+- Index: the patent calls the index Nd, but 4 of the 5 materials are known glasses or plastics that
+  have this index at the e line (546.1 nm), and none fits the d line. For example, 1.519 is the
+  glass or plastic with 1.51680 at the d line. So the line named in the patent is probably wrong. It
+  is kept here as printed.

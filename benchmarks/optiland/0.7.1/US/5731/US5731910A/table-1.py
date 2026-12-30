@@ -10,7 +10,7 @@ from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.546074  # um
 STOP = 1  # not given here
 
 POSITIONS = {  # entrance pupil diameter, object distance, d6, S2
@@ -27,7 +27,7 @@ POSITIONS = {  # entrance pupil diameter, object distance, d6, S2
 
 
 def rows(d6, S2):
-    """Radius, thickness, index."""
+    """Radius, thickness, index at the e line."""
     return [
         (207.09, 5.1, 1.60994),  # 1
         (-16.555, 2.9, 1.67764),

@@ -113,3 +113,7 @@ Materials are index / Abbe number.
   terms.
 - **Doubtful values** `ih_1` (calculated 18.7268), `ih_2` (calculated 20.6668), `ih_3` (calculated
   22.65): the printed height is that without distortion.
+- Index: the patent says that the index is at the d line, but 11 of the 13 materials are known
+  glasses or plastics that have this index at the e line (546.1 nm), and none fits the d line. For
+  example, 1.48914 is the glass or plastic with 1.48749 at the d line. So the line named in the
+  patent is probably wrong. It is kept here as printed.

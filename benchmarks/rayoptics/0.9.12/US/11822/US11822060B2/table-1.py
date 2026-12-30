@@ -8,26 +8,26 @@ import json
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-WAVELENGTH = 587.5618  # nm
+WAVELENGTH = 546.074  # nm
 STOP = 1  # not given in the patent
 EPD = 17 / 3.4
 
-ROWS = [  # radius (0 is flat), thickness, (index, Abbe number)
+ROWS = [  # radius (0 is flat), thickness, index at the e line
     (0.0, 0.0, None),  # 1: stop
-    (0.0, 2.525, (1.723, 29.5)),
-    (0.0, 2.525, (1.723, 29.5)),
+    (0.0, 2.525, 1.723),
+    (0.0, 2.525, 1.723),
     (0.0, 1.0, None),
-    (4.54, 1.968, (1.537, 55.7)),  # 5
+    (4.54, 1.968, 1.537),  # 5
     (-11.6, 0.058, None),
-    (321.87, 1.03, (1.621, 26)),
+    (321.87, 1.03, 1.621),
     (3.51, 1.252, None),
-    (4.11, 1.074, (1.679, 19.2)),
+    (4.11, 1.074, 1.679),
     (12.66, 0.1, None),  # 10
-    (10.14, 0.447, (1.621, 26)),
+    (10.14, 0.447, 1.621),
     (2.75, 1.342, None),
-    (6.25, 0.804, (1.547, 56.1)),
+    (6.25, 0.804, 1.547),
     (27.56, 7.567, None),
-    (0.0, 0.188, (1.519, 64.2)),  # 15
+    (0.0, 0.188, 1.519),  # 15
     (0.0, 0.68, None),
 ]
 
@@ -53,7 +53,7 @@ osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
 sm.do_apertures = False
 sm.gaps[0].thi = 1e10
 for number, (radius, thickness, glass) in enumerate(ROWS, start=1):
-    sm.add_surface([radius, thickness, *(glass or ())])
+    sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
     if number == STOP:
         sm.set_stop()
     if number in ASPHERES:

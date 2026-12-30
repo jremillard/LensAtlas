@@ -3,21 +3,21 @@
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-D = 0.5876
+WAVELENGTH = 0.555  # um
 FOCAL = 6.85
 HALF_FIELD = 37.75
 
-A = (1.546, 56)
-B = (1.677, 19.2)
-C = (1.667, 20.4)
-E = (1.57, 37.4)
-FILTER = (1.518, 64.2)
+A = 1.546
+B = 1.677
+C = 1.667
+E = 1.57
+FILTER = 1.518
 
-ROWS = [  # radius, thickness, glass
+ROWS = [  # radius, thickness, index at 555 nm
     (2.738, 0.906, A),
     (12.118, 0.067, None),
     (11.796, 0.293, A),
@@ -120,7 +120,7 @@ def build(rows, first=1, epd=0.1, angle=0.0):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == 1,
             **extra,
         )
@@ -130,7 +130,7 @@ def build(rows, first=1, epd=0.1, angle=0.0):
     lens.fields.add(y=0)
     if angle:
         lens.fields.add(y=angle)
-    lens.wavelengths.add(D, is_primary=True)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 

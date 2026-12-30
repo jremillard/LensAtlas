@@ -75,3 +75,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Index: the patent says that the index is at the d line, but 3 of the 5 materials are known glasses
+  or plastics that have this index at the e line (546.1 nm), and 1 fits the d line. For example,
+  1.5434 is the glass or plastic with 1.54072 at the d line. So the line named in the patent is
+  probably wrong. It is kept here as printed.

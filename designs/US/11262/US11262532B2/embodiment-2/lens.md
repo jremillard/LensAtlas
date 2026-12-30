@@ -108,3 +108,6 @@ Materials are index / Abbe number.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height, aspheric terms.
 - The second pair of columns headed A14 and A16 in the table is read as A18 and A20.
+- Index: the patent says that the index is at the d line, but 3 of the 5 materials are known glasses
+  or plastics that have this index at the e line (546.1 nm), and 1 fits the d line. So the line
+  named in the patent is probably wrong. It is kept here as printed.

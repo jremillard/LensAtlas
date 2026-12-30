@@ -6,28 +6,28 @@ Written by a program from lens.md, not by hand.
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-WAVELENGTH = 0.5876  # um
+WAVELENGTH = 0.555  # um
 STOP = 1  # not given in the patent
 EPD = 18.001 / 3.8
 
-ROWS = [  # radius, thickness, (index, Abbe number)
-    (5.628, 0.969, (1.498, 81.6)),  # 1: stop
+ROWS = [  # radius, thickness, index at 555 nm
+    (5.628, 0.969, 1.498),  # 1: stop
     (-34.625, 0.254, None),
-    (24.406, 0.4, (1.629, 35.7)),
+    (24.406, 0.4, 1.629),
     (8.258, 0.1, None),
-    (9.67632, 0.4, (1.537, 55.7)),  # 5
+    (9.67632, 0.4, 1.537),  # 5
     (14.0332, 0.1, None),
-    (2.98431, 0.8, (1.667, 20.4)),
+    (2.98431, 0.8, 1.667),
     (2.30738, 1.0, None),
-    (INF, 2.5, (1.518, 64.2)),
-    (INF, 11.5, (1.518, 64.2)),  # 10
-    (INF, 3.0, (1.518, 64.2)),
+    (INF, 2.5, 1.518),
+    (INF, 11.5, 1.518),  # 10
+    (INF, 3.0, 1.518),
     (INF, 0.5, None),
-    (INF, 0.21, (1.518, 64.2)),
+    (INF, 0.21, 1.518),
     (INF, 0.099, None),
 ]
 
@@ -63,7 +63,7 @@ def build(table, epd, first=1, stop=STOP):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )

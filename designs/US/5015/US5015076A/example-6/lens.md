@@ -88,3 +88,6 @@ Materials are index / Abbe number.
 - The magnification is printed from the tube to the screen, 6.35 times.
 - The distance of the screen is not printed. It is calculated from the printed magnification.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: the patent says that the index is at the d line, but 3 of the 5 materials are known glasses
+  or plastics that have this index at 543 nm, and none fits the d line. So the line named in the
+  patent is probably wrong. It is kept here as printed.

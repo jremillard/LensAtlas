@@ -124,3 +124,7 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Asphere: the exponent of the A10 of surface 10 is not readable in the text ("2.32871 x 10 1"). It
   is taken as -17, like that of surface 17.
+- Index: the patent says that the index is at the d line, but all 17 materials are known glasses or
+  plastics that have this index at the e line (546.1 nm), and none fits the d line. For example,
+  1.48915 is the glass or plastic with 1.48749 at the d line. So the line named in the patent is
+  probably wrong. It is kept here as printed.

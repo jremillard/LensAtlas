@@ -5,15 +5,15 @@ import json
 from rayoptics.elem.profiles import EvenPolynomial
 from rayoptics.environment import FieldSpec, OpticalModel, PupilSpec, WvlSpec
 
-D_NM = 587.5618
+WAVELENGTH = 555.0  # nm
 
-A = (1.546, 56.0)
-B = (1.677, 19.2)
-C = (1.667, 20.4)
-D = (1.57, 37.4)
-FILTER = (1.518, 64.2)
+A = 1.546
+B = 1.677
+C = 1.667
+D = 1.57
+FILTER = 1.518
 
-ROWS = [  # radius (0 is flat), thickness, glass
+ROWS = [  # radius (0 is flat), thickness, index at 555 nm
     (2.738, 0.906, A),
     (12.118, 0.067, None),
     (11.796, 0.293, A),
@@ -101,11 +101,11 @@ def build(rows, first=1, epd=0.1, angle=1.0):
     sm, osp = opm["seq_model"], opm["optical_spec"]
     osp["pupil"] = PupilSpec(osp, key=["object", "epd"], value=epd)
     osp["fov"] = FieldSpec(osp, key=["object", "angle"], value=angle, flds=[0.0, angle])
-    osp["wvls"] = WvlSpec([(D_NM, 1.0)], ref_wl=0)
+    osp["wvls"] = WvlSpec([(WAVELENGTH, 1.0)], ref_wl=0)
     sm.do_apertures = False
     sm.gaps[0].thi = 1e10
     for number, (radius, thickness, glass) in enumerate(rows, start=first):
-        sm.add_surface([radius, thickness, *(glass or ())])
+        sm.add_surface([radius, thickness, glass] if glass else [radius, thickness])
         if number == first:
             sm.set_stop()
         if number in ASPHERES:

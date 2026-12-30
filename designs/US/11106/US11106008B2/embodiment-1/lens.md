@@ -113,3 +113,7 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field, image
   height.
+- Index: the patent says that the index is at the d line, but 3 of the 4 materials are known glasses
+  or plastics that have this index at the e line (546.1 nm), and 1 fits the d line. For example,
+  1.7114 is the glass or plastic with 1.70591 at the d line. So the line named in the patent is
+  probably wrong. It is kept here as printed.

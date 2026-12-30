@@ -91,3 +91,7 @@ Materials are index / Abbe number.
 - This is a zoom lens. Only one position is given here, that of the Zemax file; the patent prints
   the spaces of the others.
 - Field: the plots of the patent are labelled up to this height.
+- Index: the patent says that the index is at the d line, but 6 of the 7 materials are known glasses
+  or plastics that have this index at the e line (546.1 nm), and none fits the d line. For example,
+  1.51872 is the glass or plastic with 1.51680 at the d line. So the line named in the patent is
+  probably wrong. It is kept here as printed.

@@ -88,3 +88,6 @@ Materials are index / Abbe number.
 - The distance of the screen is not printed. It is calculated from the printed magnification.
 - The paraxial image lies 0.44 mm behind the phosphor.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Index: the patent says that the index is at the d line, but 4 of the 6 materials are known glasses
+  or plastics that have this index at 543 nm, and none fits the d line. So the line named in the
+  patent is probably wrong. It is kept here as printed.

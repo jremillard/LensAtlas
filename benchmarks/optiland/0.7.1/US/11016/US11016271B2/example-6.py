@@ -3,17 +3,17 @@
 import json
 
 import numpy as np
-from optiland.materials import AbbeMaterial
+from optiland.materials import IdealMaterial
 from optiland.optic import Optic
 
 INF = np.inf
-D = 0.5875618
+WAVELENGTH = 0.546074  # um
 
-L1 = L2 = L6 = L7 = (1.546, 56.114)
-L3 = (1.679, 19.236)
-L4 = L5 = (1.646, 23.528)
+L1 = L2 = L6 = L7 = 1.546
+L3 = 1.679
+L4 = L5 = 1.646
 
-ROWS = [  # radius, thickness, glass, K, A4 to A18
+ROWS = [  # radius, thickness, index at the e line, K, A4 to A18
     (2.0068, 0.3061, L1, -3.5715, 6e-04, 1.7e-03, -3.26e-02, 5.3e-03, 2.7e-02, -2.51e-02, 9.2e-03, -1.3e-03),
     (1.7875, 0.046, None, -9.1496, -6.59e-02, -8.3e-03, 2.08e-02, 3.44e-02, -5.21e-02, 2.31e-02, -3.6e-03, 0),
     (1.5501, 0.6732, L2, -2.5622, -1.13e-01, 1.695e-01, -2.165e-01, 3.458e-01, -3.334e-01, 1.719e-01, -4.15e-02, 2.4e-03),
@@ -28,7 +28,7 @@ ROWS = [  # radius, thickness, glass, K, A4 to A18
     (-1.8272, 0.3478, None, -1.1693, 1.574e-01, -1.53e-01, 9.62e-02, -4.15e-02, 1.26e-02, -2.5e-03, 3e-04, -1e-05),
     (-4.337, 0.331, L7, -4.4446, -1.248e-01, -2.09e-02, 6.44e-02, -3.01e-02, 7e-03, -9e-04, 6e-05, -2e-06),
     (1.7397, 0.1457, None, -8.7431, -1.165e-01, 5.2e-02, -1.61e-02, 3.5e-03, -6e-04, 7e-05, -4e-06, 1e-07),
-    (INF, 0.11, (1.519, 64.166)),
+    (INF, 0.11, 1.519),
     (INF, 0.5993, None),
 ]  # fmt: skip
 
@@ -49,7 +49,7 @@ def build(rows, stop, epd, angles):
             index=i,
             radius=radius,
             thickness=thickness,
-            material=AbbeMaterial(*glass, model="buchdahl") if glass else "air",
+            material=IdealMaterial(glass) if glass else "air",
             is_stop=i == stop,
             **extra,
         )
@@ -58,7 +58,7 @@ def build(rows, stop, epd, angles):
     lens.fields.set_type("angle")
     for angle in angles:
         lens.fields.add(y=angle)
-    lens.wavelengths.add(D, is_primary=True)
+    lens.wavelengths.add(WAVELENGTH, is_primary=True)
     return lens
 
 
@@ -69,5 +69,5 @@ for number in range(1, 8):
     first = 2 * number - 2  # position in ROWS
     element = build(ROWS[first : first + 2], 1, 0.1, (0,))
     out[f"f_element{number}"] = value(element.paraxial.f2())
-out["ih"] = abs(value(lens.trace_generic(0, 1, 0, 0, D).y))
+out["ih"] = abs(value(lens.trace_generic(0, 1, 0, 0, WAVELENGTH).y))
 print(json.dumps(out))
