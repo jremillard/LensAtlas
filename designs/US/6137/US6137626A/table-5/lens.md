@@ -29,7 +29,7 @@ each other over a thin curved gap, which turns the plane of polarization, and a 
 
 - Object at infinity.
 - Stop: surface 1.
-- Entrance pupil diameter 24.82.
+- Entrance pupil diameter 25.81.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -74,5 +74,4 @@ Materials are index / Abbe number.
   times 1.3.
 - The table lists the half-wave plate as surfaces 5 and 6 without a thickness or index. It is left
   out here, so the air space around it runs from the rectifier to the next lens.
-- Aperture used here: NA 1.25. The outermost rays at 1.3 are a choice of the maker.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -27,7 +27,7 @@ from ultraviolet at 365 nm to infrared at 1.3 micrometers without focusing again
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter 2.
 - Field: not given in the text.
 - Image plane: none, the light leaves parallel. The last thickness is the one of the patent.
 
@@ -64,3 +64,4 @@ Materials are index / Abbe number.
 - That table lists the index of the d line under 365 nm. So its columns are mixed up in the patent.
 - The table gives an expansion of 9.562.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Aperture: the text says that the laser beam going in is 2 mm wide.

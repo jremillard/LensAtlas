@@ -28,7 +28,7 @@ without focusing again.
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Entrance pupil diameter 2.
 - Field: not given in the text.
 - Image plane: none, the light leaves parallel. The last thickness is the one of the patent.
 
@@ -62,3 +62,4 @@ Materials are index / Abbe number.
   706.5 nm, see text.md.
 - The table gives an expansion of 4.968.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Aperture: the text says that the laser beam going in is 2 mm wide.
