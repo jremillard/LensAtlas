@@ -23,8 +23,10 @@ tilted facet does no harm. The table runs from the turning mirror to the drum.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Toroid: the first radius is in the YZ plane (along the scan line), the second in the XZ plane. The
-  terms of the aspheric table are for the YZ plane, with r = y.
+- Toroid: y is along the scan line, x across it. Surface 3 (barrel type in the patent): the curve
+  along the line is turned about an axis parallel to y, at the distance of the radius x. Surface 4
+  (normal toroid): the circle across the line is turned about an axis parallel to x, at the distance
+  of the radius y, so its radius x stays the same along the line.
 - Refractive index is at 780 nm.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
@@ -71,5 +73,8 @@ Materials are given by their refractive index.
 - The fourth example is left out: as printed the light does not get through the first lens, and the
   misprint was not found.
 - Across the scan line the image of the turning mirror lies 106.9 mm behind the lens, with a
-  magnification of -1.24. The drum is at 99.3 mm.
+  magnification of -1.24. The drum is at 99.3 mm and the patent prints a magnification of 1.1, so
+  one of the two radii across the line may be misprinted. No single change gives both; the table
+  stays as printed. With surface 4 turned as described the light comes together 3 to 7 mm behind the
+  drum up to 43 degrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.

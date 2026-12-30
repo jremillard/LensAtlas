@@ -76,6 +76,7 @@ Materials are index / Abbe number.
 | f | focal length |  | 100 | mm | 0.4 | printed | lens table of Embodiment 6 in text.md |
 | f_I | focal length of the first lens group | surfaces 1 to 4 | -995.402 | mm | 7.96 | printed | lens table of Embodiment 6 in text.md |
 | f_In | focal length of its negative lens | surfaces 1 and 2 | -253.526 | mm | 2.03 | printed | lens table of Embodiment 6 in text.md |
+| f_IIp | focal length of the positive part of the second lens group | surfaces 9 and 10 | 86.438 | mm | 0.35 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -90,6 +91,8 @@ Materials are index / Abbe number.
 - The text names 1.0711 mm for the space after surface 4 at infinity, the table 11.0711 mm. The
   number of the table gives the printed focal length.
 - Surfaces 15 and 16 are a thin plastic layer on the glass lens.
-- For near objects the space after surface 4 changes, see the text.
+- For a near object, magnification 1/7.1, the space after surface 4 grows. The text says from 1.0711
+  to 2.143 mm. If the first number has lost a digit like that, the second may have too, so this
+  position is not filed.
 - Aperture: f/1.4 is the aperture that the text names for the invention as a whole.
 - Field: half of the 75 degrees that the text names for the invention as a whole.

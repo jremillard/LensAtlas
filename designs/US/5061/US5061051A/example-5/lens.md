@@ -88,6 +88,7 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 11.33 | mm | 0.0453 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 31.49 | mm | 0.126 | printed | lens table of Example 5 in text.md |
 | f_3 | focal length | position 3 | 86.4 | mm | 0.346 | printed | lens table of Example 5 in text.md |
+| bf_1 | back focal length, from the last surface | position 1 | 8.26 | mm | 0.03 | printed | lens table of Example 5 in text.md |
 | f_g1 | focal length, first group, surfaces 1 to 5 |  | 58.46 | mm | 0.468 | printed | lens table of Example 5 in text.md |
 | f_g2 | focal length, second group, surfaces 6 to 10 |  | -14.66 | mm | 0.117 | printed | lens table of Example 5 in text.md |
 | f_g3 | focal length, third group, surfaces 11 to 13 |  | -36.92 | mm | 0.295 | printed | lens table of Example 5 in text.md |
