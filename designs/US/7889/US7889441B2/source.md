@@ -19,3 +19,4 @@
 
 - [table-9](table-9/lens.md)
 - [example-1](example-1/lens.md)
+- [lens-table-2](lens-table-2/lens.md)

@@ -20,3 +20,6 @@
 - [lens-1](lens-1/lens.md)
 - [objective-2](objective-2/lens.md)
 - [objective-3](objective-3/lens.md)
+- [lens-table-1](lens-table-1/lens.md)
+- [lens-table-2](lens-table-2/lens.md)
+- [lens-table-3](lens-table-3/lens.md)

@@ -18,3 +18,5 @@
 ## Lenses in this file
 
 - [embodiment-6](embodiment-6/lens.md)
+- [embodiment-3](embodiment-3/lens.md)
+- [embodiment-4](embodiment-4/lens.md)

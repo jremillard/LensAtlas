@@ -1,0 +1,22 @@
+# Compact large aperture wide-angle lens and camera including compact large aperture wide-angle lens
+
+- source: US7443612B2
+- kind: patent
+- country: US
+- number: 7443612
+- inventor: Takashi Suzuki
+- owner: Fujinon Corporation
+- published: 2008-10-28
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7443612)
+
+## Lenses in this file
+
+- [table-1](table-1/lens.md)
+- [embodiment-2](embodiment-2/lens.md)
+- [table-7](table-7/lens.md)

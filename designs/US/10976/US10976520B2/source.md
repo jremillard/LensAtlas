@@ -18,3 +18,9 @@
 ## Lenses in this file
 
 - [embodiment-1](embodiment-1/lens.md)
+- [embodiment-1-lens-table-4](embodiment-1-lens-table-4/lens.md)
+- [embodiment-1-lens-table-6](embodiment-1-lens-table-6/lens.md)
+- [embodiment-1-lens-table-13](embodiment-1-lens-table-13/lens.md)
+- [embodiment-1-lens-table-14](embodiment-1-lens-table-14/lens.md)
+- [embodiment-1-lens-table-15](embodiment-1-lens-table-15/lens.md)
+- [embodiment-1-lens-table-17](embodiment-1-lens-table-17/lens.md)

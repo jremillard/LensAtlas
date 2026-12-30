@@ -25,3 +25,4 @@
 - [embodiment-9](embodiment-9/lens.md)
 - [embodiment-11](embodiment-11/lens.md)
 - [embodiment-12](embodiment-12/lens.md)
+- [embodiment-2](embodiment-2/lens.md)

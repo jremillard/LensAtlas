@@ -1,0 +1,90 @@
+# Telephoto lens, 7 elements, 39.241 mm, f/2.92
+
+- lens: US8797659B2/example-4
+- source: US8797659B2
+- example: Example 4, in text.md
+- type: telephoto lens
+- elements: 7
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: infinity
+- focal_length_mm: 39.241
+- f_number: 2.92
+- half_field_deg: 2
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A telephoto lens by Konica Minolta Optics, Inc. from the patent "Macro lens and imaging apparatus".
+It has 7 elements and 4 aspheric surfaces. The focal length is 39.241 mm at f/2.92, with a half
+field of 2 degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Index and Abbe number are at the d line (587.6 nm).
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: not marked. Surface 3 is the only plane surface in air, so it is taken as the stop.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 2.0 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -26.216 | 2 | 1.497 / 81.61 | element 1, asphere |
+| 2 | -26.742 | 38.073 | air | asphere |
+| 3 | infinity | 0.6 | air | stop |
+| 4 | 12.679 | 4.501 | 1.72916 / 54.66 | element 2 |
+| 5 | -104.766 | 1.019 | air |  |
+| 6 | -57.168 | 0.8 | 1.68893 / 31.16 | element 3 |
+| 7 | 16.626 | 2.298 | air |  |
+| 8 | -61.949 | 1.306 | 1.58313 / 59.38 | element 4, asphere |
+| 9 | -32.364 | 6.131 | air | asphere |
+| 10 | -31.472 | 1.95 | 1.90366 / 31.31 | element 5 |
+| 11 | -17.916 | 1.707 | air |  |
+| 12 | -16.501 | 0.8 | 1.68893 / 31.16 | element 6 |
+| 13 | 27.828 | 2.739 | air |  |
+| 14 | 33.012 | 3.502 | 1.90366 / 31.31 | element 7 |
+| 15 | -84.494 | 12.231 | air |  |
+| 16 | infinity | 4 | 1.5168 / 64.2 |  |
+| 17 | infinity | -0.273588 | air | to the image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 1 | 0 | -2.45079E-05 | 9.43548E-08 | 3.1755E-10 | -1.3482E-12 |
+| 2 | 0 | -2.28821E-05 | 1.00645E-07 | 1.66808E-10 | -8.57696E-13 |
+| 8 | 0 | -5.59147E-05 | 4.42255E-06 | 6.14128E-08 | -6.33674E-10 |
+| 9 | 0 | 6.32831E-05 | 4.92341E-06 | 5.06627E-08 | 3.73122E-11 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 39.241 | mm | 0.157 | printed | lens table of Example 4 in text.md |
+| bf | paraxial focus from the last surface of the table |  | 1 | mm | 0.051 | printed | lens table of Example 4 in text.md |
+
+## Printed but not compared
+
+- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table was read by a program and not by a person. The lens was taken because the printed focal
+  length follows from it, at every position if there are several, and because another printed number
+  agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated -0.273588). The
+  patent means something else, or the number was misread.
+- The space after surface 2, 9 of the patent is variable. The lens is given at one setting only, the
+  first that the patent prints.

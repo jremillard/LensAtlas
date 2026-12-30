@@ -27,3 +27,5 @@
 - [example-8](example-8/lens.md)
 - [example-9](example-9/lens.md)
 - [example-10](example-10/lens.md)
+- [table-1](table-1/lens.md)
+- [table-2](table-2/lens.md)

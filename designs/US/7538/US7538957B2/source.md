@@ -1,0 +1,20 @@
+# Photographing optical system and image pickup apparatus including the same
+
+- source: US7538957B2
+- kind: patent
+- country: US
+- number: 7538957
+- inventor: Hiroshi Endo
+- owner: Canon Kabushiki Kaisha
+- published: 2009-05-26
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7538957)
+
+## Lenses in this file
+
+- [example-4](example-4/lens.md)

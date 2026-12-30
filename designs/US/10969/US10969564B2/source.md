@@ -20,3 +20,4 @@
 - [data-2](data-2/lens.md)
 - [data-4](data-4/lens.md)
 - [data-5](data-5/lens.md)
+- [lens-table-3](lens-table-3/lens.md)

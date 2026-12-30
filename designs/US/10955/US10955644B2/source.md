@@ -57,3 +57,4 @@
 - [example-54](example-54/lens.md)
 - [example-55](example-55/lens.md)
 - [example-56](example-56/lens.md)
+- [example-51](example-51/lens.md)

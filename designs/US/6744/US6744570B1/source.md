@@ -20,3 +20,4 @@
 - [library-a](library-a/lens.md)
 - [library-b](library-b/lens.md)
 - [library-c](library-c/lens.md)
+- [example-4](example-4/lens.md)

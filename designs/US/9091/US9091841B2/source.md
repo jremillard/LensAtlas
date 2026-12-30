@@ -1,0 +1,22 @@
+# Zooming optical system, optical apparatus having the zooming optical system, and method for manufacturing zooming optical system
+
+- source: US9091841B2
+- kind: patent
+- country: US
+- number: 9091841
+- inventor: Tomoki Ito
+- owner: Nikon Corporation
+- published: 2015-07-28
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9091841)
+
+## Lenses in this file
+
+- [table-1](table-1/lens.md)
+- [example-2](example-2/lens.md)
+- [example-3](example-3/lens.md)
