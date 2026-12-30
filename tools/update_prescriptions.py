@@ -114,7 +114,7 @@ def term(name):
         return "XY polynomial", sum(int(g) for g in match.groups() if g)
     if match := re.fullmatch(r"Z(\d+)", name):
         return "Zernike", None
-    if name in ("Kx", "Ky"):
+    if name in ("Kx", "Ky", "Ke"):
         return "conic", 2
     if name in ("AR", "BR", "CR", "DR"):
         return "anamorphic asphere", 4 + 2 * "ABCD".index(name[0])
