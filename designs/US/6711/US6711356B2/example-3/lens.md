@@ -16,7 +16,7 @@
 ## Description
 
 A viewfinder by Minolta Co., Ltd. from the patent "Real-image variable-magnification viewfinder". It
-has 9 elements, 7 of the surfaces are aspheric. The angular magnification is 0.313 to 2.02. The
+has 9 elements, 8 of the surfaces are aspheric. The angular magnification is 0.313 to 2.02. The
 table gives 2 positions.
 
 ## Conventions
@@ -60,20 +60,21 @@ table gives 2 positions.
 | 14 | 9.7316 | 24.0334 | 1.49329 / 57.82 | element 8 |
 | 15 | infinity | 0.3 | air |  |
 | 16 | 12.3579 | 1.65 | 1.49329 / 57.82 | element 9 |
-| 17 | -37.4822 | 11 | air |  |
+| 17 | -37.4822 | 11 | air | asphere |
 | 18 | infinity | 0 | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 1 | 3.418 | 3.0567E-04 | -1.8229E-05 |
-| 2 | -4.74377 | 4.6384E-04 | -2.4408E-05 |
-| 3 | -0.876847 | -1.413E-04 | 1.2927E-04 |
-| 4 | -4.49987 | 1.44005E-03 | -1.3152E-04 |
-| 5 | -6.34506 | 2.03638E-03 | 8.8331E-07 |
-| 6 | -3.20362 | -9.919E-04 | 2.6123E-04 |
-| 7 | 2.33942 | 3.9883E-04 | 1.1145E-04 |
+| surface | K | A4 | A6 | A8 | A12 |
+|---|---|---|---|---|---|
+| 1 | 3.418 | 3.0567E-04 | -1.8229E-05 | 4.9808E-07 | 0 |
+| 2 | -4.74377 | 4.6384E-04 | -2.4408E-05 | 6.3435E-07 | 0 |
+| 3 | -0.876847 | -1.413E-04 | 1.2927E-04 | -3.9191E-06 | 6E-09 |
+| 4 | -4.49987 | 1.44005E-03 | -1.3152E-04 | 1.1902E-05 | 0 |
+| 5 | -6.34506 | 2.03638E-03 | 8.8331E-07 | 8.2896E-07 | 0 |
+| 6 | -3.20362 | -9.919E-04 | 2.6123E-04 | -1.2871E-05 | 0 |
+| 7 | 2.33942 | 3.9883E-04 | 1.1145E-04 | -1.3402E-05 | 0 |
+| 17 | 0.4 | 2.1716E-04 | 2.4847E-06 | -7.9278E-08 | 0 |
 
 ## Expected results
 

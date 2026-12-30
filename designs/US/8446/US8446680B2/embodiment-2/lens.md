@@ -85,10 +85,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 6 | -1 | 2.35434E-05 | -3.61352E-08 | 3.41749E-11 | 1.60056E-13 |
-| 27 | -1 | 3.09658E-05 | 9.09172E-09 | 2.01951E-12 | 1.2571E-13 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 6 | -1 | 2.35434E-05 | -3.61352E-08 | 3.41749E-11 | 1.60056E-13 | -8.80277E-17 |
+| 27 | -1 | 3.09658E-05 | 9.09172E-09 | 2.01951E-12 | 1.2571E-13 | 0 |
 
 ## Expected results
 
@@ -110,3 +110,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The term A12 is printed once, in the first of two columns. So it belongs to surface 6, as in
+  embodiment 1.

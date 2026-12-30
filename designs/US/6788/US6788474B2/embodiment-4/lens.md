@@ -73,10 +73,10 @@ half field of 30.3 to 3.07 degrees. The table gives 3 positions.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 12 | 0.358 | -2.11486E-04 | -1.78509E-06 |
-| 19 | -0.651 | -6.76701E-05 | 0 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 12 | 0.358 | -2.11486E-04 | -1.78509E-06 | -1.45368E-08 |
+| 19 | -0.651 | -6.76701E-05 | 0 | 0 |
 
 ## Expected results
 

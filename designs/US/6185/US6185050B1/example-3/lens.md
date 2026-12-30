@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 3 | -0.43102 | -1.468E-04 | 0 | 0 | 0 | 0 |
+| 3 | -0.43102 | -1.468E-04 | 2.4434E-06 | -7.7106E-08 | -2.1967E-10 | 0 |
 | 4 | -0.080506 | 7.5166E-05 | 4.9071E-06 | -7.313E-08 | 0 | 0 |
 | 7 | -0.020847 | 7.6625E-05 | 3.8347E-06 | -6.081E-08 | -1.5587E-08 | 6.9708E-10 |
 | 8 | 48.535 | 1.755E-04 | 3.327E-06 | -2.1022E-07 | 3.5096E-09 | -2.0421E-11 |
@@ -94,3 +94,5 @@ Materials are index / Abbe number.
   8, 10 and 12 beside them. The powers are used.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_3` (calculated 34.5649). The
   patent means something else, or the number was misread.
+- With the printed terms of surface 3 the picture is sharper over most of the field but less sharp on
+  the axis than without them, and less sharp than the other examples. One number may be a misprint.
