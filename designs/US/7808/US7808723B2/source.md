@@ -17,6 +17,6 @@
 
 ## Lenses in this file
 
+- [comparative-example](comparative-example/lens.md)
 - [embodiment-2](embodiment-2/lens.md)
 - [embodiment-3](embodiment-3/lens.md)
-- [embodiment-3-lens-table-4](embodiment-3-lens-table-4/lens.md)

@@ -27,5 +27,6 @@ They are pages of the PDF, cropped, turned upright and made smaller, in `figures
 
 ## Lenses in this file
 
-- [comparison-2](comparison-2/lens.md)
 - [comparison-1](comparison-1/lens.md)
+- [comparison-2](comparison-2/lens.md)
+- [figures](figures/lens.md)

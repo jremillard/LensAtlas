@@ -26,4 +26,3 @@
 - [table-7](table-7/lens.md)
 - [table-8](table-8/lens.md)
 - [table-9](table-9/lens.md)
-- [embodiment-1](embodiment-1/lens.md)

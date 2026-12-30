@@ -26,4 +26,5 @@ They are pages of the PDF, cropped, turned upright and made smaller, in `figures
 
 ## Lenses in this file
 
+- [figures](figures/lens.md)
 - [table-1](table-1/lens.md)

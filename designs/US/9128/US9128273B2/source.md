@@ -28,3 +28,4 @@ They are pages of the PDF, cropped, turned upright and made smaller, in `figures
 ## Lenses in this file
 
 - [example-1](example-1/lens.md)
+- [figures](figures/lens.md)

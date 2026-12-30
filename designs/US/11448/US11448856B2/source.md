@@ -17,4 +17,4 @@
 
 ## Lenses in this file
 
-- [embodiment-6](embodiment-6/lens.md)
+- [master-lens](master-lens/lens.md)

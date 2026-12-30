@@ -18,4 +18,3 @@
 ## Lenses in this file
 
 - [embodiment-2](embodiment-2/lens.md)
-- [embodiment-2-lens-table-2](embodiment-2-lens-table-2/lens.md)

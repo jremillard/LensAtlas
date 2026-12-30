@@ -17,10 +17,9 @@
 
 ## Lenses in this file
 
-- [example-1-scan](example-1-scan/lens.md)
 - [example-1-beam-shaping](example-1-beam-shaping/lens.md)
+- [example-1-scan](example-1-scan/lens.md)
 - [example-2-scan](example-2-scan/lens.md)
-- [example-3-scan](example-3-scan/lens.md)
 - [example-3-beam-shaping](example-3-beam-shaping/lens.md)
+- [example-3-scan](example-3-scan/lens.md)
 - [example-4-scan](example-4-scan/lens.md)
-- [example-4-beam-shaping](example-4-beam-shaping/lens.md)

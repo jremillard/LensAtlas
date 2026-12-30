@@ -17,11 +17,8 @@
 
 ## Lenses in this file
 
-- [embodiment-5](embodiment-5/lens.md)
 - [embodiment-7](embodiment-7/lens.md)
-- [embodiment-9](embodiment-9/lens.md)
 - [embodiment-10](embodiment-10/lens.md)
-- [embodiment-13](embodiment-13/lens.md)
 - [embodiment-14](embodiment-14/lens.md)
 
 Not here: embodiments 6, 8, 11, 12 and 15, whose pictures stay blurred with the printed numbers (misprints that could not be found), and embodiment 16, whose surface R21 has no shape in the text. US6639729B2 prints the same tables.

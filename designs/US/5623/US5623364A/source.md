@@ -17,5 +17,6 @@
 
 ## Lenses in this file
 
-- [prior-design-example](prior-design-example/lens.md)
+- [example-1](example-1/lens.md)
 - [example-2](example-2/lens.md)
+- [prior-design-example](prior-design-example/lens.md)
