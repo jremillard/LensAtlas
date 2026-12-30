@@ -1,9 +1,9 @@
-# Zoom lens, 18 elements, 0.8 to 1.1 mm, f/2.7 to 3.3
+# Zoom projection lens, 18 elements, 0.8 to 1.1 mm, f/2.7 to 3.3
 
 - lens: US6493152B2/embodiment-2
 - source: US6493152B2
 - example: Embodiment 2, in text.md
-- type: zoom lens
+- type: zoom projection lens
 - elements: 18
 - surfaces: sphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Wide converter lens". It has 18
-elements with spherical surfaces only. The focal length is 0.8 to 1.1 mm at f/2.7 to 3.3, with a
+A zoom projection lens by Fuji Photo Optical Co., Ltd. from the patent "Wide converter lens". It has
+18 elements with spherical surfaces only. The focal length is 0.8 to 1.1 mm at f/2.7 to 3.3, with a
 half field of 26.7 to 20.1 degrees. The table gives 2 positions.
 
 ## Conventions
@@ -30,7 +30,7 @@ half field of 26.7 to 20.1 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 22. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -102,3 +102,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the diaphragm is between the eleventh and the twelfth element. It does
+  not say where.
+- The patent prints the lens from the screen side: the object is the screen.

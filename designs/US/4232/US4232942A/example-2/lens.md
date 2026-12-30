@@ -7,7 +7,7 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 72 to 145.1
 - f_number: 4.5
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Optically compensated zoom lens". It has 12
 elements with spherical surfaces only. The focal length is 72 to 145.1 mm at f/4.5, with a half
-field of 16.7 to 8.5 degrees. The table gives 2 positions.
+field of 16.7 to 8.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -38,7 +38,8 @@ field of 16.7 to 8.5 degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d3 | d8 | d13 | d21 |
 |---|---|---|---|---|---|---|---|
 | 1 | 72 | 4.5 | 16.7 | 3.383 | 29.114 | 5.4 | 82.803868 |
-| 2 | 145.1 | 4.5 | 8.5 | 29.968 | 2.529 | 31.985 | 82.74359 |
+| 2 | 108 | 4.5 | not given | 18.938 | 13.559 | 20.955 | 82.764676 |
+| 3 | 145.1 | 4.5 | 8.5 | 29.968 | 2.529 | 31.985 | 82.74359 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -75,7 +76,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 72 | mm | 0.288 | printed | lens table of Example 2 in text.md |
-| f_2 | focal length | position 2 | 145.1 | mm | 0.58 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 108 | mm | 0.432 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 145.1 | mm | 0.58 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 

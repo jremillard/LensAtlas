@@ -7,7 +7,7 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 39.945 to 102.429
 - f_number: 4.66 to 6.38
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact high-vari-focal ratio zoom lens
 system". It has 12 elements with spherical surfaces only. The focal length is 39.945 to 102.429 mm
-at f/4.66 to 6.38, with a half field of 28.44 to 11.93 degrees. The table gives 2 positions.
+at f/4.66 to 6.38, with a half field of 28.44 to 11.93 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -38,7 +38,8 @@ at f/4.66 to 6.38, with a half field of 28.44 to 11.93 degrees. The table gives 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d21 | d25 |
 |---|---|---|---|---|---|---|---|
 | 1 | 39.945 | 4.66 | 28.4385 | 1.901 | 12.304 | 19.528 | 11.050312 |
-| 2 | 102.429 | 6.38 | 11.9255 | 11.404 | 2.801 | 2.394 | 56.841648 |
+| 2 | not given | not given | not given | 7.433 | 6.773 | 10.884 | 28.094672 |
+| 3 | 102.429 | 6.38 | 11.9255 | 11.404 | 2.801 | 2.394 | 56.841648 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +80,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39.945 | mm | 0.16 | printed | lens table of Embodiment 6 in text.md |
-| f_2 | focal length | position 2 | 102.429 | mm | 0.41 | printed | lens table of Embodiment 6 in text.md |
+| f_3 | focal length | position 3 | 102.429 | mm | 0.41 | printed | lens table of Embodiment 6 in text.md |
 
 ## Printed but not compared
 
@@ -90,3 +91,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Middle position: the patent prints the distances but no focal length. Calculated: 63.95 mm.

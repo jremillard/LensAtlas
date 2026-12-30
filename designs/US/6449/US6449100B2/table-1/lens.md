@@ -1,9 +1,9 @@
-# Zoom lens, 19 elements, 1.3 to 1.56 mm, f/2 to 2.3
+# Zoom projection lens, 19 elements, 1.3 to 1.56 mm, f/2 to 2.3
 
 - lens: US6449100B2/table-1
 - source: US6449100B2
 - example: Table 1, in text.md
-- type: zoom lens
+- type: zoom projection lens
 - elements: 19
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Teleconverter lens". It has 19 elements
-with spherical surfaces only. The focal length is 1.3 to 1.56 mm at f/2 to 2.3, with a half field of
-18.5 to 15.3 degrees. The table gives 2 positions.
+A zoom projection lens by Fuji Photo Optical Co., Ltd. from the patent "Teleconverter lens". It has
+19 elements with spherical surfaces only. The focal length is 1.3 to 1.56 mm at f/2 to 2.3, with a
+half field of 18.5 to 15.3 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -100,3 +100,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the lens from the screen side: the object is the screen.

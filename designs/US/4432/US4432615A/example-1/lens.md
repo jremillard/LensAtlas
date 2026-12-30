@@ -7,7 +7,7 @@
 - elements: 16
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 51.3 to 131.5
 - f_number: 3.5
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 16 elements with spherical
 surfaces only. The focal length is 51.3 to 131.5 mm at f/3.5, with a half field of 22.9 to 9.3
-degrees. The table gives 2 positions.
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,15 +30,16 @@ degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 14, at the distance s14 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d28 |
-|---|---|---|---|---|---|---|---|
-| 1 | 51.3 | 3.5 | 22.9 | 2.1 | 28.026 | 9.5 | 36.89824 |
-| 2 | 131.5 | 3.5 | 9.3 | 34.094 | 2.813 | 2.72 | 36.897158 |
+| position | focal length | F-number | half field (deg) | d5 | d11 | d14 | s14 | d28 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 51.3 | 3.5 | 22.9 | 2.1 | 28.026 | 9.5 | 8.4 | 36.89824 |
+| 2 | 90 | 3.5 | not given | 23.195 | 5.672 | 10.76 | 9.66 | 36.896707 |
+| 3 | 131.5 | 3.5 | 9.3 | 34.094 | 2.813 | 2.72 | 1.62 | 36.897158 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,7 +83,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 51.3 | mm | 0.205 | printed | lens table of Example 1 in text.md |
-| f_2 | focal length | position 2 | 131.5 | mm | 0.526 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 90 | mm | 0.36 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 131.5 | mm | 0.526 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -93,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that it is 1.1 mm in front of surface 15 with the object at infinity. The
+  distances behind surface 14 are calculated from that.

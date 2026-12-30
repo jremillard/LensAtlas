@@ -1,9 +1,9 @@
-# Zoom lens, 12 elements, 1 to 1.37 mm, f/2.7 to 3.3
+# Zoom projection lens, 12 elements, 1 to 1.37 mm, f/2.7 to 3.3
 
 - lens: US6493152B2/embodiment-1-lens-table-3
 - source: US6493152B2
 - example: Embodiment 1 lens table 3, in text.md
-- type: zoom lens
+- type: zoom projection lens
 - elements: 12
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Wide converter lens". It has 12
-elements with spherical surfaces only. The focal length is 1 to 1.37 mm at f/2.7 to 3.3, with a half
-field of 22 to 16.3 degrees. The table gives 2 positions.
+A zoom projection lens by Fuji Photo Optical Co., Ltd. from the patent "Wide converter lens". It has
+12 elements with spherical surfaces only. The focal length is 1 to 1.37 mm at f/2.7 to 3.3, with a
+half field of 22 to 16.3 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ field of 22 to 16.3 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -91,3 +91,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the diaphragm is between the fifth and the sixth element of the
+  projection lens (numbers 12 and 13 with the converter). It does not say where.
+- The patent prints the lens from the screen side: the object is the screen.

@@ -1,10 +1,10 @@
-# Zoom lens, 14 elements, 1 to 5.95 mm, f/1.4
+# Zoom lens, 15 elements, 1 to 5.95 mm, f/1.4
 
 - lens: US4653874A/example-2
 - source: US4653874A
 - example: Example 2, in text.md
 - type: zoom lens
-- elements: 14
+- elements: 15
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
@@ -34,14 +34,14 @@ degrees. The table gives 3 positions.
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
-- Image plane at the printed distance, the last thickness.
+- Half field: see the table.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d11 | d13 |
-|---|---|---|---|---|---|---|
-| 1 | 1 | 1.4 | 25.55 | 0.098 | 2.863 | 0.296 |
-| 2 | 2.85 | 1.4 | not given | 1.967 | 0.726 | 0.564 |
-| 3 | 5.95 | 1.4 | 4.6 | 2.765 | 0.242 | 0.249 |
+| position | focal length | F-number | half field (deg) | d6 | d11 | d13 | d30 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1.4 | 25.55 | 0.098 | 2.863 | 0.296 | 0.195046 |
+| 2 | 2.85 | 1.4 | not given | 1.967 | 0.726 | 0.564 | 0.196096 |
+| 3 | 5.95 | 1.4 | 4.6 | 2.765 | 0.242 | 0.249 | 0.1977 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +77,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 26 | 17.427 | 0.17 | air |  |
 | 27 | -1.219 | 0.09 | 1.80518 / 25.4 | element 14 |
 | 28 | -2.446 | 0.17 | air |  |
-| 29 | infinity | 0.52 | air | to the image |
+| 29 | infinity | 0.52 | 1.51633 / 64.1 | element 15 |
+| 30 | infinity | d30 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -102,3 +103,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent calls the variable space behind surface 13 D14 in its table of spaces, and prints
+  "Stop" for the radii of the plane glass block, surfaces 29 and 30.

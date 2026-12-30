@@ -7,7 +7,7 @@
 - elements: 10
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 100 to 171.6
 - f_number: 4.6 to 5.7
@@ -19,7 +19,7 @@
 
 A zoom lens by Asahi Kogaku Kogyo Kabushiki Kaisha from the patent "Wipe-angle zoom lens system". It
 has 10 elements with spherical surfaces only. The focal length is 100 to 171.6 mm at f/4.6 to 5.7,
-with a half field of 38.2 to 24.4 degrees. The table gives 2 positions.
+with a half field of 38.2 to 24.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ with a half field of 38.2 to 24.4 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -38,7 +38,8 @@ with a half field of 38.2 to 24.4 degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d8 | d11 | d18 |
 |---|---|---|---|---|---|---|
 | 1 | 100 | 4.6 | 38.2 | 51.39 | 24.311 | 136.990101 |
-| 2 | 171.6 | 5.7 | 24.4 | 3.538 | 5.307 | 203.630057 |
+| 2 | 132.7 | not given | not given | 22.542 | 11.92 | 168.336773 |
+| 3 | 171.6 | 5.7 | 24.4 | 3.538 | 5.307 | 203.630057 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,7 +73,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 100 | mm | 0.4 | printed | lens table of Example 6 in text.md |
-| f_2 | focal length | position 2 | 171.6 | mm | 0.686 | printed | lens table of Example 6 in text.md |
+| f_2 | focal length | position 2 | 132.7 | mm | 0.531 | printed | lens table of Example 6 in text.md |
+| f_3 | focal length | position 3 | 171.6 | mm | 0.686 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -83,3 +85,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the diaphragm is usually within or just in front of the rear group
+  (surface 12 on) and moves with it.

@@ -82,9 +82,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 38.9 | mm | 0.156 | printed | lens table of Example 5 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 7.06 | mm | 0.0282 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 76.1 | mm | 0.304 | printed | lens table of Example 5 in text.md |
 | f_3 | focal length | position 3 | 150.7 | mm | 0.603 | printed | lens table of Example 5 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 7.06 | mm | 0.0282 | printed | lens table of Example 5 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 24.11 | mm | 0.0964 | printed | lens table of Example 5 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 58.74 | mm | 0.235 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 

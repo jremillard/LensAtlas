@@ -7,7 +7,7 @@
 - elements: 12
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 41.8 to 115.2
 - f_number: 4.6 to 5.8
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Compact high-vari-focal ratio zoom lens
 system". It has 12 elements with spherical surfaces only. The focal length is 41.8 to 115.2 mm at
-f/4.6 to 5.8. The table gives 2 positions.
+f/4.6 to 5.8. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,13 +32,14 @@ f/4.6 to 5.8. The table gives 2 positions.
 - Object at infinity.
 - Stop: surface 11.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d19 | d23 |
 |---|---|---|---|---|---|---|---|
 | 1 | 41.8 | 4.6 | not given | 0.879 | 9.411 | 22.545 | 8.018028 |
-| 2 | 115.2 | 5.8 | not given | 11.495 | 5.293 | 2.221 | 66.861595 |
+| 2 | not given | not given | not given | 5.423 | 7.473 | 10.934 | 32.253879 |
+| 3 | 115.2 | 5.8 | not given | 11.495 | 5.293 | 2.221 | 66.861595 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -77,7 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 41.8 | mm | 0.167 | printed | lens table of Embodiment 2 in text.md |
-| f_2 | focal length | position 2 | 115.2 | mm | 0.461 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 115.2 | mm | 0.461 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -88,3 +89,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Middle position: the patent prints the distances but no focal length. Calculated: 69.15 mm.

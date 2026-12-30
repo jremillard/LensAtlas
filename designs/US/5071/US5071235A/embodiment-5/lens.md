@@ -10,8 +10,8 @@
 - configurations: 2
 - object: infinity
 - focal_length_mm: 36 to 49
-- f_number: 5.6 to 7.6
-- half_field_deg: 15.5 to 11.9
+- f_number: 5.6 to 7.62
+- half_field_deg: 31 to 23.8
 - wavelength_um: 0.5876
 - reading: program
 
@@ -30,15 +30,15 @@ field of 15.5 to 11.9 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 1.08 behind surface 2, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d7 |
 |---|---|---|---|---|---|
-| 1 | 36 | 5.6 | 15.5 | 24 | 7.750591 |
-| 2 | 49 | 7.6 | 11.9 | 14.88 | 25.61977 |
+| 1 | 36 | 5.6 | 31 | 24 | 7.750591 |
+| 2 | 49 | 7.62 | 23.8 | 14.88 | 25.61977 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -72,3 +72,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the diaphragm is between the two positive meniscus lenses, whose concave
+  sides face each other.
+- Field: the patent prints ω, the half field (36 mm x tan 31° is half of the diagonal of 35 mm
+  film).

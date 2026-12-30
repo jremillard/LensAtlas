@@ -30,16 +30,15 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table.
+- Stop: surface 9.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d8 | d9 | d17 | d19 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 15.8 | 1.63 | not given | 8.42 | 2.5 | 1.6 | 2 | 0.132923 |
-| 2 | not given | not given | not given | 4.386 | 6.534 | 1.417 | 2.183 | 0.132526 |
+| 2 | not given | 1.63 | not given | 4.386 | 6.534 | 1.417 | 2.183 | 0.132526 |
 | 3 | 8.2 | 1.63 | not given | 1 | 9.919 | 1.602 | 1.998 | 0.132209 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
@@ -87,3 +86,4 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
+- Stop: the text says that the diaphragm is in front of the third lens unit.

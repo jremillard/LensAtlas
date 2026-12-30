@@ -7,7 +7,7 @@
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 1 to 2
 - f_number: 2.79 to 4
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus". It has
 8 elements and 3 aspheric surfaces. The focal length is 1 to 2 mm at f/2.79 to 4, with a half field
-of 33.7 to 18.45 degrees. The table gives 2 positions.
+of 33.7 to 18.45 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -40,7 +40,8 @@ of 33.7 to 18.45 degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d6 | d7 | d14 | d16 | d18 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 2.79 | 33.7 | 1.15 | 0.63 | 0.69 | 0.67 | 0.159973 |
-| 2 | 2 | 4 | 18.45 | 0.34 | 0.02 | 2.28 | 0.35 | 0.156292 |
+| 2 | 1.44 | not given | not given | 0.51 | 0.42 | 1.45 | 0.51 | 0.165566 |
+| 3 | 2 | 4 | 18.45 | 0.34 | 0.02 | 2.28 | 0.35 | 0.156292 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -80,7 +81,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 1 | mm | 0.051 | printed | lens table of Example 1 in text.md |
-| f_2 | focal length | position 2 | 2 | mm | 0.051 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 1.44 | mm | 0.006 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 2 | mm | 0.051 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -91,3 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 1.4304). The
+  patent means something else, or the number was misread.

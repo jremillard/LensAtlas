@@ -7,7 +7,7 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 39.02 to 69.05
 - f_number: 5.4 to 9.5
@@ -19,7 +19,7 @@
 
 A zoom lens by Konica Corporation from the patent "Compact zoom lens for use in a lens shutter
 camera". It has 6 elements and 3 aspheric surfaces. The focal length is 39.02 to 69.05 mm at f/5.4
-to 9.5, with a half field of 28.35 to 17.4 degrees. The table gives 2 positions.
+to 9.5, with a half field of 28.35 to 17.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ to 9.5, with a half field of 28.35 to 17.4 degrees. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 7. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -40,7 +40,8 @@ to 9.5, with a half field of 28.35 to 17.4 degrees. The table gives 2 positions.
 | position | focal length | F-number | half field (deg) | d7 | d11 |
 |---|---|---|---|---|---|
 | 1 | 39.02 | 5.4 | 28.35 | 11.45 | 12.954015 |
-| 2 | 69.05 | 9.5 | 17.4 | 4.01 | 43.260409 |
+| 2 | 53.02 | not given | not given | 6.93 | 27.089956 |
+| 3 | 69.05 | 9.5 | 17.4 | 4.01 | 43.260409 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,7 +74,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 39.02 | mm | 0.156 | printed | lens table of Example 2 in text.md |
-| f_2 | focal length | position 2 | 69.05 | mm | 0.276 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 53.02 | mm | 0.212 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 69.05 | mm | 0.276 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -84,3 +86,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text says that the diaphragm is behind the first lens group. It does not say how far.

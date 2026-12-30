@@ -7,7 +7,7 @@
 - elements: 14
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 9.25 to 52.5
 - f_number: 1.68 to 2.08
@@ -19,7 +19,7 @@
 
 A zoom lens by Minolta Camera Kabushiki Kaisha from the patent "Compact zoom lens system for video
 camera". It has 14 elements with spherical surfaces only. The focal length is 9.25 to 52.5 mm at
-f/1.68 to 2.08, with a half field of 24.16 to 4.51 degrees. The table gives 2 positions.
+f/1.68 to 2.08, with a half field of 24.16 to 4.51 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -38,7 +38,8 @@ f/1.68 to 2.08, with a half field of 24.16 to 4.51 degrees. The table gives 2 po
 | position | focal length | F-number | half field (deg) | d5 | d10 | d12 | d31 |
 |---|---|---|---|---|---|---|---|
 | 1 | 9.25 | 1.68 | 24.16 | 0.999 | 24.262 | 1.656 | 7.066894 |
-| 2 | 52.5 | 2.08 | 4.515 | 21.217 | 4.2 | 1.5 | 7.0668 |
+| 2 | 22 | not given | not given | 13.551 | 10.056 | 3.31 | 7.067141 |
+| 3 | 52.5 | 2.08 | 4.515 | 21.217 | 4.2 | 1.5 | 7.0668 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,7 +86,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 9.25 | mm | 0.037 | printed | lens table of Embodiment 7 in text.md |
-| f_2 | focal length | position 2 | 52.5 | mm | 0.21 | printed | lens table of Embodiment 7 in text.md |
+| f_2 | focal length | position 2 | 22 | mm | 0.088 | printed | lens table of Embodiment 7 in text.md |
+| f_3 | focal length | position 3 | 52.5 | mm | 0.21 | printed | lens table of Embodiment 7 in text.md |
 
 ## Printed but not compared
 

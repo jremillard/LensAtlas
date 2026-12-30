@@ -7,7 +7,7 @@
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 5.97 to 16.88
 - f_number: 2.68 to 4.42
@@ -20,7 +20,7 @@
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, variable magnification group, camera
 unit and portable information terminal unit". It has 8 elements and 4 aspheric surfaces. The focal
 length is 5.97 to 16.88 mm at f/2.68 to 4.42, with a half field of 39.2 to 15.52 degrees. The table
-gives 2 positions.
+gives 3 positions.
 
 ## Conventions
 
@@ -41,7 +41,8 @@ gives 2 positions.
 | position | focal length | F-number | half field (deg) | d6 | d14 | d16 | d18 |
 |---|---|---|---|---|---|---|---|
 | 1 | 5.97 | 2.68 | 39.2 | 20.111 | 4.759 | 3.457 | 1.000072 |
-| 2 | 16.88 | 4.42 | 15.52 | 2.078 | 19.078 | 3.054 | 1.000002 |
+| 2 | 10.05 | not given | not given | 8.93 | 10.445 | 3.056 | 1.000333 |
+| 3 | 16.88 | 4.42 | 15.52 | 2.078 | 19.078 | 3.054 | 1.000002 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -70,12 +71,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 4 | 0 | -3.502103E-04 | -8.45461E-06 | 3.87166E-07 | -2.37791E-08 | 4.86388E-10 | -3.79112E-18 | -1.62048E-18 |
-| 8 | 0 | -9.80638E-05 | -3.44779E-07 | -4.47522E-08 | -8.3743E-10 | 0 | 0 | 0 |
-| 14 | 0 | 1.83538E-04 | 6.09812E-07 | 3.7236E-07 | -1.70989E-08 | 0 | 0 | 0 |
-| 15 | 0 | -4.21513E-05 | 2.95947E-06 | -1.235E-07 | 2.32351E-09 | 0 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | 0 | -3.502103E-04 | -8.45461E-06 | 3.87166E-07 | -2.37791E-08 | 4.86388E-10 | -3.79112E-18 | -1.62048E-18 | 1.32833E-15 |
+| 8 | 0 | -9.80638E-05 | -3.44779E-07 | -4.47522E-08 | 8.3743E-10 | 0 | 0 | 0 | 0 |
+| 14 | 0 | 1.83538E-04 | 6.09812E-07 | 3.7236E-07 | -1.70989E-08 | 0 | 0 | 0 | 0 |
+| 15 | 0 | -4.21513E-05 | 2.95947E-06 | -1.235E-07 | 2.32351E-09 | 0 | 0 | 0 | 0 |
 
 | surface | A18 |
 |---|---|
@@ -89,7 +90,11 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 5.97 | mm | 0.0239 | printed | lens table of Embodiment 5 in text.md |
-| f_2 | focal length | position 2 | 16.88 | mm | 0.0675 | printed | lens table of Embodiment 5 in text.md |
+| f_2 | focal length | position 2 | 10.05 | mm | 0.0402 | printed | lens table of Embodiment 5 in text.md |
+| f_3 | focal length | position 3 | 16.88 | mm | 0.0675 | printed | lens table of Embodiment 5 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 1 | mm | 0.051 | printed | lens table of Embodiment 5 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 1 | mm | 0.051 | printed | lens table of Embodiment 5 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 1 | mm | 0.051 | printed | lens table of Embodiment 5 in text.md |
 
 ## Printed but not compared
 
@@ -100,3 +105,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A14 and A16 of surface 4: 10^-18 as printed. Embodiment 4 of the patent, a similar lens, has
+  10^-13, so this is probably a misprint.
+- A10 of surface 8: the patent prints -8.37430 x 10^-10. The minus sign is wrong: with plus the rays
+  on the axis meet within 0.0013 mm at every position, with minus within 0.011 mm at 16.88 mm.
+  Similar lenses of the same company (US6829102B2, Embodiments 13 and 15) have plus.

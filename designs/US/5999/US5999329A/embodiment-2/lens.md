@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 6.15 to 17.5
 - f_number: 4.06 to 6.03
-- half_field_deg: 26.86
+- half_field_deg: 26.86 to 10.05
 - wavelength_um: 0.5876
 - reading: program
 
@@ -38,8 +38,8 @@ half field of 26.86 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d2 | d6 | d11 |
 |---|---|---|---|---|---|---|
 | 1 | 6.15 | 4.06 | 26.86 | 8.7411 | 0.3 | 1.7327 |
-| 2 | 12 | 5.5 | 13.43 | 3.6951 | 0.6481 | 6.4305 |
-| 3 | 17.5 | 6.03 | 26.86 | 1.35 | 1.2179 | 8.2059 |
+| 2 | 12 | 5.5 | 14.4 | 3.6951 | 0.6481 | 6.4305 |
+| 3 | 17.5 | 6.03 | 10.055 | 1.35 | 1.2179 | 8.2059 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

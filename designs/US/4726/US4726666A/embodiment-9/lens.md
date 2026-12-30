@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 28.8 to 68 mm
+# Zoom lens, 10 elements, 28.8 to 68 mm, f/4 to 4.5
 
 - lens: US4726666A/embodiment-9
 - source: US4726666A
@@ -7,10 +7,10 @@
 - elements: 10
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
 - focal_length_mm: 28.8 to 68
-- f_number: not given
+- f_number: 4 to 4.5
 - half_field_deg: 38 to 17.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Konishiroku Photo Industry Co., Ltd. from the patent "Two-group zoom lens". It has 10
-elements and 2 aspheric surfaces. The focal length is 28.8 to 68 mm, with a half field of 38 to 17.5
-degrees. The table gives 2 positions.
+elements and 2 aspheric surfaces. The focal length is 28.8 to 68 mm at f/4 to 4.5, with a half field
+of 38 to 17.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,14 +33,15 @@ degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d20 |
 |---|---|---|---|---|---|
-| 1 | 28.8 | not given | 38 | 36.86 | 36.102854 |
-| 2 | 68 | not given | 17.5 | 1 | 64.953765 |
+| 1 | 28.8 | 4 | 38 | 36.86 | 36.102854 |
+| 2 | 44.42 | not given | not given | 15 | 47.59158 |
+| 3 | 68 | 4.5 | 17.5 | 1 | 64.953765 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -82,7 +83,10 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.8 | mm | 0.115 | printed | lens table of Embodiment 9 in text.md |
 | bf_1 | paraxial focus from the last surface of the table | position 1 | 36.1 | mm | 0.144 | printed | lens table of Embodiment 9 in text.md |
-| f_2 | focal length | position 2 | 68 | mm | 0.272 | printed | lens table of Embodiment 9 in text.md |
+| f_2 | focal length | position 2 | 44.42 | mm | 0.178 | printed | lens table of Embodiment 9 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 47.58 | mm | 0.19 | printed | lens table of Embodiment 9 in text.md |
+| f_3 | focal length | position 3 | 68 | mm | 0.272 | printed | lens table of Embodiment 9 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 64.95 | mm | 0.26 | printed | lens table of Embodiment 9 in text.md |
 
 ## Printed but not compared
 
@@ -93,3 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Position 2: the patent prints 47.58 as the variable space and 15.00 as the back focus. They are
+  exchanged.

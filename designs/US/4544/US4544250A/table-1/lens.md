@@ -1,9 +1,9 @@
-# Viewfinder, 12 elements, 13.34 to 63.38 mm
+# Zoom lens, 12 elements, 13.34 to 63.38 mm
 
 - lens: US4544250A/table-1
 - source: US4544250A
 - example: Table 1, in text.md
-- type: viewfinder
+- type: zoom lens
 - elements: 12
 - surfaces: sphere
 - materials: model glass
@@ -17,9 +17,9 @@
 
 ## Description
 
-A viewfinder by Canon Kabushiki Kaisha from the patent "Optical system for camera with a
-viewfinder". It has 12 elements with spherical surfaces only. The focal length is 13.34 to 63.38 mm.
-The table gives 3 positions.
+A zoom lens by Canon Kabushiki Kaisha from the patent "Optical system for camera with a viewfinder".
+It has 12 elements with spherical surfaces only. The focal length is 13.34 to 63.38 mm. The table
+gives 3 positions.
 
 ## Conventions
 

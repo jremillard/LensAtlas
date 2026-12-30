@@ -1,9 +1,9 @@
-# Zoom lens, 13 elements, 1 to 1.2 mm, f/2 to 2.3
+# Zoom projection lens, 13 elements, 1 to 1.2 mm, f/2 to 2.3
 
 - lens: US6449100B2/table-3
 - source: US6449100B2
 - example: Table 3, in text.md
-- type: zoom lens
+- type: zoom projection lens
 - elements: 13
 - surfaces: sphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 1 to 1.2
 - f_number: 2 to 2.3
-- half_field_deg: not given
+- half_field_deg: 23.6 to 19.7
 - wavelength_um: 0.5461
 - reading: program
 
 ## Description
 
-A zoom lens by Fuji Photo Optical Co., Ltd. from the patent "Teleconverter lens". It has 13 elements
-with spherical surfaces only. The focal length is 1 to 1.2 mm at f/2 to 2.3. The table gives 2
-positions.
+A zoom projection lens by Fuji Photo Optical Co., Ltd. from the patent "Teleconverter lens". It has
+13 elements with spherical surfaces only. The focal length is 1 to 1.2 mm at f/2 to 2.3. The table
+gives 2 positions.
 
 ## Conventions
 
@@ -32,13 +32,13 @@ positions.
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d12 | d15 | d17 | d26 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 2 | not given | 0.181 | 0.566 | 0.397 | 0.26 | 0.212098 |
-| 2 | 1.2 | 2.3 | not given | 0.05 | 0.335 | 0.577 | 0.442 | 0.212261 |
+| 1 | 1 | 2 | 23.6 | 0.181 | 0.566 | 0.397 | 0.26 | 0.212098 |
+| 2 | 1.2 | 2.3 | 19.7 | 0.05 | 0.335 | 0.577 | 0.442 | 0.212261 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -91,3 +91,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the lens from the screen side: the object is the screen.
