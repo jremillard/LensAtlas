@@ -33,7 +33,7 @@ evanescent wave. By Sony.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 3.
 - Aperture: numerical aperture 1.5.
 - Half field: 1 degrees.
 - Image: surface 4, plane.
@@ -71,6 +71,7 @@ Materials are index / Abbe number.
   reflection. Here the radius is positive because the mirror curves around a point behind it. The
   aspheric terms keep their printed sign: only then do all rays of the numerical aperture 1.5 meet
   in one point, to about 0.01 waves.
+- Stop: text (21) puts the entrance pupil on the curved mirror (surface 3) for the calculations.
 - The middle of the beam is lost: it falls on the parts of the two mirrors that let the light in and
   out. The patent does not print the diameters of these windows.
 - The table was read by an AI from the text of the patent and traced before it was taken.
