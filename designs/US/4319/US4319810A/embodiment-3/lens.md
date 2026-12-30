@@ -29,7 +29,7 @@ focal length is 100 mm at f/3.2.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: between surfaces 5 and 6, in the middle of the space. The text puts the diaphragm between
+- Stop: 4.5875 behind surface 5, the middle of the space. The text puts the diaphragm between
   the second and the third group.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.

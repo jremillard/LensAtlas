@@ -30,7 +30,7 @@ two negative groups that move for zooming and a positive rear group. The focal l
 ## System
 
 - Object at infinity.
-- Stop: between surfaces 14 and 15, in the middle of the space. The text puts the iris between these
+- Stop: 10.323 behind surface 14, the middle of the space. The text puts the iris between these
   two lenses.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.

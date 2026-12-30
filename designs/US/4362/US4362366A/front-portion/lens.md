@@ -28,7 +28,7 @@ the picture in one direction.
 
 - Object at infinity.
 - Stop: not given. It is that of the zoom lens behind the attachment.
-- Entrance pupil diameter: 84.6 mm, the printed width of surface A.
+- Entrance pupil diameter: 84.6. This is the printed width of surface A, in mm.
 - Field: not given in the text.
 - Image plane: none, the light leaves nearly parallel.
 

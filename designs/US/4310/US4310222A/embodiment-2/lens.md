@@ -32,7 +32,7 @@ field of 57 degrees.
 ## System
 
 - Object at infinity.
-- Stop: between surfaces 17 and 18, in the middle of the space. Its exact place is not given.
+- Stop: 0.85 behind surface 17, the middle of the space. Its exact place is not given.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 57 degrees.
 - Image plane at the printed distance, the last thickness.
