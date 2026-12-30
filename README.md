@@ -32,18 +32,18 @@ There are **42,787 lenses** from 9,769 sources.
 | &emsp;6x to 12x | 1,835 | 201 | 1,634 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,513 | 287 | 1,226 | 7 to 37 | 0.73 to 31,804 |
 | **Camera lenses, normal field** | 5,506 | 2,462 | 3,044 | 1 to 45 | 0.12 to 3,000 |
-| &emsp;F-number not given | 446 | 143 | 303 | 1 to 42 | 0.8 to 250 |
+| &emsp;F-number not given | 445 | 143 | 302 | 1 to 42 | 0.8 to 250 |
 | &emsp;f/2 or faster | 1,896 | 862 | 1,034 | 1 to 32 | 0.12 to 300 |
-| &emsp;f/2 to f/4 | 2,528 | 1,089 | 1,439 | 1 to 37 | 0.19 to 400 |
+| &emsp;f/2 to f/4 | 2,529 | 1,089 | 1,440 | 1 to 37 | 0.19 to 400 |
 | &emsp;slower than f/4 | 636 | 368 | 268 | 1 to 45 | 1 to 3,000 |
-| **Wide-angle and fisheye** | 3,032 | 348 | 2,684 | 2 to 30 | 0.19 to 194 |
+| **Wide-angle and fisheye** | 3,032 | 345 | 2,687 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,698 | 127 | 1,571 | 2 to 30 | 0.19 to 194 |
-| &emsp;full field over 120 degrees | 1,334 | 221 | 1,113 | 2 to 23 | 0.23 to 103 |
+| &emsp;full field over 120 degrees | 1,334 | 218 | 1,116 | 2 to 23 | 0.23 to 103 |
 | **Telephoto and other narrow fields** | 988 | 704 | 284 | 2 to 27 | 0.6 to 4,100 |
-| &emsp;F-number not given | 25 | 15 | 10 | 3 to 14 | 3.3 to 4,100 |
-| &emsp;f/2 or faster | 96 | 83 | 13 | 3 to 17 | 1 to 1,000 |
-| &emsp;f/2 to f/4 | 518 | 319 | 199 | 3 to 26 | 0.6 to 693 |
-| &emsp;slower than f/4 | 349 | 287 | 62 | 2 to 27 | 1 to 1,180 |
+| &emsp;F-number not given | 26 | 15 | 11 | 3 to 14 | 3.3 to 4,100 |
+| &emsp;f/2 or faster | 97 | 83 | 14 | 3 to 17 | 1 to 1,000 |
+| &emsp;f/2 to f/4 | 517 | 319 | 198 | 3 to 26 | 0.6 to 693 |
+| &emsp;slower than f/4 | 348 | 287 | 61 | 2 to 27 | 1 to 1,180 |
 | **Infrared** | 333 | 45 | 288 | 2 to 14 | 0.43 to 203 |
 | **Microscopes and stereo microscopes** | 977 | 802 | 175 | 1 to 39 | 0.37 to 1,320 |
 | &emsp;objectives, NA below 0.2 | 100 | 80 | 20 | 1 to 18 | 0.84 to 393 |
@@ -74,15 +74,15 @@ There are **42,787 lenses** from 9,769 sources.
 | odd aspheres | 1,644 |
 | conics | 777 |
 | Forbes polynomials | 27 |
-| freeform polynomials | 884 |
+| freeform polynomials | 887 |
 | cylinders and toroids | 809 |
-| diffractive surfaces or gratings | 945 |
+| diffractive surfaces or gratings | 947 |
 | splines and superconics | 4 |
 | gradient index | 801 |
 | mirrors | 1,957 |
 | tilted or decentered parts | 1,173 |
-| several zoom or focus positions | 16,301 |
-| object at a finite distance | 8,083 |
+| several zoom or focus positions | 16,308 |
+| object at a finite distance | 8,093 |
 | infrared, beyond 2 um | 182 |
 | extreme ultraviolet | 119 |
 

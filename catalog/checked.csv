@@ -42516,3 +42516,169 @@ US/8331/US8331041B2/example-5,ok,,
 US/8345/US8345359B1/example-1,ok,,
 US/8345/US8345359B1/example-2,ok,,
 US/8345/US8345359B1/example-3,ok,,
+US/10067/US10067314B2/table-1,corrected,yes,"freeform XY terms added (were missing altogether), proven by a 3D trace"
+US/10067/US10067314B2/table-13,corrected,yes,"freeform XY terms added (were missing altogether), proven by a 3D trace"
+US/10067/US10067314B2/table-7,corrected,yes,"freeform XY terms added (were missing altogether), proven by a 3D trace"
+US/10234/US10234656B2/table-4,corrected,yes,"filter rows, last distance, F-number and field"
+US/10514/US10514523B2/example-6,corrected,yes,"focal length (was 1), F-number, image height"
+US/10598/US10598907B2/table-3,corrected,yes,"half field, printed last distance"
+US/10670/US10670846B2/table-4,corrected,yes,"diffractive surface, half field and image size added"
+US/10775/US10775589B2/table-2,ok,,
+US/10838/US10838174B2/table-2,ok,,
+US/10838/US10838174B2/table-4,corrected,yes,note on the last distance
+US/10838/US10838174B2/table-8,corrected,yes,F-number
+US/11194/US11194125B2/table-1,corrected,yes,sign of A20 of surface 6 proven
+US/11194/US11194125B2/table-10,corrected,yes,two lost minus signs proven by trace
+US/11194/US11194125B2/table-16,ok,,
+US/11194/US11194125B2/table-19,ok,,
+US/11194/US11194125B2/table-22,unclear,yes,terms of surfaces 3 to 6 are those of another example in the patent itself
+US/11194/US11194125B2/table-4,corrected,yes,three lost minus signs proven by trace
+US/11194/US11194125B2/table-7,corrected,yes,three misprints proven by trace
+US/11347/US11347034B2/table-3,ok,,"positions, F-numbers, fields and terms compared"
+US/11347/US11347034B2/table-4,ok,,"positions, F-numbers, fields and terms compared"
+US/11347/US11347034B2/table-5,ok,,"positions, F-numbers, fields and terms compared"
+US/11520/US11520141B2/table-2,ok,,printed last distance differs by 0.04 to 0.08 from the paraxial focus (data with two decimals); half field printed only as a limit
+US/11520/US11520141B2/table-5,ok,,printed last distance differs by 0.04 to 0.08 from the paraxial focus (data with two decimals); half field printed only as a limit
+US/11520/US11520141B2/table-8,ok,,printed last distance differs by 0.04 to 0.08 from the paraxial focus (data with two decimals); half field printed only as a limit
+US/11531/US11531188B2/table-5,corrected,yes,"stop row, cover glass, half field"
+US/11550/US11550120B2/table-15,corrected,yes,"aspheric terms of surface 2 and A14 of five surfaces, F-number, half field"
+US/11550/US11550120B2/table-3,corrected,yes,F-number and half field
+US/11550/US11550120B2/table-7,corrected,yes,F-number and half field
+US/11662/US11662552B2/table-1,ok,,stop not told in the patent; filter glass without index
+US/11662/US11662552B2/table-5,ok,,stop not told in the patent; filter glass without index
+US/11662/US11662552B2/table-9,ok,,stop not told in the patent; filter glass without index
+US/11668/US11668908B2/table-1,corrected,yes,F-number and half field from the conditions
+US/11668/US11668908B2/table-11,corrected,yes,F-number and half field from the conditions
+US/11668/US11668908B2/table-13,corrected,yes,F-number and half field from the conditions
+US/11668/US11668908B2/table-15,corrected,yes,F-number and half field from the conditions
+US/11668/US11668908B2/table-17,corrected,yes,F-number and half field from the conditions
+US/11668/US11668908B2/table-3,corrected,yes,"F-number and half field from the conditions, sign of a term"
+US/11668/US11668908B2/table-5,corrected,yes,F-number and half field from the conditions
+US/11668/US11668908B2/table-7,corrected,yes,F-number and half field from the conditions
+US/11668/US11668908B2/table-9,corrected,yes,F-number and half field from the conditions
+US/11740/US11740433B2/table-5,ok,,
+US/11747/US11747597B2/example-3,corrected,yes,stop from the text
+US/11747/US11747600B2/table-11,corrected,yes,"sign of a term proven, filter glass, last distance, F-number, half field"
+US/11782/US11782242B2/table-11,ok,,
+US/11782/US11782242B2/table-13,ok,,
+US/11782/US11782242B2/table-17,ok,,
+US/11782/US11782242B2/table-19,ok,,
+US/11782/US11782242B2/table-5,ok,,
+US/11782/US11782242B2/table-7,ok,,
+US/11782/US11782242B2/table-9,corrected,yes,focal length and half field of its own example
+US/11803/US11803034B2/table-10,corrected,yes,two zoom positions instead of effective radii
+US/11829/US11829007B2/table-2,ok,,"printed f 6.71 in the text is a misprint, TL/f and f/Dep give 5.71"
+US/11867/US11867976B2/table-11,ok,,
+US/11867/US11867976B2/table-13,ok,,
+US/11867/US11867976B2/table-15,ok,,
+US/11867/US11867976B2/table-17,ok,,
+US/11867/US11867976B2/table-5,ok,,
+US/11906/US11906814B2/table-3,corrected,yes,F-number and half field
+US/12000/US12000988B2/table-1,ok,,
+US/12000/US12000988B2/table-11,ok,,
+US/12000/US12000988B2/table-13,ok,,
+US/12000/US12000988B2/table-3,ok,,
+US/12000/US12000988B2/table-5,ok,,
+US/12000/US12000988B2/table-7,ok,,
+US/12000/US12000988B2/table-9,ok,,
+US/12000/US12000990B2/table-1,ok,,
+US/12000/US12000990B2/table-11,corrected,yes,focal length of its own example
+US/12000/US12000990B2/table-3,corrected,yes,focal length of its own example
+US/12000/US12000990B2/table-5,corrected,yes,focal length of its own example
+US/12000/US12000990B2/table-7,corrected,yes,focal length of its own example
+US/12000/US12000990B2/table-9,ok,,
+US/12032/US12032137B2/table-1,corrected,yes,focal length of its own example
+US/12032/US12032137B2/table-11,ok,,
+US/12032/US12032137B2/table-3,ok,,
+US/12032/US12032137B2/table-5,corrected,yes,focal length of its own example
+US/12032/US12032137B2/table-7,corrected,yes,focal length of its own example
+US/12078/US12078783B2/table-1,ok,,
+US/12078/US12078783B2/table-11,ok,,
+US/12078/US12078783B2/table-3,ok,,
+US/12078/US12078783B2/table-5,ok,,
+US/12078/US12078783B2/table-9,ok,,
+US/12085/US12085782B2/example-1,corrected,yes,filter glass and last row added
+US/12105/US12105262B2/table-11,corrected,yes,focal length of its own example
+US/12105/US12105262B2/table-13,ok,,
+US/12105/US12105262B2/table-15,ok,,
+US/12105/US12105262B2/table-17,ok,,
+US/12105/US12105262B2/table-19,ok,,
+US/12105/US12105262B2/table-21,corrected,yes,focal length of its own example
+US/12105/US12105262B2/table-25,ok,,
+US/12105/US12105262B2/table-27,ok,,
+US/12105/US12105262B2/table-29,ok,,
+US/12105/US12105262B2/table-9,corrected,yes,focal length of its own example
+US/12117/US12117594B2/table-13,corrected,yes,"filter glass, printed last distance"
+US/12117/US12117594B2/table-15,corrected,yes,"filter glass, printed last distance"
+US/12117/US12117594B2/table-19,corrected,yes,"filter glass, printed last distance"
+US/12117/US12117594B2/table-3,corrected,yes,"filter glass, printed last distance"
+US/12117/US12117594B2/table-5,corrected,yes,"filter glass, printed last distance"
+US/12117/US12117594B2/table-7,corrected,yes,"filter glass, printed last distance"
+US/12117/US12117594B2/table-9,corrected,yes,"filter glass, printed last distance"
+US/12124/US12124010B2/table-10,ok,,
+US/12124/US12124010B2/table-13,ok,,
+US/12124/US12124010B2/table-19,ok,,
+US/12124/US12124010B2/table-4,ok,,
+US/12124/US12124010B2/table-7,ok,,
+US/12174/US12174347B2/table-1,unclear,yes,"aspheric series cut off at A20 in the patent, usable for the inner half of the aperture"
+US/12174/US12174347B2/table-11,unclear,yes,"aspheric series cut off at A20 in the patent, usable for the inner half of the aperture; object at 350 mm added"
+US/12174/US12174347B2/table-3,unclear,yes,"aspheric series cut off at A20 in the patent, usable for the inner half of the aperture"
+US/12174/US12174347B2/table-5,unclear,yes,"aspheric series cut off at A20 in the patent, usable for the inner half of the aperture; object at 350 mm added"
+US/12174/US12174347B2/table-7,unclear,yes,"aspheric series cut off at A20 in the patent, usable for the inner half of the aperture; object at 350 mm added"
+US/12174/US12174347B2/table-9,unclear,yes,"aspheric series cut off at A20 in the patent, usable for the inner half of the aperture; object at 350 mm added"
+US/12189/US12189087B2/table-1,corrected,yes,"focal length, F-number or image height of its own example"
+US/12189/US12189087B2/table-11,corrected,yes,"focal length, F-number or image height of its own example"
+US/12189/US12189087B2/table-3,ok,,
+US/12189/US12189087B2/table-5,ok,,
+US/12189/US12189087B2/table-7,corrected,yes,"focal length, F-number or image height of its own example"
+US/12189/US12189087B2/table-9,corrected,yes,"focal length, F-number or image height of its own example"
+US/12228/US12228710B1/table-2,corrected,yes,metasurface phase and F-number added
+US/12742/US12742946B2/table-7,corrected,yes,stop from the text
+US/7551/US7551365B2/table-4,corrected,yes,"three positions read anew, doubled stop row removed"
+US/7684/US7684128B2/example-1,ok,,
+US/7864/US7864453B2/table-4,corrected,yes,"aspheric terms one power lower, half field"
+US/7864/US7864453B2/table-5,ok,,
+US/8314/US8314995B2/table-1,corrected,yes,half fields and stop
+US/8314/US8314995B2/table-4,corrected,yes,half fields and stop
+US/8314/US8314995B2/table-7,corrected,yes,half fields and stop
+US/8320/US8320061B2/table-1,corrected,yes,F-number and half field
+US/8320/US8320061B2/table-4,corrected,yes,F-number and half field
+US/8369/US8369029B2/example-1,corrected,yes,"two focus settings, conics as printed (1 had been taken off)"
+US/8369/US8369029B2/example-2,corrected,yes,"two focus settings, conics as printed (1 had been taken off)"
+US/8369/US8369029B2/example-5,corrected,yes,"two focus settings, conics as printed (1 had been taken off)"
+US/8369/US8369029B2/example-6,corrected,yes,"two focus settings, conics as printed (1 had been taken off)"
+US/8369/US8369029B2/example-7,corrected,yes,"two focus settings, conics as printed (1 had been taken off)"
+US/8369/US8369029B2/example-8,corrected,yes,"two focus settings, conics as printed (1 had been taken off)"
+US/8379/US8379323B2/table-1,corrected,yes,terms added that a line break had cut
+US/8379/US8379323B2/table-12,corrected,yes,terms added that a line break had cut
+US/8379/US8379323B2/table-15,corrected,yes,terms added that a line break had cut
+US/8379/US8379323B2/table-18,corrected,yes,terms added that a line break had cut
+US/8379/US8379323B2/table-24,corrected,yes,terms added that a line break had cut
+US/8379/US8379323B2/table-27,corrected,yes,terms added that a line break had cut
+US/8379/US8379323B2/table-3,corrected,yes,terms added that a line break had cut
+US/8477/US8477433B2/example-2,ok,,all aspheric terms compared
+US/8477/US8477433B2/example-3,ok,,all aspheric terms compared
+US/8477/US8477433B2/example-4,ok,,all aspheric terms compared
+US/8537/US8537474B1/example-1,ok,,
+US/8537/US8537474B1/example-2,ok,,
+US/8537/US8537474B1/example-3,ok,,
+US/8537/US8537474B1/example-4,ok,,
+US/8773/US8773782B2/table-16,corrected,yes,last rows
+US/8817/US8817389B2/example-4,ok,,
+US/8817/US8817389B2/example-5,ok,,
+US/8854/US8854745B1/example-2,ok,,
+US/8854/US8854745B1/example-5,ok,,
+US/8854/US8854745B1/example-7,ok,,
+US/9019/US9019626B2/example-1,ok,,
+US/9019/US9019626B2/example-2,ok,,
+US/9019/US9019626B2/example-5,ok,,
+US/9019/US9019626B2/example-6,ok,,
+US/9019/US9019630B2/example-5,ok,,
+US/9019/US9019630B2/example-6,ok,,
+US/9063/US9063319B1/example-1,corrected,yes,terms added that a line break had cut
+US/9063/US9063319B1/example-6,corrected,yes,terms added that a line break had cut
+US/9063/US9063319B1/example-7,corrected,yes,terms added that a line break had cut
+US/9151/US9151937B2/table-5,corrected,yes,numerical aperture
+US/9151/US9151937B2/table-6,corrected,yes,numerical aperture
+US/9151/US9151937B2/table-7,corrected,yes,numerical aperture
+US/9335/US9335523B2/example-5,corrected,yes,"stop row added, focal length"
