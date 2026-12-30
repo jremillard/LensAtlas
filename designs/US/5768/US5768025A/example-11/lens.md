@@ -101,7 +101,10 @@ Materials are index / Abbe number.
 ## Notes
 
 - Check: rays from the 4 mm pupil were traced through all surfaces to the display. At the middle
-  and the edges of the field they meet within 0.02 to 0.05 mm (rms diameter).
+  and the edges of the field they meet within 0.03 to 0.10 mm (rms diameter).
+- Object: the text says that it is -1 m away from the pupil. In this example the light is sharper
+  with an object at infinity, so that is used here. The gradient part stands in front of the prism
+  only in this example.
 - The prism is the same in the examples 8 to 13. Only the added part and the place of the display
   change.
 - N1 is also printed for other colors: -0.1068 x 10^-3 at the F line and -0.9399 x 10^-4 at the C
