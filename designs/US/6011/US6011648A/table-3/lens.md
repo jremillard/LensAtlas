@@ -9,7 +9,7 @@
 - materials: index and Abbe number
 - configurations: 2
 - object: infinity
-- wavelength_um: 0.5876
+- wavelength_um: 0.5461
 - reading: AI
 
 ## Description
