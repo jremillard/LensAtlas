@@ -16,7 +16,7 @@
 ## Description
 
 A zoom viewfinder by Olympus Optical Co., Ltd. from the patent "Real image mode finder optical
-system". It has 7 elements and 5 aspheric surfaces and shows the scene 0.557 to 2.023 times as large
+system". It has 7 elements and 7 aspheric surfaces and shows the scene 0.557 to 2.023 times as large
 as the bare eye sees it.
 
 ## Conventions

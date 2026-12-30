@@ -5,7 +5,7 @@
 - example: Example 1, in text.md
 - type: zoom lens
 - elements: 10
-- surfaces: sphere, conic
+- surfaces: sphere, odd asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
-having the same". It has 10 elements with spherical surfaces only. The focal length is 2.66 to 91.98
+having the same". It has 10 elements and 2 aspheric surfaces. The focal length is 2.66 to 91.98
 mm at f/2.06 to 5.25, with a half field of 28.9 to 0.9 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -62,8 +62,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 10 | 7.275 | 1.29 | 1.92286 / 18.9 | element 6 |
 | 11 | 17.489 | d11 | air |  |
 | 12 | infinity | 1.1 | air | stop |
-| 13 | 9.929 | 2.75 | 1.583126 / 59.4 | element 7, conic |
-| 14 | -21.867 | 0.65 | air | conic |
+| 13 | 9.929 | 2.75 | 1.583126 / 59.4 | element 7, asphere |
+| 14 | -21.867 | 0.65 | air | asphere |
 | 15 | 12.114 | 0.6 | 1.84666 / 23.9 | element 8 |
 | 16 | 7.614 | d16 | air |  |
 | 17 | 13.393 | 2.9 | 1.518229 / 58.9 | element 9 |
@@ -74,10 +74,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K |
-|---|---|
-| 13 | -1.18213 |
-| 14 | -13.3778 |
+| surface | K | A5 | A7 | A9 |
+|---|---|---|---|---|
+| 13 | -1.18213 | 2.41938E-06 | -4.67393E-07 | 1.84465E-08 |
+| 14 | -13.3778 | -1.79477E-06 | 0 | 0 |
 
 ## Expected results
 
@@ -96,3 +96,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The formula of the aspheric surfaces cannot be read in the text. The terms A', B', C' and D' are
+  taken as the powers 3, 5, 7 and 9: with them Examples 2 and 3 are sharp at the wide end (0.4 to
+  0.7 micrometers on the axis), and with even powers they are not.
+- Misprint corrected: D' of surface 13 is printed as -1.84465e-08. With +1.84465e-08 the light on the
+  axis meets within 0.5 micrometers at the wide end, as in Examples 2 and 3; as printed it is 20.

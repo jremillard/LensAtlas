@@ -65,12 +65,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 |
-|---|---|---|
-| 3 | -0.16689 | -3.37964E-06 |
-| 7 | -0.97484 | -8.62646E-07 |
-| 9 | -0.31011 | 5.5029E-05 |
-| 11 | -0.45746 | -4.63952E-05 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | -0.16689 | -3.37964E-06 | -4.18889E-08 | 3.57489E-10 | -3.91696E-12 |
+| 7 | -0.97484 | -8.62646E-07 | 1.66534E-06 | -9.15615E-08 | 1.95259E-09 |
+| 9 | -0.31011 | 5.5029E-05 | -1.40617E-06 | 8.81296E-08 | -1.85552E-09 |
+| 11 | -0.45746 | -4.63952E-05 | 1.01851E-07 | -1.03655E-09 | 3.01739E-12 |
 
 ## Expected results
 
@@ -89,9 +89,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  3: A6, A8, A10; surface 7: A6, A8, A10; surface 9: A6, A8, A10; surface 11: A6, A8, A10). They
+  have the signs and sizes of the other embodiments. With all printed terms the light on the axis is
+  less sharp at the long positions than in the other embodiments (rms radius up to 0.10 mm). One
+  digit may be a misprint, but no single change makes all positions sharp.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- With the printed terms the light on the axis is less sharp at the long positions than in the other
-  embodiments (rms radius 0.022 and 0.045). One of the terms may be a misprint, but it is not clear
-  which.

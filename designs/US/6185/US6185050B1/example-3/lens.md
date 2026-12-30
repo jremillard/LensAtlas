@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 3 | -0.43102 | -1.468E-04 | 0 | 0 | 0 | 0 |
+| 3 | -0.43102 | -1.468E-04 | 2.4434E-06 | -7.7106E-08 | -2.1967E-10 | 0 |
 | 4 | -0.080506 | 7.5166E-05 | 4.9071E-06 | -7.313E-08 | 0 | 0 |
 | 7 | -0.020847 | 7.6625E-05 | 3.8347E-06 | -6.081E-08 | -1.5587E-08 | 6.9708E-10 |
 | 8 | 48.535 | 1.755E-04 | 3.327E-06 | -2.1022E-07 | 3.5096E-09 | -2.0421E-11 |
@@ -87,6 +87,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Added after a second look at the text: the aspheric terms that the first reading had lost (surface
+  3: A6, A8, A10). With them the light on the axis is less sharp than without (rms radius 0.016 mm
+  at the short and 0.066 mm at the long position). A misprint is possible, but none could be proven,
+  so the terms stand as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
