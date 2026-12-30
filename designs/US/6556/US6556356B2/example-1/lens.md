@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 28.8 to 194
 - f_number: 3.58 to 5.8
-- half_field_deg: not given
+- half_field_deg: 38.085 to 6.18
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 15 elements and 2
-aspheric surfaces. The focal length is 28.8 to 194 mm at f/3.58 to 5.8. The table gives 3 positions.
+aspheric surfaces. The focal length is 28.8 to 194 mm at f/3.58 to 5.8, with a half field of 38.085
+to 6.18 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +35,14 @@ aspheric surfaces. The focal length is 28.8 to 194 mm at f/3.58 to 5.8. The tabl
 - Object at infinity.
 - Stop: surface 17.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d16 | d23 | d30 |
 |---|---|---|---|---|---|---|---|
-| 1 | 28.8 | 3.58 | not given | 2.0586 | 22.248 | 7.7369 | 40.887045 |
-| 2 | 77.04 | 5.02 | not given | 22.0892 | 11.0145 | 4.4472 | 66.282946 |
-| 3 | 194 | 5.8 | not given | 40.246 | 2.047 | 3.292 | 79.344928 |
+| 1 | 28.8 | 3.58 | 38.085 | 2.0586 | 22.248 | 7.7369 | 40.887045 |
+| 2 | 77.04 | 5.02 | 15.25 | 22.0892 | 11.0145 | 4.4472 | 66.282946 |
+| 3 | 194 | 5.8 | 6.18 | 40.246 | 2.047 | 3.292 | 79.344928 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,10 +93,10 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.8 | mm | 0.115 | printed | lens table of Example 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.8865 | mm | 0.164 | printed | lens table of Example 1 in text.md |
 | f_2 | focal length | position 2 | 77.04 | mm | 0.308 | printed | lens table of Example 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 66.282 | mm | 0.265 | printed | lens table of Example 1 in text.md |
 | f_3 | focal length | position 3 | 194 | mm | 0.776 | printed | lens table of Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.8865 | mm | 0.164 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 66.282 | mm | 0.265 | printed | lens table of Example 1 in text.md |
 | bf_3 | paraxial focus from the last surface of the table | position 3 | 79.3436 | mm | 0.317 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared

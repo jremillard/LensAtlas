@@ -39,7 +39,7 @@ to 38.2 degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d11 | d14 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 15.45 | 4.1 | 55.6 | 21.412, asphere | 6.575 | 7.671 | 38.210732 |
+| 1 | 15.45 | 4.1 | 55.6 | 21.412 | 6.575 | 7.671 | 38.210732 |
 | 2 | 24 | 4.1 | not given | 3.704 | 11.685 | 2.561 | 47.499271 |
 | 3 | 27.3 | 4.1 | 38.2 | 0.398 | 13.61 | 0.636 | 50.998019 |
 
@@ -49,7 +49,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 69.6 | 2.5 | 1.79668 / 45.4 | element 1 |
+| 1 | 69.6 | 2.5 | 1.79668 / 45.4 | element 1, asphere |
 | 2 | 20.275 | 15.5 | air |  |
 | 3 | -80.398 | 2 | 1.79668 / 45.4 | element 2 |
 | 4 | 37.112 | 6 | air |  |

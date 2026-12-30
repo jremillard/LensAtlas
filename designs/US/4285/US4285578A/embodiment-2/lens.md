@@ -39,16 +39,18 @@ elements with spherical surfaces only. The focal length is 1 mm.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | -4.7024 | 0.341 | 1.78472 / 25.71 | element 1 |
-| 2 | 1.2123 | 0.302 | 1.64 / 60.09 | element 2 |
-| 3 | -1.4684 | 0.016 | air |  |
-| 4 | 2.8125 | 0.146 | 1.713 / 53.89 | element 3 |
-| 5 | -5.3611 | 0.016 | air |  |
-| 6 | 0.8105 | 0.188 | 1.713 / 53.89 | element 4 |
-| 7 | 1.5196 | 0.016 | air |  |
-| 8 | 0.8504 | 0.174 | 1.726 / 53.56 | element 5 |
-| 9 | 2.0343 | 0.08 | 1.58267 / 46.33 | element 6 |
-| 10 | 0.4323 | 0.577503 | air | to the image |
+| 1 | infinity | 0.44 | 1.51633 / 64.15 | prism |
+| 2 | infinity | 0.719 | air |  |
+| 3 | -4.7024 | 0.341 | 1.78472 / 25.71 | element 1 |
+| 4 | 1.2123 | 0.302 | 1.64 / 60.09 | element 2 |
+| 5 | -1.4684 | 0.016 | air |  |
+| 6 | 2.8125 | 0.146 | 1.713 / 53.89 | element 3 |
+| 7 | -5.3611 | 0.016 | air |  |
+| 8 | 0.8105 | 0.188 | 1.713 / 53.89 | element 4 |
+| 9 | 1.5196 | 0.016 | air |  |
+| 10 | 0.8504 | 0.174 | 1.726 / 53.56 | element 5 |
+| 11 | 2.0343 | 0.08 | 1.58267 / 46.33 | element 6 |
+| 12 | 0.4323 | 0.577503 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -64,5 +66,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surfaces 1 and 2 are the prism between the end of the fiber bundle and the eyepiece (r0 and r0' in
+  the patent). The end of the bundle lies in front of it. The patent does not print that distance.
+- The numerical aperture of 0.225 is the one at the fiber bundle. The patent also prints 2w = 5.6
+  degrees and a photographing magnification of 5x.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

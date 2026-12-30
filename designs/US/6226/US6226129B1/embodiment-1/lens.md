@@ -1,15 +1,17 @@
-# Camera lens, 10 elements, 70 mm
+# Projection lens, 10 elements, 70 mm
 
 - lens: US6226129B1/embodiment-1
 - source: US6226129B1
 - example: Embodiment 1, in text.md
-- type: camera lens
+- type: projection lens
 - elements: 10
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
+- magnification: -0.166667
 - focal_length_mm: 70
+- numerical_aperture: 0.169
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -17,7 +19,7 @@
 
 ## Description
 
-A camera lens by Fuji Xerox Co., Ltd. from the patent "Imaging optical system and image forming
+A projection lens by Fuji Xerox Co., Ltd. from the patent "Imaging optical system and image forming
 apparatus". It has 10 elements with spherical surfaces only. The focal length is 70 mm.
 
 ## Conventions
@@ -28,11 +30,11 @@ apparatus". It has 10 elements with spherical surfaces only. The focal length is
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 333.7126 from surface 1.
 - Stop: surface 13.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Aperture: numerical aperture 0.169.
+- Fields, object height in mm, in y: 150.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -57,7 +59,7 @@ apparatus". It has 10 elements with spherical surfaces only. The focal length is
 | 17 | 453.429 | 6.406 | 1.804199 / 46.5025 | element 9 |
 | 18 | -104.659 | 85.154 | air |  |
 | 19 | 90.991 | 7.776 | 1.804199 / 46.5025 | element 10 |
-| 20 | 445.776 | 29.834965 | air | to the image |
+| 20 | 445.776 | 41.494137 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -73,5 +75,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Object distance: calculated from the printed magnification 6, -0.166667. The patent does not print
+  the distance.
+- The lens images an array of lasers onto a drum, six times larger. The table begins at the drum, so
+  the light runs from the last surface to the first. Here the drum is the object: its height is the
+  printed image height of 150 mm, and the magnification is -1/6. The numerical aperture is the one
+  at the lasers.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

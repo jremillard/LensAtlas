@@ -1,24 +1,23 @@
-# Endoscope objective, 3 elements, 1 mm, f/4.82
+# Camera lens, 3 elements, 1 mm, f/4.818
 
 - lens: US4930861A/example-3
 - source: US4930861A
 - example: Example 3, in text.md
-- type: endoscope objective
+- type: camera lens
 - elements: 3
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
-- f_number: 4.82
-- half_field_deg: not given
+- f_number: 4.818
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An endoscope objective by Olympus Optical Co., Ltd. from the patent "Television camera for
-endoscopes". It has 3 elements with spherical surfaces only. The focal length is 1 mm at f/4.82.
+A camera lens by Olympus Optical Co., Ltd. from the patent "Television camera for
+endoscopes". It has 3 elements with spherical surfaces only. The focal length is 1 mm at f/4.818.
 
 ## Conventions
 
@@ -28,11 +27,11 @@ endoscopes". It has 3 elements with spherical surfaces only. The focal length is
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 19.0592 from surface 1.
 - Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Fields, real image height in mm, in y: 0.112.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial image of the object.
 
 ## Prescription
 
@@ -48,7 +47,7 @@ endoscopes". It has 3 elements with spherical surfaces only. The focal length is
 | 8 | 0.6815 | 0.1677 | 1.6968 / 55.52 | element 3 |
 | 9 | -0.6738 | 0.1677 | air |  |
 | 10 | infinity | 0.061 | 1.51633 / 64.15 |  |
-| 11 | infinity | 0.681838 | air | to the image |
+| 11 | infinity | 0.733768 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -64,5 +63,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Object and field: the patent prints the object distance OB = -19.0592 mm and the image height IH =
+  0.112 mm.
+- This is the lens of a television camera that looks into the eyepiece of a fiberscope. The patent
+  gives it some aberration on purpose, against the pattern of the fibers.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

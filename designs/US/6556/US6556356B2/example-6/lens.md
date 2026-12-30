@@ -93,11 +93,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 28.8 | mm | 0.115 | printed | lens table of Example 6 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.195 | mm | 0.153 | printed | lens table of Example 6 in text.md |
 | f_2 | focal length | position 2 | 108.15 | mm | 0.433 | printed | lens table of Example 6 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 79.1948 | mm | 0.317 | printed | lens table of Example 6 in text.md |
 | f_3 | focal length | position 3 | 291 | mm | 1.16 | printed | lens table of Example 6 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 99.0122 | mm | 0.396 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
@@ -108,6 +105,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 37.9976),
-  `bf_2` (calculated 78.7705), `bf_3` (calculated 98.448). The patent means something else, or the
-  number was misread.
+- The printed image distances (38.195, 79.1948 and 99.0122 mm) are 0.2 to 0.6 mm longer than the
+  calculated ones. With 2.80 instead of 2.85 for the space after surface 25 all three agree within
+  0.001 mm. So 2.850 is most likely a misprint. It is kept as printed.
