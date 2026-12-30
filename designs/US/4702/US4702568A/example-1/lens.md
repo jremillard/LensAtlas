@@ -6,7 +6,7 @@
 - type: camera lens
 - elements: 7
 - surfaces: sphere
-- materials: radial gradient index, model glass
+- materials: gradient index, model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 52.0

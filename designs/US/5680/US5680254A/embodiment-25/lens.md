@@ -6,7 +6,7 @@
 - type: scanner lens
 - elements: 3
 - surfaces: sphere
-- materials: radial gradient index
+- materials: gradient index
 - configurations: 1
 - object: finite
 - focal_length_mm: 43.0

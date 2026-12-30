@@ -6,7 +6,7 @@
 - type: zoom lens
 - elements: 16
 - surfaces: sphere, even asphere
-- materials: radial gradient index, model glass
+- materials: gradient index, model glass
 - configurations: 3
 - object: infinity
 - wavelength_um: 0.5876

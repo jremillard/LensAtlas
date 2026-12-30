@@ -6,7 +6,7 @@
 - type: optical disc lens
 - elements: 4
 - surfaces: sphere
-- materials: radial gradient index, model glass
+- materials: gradient index, model glass
 - configurations: 1
 - object: infinity
 - numerical_aperture: 0.55
