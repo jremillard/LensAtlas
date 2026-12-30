@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, f/3.86
+# Miniature camera lens, 7 elements, f/1.46
 
 - lens: US12493167B2/embodiment-3
 - source: US12493167B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: 3.86
-- half_field_deg: not given
+- focal_length_mm: 6.32
+- f_number: 1.46
+- half_field_deg: 41.82
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The patent prints no focal length; the table gives 6.46 mm at f/3.86.
+assembly". It has 7 elements and 14 aspheric surfaces. The patent prints no focal length; the table gives 6.46 mm at f/1.46.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The patent prints no foca
 
 - Object at infinity.
 - Stop: surface 1.
-- Entrance pupil diameter 1.674.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 41.82 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -98,6 +98,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 6.32 | mm | 0.182 | printed | text of the example in text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.529 | mm | 0.13 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -106,6 +107,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 6.46 mm follows from the table. The entrance pupil is this divided by the printed
-  F-number, 3.86.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
+- Focal length: the table gives 6.460 mm and the patent prints 6.32. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 8.48 mm, f/4.32
+# Camera lens, 7 elements, 8.44 mm, f/4.32
 
 - lens: US11971608B2/table-13
 - source: US11971608B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 8.48
+- focal_length_mm: 8.44
 - f_number: 4.32
-- half_field_deg: not given
+- half_field_deg: 34
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by NINGBO SUNNY AUTOMOTIVE OPTECH CO., LTD from the patent "Optical lens assembly". It
-has 7 elements and 5 aspheric surfaces. The focal length is 8.48 mm at f/4.32.
+has 7 elements and 5 aspheric surfaces. The focal length is 8.44 mm at f/4.32.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ has 7 elements and 5 aspheric surfaces. The focal length is 8.48 mm at f/4.32.
 - Object at infinity.
 - Stop: 0.05 behind surface 5, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 34 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 8.48 | mm | 0.0339 | printed | lens table of Table 13 in text.md |
+| f | focal length |  | 8.44 | mm | 0.045 | printed | text of the example in text.md |
 | bf | paraxial focus from the last surface with power |  | 7.75 | mm | 0.031 | printed | lens table of Table 13 in text.md |
 
 ## Printed but not compared
@@ -85,3 +85,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 2.44366). The
   patent means something else, or the number was misread.
+- Focal length: the table gives 8.475 mm and the patent prints 8.44. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

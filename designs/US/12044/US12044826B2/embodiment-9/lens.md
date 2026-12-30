@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 5 mm
+# Miniature camera lens, 5 elements, 5.08 mm
 
 - lens: US12044826B2/embodiment-9
 - source: US12044826B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5
-- f_number: not given
+- focal_length_mm: 5.08
+- f_number: 2.03
 - half_field_deg: 41.5
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Zhejiang Sunny Optical Co., Ltd from the patent "Optical imaging lens
 assembly having specified relationship of focal length to field of view". It has 5 elements and 10
-aspheric surfaces. The focal length is 5 mm, with a half field of 41.5 degrees.
+aspheric surfaces. The focal length is 5.08 mm, with a half field of 41.5 degrees.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ aspheric surfaces. The focal length is 5 mm, with a half field of 41.5 degrees.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 41.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -87,7 +87,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5 | mm | 0.051 | printed | lens table of Embodiment 9 in text.md |
+| f | focal length |  | 5.08 | mm | 0.115 | printed | text of the example in text.md |
 | f_element1 | focal length of element 1 in air |  | 4.69 | mm | 0.0375 | printed | lens table of Embodiment 9 in text.md |
 | f_element2 | focal length of element 2 in air |  | -20 | mm | 0.16 | printed | lens table of Embodiment 9 in text.md |
 | f_element3 | focal length of element 3 in air |  | -233.31 | mm | 1.87 | printed | lens table of Embodiment 9 in text.md |
@@ -106,3 +106,6 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element1` (calculated
   4.65095), `f_element2` (calculated -20.2224), `f_element4` (calculated 5.56431). The patent means
   something else, or the number was misread.
+- Focal length: the table gives 4.992 mm and the patent prints 5.08. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

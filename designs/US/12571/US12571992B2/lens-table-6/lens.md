@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.15
-- f_number: not given
+- f_number: 1.9
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -32,7 +32,7 @@ has 9 elements and 6 aspheric surfaces. The focal length is 7.15 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -46,18 +46,18 @@ has 9 elements and 6 aspheric surfaces. The focal length is 7.15 mm.
 | 4 | 6.384 | 0.382 | air | asphere |
 | 5 | 24.732 | 0.356 | 1.535 / 56.1 | element 3, asphere |
 | 6 | 90.859 | 0.178 | air | asphere |
-| 7 | -154.613 | 0.3 | 1.671 / 19.4 | element 4 |
-| 8 | 44.808 | 0.106 | air |  |
-| 9 | 13.249 | 0.355 | 1.567 / 38 | element 5 |
-| 10 | 23.037 | 0.606 | air |  |
-| 11 | 43.33 | 0.4 | 1.615 / 25.9 | element 6, conic |
-| 12 | 7.218 | 0.113 | air | conic |
-| 13 | 6.45 | 0.45 | 1.535 / 56.1 | element 7 |
-| 14 | 8.884 | 0.209 | air |  |
-| 15 | 3.158 | 0.702 | 1.567 / 38 | element 8 |
-| 16 | 17.64 | 1.115 | air |  |
-| 17 | -21.611 | 0.52 | 1.535 / 56.1 | element 9 |
-| 18 | 3.449 | 0.25 | air |  |
+| 7 | -154.613 | 0.3 | 1.671 / 19.4 | element 4, asphere |
+| 8 | 44.808 | 0.106 | air | asphere |
+| 9 | 13.249 | 0.355 | 1.567 / 38 | element 5, asphere |
+| 10 | 23.037 | 0.606 | air | asphere |
+| 11 | 43.33 | 0.4 | 1.615 / 25.9 | element 6, asphere, conic |
+| 12 | 7.218 | 0.113 | air | asphere, conic |
+| 13 | 6.45 | 0.45 | 1.535 / 56.1 | element 7, asphere |
+| 14 | 8.884 | 0.209 | air | asphere |
+| 15 | 3.158 | 0.702 | 1.567 / 38 | element 8, asphere |
+| 16 | 17.64 | 1.115 | air | asphere |
+| 17 | -21.611 | 0.52 | 1.535 / 56.1 | element 9, asphere |
+| 18 | 3.449 | 0.25 | air | asphere |
 | 19 | infinity | 0.21 | 1.518 / 64.2 |  |
 | 20 | infinity | 0.776 | air | to the image |
 

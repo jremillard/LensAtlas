@@ -31,7 +31,7 @@ lens comprising first to fifth lenses". It has 5 elements and 10 aspheric surfac
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.494 behind surface 1, as printed in the patent.
 - Entrance pupil diameter 3.84.
 - Half field: 29.02 degrees.
 - Image plane at the printed distance, the last thickness.

@@ -33,7 +33,7 @@ length is 20.14 mm at f/1.86, with a half field of 48.47 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 48.4707 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -57,7 +57,7 @@ length is 20.14 mm at f/1.86, with a half field of 48.47 degrees.
 | 13 | 56.6941 | 4.155 | 1.49782 / 82.57 | element 7 |
 | 14 | -64.4398 | 1.2 | 1.80809 / 22.74 | element 8 |
 | 15 | 364.1222 | 4.1566 | air |  |
-| 16 | infinity | 7.3258 | air |  |
+| 16 | infinity | 7.3258 | air | stop |
 | 17 | -38.5516 | 1.4869 | 1.860999 / 37.1 | element 9, asphere |
 | 18 | -43.3477 | 1.393 | air | asphere |
 | 19 | 54.9022 | 6.5932 | 1.49782 / 82.57 | element 10 |

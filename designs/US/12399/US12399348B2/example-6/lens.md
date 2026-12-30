@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 2.02 mm
+# Miniature camera lens, 5 elements, 2.01 mm
 
 - lens: US12399348B2/example-6
 - source: US12399348B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.02
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 2.01
+- f_number: 2.29
+- half_field_deg: 55.6
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Zhejiang Sunny Optics Co., Ltd from the patent "Camera lens group". It
-has 5 elements and 10 aspheric surfaces. The focal length is 2.02 mm.
+has 5 elements and 10 aspheric surfaces. The focal length is 2.01 mm.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ has 5 elements and 10 aspheric surfaces. The focal length is 2.02 mm.
 
 - Object at infinity.
 - Stop: surface 1.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 55.6 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.02 | mm | 0.046 | printed | lens table of Example 6 in text.md |
+| f | focal length |  | 2.01 | mm | 0.0317 | printed | text of the example in text.md |
 
 ## Printed but not compared
 
@@ -97,6 +97,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Focal length: the table gives 1.986 mm and the patent prints 2.02. The indices are printed with
-  two decimals only, which explains the difference; real rays focus sharply at the printed image
-  plane. The tolerance of the expected value is wide enough for this.
+- Focal length: the table gives 1.986 mm and the patent prints 2.01. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

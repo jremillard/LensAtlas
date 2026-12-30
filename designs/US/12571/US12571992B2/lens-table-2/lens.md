@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 7.1
-- f_number: not given
+- f_number: 1.95
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -32,7 +32,7 @@ has 9 elements and 6 aspheric surfaces. The focal length is 7.1 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -46,18 +46,18 @@ has 9 elements and 6 aspheric surfaces. The focal length is 7.1 mm.
 | 4 | 6.222 | 0.358 | air | asphere |
 | 5 | 20.775 | 0.351 | 1.535 / 56.1 | element 3, asphere |
 | 6 | 108.536 | 0.296 | air | asphere |
-| 7 | -42.778 | 0.3 | 1.671 / 19.4 | element 4 |
-| 8 | 149.69 | 0.093 | air |  |
-| 9 | 17.194 | 0.352 | 1.535 / 56.1 | element 5 |
-| 10 | 28.686 | 0.589 | air |  |
-| 11 | 47.185 | 0.4 | 1.635 / 23.9 | element 6 |
-| 12 | 7.238 | 0.118 | air |  |
-| 13 | 6.306 | 0.45 | 1.535 / 56.1 | element 7 |
-| 14 | 8.481 | 0.175 | air |  |
-| 15 | 3.033 | 0.729 | 1.567 / 38 | element 8 |
-| 16 | 15.902 | 1.145 | air |  |
-| 17 | -21.675 | 0.531 | 1.535 / 56.1 | element 9 |
-| 18 | 3.48 | 0.25 | air |  |
+| 7 | -42.778 | 0.3 | 1.671 / 19.4 | element 4, asphere |
+| 8 | 149.69 | 0.093 | air | asphere |
+| 9 | 17.194 | 0.352 | 1.535 / 56.1 | element 5, asphere |
+| 10 | 28.686 | 0.589 | air | asphere |
+| 11 | 47.185 | 0.4 | 1.635 / 23.9 | element 6, asphere |
+| 12 | 7.238 | 0.118 | air | asphere |
+| 13 | 6.306 | 0.45 | 1.535 / 56.1 | element 7, asphere |
+| 14 | 8.481 | 0.175 | air | asphere |
+| 15 | 3.033 | 0.729 | 1.567 / 38 | element 8, asphere |
+| 16 | 15.902 | 1.145 | air | asphere |
+| 17 | -21.675 | 0.531 | 1.535 / 56.1 | element 9, asphere |
+| 18 | 3.48 | 0.25 | air | asphere |
 | 19 | infinity | 0.21 | 1.518 / 64.2 |  |
 | 20 | infinity | 0.733 | air | to the image |
 

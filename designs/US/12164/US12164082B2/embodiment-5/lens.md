@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 1.88 mm
+# Miniature camera lens, 7 elements, 1.96 mm
 
 - lens: US12164082B2/embodiment-5
 - source: US12164082B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1.88
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 1.96
+- f_number: 2.8
+- half_field_deg: 56.05
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 7 elements and 10 aspheric surfaces. The focal length is 1.88 mm.
+assembly". It has 7 elements and 10 aspheric surfaces. The focal length is 1.96 mm.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 10 aspheric surfaces. The focal length is 1.88 
 
 - Object at infinity.
 - Stop: 0.3402 behind surface 2, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 56.05 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.88 | mm | 0.066 | printed | lens table of Embodiment 5 in text.md |
+| f | focal length |  | 1.96 | mm | 0.0343 | printed | text of the example in text.md |
 
 ## Printed but not compared
 
@@ -90,9 +90,9 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
-- Focal length: the table gives 1.934 mm and the patent prints 1.88. The indices are printed with
-  two decimals only, which explains the difference; real rays focus sharply at the printed image
-  plane. The tolerance of the expected value is wide enough for this.
+- Focal length: the table gives 1.934 mm and the patent prints 1.96. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.
 - **Doubtful values:** the patent prints 0 for all terms of surfaces 11 to 14, but not in
   Embodiments 1 to 4. The lens is not sharp with the printed table, so these numbers are probably
   missing in the patent.

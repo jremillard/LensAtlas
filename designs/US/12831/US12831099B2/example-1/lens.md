@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: not given
 - f_number: 1.88
-- half_field_deg: not given
+- half_field_deg: 39.335
 - wavelength_um: 0.55
 - reading: program
 
@@ -31,9 +31,9 @@ lens comprising first to fifth lenses". It has 5 elements and 10 aspheric surfac
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.456 behind surface 1, as printed in the patent.
 - Entrance pupil diameter 2.595.
-- Field: not given in the lens table.
+- Half field: 39.335 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

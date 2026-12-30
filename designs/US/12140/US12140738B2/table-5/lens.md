@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 4.897 mm
+# Camera lens, 7 elements, 4.8973 mm
 
 - lens: US12140738B2/table-5
 - source: US12140738B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.897
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 4.8973
+- f_number: 2.1849
+- half_field_deg: 38.282
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 7 elements and 3 aspheric surfaces. The focal length is 4.897 mm.
+has 7 elements and 3 aspheric surfaces. The focal length is 4.8973 mm.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ has 7 elements and 3 aspheric surfaces. The focal length is 4.897 mm.
 ## System
 
 - Object at infinity.
-- Stop: 0.159 behind surface 4, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 4.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.282 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -43,7 +43,7 @@ has 7 elements and 3 aspheric surfaces. The focal length is 4.897 mm.
 | 1 | 1.800182348 | 0.69 | 1.546 / 56.114 | element 1, asphere |
 | 2 | 7.047112829 | 0.025 | air | asphere |
 | 3 | 4.18239827 | 0.299 | 1.667 / 20.353 | element 2, asphere |
-| 4 | 2.767121852 | 0.318 | air | , conic |
+| 4 | 2.767121852 | 0.318 | air | stop, conic |
 | 5 | -25.27679923 | 0.476 | 1.546 / 56.114 | element 3 |
 | 6 | -7.187216894 | 0.104 | air |  |
 | 7 | -15.49682442 | 0.341 | 1.644 / 23.517 | element 4 |
@@ -97,7 +97,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.8973 | mm | 0.0196 | printed | lens table of Table 5 in text.md |
+| f | focal length |  | 4.8973 | mm | 0.0196 | printed | text of the example in text.md |
 
 ## Printed but not compared
 

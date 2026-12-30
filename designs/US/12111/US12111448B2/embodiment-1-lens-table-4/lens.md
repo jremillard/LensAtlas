@@ -96,7 +96,15 @@ Materials are index / Abbe number.
 | 8 | -3.9414E-03 | 4.8174E-04 | 0 | 0 | 0 | 0 |
 | 9 | -1.5027E-03 | 1.6391E-04 | 0 | 0 | 0 | 0 |
 | 10 | -2.7199E-03 | 2.7378E-04 | 0 | 0 | 0 | 0 |
-| 11 | 2.5388E-04 | 0 | 0 | 0 | 0 | 0 |
+| 11 | 2.5388E-04 | -1.55895E-05 | 0 | 0 | 0 | 0 |
+| 12 | -3.7283E-04 | 5.1769E-05 | -2.587E-06 | 0 | 0 | 0 |
+| 13 | -1.9463E-05 | 6.9109E-06 | -4.2683E-07 | 0 | 0 | 0 |
+| 14 | 3.8946E-17 | -1.4522E-18 | 0 | 0 | 0 | 0 |
+| 15 | -2.5533E-06 | 6.2353E-08 | 0 | 0 | 0 | 0 |
+| 16 | 3.2253E-06 | -2.3835E-07 | 1.0015E-08 | -1.812E-10 | 0 | 0 |
+| 17 | 5.194E-08 | -7.4672E-10 | 0 | 0 | 0 | 0 |
+| 18 | 1.6261E-07 | -5.4677E-09 | 1.0904E-10 | -8.7069E-13 | -7.8731E-15 | 1.572E-16 |
+| 19 | 5.422E-08 | -2.1641E-09 | 6.0131E-11 | -1.1049E-12 | 1.2072E-14 | -5.9419E-17 |
 
 ## Expected results
 
@@ -113,3 +121,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
 - Focal length: 6.628 mm follows from the table.
+- Table 8-2 prints -1.8120E+10 for A24 of S15 (surface 16). With E-10 the lens is sharp, so E-10 is
+  used. "-1.55895-05" for A20 of S10 (surface 11) is read as -1.55895E-05.

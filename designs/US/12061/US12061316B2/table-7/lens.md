@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.8
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.4518
+- half_field_deg: 60.28
 - wavelength_um: 0.5876
 - reading: program
 
@@ -32,8 +32,8 @@ has 6 elements and one aspheric surface. The focal length is 2.8 mm.
 
 - Object at infinity.
 - Stop: 0.4982 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 60.28 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 4.02
+- f_number: 1.58
+- half_field_deg: 39.64
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 14 aspheric surfaces. The patent prints no focal length; the table gives 4.023 mm.
+system". It has 7 elements and 14 aspheric surfaces. The focal length is 4.02 mm.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ system". It has 7 elements and 14 aspheric surfaces. The patent prints no focal 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.0231035 behind surface 2, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39.64 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -96,6 +96,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 4.02 | mm | 0.0161 | printed | text of the example in text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.603297 | mm | 0.08 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -104,5 +105,4 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 4.023 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.

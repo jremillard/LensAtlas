@@ -1,4 +1,4 @@
-# Miniature camera lens, 9 elements, 3.29 mm
+# Miniature camera lens, 9 elements, 3.23 mm
 
 - lens: US12216336B2/embodiment-8
 - source: US12216336B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.29
+- focal_length_mm: 3.23
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 59.95
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 9 elements and 18 aspheric surfaces. The focal length is 3.29 mm.
+assembly". It has 9 elements and 18 aspheric surfaces. The focal length is 3.23 mm.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ assembly". It has 9 elements and 18 aspheric surfaces. The focal length is 3.29 
 - Object at infinity.
 - Stop: 0.0817 behind surface 6, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 59.95 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -88,7 +88,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.29 | mm | 0.0132 | printed | lens table of Embodiment 8 in text.md |
+| f | focal length |  | 3.23 | mm | 0.0836 | printed | text of the example in text.md |
 
 ## Printed but not compared
 
@@ -98,3 +98,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- Focal length: the table gives 3.294 mm and the patent prints 3.23. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

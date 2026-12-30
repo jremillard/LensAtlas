@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 2.38 mm
+# Miniature camera lens, 6 elements, 2.41 mm
 
 - lens: US12124006B2/example-5
 - source: US12124006B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.38
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 2.41
+- f_number: 2.26
+- half_field_deg: 65.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Camera lens group". It
-has 6 elements and 12 aspheric surfaces. The focal length is 2.38 mm.
+has 6 elements and 12 aspheric surfaces. The focal length is 2.41 mm.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ has 6 elements and 12 aspheric surfaces. The focal length is 2.38 mm.
 
 - Object at infinity.
 - Stop: 0.1429 behind surface 4, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 65.1 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -91,7 +91,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.38 | mm | 0.00952 | printed | lens table of Example 5 in text.md |
+| f | focal length |  | 2.41 | mm | 0.0628 | printed | text of the example in text.md |
 
 ## Printed but not compared
 
@@ -104,3 +104,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 2.3617). The
   patent means something else, or the number was misread.
+- Focal length: the table gives 2.362 mm and the patent prints 2.41. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 16.57 mm, f/5.34
+# Camera lens, 6 elements, 16.57 mm, f/2.25
 
 - lens: US12823948B2/embodiment-10
 - source: US12823948B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 16.57
-- f_number: 5.34
+- f_number: 2.25
 - half_field_deg: 12.02
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging system". It
-has 6 elements and 12 aspheric surfaces. The focal length is 16.57 mm at f/5.34, with a half field
+has 6 elements and 12 aspheric surfaces. The focal length is 16.57 mm at f/2.25.34, with a half field
 of 12.02 degrees.
 
 ## Conventions

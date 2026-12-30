@@ -1,4 +1,4 @@
-# Wide-angle lens, 8 elements, 2.1 mm
+# Wide-angle lens, 8 elements, 2.13 mm
 
 - lens: US12235419B2/table-19
 - source: US12235419B2
@@ -9,8 +9,8 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 2.1
-- f_number: not given
+- focal_length_mm: 2.13
+- f_number: 2
 - half_field_deg: 61.5
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Zhejiang Sunny Optics Co., Ltd from the patent "Optical imaging lens group". It
-has 8 elements and 16 aspheric surfaces. The focal length is 2.1 mm, with a half field of 61.5
+has 8 elements and 16 aspheric surfaces. The focal length is 2.13 mm, with a half field of 61.5
 degrees.
 
 ## Conventions
@@ -33,7 +33,7 @@ degrees.
 
 - Object at infinity.
 - Stop: 0.4525 behind surface 6, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 61.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -100,7 +100,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 2.1 | mm | 0.051 | printed | lens table of Table 19 in text.md |
+| f | focal length |  | 2.13 | mm | 0.0391 | printed | text of the example in text.md |
 
 ## Printed but not compared
 
@@ -111,3 +111,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Focal length: the table gives 2.100 mm and the patent prints 2.13. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.

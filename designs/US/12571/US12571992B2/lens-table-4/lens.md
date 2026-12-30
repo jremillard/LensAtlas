@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.7
-- f_number: not given
+- f_number: 2.1
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -32,7 +32,7 @@ has 9 elements and 6 aspheric surfaces. The focal length is 5.7 mm.
 
 - Object at infinity.
 - Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
@@ -46,18 +46,18 @@ has 9 elements and 6 aspheric surfaces. The focal length is 5.7 mm.
 | 4 | 4.588 | 0.259 | air | asphere |
 | 5 | 5.432 | 0.284 | 1.661 / 20.4 | element 3, asphere |
 | 6 | 5.802 | 0.178 | air | asphere |
-| 7 | 9.747 | 0.319 | 1.544 / 56.1 | element 4 |
-| 8 | 34.238 | 0.094 | air |  |
-| 9 | -8.72 | 0.341 | 1.567 / 38 | element 5 |
-| 10 | -9.595 | 0.23 | air |  |
-| 11 | 14.417 | 0.34 | 1.64 / 23.5 | element 6 |
-| 12 | 6.283 | 0.058 | air |  |
-| 13 | 5.11 | 0.45 | 1.64 / 23.5 | element 7 |
-| 14 | 8.569 | 0.544 | air |  |
-| 15 | 4.164 | 0.658 | 1.544 / 56.1 | element 8 |
-| 16 | 126.915 | 0.627 | air |  |
-| 17 | -7.275 | 0.525 | 1.535 / 56.1 | element 9 |
-| 18 | 4.572 | 0.12 | air |  |
+| 7 | 9.747 | 0.319 | 1.544 / 56.1 | element 4, asphere |
+| 8 | 34.238 | 0.094 | air | asphere |
+| 9 | -8.72 | 0.341 | 1.567 / 38 | element 5, asphere |
+| 10 | -9.595 | 0.23 | air | asphere |
+| 11 | 14.417 | 0.34 | 1.64 / 23.5 | element 6, asphere |
+| 12 | 6.283 | 0.058 | air | asphere |
+| 13 | 5.11 | 0.45 | 1.64 / 23.5 | element 7, asphere |
+| 14 | 8.569 | 0.544 | air | asphere |
+| 15 | 4.164 | 0.658 | 1.544 / 56.1 | element 8, asphere |
+| 16 | 126.915 | 0.627 | air | asphere |
+| 17 | -7.275 | 0.525 | 1.535 / 56.1 | element 9, asphere |
+| 18 | 4.572 | 0.12 | air | asphere |
 | 19 | infinity | 0.11 | 1.518 / 64.2 |  |
 | 20 | infinity | 0.76 | air | to the image |
 

@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.68
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 90
 - wavelength_um: 0.5876
 - reading: program
 
@@ -31,9 +31,9 @@ A camera lens by CANON KABUSHIKI KAISHA from the patent "Image pickup system". I
 ## System
 
 - Object at infinity.
-- Stop: 0.965 behind surface 8, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 1.93 behind surface 8, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 90 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

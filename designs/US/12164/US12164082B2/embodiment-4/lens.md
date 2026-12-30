@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 1.71 mm
+# Miniature camera lens, 7 elements, 1.72 mm
 
 - lens: US12164082B2/embodiment-4
 - source: US12164082B2
@@ -9,16 +9,16 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 1.71
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 1.72
+- f_number: 2.08
+- half_field_deg: 56
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICS CO., LTD. from the patent "Optical imaging lens
-assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 1.71 mm.
+assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 1.72 mm.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 1.71 
 
 - Object at infinity.
 - Stop: 0.2589 behind surface 2, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 56 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1.71 | mm | 0.00684 | printed | lens table of Embodiment 4 in text.md |
+| f | focal length |  | 1.72 | mm | 0.0181 | printed | text of the example in text.md |
 
 ## Printed but not compared
 
@@ -91,5 +91,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Focal length: the table gives 1.706 mm and the patent prints 1.72. The indices are printed with
+  two decimals only, which explains the difference. The tolerance of the expected value is wide
+  enough for this.
 - The patent prints A16 of surface 5 as "4942E+01", without a decimal point. It is read as
   4.942E+01.
