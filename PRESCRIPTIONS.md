@@ -43,10 +43,10 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 7,214 | 27% | 2,305 | 1894 to 2026 |
-| Conic constant, on any surface | 13,353 | 50% | 3,366 | 1976 to 2026 |
-| Even powers of r | 18,416 | 69% | 4,392 | 1977 to 2026 |
-| Odd powers of r | 1,341 | 5% | 359 | 1986 to 2026 |
+| Spheres and planes, nothing else | 7,249 | 27% | 2,304 | 1894 to 2026 |
+| Conic constant, on any surface | 13,372 | 50% | 3,369 | 1976 to 2026 |
+| Even powers of r | 18,456 | 69% | 4,396 | 1977 to 2026 |
+| Odd powers of r | 1,342 | 5% | 360 | 1986 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
 | XY polynomial | 657 | 2% | 163 | 1983 to 2026 |
@@ -57,13 +57,13 @@ of curvature and c = 1/R.
 | Cubic spline, given point by point | 3 | under 1% | 3 | 1976 to 2003 |
 | Superconic | 1 | under 1% | 1 | 2014 |
 | Anamorphic asphere, two radii and aspheric terms | 102 | under 1% | 19 | 1983 to 2024 |
-| Cylinder or toroid | 395 | 1% | 66 | 1977 to 2024 |
+| Cylinder or toroid | 401 | 1% | 68 | 1977 to 2024 |
 | Diffractive surface | 125 | under 1% | 32 | 1994 to 2021 |
 | Grating | 13 | under 1% | 10 | 2023 |
 | Gradient index | 218 | under 1% | 15 | 1984 to 2003 |
 | Ideal lens (stands for unknown optics) | 15 | under 1% | 11 | 1936 to 2001 |
 
-A lens counts in every form it has, so the shares add up to more than 100%. 25,323 of 26,840 lenses need nothing but spheres, conics, even powers and odd powers.
+A lens counts in every form it has, so the shares add up to more than 100%. 25,393 of 26,916 lenses need nothing but spheres, conics, even powers and odd powers.
 
 <!-- end of forms -->
 
@@ -80,12 +80,12 @@ polynomials, Zernike terms and off-axis conics.
 | published | spheres only | conic only | even asphere | odd asphere | other | Forbes Q | freeform | lenses |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | before 1970 | 226 | 0 | 0 | 0 | 1 | 0 | 0 | 227 |
-| 1970 to 1979 | 363 | 9 | 25 | 0 | 2 | 0 | 0 | 399 |
-| 1980 to 1989 | 1,640 | 16 | 518 | 15 | 247 | 0 | 5 | 2,441 |
-| 1990 to 1994 | 855 | 31 | 780 | 7 | 162 | 0 | 1 | 1,836 |
-| 1995 to 1999 | 1,087 | 53 | 1,166 | 25 | 190 | 0 | 33 | 2,554 |
-| 2000 to 2004 | 617 | 6 | 1,370 | 10 | 150 | 0 | 286 | 2,439 |
-| 2005 to 2009 | 385 | 13 | 1,178 | 63 | 16 | 0 | 127 | 1,782 |
+| 1970 to 1979 | 366 | 9 | 25 | 0 | 2 | 0 | 0 | 402 |
+| 1980 to 1989 | 1,653 | 16 | 520 | 15 | 247 | 0 | 5 | 2,456 |
+| 1990 to 1994 | 866 | 31 | 793 | 8 | 162 | 0 | 1 | 1,861 |
+| 1995 to 1999 | 1,088 | 54 | 1,172 | 25 | 195 | 0 | 33 | 2,567 |
+| 2000 to 2004 | 624 | 6 | 1,381 | 10 | 151 | 0 | 286 | 2,458 |
+| 2005 to 2009 | 385 | 13 | 1,179 | 63 | 16 | 0 | 127 | 1,783 |
 | 2010 to 2014 | 530 | 5 | 2,860 | 177 | 9 | 0 | 10 | 3,591 |
 | 2015 to 2019 | 718 | 4 | 4,119 | 654 | 19 | 0 | 59 | 5,573 |
 | 2020 to 2024 | 530 | 3 | 3,346 | 247 | 11 | 3 | 114 | 4,254 |
@@ -105,11 +105,11 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | published | up to r<sup>8</sup> | r<sup>10</sup> | r<sup>12</sup>, r<sup>14</sup> | r<sup>16</sup> | r<sup>18</sup>, r<sup>20</sup> | above r<sup>20</sup> | middle lens | highest | aspheric surfaces, middle lens |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1970 to 1979 | 3 | 17 | 4 | 0 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
-| 1980 to 1989 | 161 | 296 | 71 | 21 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
-| 1990 to 1994 | 301 | 374 | 135 | 2 | 0 | 0 | r<sup>10</sup> | r<sup>16</sup> | 2 |
-| 1995 to 1999 | 375 | 753 | 197 | 35 | 2 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
-| 2000 to 2004 | 661 | 746 | 324 | 27 | 19 | 2 | r<sup>10</sup> | r<sup>26</sup> | 3 |
-| 2005 to 2009 | 310 | 735 | 282 | 36 | 13 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
+| 1980 to 1989 | 163 | 296 | 71 | 21 | 1 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
+| 1990 to 1994 | 313 | 374 | 135 | 4 | 0 | 0 | r<sup>10</sup> | r<sup>16</sup> | 2 |
+| 1995 to 1999 | 378 | 761 | 197 | 35 | 2 | 0 | r<sup>10</sup> | r<sup>20</sup> | 2 |
+| 2000 to 2004 | 670 | 748 | 325 | 27 | 19 | 2 | r<sup>10</sup> | r<sup>26</sup> | 3 |
+| 2005 to 2009 | 311 | 735 | 282 | 36 | 13 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 388 | 1,215 | 834 | 556 | 59 | 3 | r<sup>10</sup> | r<sup>40</sup> | 6 |
 | 2015 to 2019 | 589 | 989 | 1,144 | 1,769 | 359 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
 | 2020 to 2024 | 209 | 438 | 392 | 1,144 | 1,432 | 105 | r<sup>16</sup> | r<sup>30</sup> | 10 |
@@ -140,21 +140,21 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | owner | aspheric lenses | middle lens | above r<sup>20</sup> | odd powers | use a conic constant |
 |---|---:|---:|---:|---:|---:|
 | Largan | 3,370 | r<sup>16</sup> | 332 | 5 | 99% |
-| Canon | 2,735 | r<sup>10</sup> | 0 | 185 | 59% |
-| Olympus | 2,721 | r<sup>10</sup> | 1 | 2 | 44% |
-| Fujifilm and Fujinon | 1,466 | r<sup>16</sup> | 2 | 1,027 | 61% |
+| Olympus | 2,748 | r<sup>10</sup> | 1 | 2 | 44% |
+| Canon | 2,738 | r<sup>10</sup> | 0 | 186 | 59% |
+| Fujifilm and Fujinon | 1,468 | r<sup>16</sup> | 2 | 1,027 | 61% |
 | AAC and Raytech | 1,323 | r<sup>16</sup> | 28 | 0 | 100% |
 | Nikon | 1,111 | r<sup>10</sup> | 0 | 18 | 63% |
-| Konica Minolta | 1,029 | r<sup>12</sup> | 1 | 25 | 44% |
+| Konica Minolta | 1,031 | r<sup>12</sup> | 1 | 25 | 44% |
 | Panasonic | 632 | r<sup>12</sup> | 0 | 0 | 52% |
 | Kantatsu | 349 | r<sup>16</sup> | 0 | 0 | 95% |
 | Ricoh | 332 | r<sup>10</sup> | 0 | 0 | 50% |
 | Samsung | 306 | r<sup>12</sup> | 36 | 0 | 86% |
-| Hoya and Pentax | 288 | r<sup>8</sup> | 0 | 12 | 33% |
+| Hoya and Pentax | 291 | r<sup>8</sup> | 0 | 12 | 33% |
 | Sunny | 272 | r<sup>20</sup> | 3 | 0 | 96% |
 | Sony | 260 | r<sup>10</sup> | 0 | 20 | 51% |
 | Zeiss | 173 | r<sup>14</sup> | 5 | 0 | 47% |
-| others | 2,620 | r<sup>10</sup> | 19 | 47 | 76% |
+| others | 2,623 | r<sup>10</sup> | 19 | 47 | 76% |
 
 <!-- end of owners -->
 
@@ -176,7 +176,7 @@ Forms that are rare here. They are the best tests for a package that says it sup
 | Cubic spline, given point by point | [US3953111A](designs/US/3953/US3953111A/source.md), [US6295168B1](designs/US/6295/US6295168B1/source.md), [US6654183B2](designs/US/6654/US6654183B2/source.md) |
 | Superconic | [US8717413B2](designs/US/8717/US8717413B2/source.md) |
 | Anamorphic asphere, two radii and aspheric terms | [US4383740A](designs/US/4383/US4383740A/source.md), [US5699194A](designs/US/5699/US5699194A/source.md), [US5745295A](designs/US/5745/US5745295A/source.md) (9 lenses), [US5748378A](designs/US/5748/US5748378A/source.md) (2 lenses), [US5768025A](designs/US/5768/US5768025A/source.md) (13 lenses), [US5793339A](designs/US/5793/US5793339A/source.md) (12 lenses), [US5886824A](designs/US/5886/US5886824A/source.md) (3 lenses), [US5909317A](designs/US/5909/US5909317A/source.md) (12 lenses), [US5940218A](designs/US/5940/US5940218A/source.md) (7 lenses), [US6014261A](designs/US/6014/US6014261A/source.md) (14 lenses), [US6018423A](designs/US/6018/US6018423A/source.md) (10 lenses), [US6097542A](designs/US/6097/US6097542A/source.md), [US6201647B1](designs/US/6201/US6201647B1/source.md) (5 lenses), [US6447122B1](designs/US/6447/US6447122B1/source.md), [US6457834B1](designs/US/6457/US6457834B1/source.md), [US6760169B2](designs/US/6760/US6760169B2/source.md) (4 lenses), [US6926409B2](designs/US/6926/US6926409B2/source.md), [US7457044B2](designs/US/7457/US7457044B2/source.md) (3 lenses), [US12181673B2](designs/US/12181/US12181673B2/source.md) (2 lenses) |
-| Cylinder or toroid | [US4033678A](designs/US/4033/US4033678A/source.md), [US4318583A](designs/US/4318/US4318583A/source.md) (42 lenses), [US4390235A](designs/US/4390/US4390235A/source.md) (5 lenses), [US4443055A](designs/US/4443/US4443055A/source.md) (4 lenses), [US4447112A](designs/US/4447/US4447112A/source.md) (7 lenses), [US4571035A](designs/US/4571/US4571035A/source.md) (6 lenses), [US4756583A](designs/US/4756/US4756583A/source.md) (15 lenses), [US4786151A](designs/US/4786/US4786151A/source.md) (8 lenses), [US4846539A](designs/US/4846/US4846539A/source.md) (13 lenses), [US4882483A](designs/US/4882/US4882483A/source.md), [US4934772A](designs/US/4934/US4934772A/source.md) (16 lenses), [US5005928A](designs/US/5005/US5005928A/source.md) (16 lenses), [US5015050A](designs/US/5015/US5015050A/source.md) (35 lenses), [US5025268A](designs/US/5025/US5025268A/source.md), [US5031979A](designs/US/5031/US5031979A/source.md) (20 lenses), [US5062679A](designs/US/5062/US5062679A/source.md) (13 lenses), [US5064261A](designs/US/5064/US5064261A/source.md) (3 lenses), [US5087983A](designs/US/5087/US5087983A/source.md) (11 lenses), [US5111219A](designs/US/5111/US5111219A/source.md) (8 lenses), [US5128795A](designs/US/5128/US5128795A/source.md), [US5136418A](designs/US/5136/US5136418A/source.md) (7 lenses), [US5146360A](designs/US/5146/US5146360A/source.md) (3 lenses), [US5148304A](designs/US/5148/US5148304A/source.md) (6 lenses), [US5179465A](designs/US/5179/US5179465A/source.md) (3 lenses), [US5184223A](designs/US/5184/US5184223A/source.md) (2 lenses), [US5189546A](designs/US/5189/US5189546A/source.md) (2 lenses), [US5270850A](designs/US/5270/US5270850A/source.md) (2 lenses), [US5418639A](designs/US/5418/US5418639A/source.md) (3 lenses), [US5512949A](designs/US/5512/US5512949A/source.md), [US5563729A](designs/US/5563/US5563729A/source.md) (8 lenses), [US5572353A](designs/US/5572/US5572353A/source.md) (5 lenses), [US5598205A](designs/US/5598/US5598205A/source.md), [US5652670A](designs/US/5652/US5652670A/source.md), [US5657146A](designs/US/5657/US5657146A/source.md), [US5691835A](designs/US/5691/US5691835A/source.md) (8 lenses), [US5757533A](designs/US/5757/US5757533A/source.md) (24 lenses), [US5764399A](designs/US/5764/US5764399A/source.md) (2 lenses), [US5812181A](designs/US/5812/US5812181A/source.md) (2 lenses), [US5875051A](designs/US/5875/US5875051A/source.md) (8 lenses), [US5883732A](designs/US/5883/US5883732A/source.md) (3 lenses), [US5940200A](designs/US/5940/US5940200A/source.md) (4 lenses), [US5995131A](designs/US/5995/US5995131A/source.md) (5 lenses), [US6075638A](designs/US/6075/US6075638A/source.md) (4 lenses), [US6081386A](designs/US/6081/US6081386A/source.md), [US6104520A](designs/US/6104/US6104520A/source.md) (3 lenses), [US6133935A](designs/US/6133/US6133935A/source.md) (3 lenses), [US6166843A](designs/US/6166/US6166843A/source.md) (4 lenses), [US6307661B1](designs/US/6307/US6307661B1/source.md) (3 lenses), [US6310731B1](designs/US/6310/US6310731B1/source.md) (2 lenses), [US6388792B1](designs/US/6388/US6388792B1/source.md), [US6448998B1](designs/US/6448/US6448998B1/source.md) (2 lenses), [US6507444B2](designs/US/6507/US6507444B2/source.md) (7 lenses), [US6512636B2](designs/US/6512/US6512636B2/source.md) (2 lenses), [US6670980B1](designs/US/6670/US6670980B1/source.md) (4 lenses), [US6731417B2](designs/US/6731/US6731417B2/source.md) (2 lenses), [US6801375B2](designs/US/6801/US6801375B2/source.md) (5 lenses), [US6831764B2](designs/US/6831/US6831764B2/source.md) (5 lenses), [US6853470B2](designs/US/6853/US6853470B2/source.md), [US7057781B2](designs/US/7057/US7057781B2/source.md) (4 lenses), [US7457044B2](designs/US/7457/US7457044B2/source.md) (2 lenses), [US8717413B2](designs/US/8717/US8717413B2/source.md), [US10175486B2](designs/US/10175/US10175486B2/source.md), [czt_spectCC](designs/collections/LensLibrary/czt_spectCC/lens.md), [US10928720B2](designs/US/10928/US10928720B2/source.md) (6 lenses), [US11187968B2](designs/US/11187/US11187968B2/source.md) (3 lenses), [US12181673B2](designs/US/12181/US12181673B2/source.md) |
+| Cylinder or toroid | [US4033678A](designs/US/4033/US4033678A/source.md), [US4318583A](designs/US/4318/US4318583A/source.md) (42 lenses), [US4390235A](designs/US/4390/US4390235A/source.md) (5 lenses), [US4443055A](designs/US/4443/US4443055A/source.md) (4 lenses), [US4447112A](designs/US/4447/US4447112A/source.md) (7 lenses), [US4571035A](designs/US/4571/US4571035A/source.md) (6 lenses), [US4756583A](designs/US/4756/US4756583A/source.md) (15 lenses), [US4786151A](designs/US/4786/US4786151A/source.md) (8 lenses), [US4846539A](designs/US/4846/US4846539A/source.md) (13 lenses), [US4882483A](designs/US/4882/US4882483A/source.md), [US4934772A](designs/US/4934/US4934772A/source.md) (16 lenses), [US5005928A](designs/US/5005/US5005928A/source.md) (16 lenses), [US5015050A](designs/US/5015/US5015050A/source.md) (35 lenses), [US5025268A](designs/US/5025/US5025268A/source.md), [US5031979A](designs/US/5031/US5031979A/source.md) (20 lenses), [US5062679A](designs/US/5062/US5062679A/source.md) (13 lenses), [US5064261A](designs/US/5064/US5064261A/source.md) (3 lenses), [US5087983A](designs/US/5087/US5087983A/source.md) (11 lenses), [US5111219A](designs/US/5111/US5111219A/source.md) (8 lenses), [US5128795A](designs/US/5128/US5128795A/source.md), [US5136418A](designs/US/5136/US5136418A/source.md) (7 lenses), [US5146360A](designs/US/5146/US5146360A/source.md) (3 lenses), [US5148304A](designs/US/5148/US5148304A/source.md) (6 lenses), [US5179465A](designs/US/5179/US5179465A/source.md) (3 lenses), [US5184223A](designs/US/5184/US5184223A/source.md) (2 lenses), [US5189546A](designs/US/5189/US5189546A/source.md) (2 lenses), [US5270850A](designs/US/5270/US5270850A/source.md) (2 lenses), [US5418639A](designs/US/5418/US5418639A/source.md) (3 lenses), [US5453870A](designs/US/5453/US5453870A/source.md) (5 lenses), [US5512949A](designs/US/5512/US5512949A/source.md), [US5563729A](designs/US/5563/US5563729A/source.md) (8 lenses), [US5572353A](designs/US/5572/US5572353A/source.md) (5 lenses), [US5598205A](designs/US/5598/US5598205A/source.md), [US5652670A](designs/US/5652/US5652670A/source.md), [US5657146A](designs/US/5657/US5657146A/source.md), [US5691835A](designs/US/5691/US5691835A/source.md) (8 lenses), [US5757533A](designs/US/5757/US5757533A/source.md) (24 lenses), [US5764399A](designs/US/5764/US5764399A/source.md) (2 lenses), [US5812181A](designs/US/5812/US5812181A/source.md) (2 lenses), [US5875051A](designs/US/5875/US5875051A/source.md) (8 lenses), [US5883732A](designs/US/5883/US5883732A/source.md) (3 lenses), [US5940200A](designs/US/5940/US5940200A/source.md) (4 lenses), [US5995131A](designs/US/5995/US5995131A/source.md) (5 lenses), [US6075638A](designs/US/6075/US6075638A/source.md) (4 lenses), [US6081386A](designs/US/6081/US6081386A/source.md), [US6104520A](designs/US/6104/US6104520A/source.md) (3 lenses), [US6133935A](designs/US/6133/US6133935A/source.md) (3 lenses), [US6166843A](designs/US/6166/US6166843A/source.md) (4 lenses), [US6307661B1](designs/US/6307/US6307661B1/source.md) (3 lenses), [US6310731B1](designs/US/6310/US6310731B1/source.md) (2 lenses), [US6388792B1](designs/US/6388/US6388792B1/source.md), [US6448998B1](designs/US/6448/US6448998B1/source.md) (2 lenses), [US6507444B2](designs/US/6507/US6507444B2/source.md) (7 lenses), [US6512636B2](designs/US/6512/US6512636B2/source.md) (2 lenses), [US6670980B1](designs/US/6670/US6670980B1/source.md) (4 lenses), [US6731417B2](designs/US/6731/US6731417B2/source.md) (2 lenses), [US6801375B2](designs/US/6801/US6801375B2/source.md) (5 lenses), [US6809861B2](designs/US/6809/US6809861B2/source.md), [US6831764B2](designs/US/6831/US6831764B2/source.md) (5 lenses), [US6853470B2](designs/US/6853/US6853470B2/source.md), [US7057781B2](designs/US/7057/US7057781B2/source.md) (4 lenses), [US7457044B2](designs/US/7457/US7457044B2/source.md) (2 lenses), [US8717413B2](designs/US/8717/US8717413B2/source.md), [US10175486B2](designs/US/10175/US10175486B2/source.md), [czt_spectCC](designs/collections/LensLibrary/czt_spectCC/lens.md), [US10928720B2](designs/US/10928/US10928720B2/source.md) (6 lenses), [US11187968B2](designs/US/11187/US11187968B2/source.md) (3 lenses), [US12181673B2](designs/US/12181/US12181673B2/source.md) |
 | Diffractive surface | [US5363235A](designs/US/5363/US5363235A/source.md) (2 lenses), [US5636000A](designs/US/5636/US5636000A/source.md), [US5703721A](designs/US/5703/US5703721A/source.md) (2 lenses), [US5768025A](designs/US/5768/US5768025A/source.md) (9 lenses), [US5818632A](designs/US/5818/US5818632A/source.md), [US5841586A](designs/US/5841/US5841586A/source.md) (2 lenses), [US5880879A](designs/US/5880/US5880879A/source.md), [US5978132A](designs/US/5978/US5978132A/source.md) (3 lenses), [US5978159A](designs/US/5978/US5978159A/source.md) (16 lenses), [US6002519A](designs/US/6002/US6002519A/source.md) (5 lenses), [US6069743A](designs/US/6069/US6069743A/source.md) (6 lenses), [US6081389A](designs/US/6081/US6081389A/source.md) (2 lenses), [US6154323A](designs/US/6154/US6154323A/source.md) (9 lenses), [US6181481B1](designs/US/6181/US6181481B1/source.md) (3 lenses), [US6219190B1](designs/US/6219/US6219190B1/source.md) (2 lenses), [US6414798B1](designs/US/6414/US6414798B1/source.md) (4 lenses), [US6504975B1](designs/US/6504/US6504975B1/source.md), [US6522479B2](designs/US/6522/US6522479B2/source.md) (2 lenses), [US6606200B1](designs/US/6606/US6606200B1/source.md), [US6731417B2](designs/US/6731/US6731417B2/source.md), [US6785054B1](designs/US/6785/US6785054B1/source.md) (4 lenses), [US6829091B2](designs/US/6829/US6829091B2/source.md) (3 lenses), [US6829099B2](designs/US/6829/US6829099B2/source.md) (2 lenses), [US6903803B2](designs/US/6903/US6903803B2/source.md) (2 lenses), [US7088427B2](designs/US/7088/US7088427B2/source.md) (6 lenses), [US7848027B2](designs/US/7848/US7848027B2/source.md) (3 lenses), [US8451546B2](designs/US/8451/US8451546B2/source.md) (5 lenses), [US9030750B2](designs/US/9030/US9030750B2/source.md) (5 lenses), [US9134520B2](designs/US/9134/US9134520B2/source.md) (8 lenses), [US9341832B2](designs/US/9341/US9341832B2/source.md) (2 lenses), [US9366850B2](designs/US/9366/US9366850B2/source.md) (4 lenses), [US11119298B2](designs/US/11119/US11119298B2/source.md) (8 lenses) |
 | Grating | [Montero-Orille2011](designs/collections/LensLibrary/Montero-Orille2011/lens.md), [czt_spect](designs/collections/LensLibrary/czt_spect/lens.md), [czt_spectCC](designs/collections/LensLibrary/czt_spectCC/lens.md), [echelle_spect_amici1](designs/collections/LensLibrary/echelle_spect_amici1/lens.md), [echelle_spect_amici2](designs/collections/LensLibrary/echelle_spect_amici2/lens.md), [echelle_spect_prism](designs/collections/LensLibrary/echelle_spect_prism/lens.md), [echelle_spect_startpoint](designs/collections/LensLibrary/echelle_spect_startpoint/lens.md), [spherical_grating_spectrometer](designs/collections/LensLibrary/spherical_grating_spectrometer/lens.md), [toroidal_grating_spectrometer](designs/collections/LensLibrary/toroidal_grating_spectrometer/lens.md), [US11788958B2](designs/US/11788/US11788958B2/source.md) (4 lenses) |
 | Gradient index | [US4457590A](designs/US/4457/US4457590A/source.md) (29 lenses), [US4668055A](designs/US/4668/US4668055A/source.md) (2 lenses), [US4684221A](designs/US/4684/US4684221A/source.md) (14 lenses), [US4701032A](designs/US/4701/US4701032A/source.md) (64 lenses), [US4755029A](designs/US/4755/US4755029A/source.md) (18 lenses), [US4772105A](designs/US/4772/US4772105A/source.md) (11 lenses), [US4852981A](designs/US/4852/US4852981A/source.md) (7 lenses), [US5157550A](designs/US/5157/US5157550A/source.md) (9 lenses), [US5235464A](designs/US/5235/US5235464A/source.md) (2 lenses), [US5768025A](designs/US/5768/US5768025A/source.md) (4 lenses), [US5841586A](designs/US/5841/US5841586A/source.md) (16 lenses), [US5940200A](designs/US/5940/US5940200A/source.md) (5 lenses), [US5986817A](designs/US/5986/US5986817A/source.md) (7 lenses), [US6252722B1](designs/US/6252/US6252722B1/source.md) (14 lenses), [US6519098B2](designs/US/6519/US6519098B2/source.md) (16 lenses) |
@@ -190,13 +190,13 @@ Round aspheres that packages handle wrong more often than others:
 
 | what | lenses | a short example |
 |---|---:|---:|
-| An r<sup>3</sup> term | 991 | [US4976524A embodiment-2](designs/US/4976/US4976524A/embodiment-2/lens.md) |
-| An r<sup>2</sup> term, which changes the focal length | 32 | [US4621892A lens-51](designs/US/4621/US4621892A/lens-51/lens.md) |
+| An r<sup>3</sup> term | 992 | [US4976524A embodiment-2](designs/US/4976/US4976524A/embodiment-2/lens.md) |
+| An r<sup>2</sup> term, which changes the focal length | 36 | [US4621892A lens-51](designs/US/4621/US4621892A/lens-51/lens.md) |
 | An r<sup>1</sup> term, a point in the middle | 0 |  |
 | Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,129 | [US11892597B2 embodiment-3](designs/US/11892/US11892597B2/embodiment-3/lens.md) |
-| Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,282 | [US8238037B2 example-2](designs/US/8238/US8238037B2/example-2/lens.md) |
+| Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,283 | [US8238037B2 example-2](designs/US/8238/US8238037B2/example-2/lens.md) |
 | A conic constant above 50 or below -50 | 4,936 | [US12443008B2 example-3](designs/US/12443/US12443008B2/example-3/lens.md) |
-| Aspheric terms, but no conic constant other than 0 | 5,794 | [US4352541A table-12](designs/US/4352/US4352541A/table-12/lens.md) |
+| Aspheric terms, but no conic constant other than 0 | 5,816 | [US4352541A table-12](designs/US/4352/US4352541A/table-12/lens.md) |
 
 | record | value | lens |
 |---|---:|---:|
