@@ -7855,7 +7855,7 @@ US6476979B1,2002-11-05,,Focusing systems for perspective dimensional measurement
 US6476981B1,2002-11-05,Mistubishi Denki Kabushiki Kaisha,Retrofocus lens system and projection display apparatus,used,16,16 lenses read by an AI and traced: the printed values follow from the tables.,,reflecting,AI,2026-12-30
 US6476982B1,2002-11-05,"Casio Computer Co., Ltd.",Photographing lens system,used,3,read with the help of the Zemax file on lens-designs.com; the other examples of the patent were not read,"only the other tables, by AI or person",,program,2026-12-28
 US6476983B2,2002-11-05,Canon Kabushiki Kaisha,"Eyepiece lens, objective lens, and optical apparatus having them",used,1,read with the help of the Zemax file on lens-designs.com; the other examples of the patent were not read,"only the other tables, by AI or person",,program,2026-12-28
-US6477129B2,2002-11-05,"Hitachi, Ltd.",Optical disc drive,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,diffractive reflecting,program,2026-12-30
+US6477129B2,2002-11-05,"Hitachi, Ltd.",Optical disc drive,used,2,,,diffractive reflecting,person,2026-12-30
 US6477295B1,2002-11-05,JDS Uniphase Corporation,Pump coupling of double clad fibers,unread,0,"the text has hardly any numbers, so a lens table can only be in the PDF",look at the PDF,gradient_index reflecting,program,2026-12-30
 US6477298B1,2002-11-05,The Board of Trustees of the Leland Stanford Junior University,Collection mode lens system,unread,0,"the text has hardly any numbers, so a lens table can only be in the PDF",look at the PDF,,program,2026-12-30
 US6477326B1,2002-11-05,"Recon/Optical, Inc.",Dual band framing reconnaissance camera,duplicate,0,same tables as US6826358B2,,reflecting tilted,AI,2026-12-30
@@ -7893,7 +7893,7 @@ US6486940B1,2002-11-26,"SVG Lithography Systems, Inc.",High numerical aperture c
 US6487023B2,2002-11-26,Asahi Kogaku Kogyo Kabushiki Kaisha,Zoom lens system and a zoom lens barrel therefor,used,3,,no,,program,2026-12-29
 US6487024B2,2002-11-26,Nikon Corporation,Zoom lens system and photographic device equipped therewith,used,4,,,,AI,2026-12-30
 US6487026B2,2002-11-26,Koninklijke Philips Electronics N.V.,Optical lens system comprising two more than half-spherical lenses,unread,0,"the text has hardly any numbers, so a lens table can only be in the PDF",look at the PDF,,program,2026-12-30
-US6487161B2,2002-11-26,"Hitachi, Ltd.",Objective lens and optical head for optical disc drive,unread,0,"the text has numbers, but the program found no lens table in it",read by AI or person,diffractive reflecting,program,2026-12-30
+US6487161B2,2002-11-26,"Hitachi, Ltd.",Objective lens and optical head for optical disc drive,duplicate,0,same table as US6477129B2,,diffractive reflecting,person,2026-12-30
 US6487228B2,2002-11-26,Lambda Physik AG,Narrow band excimer or molecular fluorine laser with adjustable bandwidth,unread,0,"the text has hardly any numbers, so a lens table can only be in the PDF",look at the PDF,reflecting liquid_lens,program,2026-12-30
 US6487349B2,2002-11-26,Cirrex Corp.,Method and apparatus for improved fiber optic light management,unread,0,"the text has hardly any numbers, so a lens table can only be in the PDF",look at the PDF,cylinder gradient_index reflecting,program,2026-12-30
 US6487374B1,2002-11-26,"Minolta Co., Ltd.",Viewfinder optical system,used,3,finders for reflex cameras with tilted aspheres; two signs settled with the twin,,reflecting tilted,AI,2026-12-30
