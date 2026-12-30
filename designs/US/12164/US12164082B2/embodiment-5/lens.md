@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 29.8481 | 3.8796E-01 | -3.6084E-01 | 3.5839E-01 | -2.1437E-01 | 5.8541E-02 | 0 | 0 |
-| 2 | 0.015 | 8.5178E-01 | -6.3294E-01 | 2.4771E+00 | -5.0508E+00 | 7.8361E+00 | 0 | 0 |
+| 2 | -26.7911 | 8.5178E-01 | -6.3294E-01 | 2.4771E+00 | -5.0508E+00 | 7.8361E+00 | 0 | 0 |
 | 3 | -0.7981 | 1.4237E-01 | -3.9344E-01 | 0 | 0 | 0 | 0 | 0 |
 | 4 | -43.5341 | -5.9247E-01 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 5 | 5.8071 | -5.5016E-01 | -5.5965E-01 | 1.5411E+00 | -6.8697E+00 | 1.4518E+01 | -1.1482E+01 | 0 |
@@ -93,3 +93,6 @@ Materials are index / Abbe number.
 - Focal length: the table gives 1.934 mm and the patent prints 1.96. The indices are printed with
   two decimals only, which explains the difference. The tolerance of the expected value is wide
   enough for this.
+- **Doubtful values:** the patent prints 0 for all terms of surfaces 11 to 14, but not in
+  Embodiments 1 to 4. The lens is not sharp with the printed table, so these numbers are probably
+  missing in the patent.

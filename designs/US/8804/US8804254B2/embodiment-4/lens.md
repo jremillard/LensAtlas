@@ -94,3 +94,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
   -9.27036). The patent means something else, or the number was misread.
+- The patent prints A6 of surface 7 as 1.404e-003. With -0.001404 the image of a point is 2.4 um
+  wide per mm of focal length in place of 96, so the printed number is a misprint. The table has the
+  corrected number.

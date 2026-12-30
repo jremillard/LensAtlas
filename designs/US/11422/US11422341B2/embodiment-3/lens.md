@@ -31,7 +31,7 @@ A wide-angle lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Camera len
 ## System
 
 - Object at infinity.
-- Stop: 0.136 behind surface 4, the middle of the space.
+- Stop: 0.222 behind surface 4, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 58.4 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 | 1 | -95 | 3.7901E-01 | -4.2049E-01 | 4.4542E-01 | -3.2981E-01 | 1.5751E-01 | -4.3722E-02 | 4.8931E-03 |
 | 2 | -45.2791 | 1.1216E+00 | -2.6262E+00 | 7.8254E+00 | -1.7468E+01 | 2.6036E+01 | -2.1925E+01 | 7.5254E+00 |
 | 3 | -3.141 | 1.0072E-01 | 4.6248E-02 | -1.2395E+00 | 5.106E+00 | -1.1441E+01 | 1.2426E+01 | -5.0807E+00 |
-| 4 | 0.05 | 1.2912E-01 | 5.0238E-01 | -6.2238E+00 | 4.0385E+01 | -1.4136E+02 | 2.5229E+02 | -1.7244E+02 |
+| 4 | -3.5894 | 1.2912E-01 | 5.0238E-01 | -6.2238E+00 | 4.0385E+01 | -1.4136E+02 | 2.5229E+02 | -1.7244E+02 |
 | 5 | -21.9071 | 1.3298E-01 | -8.3262E-01 | 1.1151E+01 | -1.0658E+02 | 6.192E+02 | -2.2254E+03 | 4.8208E+03 |
 | 6 | 3.3291 | -1.859E-01 | -2.5461E-01 | 5.6782E+00 | -3.4095E+01 | 1.1734E+02 | -2.5034E+02 | 3.2606E+02 |
 | 7 | -95 | -6.0968E-01 | 3.3428E-01 | 1.48E+00 | -5.9117E+00 | 6.0172E+00 | 1.2077E+01 | -4.0617E+01 |
@@ -74,10 +74,6 @@ Materials are index / Abbe number.
 
 | surface | A18 | A20 |
 |---|---|---|
-| 1 | 0 | 0 |
-| 2 | 0 | 0 |
-| 3 | 0 | 0 |
-| 4 | 0 | 0 |
 | 5 | -5.7658E+03 | 2.918E+03 |
 | 6 | -2.3519E+02 | 7.1191E+01 |
 | 7 | 4.4774E+01 | -1.8246E+01 |

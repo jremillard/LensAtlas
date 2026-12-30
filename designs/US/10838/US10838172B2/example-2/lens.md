@@ -54,15 +54,16 @@ device, and image forming method". It has 4 elements and 7 aspheric surfaces. Th
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
-|---|---|---|---|---|---|---|---|
-| 1 | 0 | 5.95E-03 | 1.26E-02 | 8.66E-03 | -1.83E-02 | 3.59E-02 | 0 |
-| 2 | 22.8 | 7.41E-02 | 3.03E-02 | 1.49E-02 | -1.19E-01 | 0 | 0 |
-| 3 | 0 | 1.67E-01 | 2.37E-02 | -1.36E-01 | 4.13E-02 | -9.36E-03 | 1.12E-02 |
-| 4 | 9.92 | 1.73E-01 | 9.17E-02 | -2.1E-01 | 9.17E-02 | 7.04E-01 | 0 |
-| 5 | 14.8 | -6.65E-02 | -2.95E-02 | 1.32E-02 | -1.3E-03 | -7.47E-04 | -4.88E-03 |
-| 6 | 3.45 | -5.39E-02 | 4.72E-03 | -1.25E-03 | -6.6E-05 | 7.36E-05 | -1.21E-05 |
-| 7 | -6960 | -7.38E-02 | 6.25E-02 | -2.85E-02 | 7.53E-03 | -1.15E-03 | 9.53E-05 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | 5.95E-03 | 1.26E-02 | 8.66E-03 | -1.83E-02 | 3.59E-02 | 0 | 0 |
+| 2 | 22.8 | 7.41E-02 | 3.03E-02 | 1.49E-02 | -1.19E-01 | 0 | 0 | 0 |
+| 3 | 0 | 1.67E-01 | 2.37E-02 | -1.36E-01 | 4.13E-02 | -9.36E-03 | 1.12E-02 | 0 |
+| 4 | 9.92 | 1.73E-01 | 9.17E-02 | -2.1E-01 | 9.17E-02 | 7.04E-01 | 0 | 0 |
+| 5 | 14.8 | -6.65E-02 | -2.95E-02 | 1.32E-02 | -1.3E-03 | -7.47E-04 | -4.88E-03 | 0 |
+| 6 | 3.45 | -5.39E-02 | 4.72E-03 | -1.25E-03 | -6.6E-05 | 7.36E-05 | -1.21E-05 | 0 |
+| 7 | -6960 | -7.38E-02 | 6.25E-02 | -2.85E-02 | 7.53E-03 | -1.15E-03 | 9.53E-05 | -3.34E-06 |
+| 8 | -4.61e+28 | -1.32E-01 | 7.95E-02 | -2.4E-02 | 3.9E-03 | -3.25E-04 | 1.07E-05 | 0 |
 
 ## Expected results
 
@@ -79,3 +80,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Conic constants such as -4.61E+25 are kept as printed. With such a number the conic part of the
+  surface is practically a plane.

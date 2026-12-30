@@ -71,6 +71,7 @@ Materials are index / Abbe number.
 | 9 | 0 | -2.3E-02 | -9.49E-04 | 6.98E-05 | 2.79E-05 | 8.39E-06 | 2.38E-06 | 0 |
 | 10 | -16.4 | -2.84E-02 | 2.35E-03 | -1.41E-03 | 1.68E-04 | 1.3E-05 | -4.07E-06 | 0 |
 | 11 | -219 | -8.16E-02 | 6.22E-02 | -2.85E-02 | 7.55E-03 | -1.15E-03 | 9.51E-05 | -3.39E-06 |
+| 12 | -1.29e+26 | -1.31E-01 | 7.6E-02 | -2.35E-02 | 3.93E-03 | -3.25E-04 | 1.02E-05 | 0 |
 
 ## Expected results
 
@@ -87,3 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Conic constants such as -4.61E+25 are kept as printed. With such a number the conic part of the
+  surface is practically a plane.

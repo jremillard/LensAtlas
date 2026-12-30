@@ -31,7 +31,7 @@ assembly". It has 7 elements and 10 aspheric surfaces. The patent prints no foca
 ## System
 
 - Object at infinity.
-- Stop: 0.21075 behind surface 6, the middle of the space.
+- Stop: 0.3915 behind surface 6, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -45,7 +45,7 @@ assembly". It has 7 elements and 10 aspheric surfaces. The patent prints no foca
 | 3 | -14.7955 | 1.2163 | 1.55 / 56.11 | element 2, asphere |
 | 4 | 14.7133 | 0.5044 | air | asphere |
 | 5 | 5.1469 | 2.9535 | 1.81 / 46.59 | element 3 |
-| 6 | -6.1642 | 0.4215 | air | conic |
+| 6 | -6.1642 | 0.4215 | air |  |
 | 7 | 5.983 | 0.8455 | 1.55 / 56.11 | element 4, asphere |
 | 8 | -2.2498 | 0.035 | air | asphere |
 | 9 | -65.7978 | 0.37 | 1.67 / 20.37 | element 5, asphere |
@@ -63,7 +63,6 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|---|
 | 3 | -31.4584 | 2.3646E-02 | -4.3779E-03 | 1.0025E-03 | -1.6326E-04 | 1.8522E-05 | -1.246E-06 | 3.5064E-08 |
 | 4 | 37.4917 | 3.3998E-02 | -4.8003E-03 | 2.7339E-03 | -1.0697E-03 | 3.3975E-04 | -5.7373E-05 | 3.4741E-06 |
-| 6 | 0.03 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 7 | -4.3107 | -2.0887E-02 | -1.2809E-01 | 5.8057E-01 | -1.8105E+00 | 3.0302E+00 | -2.6713E+00 | 9.4607E-01 |
 | 8 | -1.9398 | -7.9458E-02 | 8.3445E-02 | -2.1549E-01 | 2.6219E-01 | -2.1697E-01 | 1.0507E-01 | -2.483E-02 |
 | 9 | 99.99 | -6.7415E-02 | 1.3182E-01 | -2.5531E-01 | 2.9391E-01 | -2.0579E-01 | 8.1274E-02 | -1.3587E-02 |
