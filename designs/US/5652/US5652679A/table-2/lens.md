@@ -37,7 +37,7 @@ and binoculars".
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 30 mm for drawings.
-- Field: half field 4 degrees, horizontal.
+- Half field: 4 degrees. This is the wide direction, from left to right.
 - Image plane: none, the light leaves parallel. The last thickness is the eye relief, and the last
   surface is the pupil of the eye.
 

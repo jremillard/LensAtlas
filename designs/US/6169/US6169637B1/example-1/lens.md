@@ -32,7 +32,7 @@ angles over the whole picture. By Nikon, from the patent "Catadioptric lens".
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 2. No expected value depends on it.
-- Aperture: only in the figures. No expected value depends on it. Use F/8 for drawings.
+- Aperture: not given in the text. No expected value depends on it. Use F/8 for drawings.
 - Field: not given in the lens table.
 - Image: surface 5, plane.
 

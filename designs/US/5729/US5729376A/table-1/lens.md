@@ -39,8 +39,8 @@ optical assembly".
 
 - Object at infinity.
 - Stop: surface 5, the silvered inner ring.
-- Aperture: entrance pupil diameter 110 mm.
-- Field: half field 3.36 degrees.
+- Entrance pupil diameter 110.
+- Half field: 3.36 degrees.
 - Image: surface 13, plane.
 
 ## Prescription

@@ -37,8 +37,8 @@ mm. By the National Research Development Corporation, from the patent "Optical i
 
 - Object at a distance of 100 from surface 1.
 - Stop: surface 5, the small mirror.
-- Aperture: numerical aperture at the object 0.28.
-- Fields, object height in mm: 56, 57.5, 59. They lie in a ring around the axis.
+- Numerical aperture at the object 0.28.
+- Fields, object height in mm, in y: 56, 57.5, 59. They lie in a ring around the axis.
 - Image: surface 10, plane.
 
 ## Prescription

@@ -33,7 +33,7 @@ lens".
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 3. No expected value depends on it.
-- Aperture: only in the figures. No expected value depends on it. Use F/8 for drawings.
+- Aperture: not given in the text. No expected value depends on it. Use F/8 for drawings.
 - Field: not given in the lens table.
 - Image: surface 13, plane.
 

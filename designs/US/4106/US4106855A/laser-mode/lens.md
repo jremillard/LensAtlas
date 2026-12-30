@@ -35,7 +35,7 @@ more lens focuses it through a glass plate onto the detector. By Martin Marietta
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: entrance pupil diameter 106.68 mm, as in the visible mode.
+- Entrance pupil diameter 106.68. The patent prints it for the visible mode.
 - Field: not given in the lens table.
 - Image: surface 18, plane.
 

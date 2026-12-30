@@ -37,8 +37,8 @@ National Research Development Corporation, from the patent "Optical imaging syst
 
 - Object at a distance of 130 from surface 1.
 - Stop: surface 4, the small mirror.
-- Aperture: numerical aperture at the object 0.23.
-- Fields, object height in mm: 55, 57.5, 60. They lie in a ring around the axis.
+- Numerical aperture at the object 0.23.
+- Fields, object height in mm, in y: 55, 57.5, 60. They lie in a ring around the axis.
 - Image: surface 8, plane.
 
 ## Prescription

@@ -36,7 +36,7 @@ filter and usable in dual mode".
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: F/3.9, entrance pupil diameter 106.68 mm.
+- Entrance pupil diameter 106.68.
 - Field: not given in the lens table.
 - Image: surface 16, plane.
 
