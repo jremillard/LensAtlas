@@ -88,4 +88,9 @@ Materials are indices at the working wavelength.
   to about 0.002 for the same material. With them focal length and image distance fit.
 - Wavelength: not printed. 0.85 um is an estimate from the calculated indices. The filter is taken
   as 1.510 there.
+- Surface 2: the printed aspheric terms are doubtful. They are about a hundred times larger than
+  in the other embodiments, and beyond about 16 degrees no light gets through the lens with them.
+  They behave like terms for a scaled height: with every An multiplied by 0.59^(n-1) the rays meet
+  within about 13 um at 34 degrees and 6 um on the axis at the full aperture. No scale is printed
+  in the patent, so the table keeps the printed terms. The focal length does not depend on them.
 - The table was read by an AI from the text of the patent and traced before it was taken.
