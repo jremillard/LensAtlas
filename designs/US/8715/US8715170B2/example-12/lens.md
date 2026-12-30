@@ -1,4 +1,4 @@
-# Endoscope objective, 5 elements
+# Endoscope objective, 5 elements, 1.606 mm, f/4.373
 
 - lens: US8715170B2/example-12
 - source: US8715170B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: finite
-- focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- focal_length_mm: 1.606
+- f_number: 4.373
+- half_field_deg: 39
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 An endoscope objective by Olympus Medical Systems Corp. from the patent "Objective optical system
-for endoscope". It has 5 elements with spherical surfaces only. The patent prints no focal length; the table gives 1.61 mm.
+for endoscope". It has 5 elements with spherical surfaces only. The focal length is 1.606 mm at
+f/4.373, with a half field of 39 degrees.
 
 ## Conventions
 
@@ -30,8 +31,8 @@ for endoscope". It has 5 elements with spherical surfaces only. The patent print
 
 - Object at a distance of 33.1 from surface 1.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 39 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -60,6 +61,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 1.606 | mm | 0.009 | printed | Table 19 in text.md |
 | bf | paraxial focus from the last surface of the table |  | 0.0262 | mm | 0.032 | printed | last thickness of the lens table in text.md |
 
 ## Printed but not compared
@@ -68,5 +70,4 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 1.61 mm follows from the table.
+- The table was read by a program and not by a person. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
