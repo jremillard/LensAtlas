@@ -1,0 +1,93 @@
+# Zoom viewfinder, angular magnification 0.55 to 1
+
+- lens: US6154314A/embodiment-10
+- source: US6154314A
+- example: Embodiment 10, in text.md
+- type: viewfinder
+- elements: 7
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 3
+- object: infinity
+- wavelength_um: 0.5876
+- reading: program
+
+## Description
+
+A zoom viewfinder: the eye looks through it and sees the scene 0.55 to 1 times as large as without
+it. The patent's title is "Real image mode variable magnification finder". Prisms are listed as
+plane blocks of glass, so the light path is unfolded.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at infinity.
+- Stop: surface 16.
+- Aperture: 5 mm diameter at the stop.
+- Field: not given in the lens table.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
+
+| position | angular magnification | d2 | d4 |
+|---|---|---|---|
+| 1 | 0.56 | 5.5709 | 0.9916 |
+| 2 | 0.79 | 2.728 | 3.4562 |
+| 3 | 1 | 1.3556 | 5.593 |
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | -9.4301 | 1.0111 | 1.58423 / 30.49 |  |
+| 2 | 13.4405 | d2 | air |  |
+| 3 | 6.717 | 4.6317 | 1.52542 / 55.78 | asphere |
+| 4 | -7.0589 | d4 | air | asphere |
+| 5 | 14.2395 | 1.3268 | 1.58423 / 30.49 | asphere |
+| 6 | 10.8131 | 0.92 | air | asphere |
+| 7 | infinity | 12 | 1.52542 / 55.78 |  |
+| 8 | infinity | 1.2456 | air |  |
+| 9 | infinity | -0.1 | air |  |
+| 10 | 9.0451 | 18.0202 | 1.52542 / 55.78 |  |
+| 11 | infinity | 0.3 | air |  |
+| 12 | 14.7188 | 0.6654 | 1.58423 / 30.49 |  |
+| 13 | 9.3949 | 0.4 | air |  |
+| 14 | 8.1059 | 3.3791 | 1.49241 / 57.66 | asphere |
+| 15 | -13.8171 | 14.45 | air |  |
+| 16 | infinity |  | air | pupil of the eye, stop |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | 0.0173 | -1.1593E-03 | -2.6573E-05 | 1.6992E-06 | -1.8168E-07 |
+| 4 | 0.0195 | 4.1582E-04 | -3.076E-05 | 1.5584E-06 | -9.1562E-08 |
+| 5 | -0.0193 | -6.5796E-04 | -2.7638E-05 | 1.6259E-05 | -1.7883E-06 |
+| 6 | 0.1287 | -7.3665E-04 | 5.2082E-05 | 1.462E-05 | -2.0208E-06 |
+| 14 | -1.7732 | 7.6205E-05 | 1.8825E-06 | 1.6867E-08 | -8.9258E-10 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| gamma_1 | angular magnification, absolute value | position 1, small angles, seen from the pupil of the eye | 0.56 |  | 0.0068 | printed | head of the table |
+| gamma_2 | angular magnification, absolute value | position 2, small angles, seen from the pupil of the eye | 0.79 |  | 0.0055 | printed | head of the table |
+| gamma_3 | angular magnification, absolute value | position 3, small angles, seen from the pupil of the eye | 1 |  | 0.55 | printed | head of the table |
+| fr | focal length of surfaces 12 to 15 |  | 14.081 | mm | 0.056 | printed | printed with the table |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The light leaves with a convergence of -0.43 to -0.16 dioptres (1/m; negative: as from an object
+  in front of the eye). One wrong radius would change that by much more, so it checks the whole
+  table.
+- Real rays through a pupil of 2 mm diameter leave within 0.31 dioptres of that.
+- The table was read by a program and not by a person.
