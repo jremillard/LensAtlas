@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Surface 15 is where the chief rays cross the axis at the when the light falls on the display as
+- Surface 15 is where the chief rays cross the axis when the light falls on the display as
   the lens needs it for a sharp picture.
 - The rows are numbered in order. The patent also prints group numbers such as 111.
 - Focal lengths are printed for 550 nm, indices for the d line; the difference is usually below 0.1
