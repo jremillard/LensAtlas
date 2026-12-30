@@ -31,7 +31,7 @@ electronic device". It has 7 elements and 2 aspheric surfaces. The focal length 
 ## System
 
 - Object at infinity.
-- Stop: 2.59525 behind surface 8, the middle of the space.
+- Stop: surface 9.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

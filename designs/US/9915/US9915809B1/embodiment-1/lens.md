@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.852
-- f_number: 1
+- f_number: 2.08
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Optical camera lens". It has
-5 elements and 10 aspheric surfaces. The focal length is 3.852 mm at f/1.
+5 elements and 10 aspheric surfaces. The focal length is 3.852 mm at f/2.08.
 
 ## Conventions
 
@@ -83,4 +83,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- F-number: the patent prints the entrance pupil diameter, 1.85 mm. The focal length divided by it
+  is 2.08.

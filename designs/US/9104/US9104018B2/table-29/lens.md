@@ -30,7 +30,7 @@ field of 31.25 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.125 behind surface 3, the middle of the space.
+- Stop: surface 4.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 31.25 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

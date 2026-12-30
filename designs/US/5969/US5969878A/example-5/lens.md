@@ -77,8 +77,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | -0.09708 | 1.29148E-04 | -3.20515E-06 | 2.417E-07 | -5.44885E-09 |
-| 8 | -1.60047 | 9.4783E-06 | -3.25212E-05 | 3.91974E-06 | -1.67937E-07 |
+| 5 | 0.90292 | 1.29148E-04 | 0 | 0 | 0 |
+| 8 | -0.60047 | 9.4783E-06 | -3.25212E-05 | 3.91974E-06 | -1.67937E-07 |
 
 ## Expected results
 
@@ -99,3 +99,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The patent prints the asphere with "1 - k" under the root, and calls k the conical constant. K is
   taken as the usual conic constant.
+- K of surface 8 is -0.60047, as printed.

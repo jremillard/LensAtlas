@@ -61,13 +61,13 @@ Materials are index / Abbe number.
 
 | surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
 |---|---|---|---|---|---|---|---|---|
-| 6 | 0 | 1.5400572E-02 | -5.6085666E-02 | 1.6207147E-02 | 3.074071E-03 | -2.2465912E-03 | 3.1729655E-04 | 0 |
-| 7 | -1 | 4.2760434E-03 | -3.5861708E-02 | -4.1717543E-03 | 1.5729546E-02 | -6.1925687E-03 | 6.8377284E-04 | 7.7273291E-05 |
-| 8 | 0 | 0 | 3.0081458E-03 | 0 | 0 | 0 | 0 | 0 |
-| 9 | 0 | 0 | 6.1762046E-03 | 0 | 0 | 0 | 0 | 0 |
-| 10 | -1 | 1.3367745E-03 | 7.8618033E-04 | 4.0502635E-03 | -2.665029E-03 | 7.2962556E-04 | -7.0745818E-05 | 0 |
-| 11 | 0 | 6.0625583E-03 | -1.3742771E-02 | 1.0660019E-02 | -3.9508039E-03 | 8.6294777E-04 | -6.8442808E-05 | 0 |
-| 12 | -1 | -1.5730696E-02 | 2.7415285E-02 | -2.787587E-02 | 1.4653916E-02 | 3.8805195E-03 | 4.096454E-04 | 0 |
+| 6 | 0 | 0.015400572 | -0.056085666 | 0.016207147 | 0.003074071 | -0.0022465912 | 3.1729655E-04 | 0 |
+| 7 | -1 | 0.0042760434 | -0.035861708 | -0.0041717543 | 0.015729546 | -0.0061925687 | 6.8377284E-04 | 7.7273291E-05 |
+| 8 | 0 | 0 | 0.0030081458 | 0 | 0 | 0 | 0 | 0 |
+| 9 | 0 | 0 | 0.0061762046 | 0 | 0 | 0 | 0 | 0 |
+| 10 | -1 | 0.0013367745 | 7.8618033E-04 | 0.0040502635 | -0.002665029 | 7.2962556E-04 | -7.0745818E-05 | 0 |
+| 11 | 0 | 0.0060625583 | -0.013742771 | 0.010660019 | -0.0039508039 | 8.6294777E-04 | -6.8442808E-05 | 0 |
+| 12 | -1 | -0.015730696 | 0.027415285 | -0.02787587 | 0.014653916 | -0.0038805195 | 4.096454E-04 | 0 |
 
 | surface | A10 |
 |---|---|
@@ -98,6 +98,7 @@ Materials are index / Abbe number.
 - Field: the plots of the patent are labelled up to this angle.
 - Aperture: the plots of the patent are labelled with this F-number.
 - Edge of the field: with the printed numbers no ray through the center of the stop gets there.
-  Rays that enter at more than 36.7 degrees are totally reflected at surface 13. A7 of surface 12
-  (3.8805195E-03) probably has the wrong sign: with a minus the light gets through to the edge and
-  the image is sharp. The numbers were compared with the text and stay as printed.
+  Rays that enter at more than 36.7 degrees are totally reflected at surface 13. With the sign of A7 of
+  surface 12 corrected (next line) the light gets through to the edge and the image is sharp.
+- A7 of surface 12: the patent prints 3.8805195E-03. With that number rays don't focus. With the
+  opposite sign they do, so the printed number is a misprint and -3.8805195E-03 is used.

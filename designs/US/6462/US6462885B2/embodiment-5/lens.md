@@ -5,7 +5,7 @@
 - example: Embodiment 5, in text.md
 - type: zoom lens
 - elements: 16
-- surfaces: sphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and photographing apparatus having
-the same". It has 16 elements with spherical surfaces only. The focal length is 29 to 101.5 mm at
-f/3.86 to 5.75, with a half field of 36.75 to 12.05 degrees. The table gives 3 positions.
+the same". It has 16 elements and one aspheric surface. The focal length is 29 to 101.5 mm at f/3.86
+to 5.75, with a half field of 36.75 to 12.05 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -71,7 +71,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 21 | -18.117 | 0.9 | 1.717362 / 29.5 | element 12 |
 | 22 | -311.396 | 1.8 | air |  |
 | 23 | 195.852 | 1.8 | 1.67 / 57.3 | element 13 |
-| 24 | 7619.687 | d24 | air |  |
+| 24 | 7619.687 | d24 | air | asphere |
 | 25 | -30.835 | 2.5 | 1.568728 / 63.2 | element 14 |
 | 26 | -21.996 | 0.2 | air |  |
 | 27 | 72.912 | 4.8 | 1.518206 / 65 | element 15 |
@@ -80,6 +80,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 30 | -51.138 | d30 | air | to the image |
 
 Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 24 | 1.81112E+04 | 1.77443E-06 | -2.39986E-08 | -5.47733E-11 |
 
 ## Expected results
 
@@ -98,3 +102,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The aspheric table was missing here and was added from the text of the patent.

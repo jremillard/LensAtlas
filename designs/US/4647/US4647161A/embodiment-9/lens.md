@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 14.414
-- f_number: 1
+- f_number: 4
 - half_field_deg: 85
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A fisheye lens from the patent "Fish eye lens system". It has 6 elements with spherical surfaces
-only. The focal length is 14.414 mm at f/1, with a half field of 85 degrees.
+only. The focal length is 14.414 mm at f/4, with a half field of 85 degrees.
 
 ## Conventions
 
@@ -69,4 +69,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- F-number: the patent names about 1:4 (at least 1:4.2) for the invention as a whole, not next to
+  the table.

@@ -28,7 +28,6 @@ with a half field of 70 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -60,13 +59,13 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -0.860523 | -8.56365E-04 | 6.95466E-06 | 1.92675E-07 | -3.99809E-08 |
-| 4 | -2.978028 | 1.10979E-03 | -4.75809E-06 | 1.1131E-06 | -9.16243E-07 |
-| 6 | -13.511312 | -2.76312E-03 | 4.99809E-04 | -9.45992E-05 | 8.93289E-06 |
-| 7 | 0.437916 | -1.36797E-02 | 1.77065E-04 | 2.49097E-04 | -3.63432E-05 |
-| 8 | -1.22425 | -1.32437E-02 | 5.77848E-04 | 3.3831E-05 | -4.12721E-06 |
-| 9 | -2.105682 | -7.34351E-04 | -6.7579E-04 | 9.35561E-05 | -4.62981E-06 |
-| 10 | -1.666697 | 3.51652E-03 | -1.12313E-04 | 1.27819E-05 | -7.18537E-07 |
+| 3 | 0.139477 | -8.56365E-04 | 6.95466E-06 | 1.92675E-07 | -3.99809E-08 |
+| 4 | -1.978028 | 0.00110979 | -4.75809E-06 | 1.1131E-06 | -9.16243E-07 |
+| 6 | -12.511312 | -0.00276312 | 4.99809E-04 | -9.45992E-05 | 8.93289E-06 |
+| 7 | 1.437916 | -0.0136797 | 1.77065E-04 | 2.49097E-04 | -3.63432E-05 |
+| 8 | -0.22425 | -0.0132437 | 5.77848E-04 | 3.3831E-05 | -4.12721E-06 |
+| 9 | -1.105682 | -7.34351E-04 | -6.7579E-04 | 9.35561E-05 | -4.62981E-06 |
+| 10 | -0.666697 | -0.00351652 | -1.12313E-04 | 1.27819E-05 | -7.18537E-07 |
 
 ## Expected results
 
@@ -94,3 +93,6 @@ Materials are index / Abbe number.
 - **Doubtful value** `ih` (calculated 2.92998): printed HOI is 3.25 (27.1876/8.36542), the chief ray
   at 70 degrees lands at 2.93; the inflection point HIF411 is also not reproduced, so the
   coefficient table is probably not exactly that of this design.
+- K is used as printed. The formula of the patent has (1 + K), so it is the usual conic constant. A4
+  of surface 10: the patent prints 0.00351652. With that number rays don't focus. With the opposite
+  sign they do, so the printed number is a misprint and -0.00351652 is used.

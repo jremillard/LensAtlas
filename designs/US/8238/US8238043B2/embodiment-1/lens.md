@@ -32,7 +32,7 @@ has 4 elements and 2 aspheric surfaces. The focal length is 6.41 mm at f/2.81, w
 ## System
 
 - Object at infinity.
-- Stop: 0.91 behind surface 2, the middle of the space.
+- Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32.6 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
