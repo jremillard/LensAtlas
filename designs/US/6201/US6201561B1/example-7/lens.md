@@ -40,7 +40,7 @@ several beams at once.
 - Object at infinity.
 - Stop: surface 1.
 - Entrance pupil diameter 8.
-- Field: not given. The scan comes from the turning of the polygon, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.78 um. The main one is 0.78 um. It is an assumption; the indices are given for the
   laser.
 - Image: surface 8, plane.
@@ -104,4 +104,5 @@ Materials are given by their refractive index.
   sign it does not.
 - The same lens is also meant for a beam at 8 degrees.
 - Check: over the whole line the light point stays on a line that is straight within 0.002 mm.
+- Field: the patent prints an angle of view of ±25.6 degrees, ±12.8 degrees at the polygon.
 - The table was read by an AI from the text of the patent and traced before it was taken.

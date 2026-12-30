@@ -107,4 +107,7 @@ Change of the radius across the scan line:
 - The mirror stands at 44 degrees (printed). The text does not say to which side it turns, which
   moves the focus across the line by about 9 mm.
 - The collimator and the cylinder lens in front of the polygon are not in this table.
+- Aperture: the patent prints an aperture stop of 4.45 across the scan line, in front of the
+  cylinder lens that makes the line focus on the mirror face. Along the scan line the beam is wider
+  than the mirror face, which cuts it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

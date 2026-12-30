@@ -102,4 +102,6 @@ Diffractive surface, terms of the optical path that it adds:
 - Across the scan line the drum is the image of the mirror face with a magnification of 5.54 in the
   middle. A shift of the face by 1 mm, as it happens when the polygon turns, moves this focus by 31
   mm; that explains most of the difference.
+- The text shifts the axis of the lens by 0.9 mm along the scan line against the middle of the scan,
+  to the side away from the laser. Here the lens is centered.
 - The table was read by an AI from the text of the patent and traced before it was taken.

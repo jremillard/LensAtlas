@@ -40,7 +40,7 @@ lenses form it and one long toric lens near the drum makes the scan even.
 - Stop: surface 5.
 - Aperture: not given in the text. No expected value depends on it. Use a numerical aperture of 0.1
   at the object for drawings.
-- Field: not given. The scan comes from the turning of the polygon, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.8 um. The main one is 0.8 um.
 - Image: surface 11, plane.
 
@@ -103,4 +103,5 @@ Materials are given by their refractive index.
 - The radius of S10 along the scan line is printed +3157.29851 in Table 3 and -3157.29851 in Table
   4. The minus sign is taken: the light is then sharper near the middle of the line, and the end of
   the line lies at 153 mm.
+- Field: the polygon turns by 31.7 degrees from the start of the scan to its end (printed, 2ω).
 - The table was read by an AI from the text of the patent and traced before it was taken.

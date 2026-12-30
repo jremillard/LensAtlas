@@ -52,7 +52,7 @@ mirror to the drum.
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
 | 1 | toroid | y: -62.044, x: -67 | 8 | 1.5242 |  |
-| 2 | toroid | y: -35.199, x: -67 | 15.37 | air |  |
+| 2 | toroid | y: -35.199, x: -59 | 15.37 | air |  |
 | 3 | toroid | y: 88.196, x: -37.155 | 7 | 1.5242 |  |
 | 4 | toroid | y: 86.7, x: -13.974 | 119.08 | air |  |
 | 5 | sphere | infinity |  |  | image |
@@ -93,9 +93,15 @@ Change of the radius across the scan line:
   angle.
 - The text shifts the second lens by 0.3 mm along the scan line. Here it is centered.
 - Check over the scan of -45 to 45 degrees with a ray trace that includes all terms: along the scan
-  line the focus is 0.3 mm in front of the drum to 0.1 mm behind it, across it 1.5 to 17.8 mm behind
-  the drum. The beam lands 107.04 mm from the middle at the end of the line.
-- Across the scan line the drum is the image of the mirror face with a magnification of 2.60 in the
-  middle. A shift of the face by 1 mm, as it happens when the polygon turns, moves this focus by 7
+  line the focus is 0.3 mm in front of the drum to 0.1 mm behind it, across it 5.0 mm in front of
+  the drum to 11.2 mm behind it. The beam lands 107.04 mm from the middle at the end of the line.
+- Across the scan line the drum is the image of the mirror face with a magnification of 2.51 in the
+  middle. A shift of the face by 1 mm, as it happens when the polygon turns, moves this focus by 6
   mm; that explains most of the difference.
+- The radius of the second surface across the scan line is printed -67.000, the number of the first
+  surface. It is taken as -59: the printed ratio of the powers of the two lenses across the scan
+  line, 0.05519, then follows to the last digit (0.0124 with -67), and the focus across the line
+  lies as in embodiment 1.
+- The text also tilts the second lens by 20 minutes of arc in the plane of the scan, about its
+  middle, with the end near the laser away from the mirror. This table leaves the tilt out.
 - The table was read by an AI from the text of the patent and traced before it was taken.

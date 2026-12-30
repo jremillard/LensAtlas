@@ -41,7 +41,7 @@ the polygon can have many of them, and it writes more lines with each turn.
 - Stop: surface 11.
 - Aperture: not given in the text. No expected value depends on it. Use a numerical aperture of 0.18
   at the object for drawings.
-- Field: not given. The scan comes from the turning of the polygon, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.67 um. The main one is 0.67 um.
 - Image: surface 17, plane.
 
@@ -111,4 +111,8 @@ Materials are given by their refractive index.
   scan line the focus is 12.2 mm in front of the drum to 2.2 mm behind it, across it 16.9 mm in
   front of the drum to 3.1 mm behind it. The beam lands 164.9 mm from the middle at the end of the
   line. The face of the real polygon moves a little while it turns, which this table leaves out.
+- Table 6, the aspheric terms of this example, repeats Table 2, the radii -15.21883 and -4146.00073
+  included, while Table 5 prints -15.33242 and -5919.02020. The radii of Table 5 are taken; the
+  terms may belong to Table 1.
+- Field: the polygon turns by 24 degrees from the start of the scan to its end (printed, 2ω).
 - The table was read by an AI from the text of the patent and traced before it was taken.

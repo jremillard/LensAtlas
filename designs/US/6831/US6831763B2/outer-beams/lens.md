@@ -89,7 +89,7 @@ Materials are given by their refractive index.
 | x^4 y^4 | -6.409E-12 | -3.29E-14 |
 | x^3 y^5 | 1.461E-12 |  |
 | x^2 y^6 | -1.412E-12 | -3.07E-15 |
-| x^0 y^8 | 7.825E-15 | 3.454E-17 |
+| x^0 y^8 | 7.825E-15 | -3.454E-17 |
 | x^4 y^5 | -1.549E-13 |  |
 | x^3 y^6 | 9.399E-14 | 2.494E-16 |
 | x^4 y^6 | 1.889E-15 | -2.507E-18 |
@@ -117,10 +117,15 @@ Materials are given by their refractive index.
 - The half field is along the scan line. All beams come in at 5.2 degrees across it, towards
   positive x.
 - Check with a ray trace that includes all terms, for scan angles up to 28.1 degrees to both sides:
-  along the scan line the focus is 5.8 mm in front of the drum to 0.3 mm behind it, across it 0.6 to
-  14.9 mm behind the drum. The beam lands 107.2 mm from the middle at the end of the line, and the
-  line is straight within 0.07 mm.
+  along the scan line the focus is 0.5 mm in front of the drum to 1.0 mm behind it, across it 0.6 to
+  1.7 mm behind the drum. The beam lands 107.8 mm from the middle at the end of the line, and the
+  line is straight within 0.06 mm.
 - The mirrors behind the front lens are left out.
 - The patent gives a focal length of 220 mm for the whole system; near the axis the lens has 219.9
   mm.
+- The term y⁸ of surface 4 is printed 3.4540E-17. It is taken as -3.454E-17, with the sign of the
+  lens for the inner beams: when this term is left free, the best line comes with -3.50E-17. The end
+  of the line then lies at 107.8 mm (220 mm times the angle gives 107.9; 107.1 with the printed
+  sign), and the focus along the line, up to 4.7 mm in front of the drum at the ends with the
+  printed sign, comes to within 1 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

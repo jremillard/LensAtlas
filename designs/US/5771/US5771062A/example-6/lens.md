@@ -41,7 +41,7 @@ turning part already is a part of the lens, and few other lenses are needed.
 - Stop: surface 7.
 - Aperture: not given in the text. No expected value depends on it. Use a numerical aperture of 0.1
   at the object for drawings.
-- Field: not given. The scan comes from the turning of the lens mirror, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.78 um. The main one is 0.78 um.
 - Image: surface 13, plane.
 
@@ -104,4 +104,5 @@ Materials are given by their refractive index.
   of the drum to 4.6 mm behind it. The beam lands 105.3 mm from the middle at the end of the line.
 - The printed angle is called omega and is 37.6 degrees; as in the other examples it is the whole
   turn, 18.8 degrees to each side: the length of the line is then that of the other examples.
+- Field: the patent prints 2ω = 37.6 degrees, the whole angle over which the lens mirror turns.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -43,7 +43,7 @@ a part of the lens, and few other lenses are needed.
 - Stop: surface 4.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 4 for drawings.
-- Field: not given. The scan comes from the turning of the lens mirror, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.78 um. The main one is 0.78 um.
 - Image: surface 10, plane.
 
@@ -117,4 +117,5 @@ Conic constant and fourth-order term across the scan line:
   It belongs to the direction across the line like the term next to it: with it along the line there
   is no focus at all, and with it across the line the light is sharp in both directions.
 - B_3x is printed as infinity and is taken as 0.
+- Field: the patent prints 2ω = 40.834 degrees, the whole angle over which the lens mirror turns.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -78,6 +78,5 @@ Materials are given by their refractive index.
   the middle at 30 degrees.
 - The text says that the two cylinder lenses have focal lengths of 30 and -16 mm; those of the table
   have 25 and -10 mm.
-- The second embodiment (TABLE 9) is left out: the term j = 5 of its free-form face has lost its
-  power of ten, and the printed rest is not sharp.
+- The second embodiment (TABLE 9) is in embodiment-2.
 - The table was read by an AI from the text of the patent and traced before it was taken.

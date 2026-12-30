@@ -51,7 +51,7 @@ mirror to the drum.
 
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
-| 1 | toroid | y: -65.605, x: -55 | 8 | 1.5242 |  |
+| 1 | toroid | y: -65.605, x: -55 | 8.5 | 1.5242 |  |
 | 2 | toroid | y: -36.155, x: -75 | 15.37 | air |  |
 | 3 | toroid | y: 88.196, x: -37.973 | 7 | 1.5242 |  |
 | 4 | toroid | y: 85.789, x: -13.727 | 119.08 | air |  |
@@ -92,9 +92,16 @@ Change of the radius across the scan line:
   angle.
 - The text shifts the second lens by 0.3 mm along the scan line. Here it is centered.
 - Check over the scan of -45 to 45 degrees with a ray trace that includes all terms: along the scan
-  line the focus is 6.8 mm in front of the drum to 0.4 mm behind it, across it 3.3 mm in front of
-  the drum to 13.0 mm behind it. The beam lands 106.98 mm from the middle at the end of the line.
-- Across the scan line the drum is the image of the mirror face with a magnification of 2.44 in the
+  line the focus is at most 1.0 mm in front of the drum, across it 5.0 mm in front of the drum to
+  10.1 mm behind it. The beam lands 107.18 mm from the middle at the end of the line.
+- Across the scan line the drum is the image of the mirror face with a magnification of 2.37 in the
   middle. A shift of the face by 1 mm, as it happens when the polygon turns, moves this focus by 6
   mm; that explains most of the difference.
+- The thickness of the first lens is printed 8.00, as in the other embodiments. It is taken as 8.5:
+  the printed ratio of the powers of the two lenses along the scan line, 241929.887, then follows
+  (241930.2; 240645 with 8.00), and the focus along the scan line, which was up to 6.8 mm in front
+  of the drum at the ends, comes to within 1 mm. The ratio across the scan line, printed 0.08090, is
+  0.0810 with 8.5 and 0.0818 with 8.00.
+- The text also tilts the second lens by 20 minutes of arc in the plane of the scan, about its
+  middle, with the end near the laser away from the mirror. This table leaves the tilt out.
 - The table was read by an AI from the text of the patent and traced before it was taken.

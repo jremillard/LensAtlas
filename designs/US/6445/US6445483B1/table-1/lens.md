@@ -41,7 +41,7 @@ the polygon can have many of them, and it writes more lines with each turn.
 - Stop: surface 11.
 - Aperture: not given in the text. No expected value depends on it. Use a numerical aperture of 0.18
   at the object for drawings.
-- Field: not given. The scan comes from the turning of the polygon, see the positions.
+- Field: not given in the lens table. See the notes. See the positions.
 - Wavelengths: 0.67 um. The main one is 0.67 um.
 - Image: surface 17, plane.
 
@@ -93,6 +93,8 @@ Materials are given by their refractive index.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | t | distance from the last surface to the drum, taken as the place where the light is sharp along the scan line | position 1 | 100 | mm | 1.35 | printed | Table 1, in text.md |
+| mt | lateral magnification of the transfer lenses across the scan line, from the first mirror face to the second (size) | position 1 | 1.57 |  | 0.02 | printed | text.md, paragraph 16 |
+| ms | lateral magnification of the scanning lenses across the scan line, from the second mirror face to the drum (size) | position 1 | 0.418 |  | 0.009 | printed | text.md, paragraph 16 |
 
 ## Printed but not compared
 
@@ -111,4 +113,7 @@ Materials are given by their refractive index.
   scan line the focus is 10.4 mm in front of the drum to 1.2 mm behind it, across it 18.6 mm in
   front of the drum to 0.7 mm behind it. The beam lands 164.9 mm from the middle at the end of the
   line. The face of the real polygon moves a little while it turns, which this table leaves out.
+- Aperture: at the first mirror face (surface 3) the beam is 0.84 wide along the scan line and 0.13
+  across it, as printed.
+- Field: the polygon turns by 24 degrees from the start of the scan to its end (printed, 2ω).
 - The table was read by an AI from the text of the patent and traced before it was taken.

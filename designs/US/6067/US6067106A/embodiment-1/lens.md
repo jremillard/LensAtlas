@@ -104,4 +104,7 @@ Change of the radius across the scan line:
 - Across the scan line the drum is the image of the mirror face with a magnification of 6.13 in the
   middle. A shift of the face by 1 mm, as it happens when the polygon turns, moves this focus by 38
   mm; that explains most of the difference.
+- The grating that makes the line focus on the polygon (TABLE 2) is left out: it stands 23.913 mm in
+  front of the mirror face and adds C1 = -0.0209093 times x² to the optical path, a focal length of
+  23.913 mm across the scan line.
 - The table was read by an AI from the text of the patent and traced before it was taken.
