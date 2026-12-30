@@ -142,3 +142,5 @@ The number in the material column is the index at 193.3 nm.
 - With NA 0.9 the path difference on the axis is 0.004 of a wavelength, and rays traced from
   object points up to the edge give a sharp picture, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- A12 of surface 15: the text of the patent has the name 05 in place of C5. With this term the blur
+  at the edge of the field is 0.01 um.

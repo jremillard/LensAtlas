@@ -115,6 +115,8 @@ front of it.
 
 ## Notes
 
+- Look again: the blur grows from 19 um on the axis to 43 um at the edge of the field. No single
+  misprint was found that explains it.
 - Stop: the text says that it is best at the exit of the beam splitter. The plane there is taken.
 - Correction: the term C1 of surface 22 is printed as -5.02E-08, and the path difference would be
   158 wavelengths. With E-10 it is 6. The number itself may also be misprinted.

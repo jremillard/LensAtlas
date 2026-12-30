@@ -33,7 +33,7 @@ it on the wafer. Lenses of fused silica, those near the wafer of calcium fluorid
 ## System
 
 - Object at a distance of 71.0257 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 28. No expected value depends on it.
 - Numerical aperture at the object 0.18748.
 - Field: image heights up to 13.24.
 - Image: surface 45, plane.
@@ -109,6 +109,9 @@ mirror sends the light back into the material in front of it.
 
 ## Notes
 
+- Stop: the text does not say where it is. Lenses of this kind have parallel middle rays on the
+  image side. With the stop at surface 28 they reach the image nearly straight, so that is the best
+  guess.
 - The index is not printed. 1.5602 for fused silica and 1.50145 for calcium fluoride at 193.3 nm are
   used, which give the smallest path difference.
 - The parts of the beam splitter that touch are joined here: the mirror surface lies inside the

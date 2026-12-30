@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 1 | 0.1 | 4.78E-06 | 4.468E-09 | -7.609E-12 | 1.215E-14 |
+| 1 | 0 | 4.78E-06 | 4.468E-09 | -7.609E-12 | 1.215E-14 |
 
 ## Expected results
 
@@ -103,3 +103,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - Stop: it stands in front of the third lens group. It does not say at what distance, so surface 14
   next to it is used.
+- The patent prints the cone constant k = 0.1000 x 10 = 1. The formula is a picture. As in other
+  patents with this notation, 1 is read as a sphere, K = 0.

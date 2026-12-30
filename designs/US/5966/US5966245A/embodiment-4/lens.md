@@ -82,7 +82,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
 | 16 | 0 | 4.322E-05 | -1.5285E-08 | -3.5514E-09 |
-| 24 | 0 | 1.3948E-09 | 0 | 1.1347E-09 |
+| 24 | 0 | 1.3948E-09 | -1.8048E-07 | 1.1347E-09 |
 
 ## Expected results
 
@@ -101,3 +101,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- A6 of surface 24 is printed as -0.18048 x 10^-6. Without the minus sign the picture on the axis
+  would be a little sharper (1.4 in place of 2.3 um), which is no proof. The printed number is kept.

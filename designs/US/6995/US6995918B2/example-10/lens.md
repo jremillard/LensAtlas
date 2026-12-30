@@ -63,7 +63,7 @@ group of lenses.
 | 19 | even asphere | 230.845 | 40.089 | CaF2 |  |
 | 20 | sphere | 858.078 | 145.157 | air |  |
 | 21 | sphere | -1139.792 | 10 | CaF2 |  |
-| 22 | even asphere | 209.297 | 153.635 | air |  |
+| 22 | even asphere | 209.297 | 153.235 | air |  |
 | 23 | even asphere | 141.077 | 10 | CaF2 |  |
 | 24 | sphere | 77.386 | 30.123 | air |  |
 | 25 | sphere | 291.198 | 29.071 | CaF2 |  |
@@ -83,17 +83,17 @@ front of it.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
 | 2 | 0 | 8.655896E-08 | -1.231783E-12 | 1.505671E-16 | -1.994862E-20 | 2.27464E-24 | -9.987248E-29 |
-| 4 | 0 | -2.107372E-08 | 5.593304E-13 | -3.486775E-17 | 4.285967E-21 | -2.059611E-25 | 2.643547E-31 |
+| 4 | 0 | -2.107372E-08 | 5.599304E-13 | -3.486775E-17 | 4.285967E-21 | -2.059611E-25 | 2.643547E-31 |
 | 5 | 0 | 1.483901E-07 | -9.64293E-12 | -1.428407E-16 | -3.220462E-19 | 6.834179E-23 | -3.369351E-27 |
-| 7 | -0.1883904 | 3.49216E-08 | 2.674541E-13 | -1.521879E-17 | -4.13426E-20 | 4.884293E-24 | -2.923001E-28 |
+| 7 | -0.1883904 | 3.49216E-08 | 2.674541E-13 | -1.521679E-17 | -4.13426E-20 | 4.884293E-24 | -2.923001E-28 |
 | 9 | 0 | 1.483901E-07 | -9.64293E-12 | -1.428407E-16 | -3.220462E-19 | 6.834179E-23 | -3.369351E-27 |
-| 10 | 0 | -2.107372E-08 | 5.593304E-13 | -3.486775E-17 | 4.285967E-21 | -2.059611E-25 | 2.643547E-31 |
-| 12 | -3.641713 | -1.337813E-08 | 6.093453E-13 | -2.932265E-17 | 3.05697E-21 | -1.855907E-25 | 2.51689E-30 |
-| 14 | 0 | -2.107372E-08 | 5.593304E-13 | -3.486775E-17 | 4.285967E-21 | -2.059611E-25 | 2.643547E-31 |
-| 16 | 0 | -1.271307E-08 | 1.326186E-12 | -6.548673E-17 | 2.782947E-21 | -7.218715E-26 | 8.926086E-31 |
+| 10 | 0 | -2.107372E-08 | 5.599304E-13 | -3.486775E-17 | 4.285967E-21 | -2.059611E-25 | 2.643547E-31 |
+| 12 | -3.641713 | -1.337813E-08 | 6.093453E-13 | -2.932265E-17 | 3.05697E-21 | -1.866907E-25 | 2.51689E-30 |
+| 14 | 0 | -2.107372E-08 | 5.599304E-13 | -3.486775E-17 | 4.285967E-21 | -2.059611E-25 | 2.643547E-31 |
+| 16 | 0 | -1.271307E-08 | 1.326186E-12 | -6.548673E-17 | 2.762947E-21 | -7.218715E-26 | 8.926086E-31 |
 | 19 | 0 | -2.542101E-08 | 1.51256E-12 | -8.198475E-17 | 3.416616E-21 | -9.166937E-26 | 1.136094E-30 |
-| 22 | 0 | -1.103975E-07 | 5.579457E-12 | -1.251416E-16 | -1.137648E-20 | 3.47871E-24 | -1.372775E-28 |
-| 23 | 0 | -6.58406E-07 | -9.731531E-11 | -4.923089E-15 | -1.576955E-18 | 1.557766E-21 | -4.766741E-25 |
+| 22 | 0 | -1.103975E-07 | 6.579457E-12 | -1.251416E-16 | -1.137648E-20 | 3.47871E-24 | -1.372775E-28 |
+| 23 | 0 | -6.58406E-07 | -9.731531E-11 | -4.923089E-15 | -1.676955E-18 | 1.557766E-21 | -4.766741E-25 |
 | 26 | 0 | -2.178389E-07 | -1.364187E-11 | 1.018419E-14 | -1.147459E-18 | 1.658131E-22 | 9.278455E-27 |
 | 28 | 0 | -1.27424E-07 | -3.607152E-11 | 8.050135E-15 | -1.032749E-18 | 9.644428E-23 | -4.735347E-27 |
 | 31 | 0 | 6.891976E-08 | 9.356366E-12 | 3.785313E-16 | 3.015742E-18 | -7.985615E-22 | 1.332556E-25 |
@@ -117,15 +117,15 @@ front of it.
   digits (17 aspheric terms and 7 other numbers differ). The light passes surfaces 3 to 6 twice, so
   those numbers are even printed twice. For each number the trace shows which one is right: with the
   text of one patent alone the path difference is 40 or 245 wavelengths, with the chosen numbers
-  1.7.
-- Look again: 1.7 wavelengths are left, and the image and the magnification are not quite as exact
-  as in the other examples. One radius or distance still has a misprint, the same in both patents.
-  For example, 153.235 in place of 153.635 behind surface 22 would leave 0.1 wavelength, but a few
-  other changes would do the same. So the printed number is kept.
+  0.02.
+- Misprint corrected, in both patents: the distance behind surface 22 is printed as 153.635. With
+  153.235 the path difference on the axis falls from 1.7 to 0.02 wavelengths, the distances add up
+  to the printed length of 1160 mm, and the blur at the edge of the field is 2 um in place of 15
+  um. A digit in one of the aspheric terms may still be wrong.
 - The index 1.56 of calcium fluoride (fluorite) is the one printed in the table.
 - Aperture: the numerical aperture 0.6 at the image is printed. The one at the object is this times
   the magnification.
 - Field: the text gives an arc with image heights from 7.7 to 14 mm.
-- Check of the table: with the full aperture the light on the axis has path differences of about 1.7
-  wavelengths at the best focus.
+- Check of the table: with the full aperture the light on the axis has path differences of about
+  0.02 wavelengths at the best focus.
 - The table was read by an AI from the text of the patent and traced before it was taken.

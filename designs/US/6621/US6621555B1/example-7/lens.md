@@ -96,6 +96,8 @@ The number in the material column is the index at 193 nm.
 
 ## Notes
 
+- Look again: with K = -0.2128815 in place of -0.2121815 for surface 25 the blur at the edge of the
+  field would be 0.05 um, but other single changes come close, so the printed number is kept.
 - Stop: the text does not say where it is. It says that both sides are telecentric. With the stop at
   surface 18 the middle rays reach the image nearly straight, so that is the best guess.
 - Aperture: the patent gives the numerical aperture at the image, 0.65. The one at the object is

@@ -203,6 +203,8 @@ Materials with two numbers are index / Abbe number at the d line (587.6 nm).
 
 ## Notes
 
+- Look again: the blur grows from 0.6 um on the axis to 4 to 5 um at the edge of the field. No
+  single misprint was found that explains it.
 - The lens data are from the [LensLibrary](https://github.com/nzhagen/LensLibrary) by Nathan Hagen
   (MIT license, Copyright (c) 2021 Nathan Hagen), files `zemax_files/7301707.zmx` and
   `prescription_files/7301707.txt`. They were converted by a script.

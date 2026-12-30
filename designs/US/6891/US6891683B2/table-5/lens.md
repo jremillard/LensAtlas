@@ -140,3 +140,6 @@ The number in the material column is the index at 193.3 nm.
   from object points up to the edge); as printed it is blurred away from the axis.
 - With NA 0.85 the path difference on the axis is 0.005 of a wavelength (0.045 as printed).
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: A10 and A14 of surface 15 are printed without a minus sign. With both signs
+  the blur at the edge of the field is 0.09 um, as printed 56 um. One sign alone, or any other pair,
+  leaves 1.2 um or more.

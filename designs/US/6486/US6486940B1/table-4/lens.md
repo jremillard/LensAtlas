@@ -33,7 +33,7 @@ it on the wafer. All lenses are of calcium fluoride.
 ## System
 
 - Object at a distance of 71.0257 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 28. No expected value depends on it.
 - Numerical aperture at the object 0.1875.
 - Field: image heights up to 13.24.
 - Image: surface 45, plane.
@@ -109,6 +109,9 @@ front of it.
 
 ## Notes
 
+- Stop: the text does not say where it is. Lenses of this kind have parallel middle rays on the
+  image side. With the stop at surface 28 they reach the image nearly straight, so that is the best
+  guess.
 - Correction: the distance to the concave mirror is printed as 23.9891 on the way there and 23.2891
   on the way back. With 23.2891 for both, image and magnification are right.
 - The index is not printed. 1.5587 for calcium fluoride at 157.63 nm is used, which give the

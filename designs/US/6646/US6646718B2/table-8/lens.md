@@ -118,6 +118,9 @@ material in front of it.
 
 ## Notes
 
+- Stop: the text does not say where it is. Lenses of this kind have parallel middle rays on the
+  image side. With the stop at surface 35 they reach the image nearly straight, so that is the best
+  guess.
 - Aperture: the patent gives the numerical aperture at the image, 0.8. The one at the object is
   calculated with the magnification.
 - Field: 7 mm x 22 mm on the wafer. Half the diagonal is 11.54 mm.

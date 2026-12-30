@@ -77,13 +77,6 @@ Materials are index / Abbe number.
 | 13 | 0 | 8.10959E-04 | 4.46654E-05 | -1.33415E-06 | 3.10407E-07 | 0 | 0 | 0 | 0 |
 | 14 | 0 | -2.22347E-04 | 2.09486E-05 | -1.79477E-06 | 6.82978E-08 | 0 | 0 | 0 | 0 |
 
-| surface | A18 |
-|---|---|
-| 4 | -3.28212E-18 |
-| 8 | 0 |
-| 13 | 0 |
-| 14 | 0 |
-
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |

@@ -97,7 +97,7 @@ The number in the material column is the index at 248.2 nm.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
 | 1 | 0 | 9.53339646E-08 | -3.34404782E-12 | 1.96004118E-16 | 8.21742864E-21 | -5.28631864E-24 | 4.96925973E-28 |
-| 5 | 0 | 2.89631842E-08 | 7.7423759E-13 | -2.72916513E-16 | -8.20523716E-21 | 4.42916563E-24 | -5.10235191E-25 |
+| 5 | 0 | 2.89631842E-08 | 7.7423759E-13 | -2.72916513E-16 | -8.20523716E-21 | 4.42916563E-24 | -5.10235191E-28 |
 | 20 | 0 | 1.99502967E-08 | -7.64732709E-13 | 3.50640997E-18 | -2.76255251E-22 | -3.64439666E-26 | 5.10177997E-31 |
 
 ## Expected results
@@ -119,3 +119,5 @@ The number in the material column is the index at 248.2 nm.
 - Gas: the table gives the gas between the lenses with its own index, a little below 1.
 - With NA 0.8 the path difference on the axis is 0.014 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: A14 of surface 5 is printed as -5.10235191E-025. With E-28 the blur at the
+  edge of the field is 0.06 um, as printed 756 um.

@@ -114,6 +114,8 @@ material in front of it.
 
 ## Notes
 
+- Look again: the light on the axis is sharp, but the blur at the edge of the field is about 30 um.
+  No single misprint was found that explains it.
 - The diffractive surface is written the way of the patent: as a layer without thickness and with
   the index 10001. At 248 nm that does the same as the rings.
 - Object distance: the patent prints the distance from mask to wafer, 800 mm, and the magnification.

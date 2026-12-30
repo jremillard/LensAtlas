@@ -104,7 +104,7 @@ material in front of it.
 | 40 | 0 | 2.47745E-08 | -1.43625E-12 | 1.49412E-16 | -1.03761E-20 | 4.40576E-25 | 0 |
 | 41 | 0 | -2.33481E-09 | -1.14992E-12 | 7.87872E-17 | -8.17596E-21 | 1.90478E-25 | 0 |
 | 44 | 0 | -3.22326E-08 | 8.19328E-12 | 3.16811E-16 | 3.70077E-20 | 5.52969E-26 | 0 |
-| 48 | 0 | 3.64257E-08 | 1.393E-11 | -1.41126E-14 | 6.77942E-18 | -7.80604E-22 | 0 |
+| 48 | 0 | 3.64257E-08 | 1.393E-11 | -1.41126E-14 | 6.77942E-18 | -7.80604E-22 | -1.96532E-25 |
 
 ## Expected results
 
@@ -126,3 +126,5 @@ material in front of it.
   on one axis.
 - With NA 0.75 the path difference on the axis is 0.023 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- A14 of surface 48: the text prints -196532E-24, without a decimal point. -0.196532E-24 is taken,
+  like the numbers beside it.

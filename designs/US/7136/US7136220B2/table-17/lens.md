@@ -136,3 +136,5 @@ material in front of it.
   printed it is blurred away from the axis.
 - With NA 0.85 the path difference on the axis is 0.02 of a wavelength (0.34 as printed).
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: A12 of surface 51 is printed as 3.8324703E-24. With a minus sign the blur at
+  the edge of the field is 0.06 um, as printed 15 um.

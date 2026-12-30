@@ -91,16 +91,27 @@ lenses, which focuses it on the wafer. No image is made on the way.
 CaF2 is calcium fluoride with the index 1.55841. A mirror sends the light back into the material in
 front of it.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 |
-|---|---|---|---|---|---|---|---|---|---|
-| 5 | 0 | -1.91E-09 | -1.44E-13 | -2E-18 | -1.6E-22 | 0 | 0 | 0 | 0 |
-| 16 | 0 | 3.41E-09 | -4.59E-14 | -1.75E-18 | -2.93E-23 | 0 | 0 | 0 | 0 |
-| 19 | 0 | 7.84E-08 | -6.81E-14 | -5.41E-17 | -5.23E-21 | 1.14E-25 | 0 | 0 | 0 |
-| 22 | 0 | 2.18E-08 | -6.21E-13 | -3.93E-17 | -5.46E-21 | 3.07E-25 | 0 | 0 | 0 |
-| 26 | 0 | -2.75E-10 | -7.95E-15 | -1.39E-19 | -3.14E-24 | -7.02E-29 | 0 | 0 | 0 |
-| 31 | 0 | 4.74E-08 | 1.46E-12 | 7.89E-19 | 2.73E-20 | -7.42E-24 | 1.41E-27 | -1.4E-31 | 6.38E-36 |
-| 40 | 0 | 8.08E-08 | -1.64E-12 | 2.18E-16 | -3.23E-21 | 9.02E-24 | 0 | 0 | 0 |
-| 44 | 0 | -1.84E-07 | -2.16E-10 | -2.04E-13 | 8.2E-17 | 1.26E-23 | -1.07E-34 | 0 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 5 | 0 | -1.91E-09 | -1.44E-13 | -2E-18 | -1.6E-22 | 0 | 0 | 0 |
+| 16 | 0 | 3.41E-09 | -4.59E-14 | -1.75E-18 | -2.93E-23 | 0 | 0 | 0 |
+| 19 | 0 | 7.84E-08 | -6.81E-14 | -5.41E-17 | -5.23E-21 | 1.14E-25 | 0 | 0 |
+| 22 | 0 | 2.18E-08 | -6.21E-13 | -3.93E-17 | -5.46E-21 | 3.07E-25 | 0 | 0 |
+| 26 | 0 | -2.75E-10 | -7.95E-15 | -1.39E-19 | -3.14E-24 | -7.02E-29 | 0 | 0 |
+| 31 | 0 | 4.74E-08 | 1.46E-12 | 7.89E-19 | 2.73E-20 | -7.42E-24 | 1.41E-27 | -1.4E-31 |
+| 40 | 0 | 8.08E-08 | -1.64E-12 | 2.18E-16 | -3.23E-21 | 9.02E-24 | 0 | 0 |
+| 44 | 0 | -1.84E-07 | 2.16E-10 | -2.04E-13 | 8.2E-17 | 1.26E-23 | -1.07E-34 | 0 |
+
+| surface | A18 |
+|---|---|
+| 5 | 0 |
+| 16 | 0 |
+| 19 | 0 |
+| 22 | 0 |
+| 26 | 0 |
+| 31 | 6.38E-36 |
+| 40 | 0 |
+| 44 | 0 |
 
 ## Expected results
 
@@ -128,3 +139,5 @@ front of it.
 - Check of the table: with the full aperture the light on the axis has path differences of about 1.2
   wavelengths at the best focus.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: the term C2 of surface 44 is printed as -2.16E-10. With a plus sign the blur
+  at the edge of the field falls from 43 to 2 um. The rest comes from the terms with three digits.

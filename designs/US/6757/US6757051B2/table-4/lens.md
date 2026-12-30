@@ -116,7 +116,7 @@ material in front of it.
 | 6 | 0 | -3.55346E-08 | 2.93775E-12 | 5.14678E-18 | 1.70581E-20 |
 | 10 | 0 | -1.37576E-07 | -4.30519E-11 | 9.94337E-15 | -4.68002E-18 |
 | 17 | 0 | -1.44554E-07 | 1.06034E-11 | -9.46352E-16 | 9.59437E-21 |
-| 24 | 0 | 2.23492E-07 | 8.83833E-12 | -1.9422E-15 | 1.06429E-18 |
+| 24 | 0 | 2.23492E-07 | 3.83833E-12 | -1.9422E-15 | 1.06429E-18 |
 | 27 | 0 | -1.61976E-08 | -5.84652E-13 | -1.93271E-17 | -6.50552E-22 |
 | 28 | 0 | 1.32322E-08 | 6.73254E-13 | 2.56289E-17 | 4.13237E-22 |
 | 32 | 0 | 1.32322E-08 | 6.73254E-13 | 2.56289E-17 | 4.13237E-22 |
@@ -150,3 +150,5 @@ material in front of it.
 - With this correction the path difference on the axis at NA 0.75 is 0.022 of a wavelength, so the
   rest of the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: the term B of surface 24 is printed as 0.883833 x 10^-11. With 0.383833 x
+  10^-11 the blur at the edge of the field is 0.8 um, as printed 8 um.

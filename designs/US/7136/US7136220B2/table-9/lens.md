@@ -133,3 +133,5 @@ material in front of it.
   it is blurred away from the axis.
 - With NA 0.85 the path difference on the axis is 0.025 of a wavelength.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Misprint corrected: A10 of surface 24 is printed as -5.62509028E-231. With E-23 the blur at the
+  edge of the field is 0.17 um, without the term 2.7 um.

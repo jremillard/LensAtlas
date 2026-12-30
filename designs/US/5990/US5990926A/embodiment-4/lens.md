@@ -98,6 +98,9 @@ The number in the material column is the index at 248.4 nm.
 
 ## Notes
 
+- Look again: the light on the axis is sharp, but the blur at the edge of the field is about 60 um.
+  A term with a high power on a surface far from the stop is probably misprinted, or the stop is
+  somewhere else. No single misprint was found that explains it.
 - Aperture: the patent gives the numerical aperture at the image, 0.6. The one at the object is
   calculated with the magnification.
 - Misprint: the name of the term A_3 of surface 20 is printed as A_2 a second time. A_3 is used.

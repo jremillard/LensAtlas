@@ -30,7 +30,7 @@ splitter to a concave mirror and back and then through a long row of small lense
 ## System
 
 - Object at a distance of 35 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 70. No expected value depends on it.
 - Numerical aperture at the object 0.16251.
 - Field: object heights up to 28.7.
 - Image: surface 84, plane.
@@ -139,6 +139,9 @@ mirror sends the light back into the material in front of it.
 
 ## Notes
 
+- Stop: the text does not say where it is. Lenses of this kind have parallel middle rays on the
+  image side. With the stop at surface 70 they reach the image nearly straight, so that is the best
+  guess.
 - The index is not printed. 1.56033 for fused silica and 1.50145 for calcium fluoride at 193.3 nm
   are used, and the path difference is 0.05 wavelength with them.
 - The patent turns the light with flat mirrors. Its table is drawn straight here, without the

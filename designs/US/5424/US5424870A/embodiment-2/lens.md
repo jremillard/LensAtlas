@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 | 5 | 2.0305 | -2.07E-05 | -3.8983E-07 | 6.1214E-09 | 2.1E-17 | 0 |
 | 8 | -2.0388 | -2.5155E-05 | 2.0881E-07 | -2.1777E-09 | -1.2116E-11 | -4.9386E-13 |
 | 9 | 0 | -3.6461E-06 | -5.9309E-09 | 2.0862E-11 | 0 | 0 |
-| 11 | -4.0098 | 2.8333E-05 | 1.5343E-07 | 3.5186E-09 | -1.1493E-10 | 5.3816E-13 |
+| 11 | -1.030098 | 2.8333E-05 | 1.5343E-07 | 3.5186E-09 | -1.1493E-10 | 5.3816E-13 |
 | 12 | 0 | -1.6819E-05 | 5.2979E-08 | 4.2974E-10 | -9.4257E-14 | 0 |
 | 13 | 0 | -3.2107E-06 | -8.2841E-09 | -1.0059E-10 | 0 | 0 |
 | 14 | -14.709 | -1.8504E-05 | 2.5615E-07 | -1.2897E-10 | -1.87E-11 | 6.5682E-14 |
@@ -100,8 +100,11 @@ Materials are index / Abbe number.
 - The program could not tell to which surface these aspheric terms belong, so they are missing here:
   A8 = 0.25749E-8, A10 = -0.12116E-10, A12 = -0.49386E-12, A12 = 0.53816E-12, A10 = -0.18700E-10,
   A12 = 0.65682E-13.
-- Misprint corrected: the radius of surface 5 is printed as 28.745 and taken as -28.745 (sign lost).
-  Only so the printed focal lengths follow, in all three positions.
-- Not sharp at the long end: rays from the axis miss the focus by about 0.1 mm at 87.3 mm. The other
-  embodiments are sharp. One of the many aspheric terms is probably misprinted too, but no single
-  change makes it as sharp as the others. The terms are as printed.
+- Misprint corrected: the radius of surface 5 is printed as 28.745 and taken as -28.745. As printed,
+  the focal length does not follow from the table. A program tried every single wrong digit, lost
+  sign and shifted decimal point. This is the change that gives the printed focal length at every
+  position and the sharpest picture.
+- Misprint corrected: the patent prints -0.30098 x 10 for surface 11, where a sphere is 1, so K
+  would be -4.0098. The same surface of Embodiment 3 has -0.30098 x 10^-1, so K is -1.030098. With
+  it the picture on the axis is 5 to 25 times sharper (2 to 4 um at all positions, before 5, 19 and
+  74 um).

@@ -131,6 +131,8 @@ The number in the material column is the index at 157.6 nm.
 
 ## Notes
 
+- Look again: the blur at the edge of the field is about 2 um. The patent does not give the field,
+  so the one used may be too large.
 - Aperture: the patent gives the numerical aperture at the image, 0.9. The one at the object is
   calculated with the magnification.
 - Stop: neither text nor table marks it clearly. Surface 44 is a plane without glass in the widest

@@ -30,7 +30,7 @@ A thin diffractive Fresnel lens near the pupil does that. The table runs from th
 ## System
 
 - Object at a distance of 120 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 25. No expected value depends on it.
 - Numerical aperture at the object 0.096.
 - Field: image heights up to 12.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -103,6 +103,9 @@ Materials are given by their index: 1.50838 is synthetic fused silica.
 
 ## Notes
 
+- Stop: the text does not say where it is. Lenses of this kind have parallel middle rays on the
+  image side. With the stop at surface 25 they reach the image nearly straight, so that is the best
+  guess.
 - Two radii have lost their minus sign in the text: r_20 (288.09993) and r_25 (90.29431). With both
   signs changed, the image lies 12.0001 mm behind the last surface with a magnification of
   -0.200003, as printed (12.0 and 1/5). No other pair of signs does that, and the light on the axis

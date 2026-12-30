@@ -71,11 +71,6 @@ Materials are index / Abbe number.
 | 13 | -17.8548 | 1.75002E-05 | -1.76227E-06 | -3.25276E-07 | -2.97348E-08 | -1.51552E-09 | 4.18409E-11 | 1.67705E-11 | 1.01047E-13 | -8.21361E-13 |
 | 14 | -4.87333 | 1.2534E-06 | -7.29761E-07 | -2.26702E-07 | -3.05027E-08 | -2.13313E-09 | 3.93265E-11 | 2.98463E-11 | 2.08242E-12 | -8.68686E-13 |
 
-| surface | A9 |
-|---|---|
-| 13 | -8.21361E-13 |
-| 14 | -8.68686E-13 |
-
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
@@ -96,3 +91,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent numbers the aspheric terms A1 to A9 and prints the powers beside them, 4 to 12.

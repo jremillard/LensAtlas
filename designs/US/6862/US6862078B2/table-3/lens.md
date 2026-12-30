@@ -128,3 +128,5 @@ SiO2 is fused silica with the index 1.5603261; CaF2 is calcium fluoride with the
 - Check of the table: with the full aperture the light on the axis meets in one point with path
   differences of about 0.4 wavelength. A wrong digit would give much more.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- A10 of surface 6: the text prints -174207E-20, without a decimal point. -0.174207E-20 is taken,
+  like the numbers beside it. The blur at the edge of the field falls from 4.4 to 2.7 um with it.

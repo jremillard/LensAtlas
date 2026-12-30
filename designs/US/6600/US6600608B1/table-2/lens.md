@@ -33,7 +33,7 @@ it on the wafer. Everything stands on one axis. All lenses are of calcium fluori
 ## System
 
 - Object at a distance of 34 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 11. No expected value depends on it.
 - Numerical aperture at the object 0.15.
 - Field: image heights up to 11.88.
 - Image: surface 67, plane.
@@ -150,3 +150,5 @@ front of it.
 - Check of the table: with the full aperture the light on the axis has path differences of about 1.1
   wavelengths at the best focus.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Stop: the text says that the lens is telecentric on both sides. With the stop at surface 11 the
+  middle rays reach the image nearly straight, so that is the best guess.

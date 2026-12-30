@@ -126,6 +126,8 @@ front of it. N2V157 is nitrogen with the index 1.00031429.
 
 ## Notes
 
+- Look again: the blur at the edge of the field is about 2 um. No single misprint was found that
+  explains it.
 - The table starts with a plane 4 mm in front of the first lens and does not give the distance of
   the reticle. With 38.22 mm from the first lens the magnification is 0.2000, the image is at the
   printed place and the path difference is smallest. So this is taken.
