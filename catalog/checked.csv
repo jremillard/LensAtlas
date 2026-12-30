@@ -22727,3 +22727,139 @@ US/6850/US6850370B2/example-5,ok,,
 US/6850/US6850370B2/example-6,ok,,
 US/6850/US6850370B2/example-7,ok,,
 US/6850/US6850370B2/example-8,ok,,
+US/10025/US10025075B2/lens-table-1,corrected,back focus rows,Printed back focus added.
+US/10025/US10025075B2/lens-table-2,corrected,back focus rows,Printed back focus added.
+US/10302/US10302905B2/example-3,corrected,half field,11.63 degrees.
+US/10302/US10302905B2/example-4,corrected,half field; asphere of surface 8,Asphere was lost.
+US/10310/US10310239B2/example-1,corrected,half field; type,Printed 2w halved once; lens for projection. Last thickness explained in the notes.
+US/10310/US10310239B2/example-2,corrected,half field; type,Printed 2w halved once; lens for projection. Last thickness explained in the notes.
+US/10310/US10310239B2/example-3,corrected,half field; type,Printed 2w halved once; lens for projection. Last thickness explained in the notes.
+US/10310/US10310239B2/example-4,corrected,half field; type,Printed 2w halved once; lens for projection. Last thickness explained in the notes.
+US/10409/US10409043B2/example-1,ok,,
+US/10409/US10409043B2/example-2,ok,,
+US/10409/US10409043B2/example-3,ok,,
+US/10409/US10409043B2/example-6,ok,,
+US/10437/US10437026B2/example-1,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-11,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-2,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-3,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-4,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-6,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10437/US10437026B2/example-8,corrected,K of surface 3; half field,Printed K = 0 or 1 belongs to 1 - K (y/r)^2 and means a parabola (-1). In examples 1 to 4 the half field was a condition value (f2/fw).
+US/10551/US10551600B2/example-1,ok,,
+US/10551/US10551600B2/example-2,ok,,
+US/10551/US10551600B2/example-3,ok,,
+US/10551/US10551600B2/example-4,ok,,
+US/10551/US10551600B2/example-5,ok,,
+US/10698/US10698189B2/example-2,ok,,
+US/10698/US10698189B2/example-3,ok,,
+US/10698/US10698189B2/example-4,ok,,
+US/10739/US10739558B2/embodiment-2,corrected,"F-number, half field, stop",From the text.
+US/11333/US11333867B2/embodiment-2,corrected,stop,"Surface 14, from the text."
+US/11333/US11333867B2/embodiment-4,ok,,
+US/12256/US12256135B2/example-2,ok,,
+US/12270/US12270975B2/example-3,corrected,"three first surfaces, stop, image height",Stop and phase plate were lost.
+US/12455/US12455436B2/example-10,corrected,stop,Surface 7.
+US/12455/US12455436B2/example-11,corrected,"object distance, last thickness, stop","Object at 50, 10 and 5 mm. The printed back focus follows then."
+US/12455/US12455436B2/example-5,corrected,"object distance, last thickness, stop","Object at 50, 10 and 5 mm. The printed back focus follows then."
+US/12455/US12455436B2/example-9,corrected,"object distance, last thickness, stop","Object at 50, 10 and 5 mm. The printed back focus follows then."
+US/12578/US12578563B2/example-1,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-2,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-3,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-4,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-5,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12578/US12578563B2/example-6,corrected,half field at the long end,6.10 / 2; the printed 61.00 is a misprint. Example 3: last thickness 33.0.
+US/12601/US12601895B2/example-2,corrected,"aspheres, F-number",They were on the wrong surfaces.
+US/7196/US7196851B2/example-7,corrected,middle focal length,100 mm.
+US/7209/US7209299B2/example-1,corrected,stop,Surface 15.
+US/7209/US7209299B2/example-2,corrected,stop,Surface 15.
+US/7209/US7209299B2/example-3,corrected,stop,Surface 15.
+US/7359/US7359126B2/embodiment-1,corrected,"F-number, half field",From the text.
+US/7359/US7359126B2/embodiment-2,corrected,"F-number, half field",From the text.
+US/7411/US7411745B2/example-2,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/example-3,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/example-4,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/example-5,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/example-6,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7411/US7411745B2/table-1,corrected,"object distance, last thickness",Object at infinity; the closest distance had been combined with the spaces for infinity.
+US/7492/US7492527B2/example-6,unclear,"K, A11, A12",Odd terms on a second line were lost. Still 1 mm unsharp at the rim at the long end as printed; misprint not found.
+US/7532/US7532412B2/example-2,ok,,
+US/7532/US7532412B2/example-4,ok,,
+US/7542/US7542213B2/table-1,corrected,"aspheres, half field","A6 to A12 written with "".times. 10.sup."" were lost in table 1; table 19 had false aspheres."
+US/7542/US7542213B2/table-11,corrected,"aspheres, half field","A6 to A12 written with "".times. 10.sup."" were lost in table 1; table 19 had false aspheres."
+US/7542/US7542213B2/table-19,corrected,"aspheres, half field","A6 to A12 written with "".times. 10.sup."" were lost in table 1; table 19 had false aspheres."
+US/7542/US7542213B2/table-5,corrected,"aspheres, half field","A6 to A12 written with "".times. 10.sup."" were lost in table 1; table 19 had false aspheres."
+US/7551/US7551363B2/table-1,corrected,type,Projection lens.
+US/7561/US7561344B2/example-4,ok,,
+US/7599/US7599127B2/example-2,ok,,
+US/7599/US7599127B2/example-3,ok,,
+US/7599/US7599127B2/example-5,ok,,
+US/7599/US7599127B2/table-1,corrected,d13,0.4 for the printed 0.5: total length and back focus prove it.
+US/7630/US7630145B2/example-1,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-2,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-3,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-4,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-5,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7630/US7630145B2/example-6,corrected,terms A3 to A11,Odd terms (primed letters) were lost; the printed asphericity proves them. Example 1: asphere is on surface 10. Example 4: E-06 for the printed E+06.
+US/7667/US7667900B2/example-2,corrected,stop,From the text.
+US/7667/US7667900B2/example-4,corrected,stop,From the text.
+US/7667/US7667900B2/example-5,corrected,stop,From the text.
+US/7667/US7667900B2/table-1,corrected,stop,From the text.
+US/7755/US7755851B2/embodiment-2,unclear,"aspheres, F-number, Abbe number of element 4","Most terms were lost, and 15.972 is a focal length (55.9). As printed not sharp at the rim and the edge; the equation is only an image."
+US/7782/US7782544B2/embodiment-1,ok,,
+US/7782/US7782544B2/embodiment-2,ok,,
+US/7782/US7782544B2/embodiment-3,ok,,
+US/7859/US7859771B2/example-2,ok,,
+US/8040/US8040613B2/example-3-lens-table-5,corrected,example number,It is Example 5 (Table 5).
+US/8040/US8040613B2/example-3,corrected,example number,It is Example 4 (Table 4).
+US/8040/US8040613B2/table-3,ok,,
+US/8189/US8189269B2/example-2,ok,,
+US/8189/US8189269B2/example-3,ok,,
+US/8189/US8189269B2/table-1,ok,,
+US/8238/US8238040B2/example-3,ok,,
+US/8238/US8238040B2/example-4,ok,,
+US/8238/US8238040B2/table-1,ok,,
+US/8248/US8248707B2/example-1,corrected,half field,"Row ""Angle/Field"" was not read."
+US/8248/US8248707B2/example-2,corrected,half field,"Row ""Angle/Field"" was not read."
+US/8248/US8248707B2/example-3,corrected,half field,"Row ""Angle/Field"" was not read."
+US/8248/US8248707B2/example-4,corrected,half field,"Row ""Angle/Field"" was not read."
+US/8369/US8369030B2/example-14,corrected,half field,38.89 degrees; was halved twice.
+US/8390/US8390937B2/example-1,corrected,stop,Surface 10; surface 16 is only a flare stop.
+US/8390/US8390937B2/example-2,corrected,stop,Surface 10; surface 16 is only a flare stop.
+US/8390/US8390937B2/example-3,corrected,stop,Surface 10; surface 16 is only a flare stop.
+US/8390/US8390937B2/example-4,corrected,stop; d3 at positions 2 and 3,"6.65747 and 11.12631; the printed numbers are those of example 3. Total length, focal length and back focus prove it."
+US/8390/US8390937B2/example-5,corrected,stop,Surface 10; surface 16 is only a flare stop.
+US/8395/US8395849B2/table-1,ok,,
+US/8395/US8395849B2/table-2,ok,,
+US/8395/US8395849B2/table-3,ok,,
+US/8395/US8395849B2/table-4,ok,,
+US/8395/US8395849B2/table-5,ok,,
+US/8395/US8395849B2/table-6,ok,,
+US/8503/US8503110B2/example-2,ok,,
+US/8503/US8503110B2/example-3,ok,,
+US/8503/US8503110B2/example-4,ok,,
+US/8503/US8503110B2/example-5,ok,,
+US/8503/US8503110B2/table-1,ok,,
+US/8730/US8730584B2/example-2,ok,,
+US/8730/US8730584B2/example-3,ok,,
+US/8730/US8730584B2/table-1,ok,,
+US/8830/US8830592B2/embodiment-2,ok,,
+US/8830/US8830592B2/example-2,corrected,K of surface 5,Printed 0 means -1 here.
+US/8830/US8830592B2/example-3,ok,,
+US/8830/US8830592B2/example-4,corrected,K and A8 of surface 5,"A8 = 1.25579E-10, printed as ""A81.25579E-10=""."
+US/8830/US8830592B2/example-8,corrected,K of surface 5,Printed 0 means -1 here.
+US/8830/US8830592B2/example-9,unclear,K of surface 4,"A8 of surface 4 is printed equal to A10, probably a misprint (about +1.3E-10 fits); kept."
+US/9229/US9229199B2/example-3,ok,,
+US/9229/US9229199B2/example-4,ok,,
+US/9229/US9229199B2/table-1,ok,,
+US/9329/US9329367B2/example-1,ok,,
+US/9329/US9329367B2/example-2,ok,,
+US/9329/US9329367B2/example-3,ok,,
+US/9329/US9329367B2/example-4,ok,,
+US/9690/US9690072B2/example-1,corrected,stop,Surface 9.
+US/9690/US9690072B2/example-2,corrected,stop,Surface 9.
+US/9690/US9690072B2/example-3,corrected,stop,Surface 9.
+US/9690/US9690072B2/example-4,corrected,stop,Surface 9.
+US/9759/US9759898B2/example-2,ok,,
+US/9759/US9759898B2/example-3,ok,,
+US/9759/US9759898B2/example-4,ok,,
