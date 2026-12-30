@@ -5,7 +5,7 @@
 - example: Table XVI, in text.md
 - type: objective
 - elements: 3
-- surfaces: s, p, h, e, r, e
+- surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
