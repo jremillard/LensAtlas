@@ -1,0 +1,77 @@
+# Document scanner lens, 2 aspheric elements, f/5.6, scaled to a focal length of 1, example 1
+
+- lens: US5329403A/example-1
+- source: US5329403A
+- example: Numerical value example 1 in text.md
+- type: document scanner lens
+- elements: 2
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 1
+- f_number: 5.6
+- half_field_deg: 24
+- magnification: -0.112
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A document scanner lens by Canon Kabushiki Kaisha from the patent "Image reading lens". It has 2
+elements and 3 aspheric surfaces. The focal length is 1 mm at f/5.6, with a half field of 24
+degrees.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of 9.9207 from surface 1.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 24 degrees.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0.079 | air | stop |
+| 2 | -0.5022 | 0.2708 | 1.58913 / 61.3 | element 1, asphere |
+| 3 | -0.2666 | 0.409 | air | asphere |
+| 4 | -3.4433 | 0.0996 | 1.5852 / 30.6 | element 2 |
+| 5 | 0.7838 | 0.6222527 | air | to the image, asphere |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | -1 | -1.499E+01 | -6.879E+01 | -2.138E+04 | 1.365E+05 |
+| 3 | 0 | 1.429E+00 | 5.119E+00 | 2.537E+01 | 2.83E+02 |
+| 5 | 0 | -9.104E-01 | 8.569E-01 | 2.259E+01 | -1.411E+02 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 1 | mm | 0.006 | printed | Numerical value example 1 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table is scaled to a focal length of 1; in use it is about 29 mm.
+- The stop lies D0 in front of the lens.
+- The patent prints the magnification -0.112 but not the object distance. It is calculated here from
+  the table. A cover glass 0.024 thick (index 1.52) in front of the image is left out, since its
+  place is not printed.
+- R01, R02 and R04 in the table are radii of reference spheres, not of the surfaces.
+- The table was read by an AI from the text of the patent and traced before it was taken.
