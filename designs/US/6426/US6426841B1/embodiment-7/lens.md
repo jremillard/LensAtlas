@@ -5,7 +5,7 @@
 - example: Embodiment 7, in text.md
 - type: zoom lens
 - elements: 2
-- surfaces: sphere, off-axis conic, freeform XY polynomial, mirror, tilted and decentered
+- surfaces: sphere, off-axis conic with XY polynomial, freeform XY polynomial, mirror, tilted and decentered
 - materials: index and Abbe number
 - configurations: 3
 - object: infinity
