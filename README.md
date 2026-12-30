@@ -15,7 +15,7 @@ The two goals:
 
 <!-- lenses -->
 
-There are **27,551 lenses** from 6,802 sources.
+There are **27,549 lenses** from 6,802 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
@@ -26,8 +26,8 @@ There are **27,551 lenses** from 6,802 sources.
 | &emsp;6 elements | 1,374 | 1 | 1,373 | 6 | 1 to 9.9 |
 | &emsp;7 elements | 733 | 0 | 733 | 7 | 2.7 to 9.6 |
 | &emsp;8 elements or more | 449 | 0 | 449 | 8 to 11 | 3.4 to 10 |
-| **Zoom lenses for cameras** | 8,414 | 2,205 | 6,209 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 4,123 | 1,402 | 2,721 | 1 to 32 | 0.47 to 1,700 |
+| **Zoom lenses for cameras** | 8,412 | 2,203 | 6,209 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 4,121 | 1,400 | 2,721 | 1 to 32 | 0.47 to 1,700 |
 | &emsp;3x to 6x | 2,168 | 477 | 1,691 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,073 | 124 | 949 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,050 | 202 | 848 | 7 to 37 | 1 to 2,945 |
@@ -81,12 +81,12 @@ There are **27,551 lenses** from 6,802 sources.
 | gradient index | 682 |
 | mirrors | 1,296 |
 | tilted or decentered parts | 744 |
-| several zoom or focus positions | 9,509 |
+| several zoom or focus positions | 9,507 |
 | object at a finite distance | 4,297 |
 | infrared, beyond 2 um | 137 |
 | extreme ultraviolet | 114 |
 
-How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 6907 by an AI from the source.
+How they were read: 20,567 by a program from patent tables, 77 from the LensLibrary, 6905 by an AI from the source.
 
 <!-- end of lenses -->
 
