@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.732 mm, f/1.62
+# Miniature camera lens, 7 elements, 4.729 mm, f/1.62
 
 - lens: US12204077B2/embodiment-1
 - source: US12204077B2
@@ -9,7 +9,7 @@
 - materials: constant index
 - configurations: 1
 - object: infinity
-- focal_length_mm: 4.732
+- focal_length_mm: 4.729
 - f_number: 1.62
 - half_field_deg: 39.545
 - wavelength_um: 0.55
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens".
-It has 7 elements and 14 aspheric surfaces. The focal length is 4.732 mm at f/1.62, with a half
+It has 7 elements and 14 aspheric surfaces. The focal length is 4.729 mm at f/1.62, with a half
 field of 39.545 degrees.
 
 ## Conventions
@@ -96,7 +96,7 @@ field of 39.545 degrees.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.732 | mm | 0.0189 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 4.729 | mm | 0.0189 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -107,3 +107,5 @@ field of 39.545 degrees.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The focal length 4.732 mm of the first reading belongs to another embodiment. The table of values
+  prints 4.729 mm for embodiment 1; the lens table gives 4.740 mm.

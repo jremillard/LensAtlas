@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.475 mm, f/1.851
+# Miniature camera lens, 6 elements, 5.462 mm, f/1.851
 
 - lens: US11619805B2/embodiment-1
 - source: US11619805B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 5.475
+- focal_length_mm: 5.462
 - f_number: 1.851
 - half_field_deg: 39.465
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 5.475 mm at f/1.851, with a half field
+has 6 elements and 12 aspheric surfaces. The focal length is 5.462 mm at f/1.851, with a half field
 of 39.465 degrees.
 
 ## Conventions
@@ -92,7 +92,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.475 | mm | 0.0219 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 5.462 | mm | 0.0272 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -103,3 +103,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The focal length 5.475 mm of the first reading belongs to another embodiment. The table of values
+  prints 5.462 mm for embodiment 1; the lens table gives 5.486 mm.

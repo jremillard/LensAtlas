@@ -5,7 +5,7 @@
 - example: Numerical Example 2, TABLE-US-00005 in text.md
 - type: camera lens
 - elements: 5
-- surfaces: sphere, even asphere
+- surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -18,8 +18,8 @@
 ## Description
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and apparatus including
-optical system". It has 5 elements and 2 aspheric surfaces. The focal length is 23.29 mm at f/8,
-with a half field of 42.77 degrees.
+optical system". It has 5 elements with spherical surfaces only. The focal length is 23.29 mm at
+f/8, with a half field of 42.77 degrees.
 
 ## Conventions
 
@@ -39,8 +39,8 @@ with a half field of 42.77 degrees.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 11.834 | 1.02 | 1.51742 / 52.4 | element 1, asphere |
-| 2 | -25.826 | 0.06 | air | asphere |
+| 1 | 11.834 | 1.02 | 1.51742 / 52.4 | element 1 |
+| 2 | -25.826 | 0.06 | air |  |
 | 3 | infinity | 0.47 | air | stop |
 | 4 | -7.218 | 0.4 | 1.7888 / 28.4 | element 2 |
 | 5 | 47.558 | 0.3 | air |  |
@@ -52,11 +52,6 @@ with a half field of 42.77 degrees.
 | 11 | -20.683 | 12 | air | to the image |
 
 Materials are index / Abbe number.
-
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 1 | 0 | 1.10643E-04 | -2.30262E-08 | -2.9055E-09 |
-| 2 | 0 | 1.79791E-04 | -5.25593E-07 | 0 |
 
 ## Expected results
 

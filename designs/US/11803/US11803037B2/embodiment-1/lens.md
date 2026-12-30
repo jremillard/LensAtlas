@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.088 mm, f/2.08
+# Miniature camera lens, 5 elements, 3.075 mm, f/2.08
 
 - lens: US11803037B2/embodiment-1
 - source: US11803037B2
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.088
+- focal_length_mm: 3.075
 - f_number: 2.08
 - half_field_deg: 47.6
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens".
-It has 5 elements and 10 aspheric surfaces. The focal length is 3.088 mm at f/2.08, with a half
+It has 5 elements and 10 aspheric surfaces. The focal length is 3.075 mm at f/2.08, with a half
 field of 47.6 degrees.
 
 ## Conventions
@@ -86,7 +86,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.088 | mm | 0.0124 | printed | lens table of Embodiment 1 in text.md |
+| f | focal length |  | 3.075 | mm | 0.0149 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -97,3 +97,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The focal length 3.088 mm of the first reading belongs to another embodiment. The table of values
+  prints 3.075 mm for embodiment 1; the lens table gives 3.088 mm.

@@ -55,7 +55,7 @@ place.
 | 6 | 56.812 | 3.22 | air |  |
 | 7 | 36.686 | 4.21 | 1.80518/25.46 |  |
 | 8 | 962.797 | 12.6 | air |  |
-| 9 | -22.369 | 1.2 | 1.77250/49.62 | asphere |
+| 9 | -22.369 | 1.2 | 1.77250/49.62 |  |
 | 10 | -45.658 | d10 | air |  |
 | 11 | 27.081 | 6 | 1.69350/53.54 | asphere |
 | 12 | -59.55 | 0.67 | air | asphere |
@@ -66,7 +66,7 @@ place.
 | 17 | -1311.448 | 3.93 | 1.51680/64.20 |  |
 | 18 | -26.837 | 1.52 | air | asphere |
 | 19 | -102.054 | 4.55 | 1.58913/61.25 |  |
-| 20 | -24.384 | d20 | air | asphere |
+| 20 | -24.384 | d20 | air |  |
 | 21 | -73.529 | 3.5 | 1.83400/37.34 |  |
 | 22 | -37.06 | 0.7 | air |  |
 | 23 | infinity | 3 | 1.51680/64.20 | cover glass of the display |
@@ -76,13 +76,11 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -290.056 | 5.75052E-05 | -1.12235E-07 | 4.18545E-10 | -5.13328E-13 |
-| 4 | 686.271 | 3.65126E-05 | -9.17797E-08 | 3.58076E-10 | -1.05402E-12 |
-| 9 | -0.312349 | -7.26388E-06 | -2.76078E-08 | -1.28642E-11 | -5.43465E-13 |
-| 11 | 0.973726 | -5.38604E-06 | -1.42938E-08 | 2.52059E-12 | -1.27605E-13 |
-| 12 | -2.49011 | 9.94834E-06 | -3.61827E-09 | -2.99959E-11 | 9.64089E-14 |
+| 3 | -63284.3 | 1.14298E-04 | -3.93675E-07 | 1.23347E-09 | -1.82823E-12 |
+| 4 | 38.9146 | 1.08471E-04 | -4.47785E-07 | 1.29272E-09 | -2.60624E-12 |
+| 11 | 0.405991 | -8.52607E-06 | -1.63933E-08 | 2.40787E-11 | -1.38186E-13 |
+| 12 | -3.65067 | 8.01662E-06 | -1.19792E-08 | 0 | 0 |
 | 18 | -0.695081 | 6.61517E-06 | 2.89296E-08 | -4.92831E-11 | -1.7423E-13 |
-| 20 | -17.3255 | -3.38162E-05 | 2.37688E-07 | -8.11852E-10 | 1.82309E-12 |
 
 ## Expected results
 
@@ -99,6 +97,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The aspheric terms are those printed with table 5. Earlier the terms of example 5 stood here by
+  mistake, also on surfaces 9 and 20, which are spheres.
 - The spacings are those for a screen 2 m in front of the lens: Table 3 (example 2) shows that the
   table holds the spacing for 2 m, and in all five examples the image stays at one place over the
   whole zoom range only with the screen at 2 m.

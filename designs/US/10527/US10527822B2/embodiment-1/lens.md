@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 3.882 mm, f/1
+# Camera lens, 7 elements, 3.882 mm, f/2.15
 
 - lens: US10527822B2/embodiment-1
 - source: US10527822B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.882
-- f_number: 1
+- f_number: 2.15
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has 7 elements
-with spherical surfaces only. The focal length is 3.882 mm at f/1.
+with spherical surfaces only. The focal length is 3.882 mm at f/2.15.
 
 ## Conventions
 
@@ -72,4 +72,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- The F-number 2.15 is the one printed for embodiment 1 in the table that compares the embodiments.
