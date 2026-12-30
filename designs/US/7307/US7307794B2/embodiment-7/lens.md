@@ -32,15 +32,15 @@ aspheric surface. The focal length is 18.41 to 52 mm at f/3.6 to 5.9, with a hal
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 12, at the distance s12 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d7 | d12 | d15 | d20 |
-|---|---|---|---|---|---|---|---|
-| 1 | 18.41 | 3.6 | 39 | 27.82 | 3.87 | 14.12 | 37.196338 |
-| 2 | 52 | 5.9 | 15.3 | 2.5 | 15.79 | 2.2 | 62.519788 |
+| position | focal length | F-number | half field (deg) | d7 | d12 | s12 | d15 | d20 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 18.41 | 3.6 | 39 | 27.82 | 3.87 | 2.2 | 14.12 | 37.196338 |
+| 2 | 52 | 5.9 | 15.3 | 2.5 | 15.79 | 14.12 | 2.2 | 62.519788 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -93,3 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent puts the variable diaphragm S 1.67 in front of surface 13. A second diaphragm FS
+  of fixed size lies 0.2 in front of surface 8; its size is not printed.

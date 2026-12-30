@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.03 to 18.388
 - f_number: 2.8 to 4.8
-- half_field_deg: 17.34 to 18.46
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens system and electronic image pickup
 apparatus using the same". It has 9 elements and 4 aspheric surfaces. The focal length is 4.03 to
-18.388 mm at f/2.8 to 4.8, with a half field of 17.34 to 18.46 degrees. The table gives 3 positions.
+18.388 mm at f/2.8 to 4.8. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ apparatus using the same". It has 9 elements and 4 aspheric surfaces. The focal 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d7 | d15 | d17 |
 |---|---|---|---|---|---|---|
-| 1 | 4.03 | 2.8 | 17.34 | 32.78 | 4.5 | 3.73 |
-| 2 | 8.621 | 3.67 | 17.54 | 12.74 | 12.56 | 2.29 |
-| 3 | 18.388 | 4.8 | 18.46 | 2.52 | 26.16 | 1.59 |
+| 1 | 4.03 | 2.8 | not given | 32.78 | 4.5 | 3.73 |
+| 2 | 8.621 | 3.67 | not given | 12.74 | 12.56 | 2.29 |
+| 3 | 18.388 | 4.8 | not given | 2.52 | 26.16 | 1.59 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -85,7 +85,6 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 4.03 | mm | 0.0161 | printed | lens table of Example 5 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 17.34 deg, position 1 | 3.6 | mm | 0.072 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 8.621 | mm | 0.0345 | printed | lens table of Example 5 in text.md |
 | f_3 | focal length | position 3 | 18.388 | mm | 0.0736 | printed | lens table of Example 5 in text.md |
 
@@ -98,5 +97,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 1.23224). The
-  patent means something else, or the number was misread.
+- The patent prints an image height IH of 3.60 mm in Table 17 and no field angle.

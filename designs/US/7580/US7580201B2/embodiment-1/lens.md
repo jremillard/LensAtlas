@@ -1,4 +1,4 @@
-# Zoom lens, 10 elements, 8.05 to 31.31 mm
+# Zoom lens, 10 elements, 8.05 to 31.31 mm, f/2.8 to 4.3
 
 - lens: US7580201B2/embodiment-1
 - source: US7580201B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 8.05 to 31.31
-- f_number: not given
+- f_number: 2.8 to 4.3
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,8 @@
 ## Description
 
 A zoom lens by Asia Optical Co., Inc from the patent "Zoom lens system". It has 10 elements and 4
-aspheric surfaces. The focal length is 8.05 to 31.31 mm. The table gives 3 positions.
+aspheric surfaces. The focal length is 8.05 to 31.31 mm at f/2.8 to 4.3. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,15 +33,15 @@ aspheric surfaces. The focal length is 8.05 to 31.31 mm. The table gives 3 posit
 
 - Object at infinity.
 - Stop: surface 10.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d10 | d16 | d20 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 8.05 | not given | not given | 0.2 | 17.08313 | 4.388175 | 4.437559 | 5.062106 |
+| 1 | 8.05 | 2.8 | not given | 0.2 | 17.08313 | 4.388175 | 4.437559 | 5.062106 |
 | 2 | 16.07 | not given | not given | 10.217877 | 7.007802 | 1.286246 | 8 | 5.728033 |
-| 3 | 31.31 | not given | not given | 19.334206 | 0.799915 | 0.8 | 15 | 4.127322 |
+| 3 | 31.31 | 4.3 | not given | 19.334206 | 0.799915 | 0.8 | 15 | 4.127322 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,7 +74,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | 0 | 6.4974E-05 | -2.8539E-07 | 0 | 0 |
+| 5 | 0 | 6.4974E-05 | -2.8539E-07 | 6.008E-10 | 0 |
 | 6 | 0 | 2.9736E-05 | 6.1087E-07 | 0 | 0 |
 | 11 | 0.001707 | -1.51E-04 | 6.6001E-07 | -3.3193E-08 | 5.1675E-10 |
 | 17 | 0 | -7.6936E-05 | 6.5992E-07 | -1.0868E-08 | 2.7339E-11 |

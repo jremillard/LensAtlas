@@ -32,7 +32,7 @@ a half field of 36.16 to 14.01 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -68,14 +68,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 1 | 0 | 3.33185E-04 | -3.54969E-05 | 1.86155E-06 |
-| 2 | 0 | -1.60643E-04 | -4.86767E-05 | 4.42639E-07 |
-| 5 | 0 | -5.93994E-04 | -4.98541E-07 | -1.05538E-06 |
-| 6 | 0 | 8.2376E-04 | -7.48955E-06 | -4.89696E-07 |
-| 11 | 0 | -4.54342E-03 | -3.60294E-04 | 4.48171E-05 |
-| 12 | 0 | -4.59875E-03 | -8.97768E-05 | 1.8736E-05 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 3.33185E-04 | -3.54969E-05 | 1.86155E-06 | -4.76135E-08 | 4.68226E-10 |
+| 2 | 0 | -1.60643E-04 | -4.86767E-05 | 4.42639E-07 | 5.19059E-08 | -3.29738E-09 |
+| 5 | 0 | -5.93994E-04 | -4.98541E-07 | -1.05538E-06 | 0 | 0 |
+| 6 | 0 | 8.2376E-04 | -7.48955E-06 | -4.89696E-07 | 0 | 0 |
+| 11 | 0 | -4.54342E-03 | -3.60294E-04 | 4.48171E-05 | -2.46782E-06 | -2.02339E-08 |
+| 12 | 0 | -4.59875E-03 | -8.97768E-05 | 1.8736E-05 | -1.15922E-06 | 1.73283E-08 |
 
 ## Expected results
 
@@ -94,3 +94,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that the third lens element is "disposed right behind an aperture
+  stop". It prints no distance, so the stop is put at surface 5, the front of that element.
+- The patent prints A12 of surface 12 as -1.73283E-08. With 1.73283e-08 the image of a point is 0.7
+  um wide per mm of focal length in place of 14, so the printed number is a misprint. The table has
+  the corrected number.

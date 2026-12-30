@@ -5,10 +5,10 @@
 - example: Example 11, in text.md
 - type: wide-angle lens
 - elements: 3
-- surfaces: sphere, even asphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1.007
 - f_number: 3.49
 - half_field_deg: 78.74
@@ -28,12 +28,11 @@ at f/3.49, with a half field of 78.74 degrees.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
-- Object at infinity.
-- Stop: 0.295 behind surface 4, the middle of the space.
+- Object at a distance of 16.24 from surface 1.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 78.74 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -55,9 +54,9 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 2 | -1.6 | 0 | 0 |
-| 3 | -1 | -4.81834E-02 | -1.48225E-02 |
-| 8 | -1 | -4.90845E-02 | 1.26506E-01 |
+| 2 | -0.6 | 0 | 0 |
+| 3 | 0 | -4.81834E-02 | -1.48225E-02 |
+| 8 | 0 | -4.90845E-02 | 1.26506E-01 |
 
 ## Expected results
 
@@ -75,3 +74,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The two plane surfaces 5 and 6 are the front and the back of the stop plate, 0.07 thick.

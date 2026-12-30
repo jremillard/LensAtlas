@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 103.02 to 339.518
 - f_number: 4.12 to 6.49
-- half_field_deg: 5.89 to 2.95
+- half_field_deg: 5.894 to 1.799
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Zoom lens
 system, imaging apparatus, and camera". It has 28 elements and 2 aspheric surfaces. The focal length
-is 103.02 to 339.518 mm at f/4.12 to 6.49, with a half field of 5.89 to 2.95 degrees. The table
+is 103.02 to 339.518 mm at f/4.12 to 6.49, with a half field of 5.894 to 1.799 degrees. The table
 gives 3 positions.
 
 ## Conventions
@@ -29,7 +29,6 @@ gives 3 positions.
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -41,9 +40,9 @@ gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d6 | d19 | d27 | d37 | d39 | d43 | d45 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 103.0203 | 4.12082 | 5.8936 | 1 | 16.5852 | 4.781 | 11.2758 | 26.22 | 11.7 | 1.022696 |
-| 2 | 187.0117 | 5.16344 | 2.9468 | 32 | 9.0733 | 5.7197 | 8.8595 | 17.1291 | 29.7804 | 0.973977 |
-| 3 | 339.518 | 6.49079 | 2.9468 | 61.9484 | 1.8 | 2.6664 | 1.9998 | 15.0002 | 49.0957 | 0.969071 |
+| 1 | 103.0203 | 4.12082 | 5.8937 | 1 | 16.5852 | 4.781 | 11.2758 | 26.22 | 11.7 | 1.022696 |
+| 2 | 187.0117 | 5.16344 | 3.2537 | 32 | 9.0733 | 5.7197 | 8.8595 | 17.1291 | 29.7804 | 0.973977 |
+| 3 | 339.518 | 6.49079 | 1.7988 | 61.9484 | 1.8 | 2.6664 | 1.9998 | 15.0002 | 49.0957 | 0.969071 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -101,8 +100,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 38 | -1 | 5.5304E-05 | -8.74771E-07 | 8.91726E-09 | -4.7104E-11 |
-| 39 | -1 | 6.02177E-05 | -8.7679E-07 | 9.24437E-09 | -5.55747E-11 |
+| 38 | 0 | 5.5304E-05 | -8.74771E-07 | 8.91726E-09 | -4.7104E-11 |
+| 39 | 0 | 6.02177E-05 | -8.7679E-07 | 9.24437E-09 | -5.55747E-11 |
 
 ## Expected results
 

@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.72 to 23.62
 - f_number: 2.7 to 5
-- half_field_deg: 19.4 to 4.35
+- half_field_deg: 38.8 to 8.7
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Hoya Corporation from the patent "Wide-angle zoom lens system". It has 9 elements and
-3 aspheric surfaces. The focal length is 4.72 to 23.62 mm at f/2.7 to 5, with a half field of 19.4
-to 4.35 degrees. The table gives 3 positions.
+3 aspheric surfaces. The focal length is 4.72 to 23.62 mm at f/2.7 to 5, with a half field of 38.8
+to 8.7 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ to 4.35 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 9, at the distance s9 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d3 | d9 | d14 | d20 |
-|---|---|---|---|---|---|---|---|
-| 1 | 4.72 | 2.7 | 19.4 | 0.5 | 14.79 | 4.9 | 0.487516 |
-| 2 | 10.75 | 3.5 | 9.15 | 8.25 | 7.04 | 10.08 | 0.487525 |
-| 3 | 23.62 | 5 | 4.35 | 13.22 | 2.08 | 19.17 | 0.473387 |
+| position | focal length | F-number | half field (deg) | d3 | d9 | s9 | d14 | d20 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 4.72 | 2.7 | 38.8 | 0.5 | 14.79 | 13.89 | 4.9 | 0.487516 |
+| 2 | 10.75 | 3.5 | 18.3 | 8.25 | 7.04 | 6.14 | 10.08 | 0.487525 |
+| 3 | 23.62 | 5 | 8.7 | 13.22 | 2.08 | 1.18 | 19.17 | 0.473387 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -95,3 +95,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints fB = 0.00 for all positions. The focus lies further behind the last plate, at
+  the distance in the table, so the image plane is not at the plate.
+- Stop: the patent puts it 0.9 in front of surface 10.

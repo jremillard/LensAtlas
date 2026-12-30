@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 8 to 23.6
 - f_number: 2 to 4
-- half_field_deg: not given
+- half_field_deg: 31.7 to 11.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Hoya Corporation from the patent "Zoom lens system". It has 9 elements and 5 aspheric
-surfaces. The focal length is 8 to 23.6 mm at f/2 to 4. The table gives 3 positions.
+surfaces. The focal length is 8 to 23.6 mm at f/2 to 4, with a half field of 31.7 to 11.2 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -31,16 +32,16 @@ surfaces. The focal length is 8 to 23.6 mm at f/2 to 4. The table gives 3 positi
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 6, at the distance s6 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d13 | d16 | d18 |
-|---|---|---|---|---|---|---|---|
-| 1 | 8 | 2 | not given | 17.31 | 4.96 | 5.01 | -0.005029 |
-| 2 | 13.5 | 2.7 | not given | 6.86 | 10.51 | 4.66 | -0.014224 |
-| 3 | 23.6 | 4 | not given | 1.02 | 21.67 | 2 | -0.012731 |
+| position | focal length | F-number | half field (deg) | d6 | s6 | d13 | d16 | d18 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 8 | 2 | 31.7 | 17.31 | 16.91 | 4.96 | 5.01 | -0.005029 |
+| 2 | 13.5 | 2.7 | 19.4 | 6.86 | 6.46 | 10.51 | 4.66 | -0.014224 |
+| 3 | 23.6 | 4 | 11.2 | 1.02 | 0.62 | 21.67 | 2 | -0.012731 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -94,3 +95,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent puts it 0.4 in front of surface 7.

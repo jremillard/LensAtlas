@@ -5,7 +5,7 @@
 - example: Embodiment 1, in text.md
 - type: telephoto lens
 - elements: 6
-- surfaces: odd asphere, conic
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
@@ -28,7 +28,6 @@ has 6 elements and 11 aspheric surfaces. The focal length is 20 mm at f/2.77, wi
 - Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The patent prints 1 + K. The table below has K.
 
 ## System
 
@@ -44,7 +43,7 @@ has 6 elements and 11 aspheric surfaces. The focal length is 20 mm at f/2.77, wi
 |---|---|---|---|---|
 | 1 | infinity | 0 | air |  |
 | 2 | 9.37 | 1.306 | 1.535 / 55.7 | element 1, asphere |
-| 3 | 15.813 | 1.427 | air | conic |
+| 3 | 15.813 | 1.427 | air | asphere |
 | 4 | infinity | 3 | 1.717 / 29.5 |  |
 | 5 | infinity | 3 | 1.717 / 29.5 |  |
 | 6 | infinity | 2.631 | air |  |
@@ -63,35 +62,29 @@ has 6 elements and 11 aspheric surfaces. The focal length is 20 mm at f/2.77, wi
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | -5.78 | 1.08E-03 | 5.18E-05 | -7.61E-06 | 5.04E-07 | 2.36E-08 | -5.48E-09 | 3.38E-10 |
-| 3 | -1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 7 | -0.12 | -1.45E-03 | -7.86E-05 | -6.52E-05 | 3.68E-05 | -1.41E-05 | 3.2E-06 | -4.25E-07 |
-| 8 | -5.52 | 4.6E-03 | -1.7E-03 | 8.27E-04 | -3.69E-04 | 1.21E-04 | -2.53E-05 | 3.12E-06 |
-| 9 | -1.0651 | -1.25E-04 | 6.04E-05 | 1.16E-05 | 2.13E-06 | 0 | 0 | 0 |
-| 10 | -2.12 | -5.62E-03 | 2.4E-03 | -1.58E-03 | 1.09E-03 | -5.18E-04 | 1.56E-04 | -2.73E-05 |
-| 11 | 48 | 3.65E-04 | 3.41E-05 | 1.23E-05 | 1.16E-05 | -8.39E-07 | 0 | 0 |
-| 12 | 74.3 | 8.54E-04 | 4.51E-04 | 2.59E-05 | -2.61E-05 | 0 | 0 | 0 |
-| 13 | -11.5 | 1.51E-04 | 1.43E-03 | -1.93E-04 | -1E-05 | 3.88E-06 | -3.35E-07 | 1.39E-08 |
-| 14 | -1.57 | 2.99E-03 | -1.57E-04 | -1.85E-04 | 1.4E-06 | 3.58E-06 | 1.89E-07 | -8.85E-08 |
-| 15 | -1 | -3.46E-03 | -1.19E-03 | -2.09E-04 | 2.78E-05 | -7.81E-07 | 0 | 0 |
-| 16 | 7.43 | -7.28E-03 | -3.78E-04 | -2E-05 | 1.33E-05 | -1.27E-06 | 0 | 0 |
+| 2 | -4.78 | 1.08E-03 | 5.18E-05 | -7.61E-06 | 5.04E-07 | 2.36E-08 | -5.48E-09 | 3.38E-10 |
+| 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 7 | 0.88 | -1.45E-03 | -7.86E-05 | -6.52E-05 | 3.68E-05 | -1.41E-05 | 3.2E-06 | -4.25E-07 |
+| 8 | -4.52 | 4.6E-03 | -1.7E-03 | 8.27E-04 | -3.69E-04 | 1.21E-04 | -2.53E-05 | 3.12E-06 |
+| 9 | -0.0651 | -1.25E-04 | 6.04E-05 | 1.16E-05 | 2.13E-06 | 0 | 0 | 0 |
+| 10 | -1.12 | -5.62E-03 | 2.4E-03 | -1.58E-03 | 1.09E-03 | -5.18E-04 | 1.56E-04 | -2.73E-05 |
+| 11 | 49 | 3.65E-04 | 3.41E-05 | 1.23E-05 | 1.16E-05 | -8.39E-07 | 0 | 0 |
+| 12 | 75.3 | 8.54E-04 | 4.51E-04 | 2.59E-05 | -2.61E-05 | 0 | 0 | 0 |
+| 13 | -10.5 | 1.51E-04 | 1.43E-03 | -1.93E-04 | -1E-05 | 3.88E-06 | -3.35E-07 | 1.39E-08 |
+| 14 | -0.57 | 2.99E-03 | -1.57E-04 | -1.85E-04 | 1.4E-06 | 3.58E-06 | 1.89E-07 | -8.85E-08 |
+| 15 | 0 | -3.46E-03 | -1.19E-03 | -2.09E-04 | 2.78E-05 | -7.81E-07 | 0 | 0 |
+| 16 | 8.43 | -7.28E-03 | -3.78E-04 | -2E-05 | 1.33E-05 | -1.27E-06 | 0 | 0 |
 
-| surface | A10 | A11 |
+| surface | A18 | A20 |
 |---|---|---|
 | 2 | -9.19E-12 | 8.88E-14 |
-| 3 | 0 | 0 |
 | 7 | 2.85E-08 | -7.28E-10 |
 | 8 | -2.02E-07 | 5.28E-09 |
-| 9 | 0 | 0 |
 | 10 | 2.57E-06 | -1E-07 |
-| 11 | 0 | 0 |
-| 12 | 0 | 0 |
 | 13 | -2.85E-10 | 2.35E-12 |
 | 14 | 6.28E-09 | -1.38E-10 |
-| 15 | 0 | 0 |
-| 16 | 0 | 0 |
 
 ## Expected results
 
@@ -108,3 +101,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful:** the patent prints 0 for the conic constant and all aspheric terms of surface 3. With
+  this table the image of a point is about 0.08 mm wide per mm of focal length. The second
+  embodiment, a nearly equal lens, prints a full set of terms for surface 3, and with those the
+  error on the axis falls to about a tenth over 70 % of the aperture. So the numbers of surface 3
+  are missing in the patent. The table keeps the printed zeros.

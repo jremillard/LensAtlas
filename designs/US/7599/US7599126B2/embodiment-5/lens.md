@@ -32,7 +32,7 @@ with a half field of 38.55 to 12.05 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: surface 4.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -52,8 +52,8 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 1 | 219.62 | 1.3 | 1.665 / 55.2 | element 1 |
 | 2 | 5.394 | 1.332 | air | asphere |
 | 3 | 10.39 | 1.7 | 1.923 / 20.9 | element 2 |
-| 4 | 19.494 | d4 | air | stop, asphere |
-| 5 | infinity | 0.3 | air |  |
+| 4 | 19.494 | d4 | air | asphere |
+| 5 | infinity | 0.3 | air | stop |
 | 6 | 4.332 | 1.969 | 1.805 / 41 | element 3, asphere |
 | 7 | -24.44 | 0.5 | 1.755 / 27.5 | element 4 |
 | 8 | 3.693 | 0.582 | air |  |
@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 2 | -0.5814 | 2.649E-05 | -1.759E-05 | 1.597E-07 | 3.392E-09 |
-| 4 | 5 | -1.373E-04 | 1.587E-05 | -3.585E-07 | 1.163E-10 |
+| 4 | 0 | -1.373E-04 | 1.587E-05 | -3.585E-07 | 1.163E-10 |
 | 6 | 0 | -5.954E-04 | -1.623E-05 | -2.576E-06 | 2.704E-07 |
 | 11 | 0 | -1.834E-04 | -4.044E-05 | 2.363E-07 | -1.862E-08 |
 | 12 | 0 | 6.049E-05 | -2.992E-05 | -3.988E-07 | 3.768E-09 |

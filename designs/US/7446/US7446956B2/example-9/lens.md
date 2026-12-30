@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.81 to 16.5
 - f_number: 2.89 to 5.64
-- half_field_deg: 38.65
+- half_field_deg: 38.65 to 12.35
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system, imaging apparatus and method for
 varying focal length". It has 7 elements and 3 aspheric surfaces. The focal length is 4.81 to 16.5
-mm at f/2.89 to 5.64, with a half field of 38.65 degrees. The table gives 3 positions.
+mm at f/2.89 to 5.64, with a half field of 38.65 to 12.35 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -42,8 +42,8 @@ mm at f/2.89 to 5.64, with a half field of 38.65 degrees. The table gives 3 posi
 | position | focal length | F-number | half field (deg) | d4 | d12 | d16 |
 |---|---|---|---|---|---|---|
 | 1 | 4.81 | 2.89 | 38.65 | 16.00687 | 4.37324 | 0.524691 |
-| 2 | 8.8 | not given | 19.325 | 7.02922 | 9.3507 | 0.524387 |
-| 3 | 16.5 | 5.64 | 38.65 | 1.97863 | 18.95634 | 0.523467 |
+| 2 | 8.8 | not given | not given | 7.02922 | 9.3507 | 0.524387 |
+| 3 | 16.5 | 5.64 | 12.35 | 1.97863 | 18.95634 | 0.523467 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

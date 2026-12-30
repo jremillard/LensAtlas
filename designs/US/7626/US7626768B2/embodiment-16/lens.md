@@ -32,7 +32,7 @@ a half field of 38.98 to 15.46 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -72,14 +72,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 1 | 0 | 8.67478E-04 | -2.29069E-05 | 4.18462E-07 | -3.71746E-09 |
-| 2 | 0 | 7.89734E-04 | -3.88424E-06 | -8.9663E-07 | 3.55035E-08 |
-| 9 | 0 | -1.12725E-03 | -6.89841E-05 | -4.63941E-07 | -1.62051E-07 |
-| 10 | 0 | -5.87874E-04 | -8.31786E-05 | 2.77664E-06 | -1.93492E-07 |
-| 15 | 0 | -1.17541E-02 | 3.57416E-04 | -5.86048E-05 | 5.75674E-06 |
-| 16 | 0 | -1.07772E-02 | 6.05058E-04 | -3.89222E-05 | 2.04301E-06 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 8.67478E-04 | -2.29069E-05 | 4.18462E-07 | -3.71746E-09 | 1.75344E-11 |
+| 2 | 0 | 7.89734E-04 | -3.88424E-06 | -8.9663E-07 | 3.55035E-08 | -3.56438E-10 |
+| 9 | 0 | -1.12725E-03 | -6.89841E-05 | -4.63941E-07 | -1.62051E-07 | 0 |
+| 10 | 0 | -5.87874E-04 | -8.31786E-05 | 2.77664E-06 | -1.93492E-07 | 0 |
+| 15 | 0 | -1.17541E-02 | 3.57416E-04 | -5.86048E-05 | 5.75674E-06 | -2.09336E-07 |
+| 16 | 0 | -1.07772E-02 | 6.05058E-04 | -3.89222E-05 | 2.04301E-06 | -4.97521E-08 |
 
 ## Expected results
 
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that the fourth lens element is "disposed right behind an aperture
+  stop". It prints no distance, so the stop is put at surface 7, the front of that element.

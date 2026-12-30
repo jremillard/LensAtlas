@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 5.97 to 21.15 mm, f/3.64 to 3.57
+# Zoom lens, 9 elements, 5.97 to 21.15 mm, f/3.64 to 5.44
 
 - lens: US7557839B2/table-1
 - source: US7557839B2
@@ -10,7 +10,7 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 5.97 to 21.15
-- f_number: 3.64 to 3.57
+- f_number: 3.64 to 5.44
 - half_field_deg: 39.16 to 12.45
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 A zoom lens by Ricoh Company, Limited from the patent "Electronic imaging device and mobile terminal
 including the electronic imaging device". It has 9 elements and 3 aspheric surfaces. The focal
-length is 5.97 to 21.15 mm at f/3.64 to 3.57, with a half field of 39.16 to 12.45 degrees. The table
+length is 5.97 to 21.15 mm at f/3.64 to 5.44, with a half field of 39.16 to 12.45 degrees. The table
 gives 3 positions.
 
 ## Conventions
@@ -34,16 +34,15 @@ gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d15 | d17 | d19 |
 |---|---|---|---|---|---|---|---|
 | 1 | 5.97 | 3.64 | 39.16 | 20.319 | 3.689 | 4.352 | 1.001604 |
-| 2 | 11.253 | not given | not given | 7.783 | 9.908 | 4.692 | 1.003071 |
-| 3 | 21.15 | 3.57 | 12.45 | 1.947 | 23.459 | 2.926 | 1.006495 |
+| 2 | 11.253 | 4.85 | not given | 7.783 | 9.908 | 4.692 | 1.003071 |
+| 3 | 21.15 | 5.44 | 12.45 | 1.947 | 23.459 | 2.926 | 1.006495 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -96,3 +95,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Aperture: the patent uses a small diaphragm (diameter 4.70) from the short end to the mean focal
+  length, at f/3.64 to 4.85, and a large one (diameter 6.40) from there to the long end, at f/3.57
+  to 5.44. At position 2 the lens is therefore f/4.85 or f/3.57. The heading of Table 1 prints 4.55
+  in place of 4.85.

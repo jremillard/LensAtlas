@@ -29,7 +29,7 @@ elements with spherical surfaces only. The patent prints no focal length; the ta
 ## System
 
 - Object at a distance of 12.7 from surface 1.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

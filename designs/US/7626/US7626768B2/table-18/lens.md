@@ -32,7 +32,7 @@ half field of 33.7 to 12.54 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -70,13 +70,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 1 | 0 | 4.78485E-04 | -2.71492E-05 | 8.50633E-07 | -1.21986E-08 |
-| 2 | 0 | 2.48666E-04 | -2.59409E-05 | -1.25078E-07 | 2.89371E-08 |
-| 7 | 0 | -3.98997E-04 | -8.90933E-07 | -2.60573E-08 | -9.58774E-10 |
-| 8 | 0 | 4.76749E-04 | -2.35319E-06 | 5.30018E-08 | 0 |
-| 13 | 0 | 1.22023E-04 | -3.67055E-05 | 5.84669E-06 | 0 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 4.78485E-04 | -2.71492E-05 | 8.50633E-07 | -1.21986E-08 | 7.2001E-11 |
+| 2 | 0 | 2.48666E-04 | -2.59409E-05 | -1.25078E-07 | 2.89371E-08 | -5.65562E-10 |
+| 7 | 0 | -3.98997E-04 | -8.90933E-07 | -2.60573E-08 | -9.58774E-10 | 0 |
+| 8 | 0 | 4.76749E-04 | -2.35319E-06 | 5.30018E-08 | 0 | 0 |
+| 13 | 0 | 1.22023E-04 | -3.67055E-05 | 5.84669E-06 | -3.87348E-07 | 9.48144E-09 |
 
 ## Expected results
 
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that the fourth lens element is "disposed right behind an aperture
+  stop". It prints no distance, so the stop is put at surface 7, the front of that element.

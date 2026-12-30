@@ -32,7 +32,7 @@ a half field of 36.91 to 14.48 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -70,14 +70,14 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 1 | 0 | 6.04773E-04 | -3.93535E-05 | 1.50574E-06 | -2.68733E-08 |
-| 2 | 0 | 2.82447E-04 | -3.82997E-05 | -1.81821E-07 | 6.33095E-08 |
-| 7 | 0 | -4.84216E-04 | -3.64447E-06 | 1.18953E-07 | -7.5055E-10 |
-| 8 | 0 | 5.48392E-04 | -7.15368E-06 | 4.10325E-07 | -4.5899E-09 |
-| 13 | 0 | -3.60325E-03 | -1.5052E-04 | 1.46674E-05 | -1.54888E-07 |
-| 14 | 0 | -3.61113E-03 | -5.28512E-05 | 9.98329E-06 | -4.42543E-07 |
+| surface | K | A4 | A6 | A8 | A10 | A12 |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 6.04773E-04 | -3.93535E-05 | 1.50574E-06 | -2.68733E-08 | 1.91711E-10 |
+| 2 | 0 | 2.82447E-04 | -3.82997E-05 | -1.81821E-07 | 6.33095E-08 | -1.66775E-09 |
+| 7 | 0 | -4.84216E-04 | -3.64447E-06 | 1.18953E-07 | -7.5055E-10 | 0 |
+| 8 | 0 | 5.48392E-04 | -7.15368E-06 | 4.10325E-07 | -4.5899E-09 | 0 |
+| 13 | 0 | -3.60325E-03 | -1.5052E-04 | 1.46674E-05 | -1.54888E-07 | -4.61722E-08 |
+| 14 | 0 | -3.61113E-03 | -5.28512E-05 | 9.98329E-06 | -4.42543E-07 | 0 |
 
 ## Expected results
 
@@ -96,3 +96,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the patent only says that the fourth lens element is "disposed right behind an aperture
+  stop". It prints no distance, so the stop is put at surface 7, the front of that element.

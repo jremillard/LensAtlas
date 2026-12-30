@@ -1,4 +1,4 @@
-# Zoom lens, 7 elements, 6.4 to 18.29 mm
+# Zoom lens, 7 elements, 6.4 to 18.29 mm, f/2.9 to 5
 
 - lens: US7177100B2/embodiment-2
 - source: US7177100B2
@@ -10,16 +10,16 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 6.4 to 18.29
-- f_number: not given
-- half_field_deg: 4.44
+- f_number: 2.9 to 5
+- half_field_deg: 38.5 to 14.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Fujinon Corporation from the patent "Three lens group zoom lens". It has 7 elements
-and 4 aspheric surfaces. The focal length is 6.4 to 18.29 mm, with a half field of 4.44 degrees. The
-table gives 3 positions.
+and 4 aspheric surfaces. The focal length is 6.4 to 18.29 mm at f/2.9 to 5, with a half field of
+38.5 to 14.9 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,15 +34,15 @@ table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table for every position.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d12 | d14 | d16 |
 |---|---|---|---|---|---|---|---|
-| 1 | 6.4 | not given | 4.437 | 19.56 | 7.37 | 3.97 | 2.207689 |
+| 1 | 6.4 | 2.9 | 38.5 | 19.56 | 7.37 | 3.97 | 2.207689 |
 | 2 | 9.72 | not given | not given | 10.09 | 10.65 | 4.95 | 2.208953 |
-| 3 | 18.29 | not given | not given | 3.2 | 25.23 | 1.5 | 2.2146 |
+| 3 | 18.29 | 5 | 14.9 | 3.2 | 25.23 | 1.5 | 2.2146 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

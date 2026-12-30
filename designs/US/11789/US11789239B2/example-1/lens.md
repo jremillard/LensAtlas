@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements
+# Miniature camera lens, 7 elements, f/1.54
 
 - lens: US11789239B2/example-1
 - source: US11789239B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: not given
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.54
+- half_field_deg: 38.9
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Samsung Electro-Mechanics Co., Ltd. from the patent "Optical imaging
-system". It has 7 elements and 13 aspheric surfaces. The patent prints no focal length; the table gives 4.904 mm.
+system". It has 7 elements and 13 aspheric surfaces. The patent prints no focal length; the table gives 4.904 mm at f/1.54.
 
 ## Conventions
 
@@ -31,9 +31,9 @@ system". It has 7 elements and 13 aspheric surfaces. The patent prints no focal 
 ## System
 
 - Object at infinity.
-- Stop: 0.0605 behind surface 2, the middle of the space.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: surface 2.
+- Entrance pupil diameter 3.184.
+- Half field: 38.9 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -59,21 +59,37 @@ system". It has 7 elements and 13 aspheric surfaces. The patent prints no focal 
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
-|---|---|---|---|---|---|---|---|
-| 1 | -1.0628 | 1.39E-02 | 9.4E-03 | -1.41E-02 | 1.68E-02 | -1.21E-02 | 5E-03 |
-| 2 | -0.0012 | 1E-04 | 4.32E-02 | -2.68E-02 | 1.08E-02 | -4.2E-03 | 1.5E-03 |
-| 4 | -1.5785 | -6.96E-02 | 6.4E-02 | 0 | 0 | 0 | 0 |
-| 5 | 0.0114 | -7.2E-02 | 1.28E-02 | -6.83E-02 | 1.144E-01 | -1.136E-01 | 6.22E-02 |
-| 6 | 0.0789 | -4.11E-02 | 1.03E-02 | -6E-04 | -5.74E-02 | 7.81E-02 | -5.83E-02 |
-| 7 | 0 | -1.305E-01 | 4.29E-02 | -1.213E-01 | 1.851E-01 | -1.579E-01 | 7.97E-02 |
-| 8 | 0 | -1.024E-01 | 7.6E-02 | -1.473E-01 | 1.804E-01 | -1.345E-01 | 6.01E-02 |
-| 9 | 0 | -1.299E-01 | 1.61E-01 | -1.553E-01 | 1.065E-01 | -5.38E-02 | 1.79E-02 |
-| 10 | 3.6183 | -1.952E-01 | 1.484E-01 | -1.106E-01 | 6.96E-02 | -3.19E-02 | 9.1E-03 |
-| 11 | -19.534 | -2.62E-02 | -1.42E-02 | 1.7E-03 | 2E-03 | -1.3E-03 | 3E-04 |
-| 12 | -0.7774 | 9.34E-02 | -7.01E-02 | 2.45E-02 | -5.8E-03 | 1.2E-03 | 2E-04 |
-| 13 | -17.906 | -1.04E-01 | 8.7E-03 | 1.02E-02 | -3.6E-03 | 6E-04 | -5E-05 |
-| 14 | -0.5975 | -1.12E-09 | 3.66E-02 | -9E-03 | 1.6E-03 | -2E-04 | 2E-05 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | -1.0628 | 1.39E-02 | 9.4E-03 | -1.41E-02 | 1.68E-02 | -1.21E-02 | 5.2E-03 | -1.2E-03 |
+| 2 | 10.994 | -4.96E-02 | 4.32E-02 | -2.68E-02 | 1.08E-02 | -4.2E-03 | 1.5E-03 | -4E-04 |
+| 4 | -1.5785 | -6.96E-02 | 6.45E-02 | 1.14E-02 | -7.26E-02 | 7.89E-02 | -4.11E-02 | 1.03E-02 |
+| 5 | 0 | -2.5E-02 | 1.28E-02 | -6.83E-02 | 1.144E-01 | -1.136E-01 | 6.22E-02 | -1.69E-02 |
+| 6 | -95 | -6.12E-02 | -2.1E-03 | 1.82E-02 | -5.74E-02 | 7.81E-02 | -5.83E-02 | 2.29E-02 |
+| 7 | 0 | -1.305E-01 | 4.29E-02 | -1.213E-01 | 1.851E-01 | -1.579E-01 | 7.97E-02 | -2.25E-02 |
+| 8 | 0 | -1.024E-01 | 7.6E-02 | -1.473E-01 | 1.804E-01 | -1.345E-01 | 6.01E-02 | -1.5E-02 |
+| 9 | 0 | -1.299E-01 | 1.61E-01 | -1.553E-01 | 1.065E-01 | -5.38E-02 | 1.79E-02 | -3.5E-03 |
+| 10 | 3.6183 | -1.952E-01 | 1.484E-01 | -1.106E-01 | 6.96E-02 | -3.19E-02 | 9.1E-03 | -1.4E-03 |
+| 11 | -19.534 | -2.62E-02 | -1.42E-02 | 1.7E-03 | 2E-03 | -1.3E-03 | 3E-04 | -3E-05 |
+| 12 | -0.7774 | 9.34E-02 | -7.01E-02 | 2.45E-02 | -5.8E-03 | 1.2E-03 | 2E-04 | 2E-05 |
+| 13 | -17.906 | -1.04E-01 | 8.7E-03 | 1.02E-02 | -3.6E-03 | 6E-04 | -5E-05 | 2E-06 |
+| 14 | -0.5975 | -1.1E-01 | 3.66E-02 | -9E-03 | 1.6E-03 | -2E-04 | 2E-05 | -2E-06 |
+
+| surface | A18 | A20 |
+|---|---|---|
+| 1 | 1E-04 | 0 |
+| 2 | 3E-05 | 0 |
+| 4 | -6E-04 | 0 |
+| 5 | 1.8E-03 | 0 |
+| 6 | -3.7E-03 | 0 |
+| 7 | 2.8E-03 | 0 |
+| 8 | 1.6E-03 | 0 |
+| 9 | 3E-04 | 0 |
+| 10 | 9E-05 | 0 |
+| 11 | 6E-07 | 0 |
+| 12 | -7E-07 | 0 |
+| 13 | -4E-08 | 0 |
+| 14 | 6E-08 | -1.12E-09 |
 
 ## Expected results
 
@@ -88,4 +104,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 4.904 mm follows from the table.
+- Focal length: 4.904 mm follows from the table. Table 57 of the patent prints 4.8480 mm, 1.2 % less, with f/1.540 and a
+  full field of 77.800 degrees. The entrance pupil is the focal length of the table divided by the printed F-number.
+- The aspheric terms are printed with four decimals only. That is too coarse for the high terms: near the edge of the
+  pupil the image is 0.03 mm wide.
