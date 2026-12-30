@@ -80,7 +80,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|
 | 3 | 0 | 8.44752E-06 | -7.6508E-09 | -7.4937E-12 | 2.263E-13 | -1.4664E-15 |
 | 6 | 0 | -5.95515E-04 | 1.04365E-05 | -3.2554E-07 | 1.1829E-08 | -2.1783E-10 |
-| 7 | 0 | -7.36856E-04 | 5.17862E-06 | 6.28232E-07 | 0 | 0 |
+| 7 | 0 | -7.36856E-04 | 5.17862E-06 | 0 | 0 | 0 |
 | 8 | 0 | -7.36856E-04 | 5.17862E-06 | 0 | 0 | 0 |
 | 12 | 0 | -3.15931E-04 | -1.13586E-05 | 9.9438E-07 | -1.3067E-07 | 4.8714E-09 |
 | 13 | 0 | 4.76102E-04 | -1.0852E-05 | 2.133E-06 | -2.6027E-07 | 1.0872E-08 |
@@ -106,6 +106,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surfaces 7 and 8 are printed with the same A4 and A6 and without an A8. An earlier version of this
+  file had the A8 of surface 7 of table 8 here.
 - Positions 1, 2 and 4 are the wide-angle, middle and telephoto positions of the patent, position 3
   is the one with ten times the shortest focal length.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
