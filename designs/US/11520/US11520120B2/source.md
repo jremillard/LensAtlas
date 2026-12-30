@@ -19,3 +19,8 @@
 
 - [lens-table-2](lens-table-2/lens.md)
 - [lens-table-6](lens-table-6/lens.md)
+- [example-1-camera-lens](example-1-camera-lens/lens.md)
+- [example-1-collimator](example-1-collimator/lens.md)
+- [example-2-collimator](example-2-collimator/lens.md)
+- [example-3-collimator](example-3-collimator/lens.md)
+- [example-4-collimator](example-4-collimator/lens.md)
