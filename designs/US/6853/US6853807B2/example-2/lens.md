@@ -39,9 +39,9 @@ f/3.6 to 3.66. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d4 | d9 | d11 | d17 |
 |---|---|---|---|---|---|---|---|
-| 1 | 5.8 | 3.6 | not given | 22.033 | 7.034 | 3.125 | 1.053632 |
-| 2 | 11.6 | 3.6 | not given | 8.278 | 16.244 | 7.669 | 1.09372 |
-| 3 | 16.7 | 3.66 | not given | 0.6 | 14.414 | 17.177 | 1.098666 |
+| 1 | 5.8 | 3.6 | not given | 22.033 | 7.034 | 3.125 | 0.99752 |
+| 2 | 11.6 | 3.6 | not given | 8.278 | 16.244 | 7.669 | 0.996369 |
+| 3 | 16.7 | 3.66 | not given | 0.6 | 14.414 | 17.177 | 0.996483 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -53,7 +53,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 2 | 13.872 | 1.41 | air | asphere |
 | 3 | infinity | 7 | 1.84666 / 23.82 |  |
 | 4 | infinity | d4 | air |  |
-| 5 | 6.771 | 2.562 | 1.7545 / 51.57 | element 2 |
+| 5 | 6.761 | 2.562 | 1.7545 / 51.57 | element 2 |
 | 6 | 35.072 | 0.6 | air |  |
 | 7 | infinity | 0.6 | air | stop |
 | 8 | 18.236 | 0.8 | 1.84666 / 23.82 | element 3, asphere |
@@ -74,7 +74,7 @@ Materials are index / Abbe number.
 | 1 | 0 | 3.977E-04 | 4.8251E-06 | -1.3574E-07 | 8.2447E-10 |
 | 2 | 0 | 1.2088E-04 | 3.7656E-06 | 2.3199E-07 | -7.3492E-09 |
 | 8 | 0 | 5.3711E-04 | 2.209E-05 | -4.8503E-06 | 2.1033E-07 |
-| 9 | 0 | 1.4617E-03 | 8.4785E-05 | -9.723E-06 | -1.8581E-07 |
+| 9 | 0 | 1.4617E-03 | 8.4785E-05 | -9.723E-06 | 6.2378E-07 |
 | 15 | 0 | 1.1315E-03 | -5.8783E-05 | 6.3291E-06 | -1.8581E-07 |
 
 ## Expected results
@@ -94,7 +94,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- Misprint corrected: the radius of surface 5 is printed as 6.671 and taken as 6.771. As printed,
-  the focal length does not follow from the table. A program tried every single wrong digit, lost
-  sign and shifted decimal point. This is the change that gives the printed focal length at every
-  position and the sharpest picture.
+- Misprint corrected: the radius of surface 5 is printed as 6.671 and taken as 6.761 (two digits
+  swapped). As printed, the focal lengths do not follow from the table. With this change they do,
+  and the image distance is the same in all positions.

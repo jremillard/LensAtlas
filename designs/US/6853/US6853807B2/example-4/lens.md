@@ -97,3 +97,5 @@ Materials are index / Abbe number.
 - Asphere: the patent prints the A10 of surface 9 as "-0.53475E=06". It is copied with the minus
   sign. With a plus sign all three positions focus about ten times sharper, so the sign is probably
   a misprint.
+- Not sharp at the long end: the table marks surface 5 as an asphere too, but prints no terms for it.
+  Another test (part 28): a plus sign of the A4 of surface 2 would also make the picture sharper.
