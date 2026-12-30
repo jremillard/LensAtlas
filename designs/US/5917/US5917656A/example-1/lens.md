@@ -75,7 +75,7 @@ Materials are index / Abbe number.
 | x^2 y^0 | -0.0080638 | -0.011841 | -0.0080638 | -0.012496 |
 | x^1 y^1 | 6.652400E-04 |  | 6.652400E-04 |  |
 | x^0 y^2 | -0.004557 | -0.0096338 | -0.004557 | -0.027683 |
-| x^2 y^1 | -1.177600E-04 | 2.746900E-06 | -1.177600E-04 | 7.683000E-04 |
+| x^2 y^1 | -1.177600E-04 | 2.746900E-05 | -1.177600E-04 | 7.683000E-04 |
 | x^1 y^2 | 3.167200E-05 |  | 3.167200E-05 |  |
 | x^0 y^3 | -2.020900E-04 | -4.102800E-05 | -2.020900E-04 | -0.0012021 |
 | x^4 y^0 | 7.867100E-07 | -2.769300E-06 | 7.867100E-07 | 1.251000E-04 |
@@ -107,8 +107,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Check: rays through the stop were traced to the image for all fields. They meet within 0.086 to
-  0.222 mm (rms diameter).
+- Check: rays through the stop were traced to the image for all fields. They meet within 0.057 to
+  0.213 mm (rms diameter).
 - Focal length: the patent prints none for this example. 21.13 mm was traced with a ray close to
   the axial ray (in y it is 21.30 mm).
 - A face that is used more than once has a row for each pass.
@@ -117,3 +117,6 @@ Materials are index / Abbe number.
   1.
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.
+- The patent prints the coefficient of x^2 y of free-form surface 2 as 2.7469e-6. Examples 2 and 4
+  have the same number with e-5, and with e-5 the picture is sharper here too, so e-5 is used. The
+  difference is small.

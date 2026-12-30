@@ -111,8 +111,8 @@ Materials are index / Abbe number.
 
 - Check: rays through the stop were traced to the image for all fields. They meet within 0.004 to
   0.024 mm (rms diameter).
-- Focal length: the patent prints none for this example. 3.7 mm was traced with a ray close to the
-  axial ray (in y it is 3.71 mm).
+- Focal length: the text prints about 3.27 mm once for all examples. For this example 3.7 mm was
+  traced with a ray close to the axial ray (in y it is 3.71 mm).
 - A face that is used more than once has a row for each pass.
 - Entrance pupil: the patent prints only F/2.8 and a focal length of about 3.27 mm for all
   examples. The diameter is the second divided by the first.

@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- half_field_deg: 21.32
+- half_field_deg: 26.0
 - wavelength_um: 0.5876
 - reading: AI
 

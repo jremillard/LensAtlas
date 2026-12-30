@@ -101,8 +101,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Check: rays through the stop were traced to the image for all fields. They meet within 0.046 to
-  0.322 mm (rms diameter).
+- Check: rays through the stop were traced to the image. They meet within 0.046 to 0.248 mm (rms
+  diameter). For the two corners of the screen that lie 21 degrees off the axis the ray through the
+  middle of the stop does not pass surface 3, and at 17 degrees about a third of the full aperture
+  is lost there.
 - Focal length: the patent prints none for this example. 23.78 mm was traced with a ray close to
   the axial ray (in y it is 23.48 mm).
 - A face that is used more than once has a row for each pass.
