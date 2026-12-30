@@ -1,15 +1,15 @@
-# Miniature camera lens, 5 elements, 3.76 mm
+# Miniature camera lens, 5 elements, 3.77 mm
 
-- lens: US11215796B2/table-19
+- lens: US11215796B2/embodiment-10
 - source: US11215796B2
-- example: Table 19, in text.md
+- example: Embodiment 10, in text.md
 - type: miniature camera lens
 - elements: 5
 - surfaces: odd asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.76
+- focal_length_mm: 3.77
 - f_number: not given
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -19,7 +19,7 @@
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD. from the patent "Optical imaging lens
 assembly comprising five lenses of +−++− refractive powers". It has 5 elements and 10 aspheric
-surfaces. The focal length is 3.76 mm.
+surfaces. The focal length is 3.77 mm.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ surfaces. The focal length is 3.76 mm.
 - Object at infinity.
 - Stop: 0.305 behind surface 1, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 3.15.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -56,37 +56,24 @@ surfaces. The focal length is 3.76 mm.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | -0.1395 | 0.012102 | 0.39315 | -0.036667 | -2.0804 | 6.6892 | -13.121 | 15.306 |
-| 2 | 46.977 | -0.027793 | 0.69367 | -0.057954 | -3.9192 | 13.178 | -27.278 | 33.797 |
-| 3 | -99 | -0.051598 | 0.1861 | 0.090695 | -0.8408 | 1.495 | -1.2807 | 0.44588 |
-| 4 | 88.9022 | -0.049963 | -0.22407 | 0.16293 | 0.61297 | -1.2593 | 1.3806 | -0.5364 |
-| 5 | -99 | -0.14258 | -0.6386 | 0.061816 | 3.1967 | -10.21 | 19.723 | -22.568 |
-| 6 | 23.7623 | -0.10283 | 0.12947 | -0.031271 | -0.5476 | 1.3757 | -2.1127 | 1.9417 |
-| 7 | 99 | -0.057902 | -0.0060536 | -0.045163 | -0.019995 | 0.0795 | -0.11559 | 0.088836 |
-| 8 | -0.1689 | -0.0096767 | -0.1697 | 0.026784 | 0.25786 | -0.22869 | 0.12635 | -0.040954 |
-| 9 | -99 | -0.63104 | -0.62813 | 0.69131 | 0.42856 | -0.1953 | 0.056985 | -0.010203 |
-| 10 | -7.4436 | -0.2218 | -0.12725 | 0.19965 | 0.055922 | -0.016491 | 0.003176 | -3.828E-04 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 1 | -9.7435 | 2.5994 |
-| 2 | -22.932 | 6.5363 |
-| 3 | 0 | 0 |
-| 4 | 0 | 0 |
-| 5 | 13.937 | -3.4699 |
-| 6 | -0.98376 | 0.21432 |
-| 7 | -0.033284 | 0.0047711 |
-| 8 | 0.0070468 | -4.9604E-04 |
-| 9 | 0.0010203 | -4.3632E-05 |
-| 10 | 2.6205E-05 | -7.7669E-07 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | -0.1395 | 0.012102 | -0.036667 | 0.39315 | -2.0804 | 6.6892 | -13.121 | 15.306 | -9.7435 | 2.5994 |
+| 2 | 46.977 | -0.027793 | -0.057954 | 0.69367 | -3.9192 | 13.178 | -27.278 | 33.797 | -22.932 | 6.5363 |
+| 3 | -99 | -0.051598 | 0.090695 | 0.1861 | -0.8408 | 1.495 | -1.2807 | 0.44588 | 0 | 0 |
+| 4 | 88.9022 | -0.049963 | 0.16293 | -0.22407 | 0.61297 | -1.2593 | 1.3806 | -0.5364 | 0 | 0 |
+| 5 | -99 | -0.14258 | 0.061816 | -0.6386 | 3.1967 | -10.21 | 19.723 | -22.568 | 13.937 | -3.4699 |
+| 6 | 23.7623 | -0.10283 | -0.031271 | 0.12947 | -0.5476 | 1.3757 | -2.1127 | 1.9417 | -0.98376 | 0.21432 |
+| 7 | 99 | -0.057902 | -0.045163 | -0.0060536 | -0.019995 | 0.0795 | -0.11559 | 0.088836 | -0.033284 | 0.0047711 |
+| 8 | -0.1689 | -0.0096767 | 0.026784 | -0.1697 | 0.25786 | -0.22869 | 0.12635 | -0.040954 | 0.0070468 | -4.9604E-04 |
+| 9 | -99 | -0.63104 | 0.69131 | -0.62813 | 0.42856 | -0.1953 | 0.056985 | -0.010203 | 0.0010203 | -4.3632E-05 |
+| 10 | -7.4436 | -0.2218 | 0.19965 | -0.12725 | 0.055922 | -0.016491 | 0.003176 | -3.828E-04 | 2.6205E-05 | -7.7669E-07 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.76 | mm | 0.015 | printed | lens table of Table 19 in text.md |
+| f | focal length |  | 3.77 | mm | 0.0151 | printed | lens table of Embodiment 10 in text.md |
 
 ## Printed but not compared
 
@@ -98,3 +85,7 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - K is used as printed. The formula of the patent has (1 + K), so it is the usual conic constant.
+- The heading of Table 20 reads "A4 A6 A5 A10" in the text; "A5" stands for A8. The file had the
+  third column as a term in the fifth power.
+- K was one too low on every surface. The printed numbers are the conic constants: with them rays
+  meet within 1 micrometre.

@@ -1,4 +1,4 @@
-# Zoom lens, 23 elements, 11 mm, f/2.1
+# Zoom lens, 23 elements, 11 to 440 mm, f/2.1 to 4.1
 
 - lens: US10670845B2/embodiment-2
 - source: US10670845B2
@@ -7,18 +7,19 @@
 - elements: 23
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 4
 - object: infinity
-- focal_length_mm: 11
-- f_number: 2.1
-- half_field_deg: not given
+- focal_length_mm: 11 to 440
+- f_number: 2.1 to 4.1
+- half_field_deg: 26.57 to 0.72
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus having
-the same". It has 23 elements and one aspheric surface. The focal length is 11 mm at f/2.1.
+the same". It has 23 elements and one aspheric surface. The focal length is 11 to 440 mm at f/2.1 to
+4.1, with a half field of 26.57 to 0.72 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -33,8 +34,17 @@ the same". It has 23 elements and one aspheric surface. The focal length is 11 m
 - Object at infinity.
 - Stop: surface 22.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d10 | d16 | d18 | d21 |
+|---|---|---|---|---|---|---|---|
+| 1 | 11 | 2.1 | 26.57 | 1.12 | 2.94 | 141.84 | 1.8 |
+| 2 | 145.49 | 2.1 | 2.16 | 110.91 | 4.19 | 6.85 | 25.74 |
+| 3 | 304.26 | 2.84 | 1.04 | 121.12 | 4.46 | 8.45 | 13.66 |
+| 4 | 440 | 4.1 | 0.72 | 124.11 | 4.67 | 17.12 | 1.79 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,18 +59,18 @@ the same". It has 23 elements and one aspheric surface. The focal length is 11 m
 | 7 | 156.955 | 8.87 | 1.43387 / 95.1 | element 4 |
 | 8 | 601.578 | 0.2 | air |  |
 | 9 | 133.153 | 9.97 | 1.43387 / 95.1 | element 5 |
-| 10 | 622.166 | 1.12 | air |  |
+| 10 | 622.166 | d10 | air |  |
 | 11 | 1276.681 | 1 | 1.8515 / 40.8 | element 6 |
 | 12 | 21.326 | 6.59 | air |  |
 | 13 | -61.603 | 0.9 | 1.816 / 46.6 | element 7 |
 | 14 | 2441.976 | 0.7 | air |  |
 | 15 | 59.038 | 6.26 | 1.8081 / 22.8 | element 8 |
-| 16 | -37.64 | 2.94 | air |  |
+| 16 | -37.64 | d16 | air |  |
 | 17 | -32.623 | 1.1 | 1.83481 / 42.7 | element 9 |
-| 18 | 264.759 | 141.84 | air | asphere |
+| 18 | 264.759 | d18 | air | asphere |
 | 19 | -57.004 | 1.3 | 1.6968 / 55.5 | element 10 |
 | 20 | 119.202 | 3.58 | 1.84666 / 23.8 | element 11 |
-| 21 | -2847.323 | 1.8 | air |  |
+| 21 | -2847.323 | d21 | air |  |
 | 22 | infinity | 1 | air | stop |
 | 23 | 335.848 | 5.89 | 1.60738 / 56.8 | element 12 |
 | 24 | -65.292 | 0.15 | air |  |
@@ -96,8 +106,10 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 11 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 8.9 | mm | 0.051 | printed | lens table of Embodiment 2 in text.md |
+| f_1 | focal length | position 1 | 11 | mm | 0.5 | printed | lens table of Embodiment 2 in text.md |
+| f_2 | focal length | position 2 | 145.49 | mm | 0.582 | printed | lens table of Embodiment 2 in text.md |
+| f_3 | focal length | position 3 | 304.26 | mm | 1.22 | printed | lens table of Embodiment 2 in text.md |
+| f_4 | focal length | position 4 | 440 | mm | 1.76 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -108,5 +120,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 10, 16, 18, 21 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

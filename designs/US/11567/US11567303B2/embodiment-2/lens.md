@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 6.735 mm
+# Miniature camera lens, 5 elements, 6.735 mm, f/2.42
 
 - lens: US11567303B2/embodiment-2
 - source: US11567303B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.735
-- f_number: not given
-- half_field_deg: not given
+- f_number: 2.42
+- half_field_deg: 18.33
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics (Changzhou) Co., Ltd. from the patent "Camera optical lens".
-It has 5 elements and 10 aspheric surfaces. The focal length is 6.735 mm.
+It has 5 elements and 10 aspheric surfaces. The focal length is 6.735 mm at f/2.42, with a half
+field of 18.33 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 6.735 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.617 behind surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 18.33 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -82,3 +83,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
+- **Doubtful: the aspheric terms.** With the printed numbers rays do not meet in a sharp point at
+  the printed F-number. One of the terms is probably misprinted, but no single change was proven.
+  The numbers are as printed.

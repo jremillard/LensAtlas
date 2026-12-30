@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 3.672 mm, f/1.76
+# Miniature camera lens, 6 elements, 3.657 mm, f/1.76
 
 - lens: US11347032B2/embodiment-2
 - source: US11347032B2
@@ -9,16 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 3.672
+- focal_length_mm: 3.657
 - f_number: 1.76
-- half_field_deg: not given
+- half_field_deg: 38.255
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by ACC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 3.672 mm at f/1.76.
+has 6 elements and 12 aspheric surfaces. The focal length is 3.657 mm at f/1.76, with a half field
+of 38.255 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 6 elements and 12 aspheric surfaces. The focal length is 3.672 mm at f/1.76.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.476 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 38.255 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -76,7 +77,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.672 | mm | 0.0147 | printed | lens table of Embodiment 2 in text.md |
+| f | focal length |  | 3.657 | mm | 0.0146 | printed | lens table of Embodiment 2 in text.md |
 
 ## Printed but not compared
 
@@ -87,4 +88,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- **Doubtful values:** `f` (calculated 3.677). The printed focal lengths of the single elements are
+  all 0.2 to 0.9 % shorter than the table gives at the d line, as for green light.

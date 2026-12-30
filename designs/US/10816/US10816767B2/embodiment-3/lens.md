@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 4.013
 - f_number: 2
-- half_field_deg: not given
+- half_field_deg: 41.19
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens". It
-has 6 elements and 12 aspheric surfaces. The focal length is 4.013 mm at f/2.
+has 6 elements and 12 aspheric surfaces. The focal length is 4.013 mm at f/2, with a half field of
+41.19 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ has 6 elements and 12 aspheric surfaces. The focal length is 4.013 mm at f/2.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.284 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 41.19 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,4 +88,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The F-number is the one the patent names for the invention as a whole, not next to the table.
+- **Doubtful: A4 of surface 11.** The patent prints the same A4 for surfaces 10 and 11
+  (-0.15724541), so one of the two was probably copied by mistake. With the printed numbers rays off
+  the axis do not meet in a sharp point. The other lenses of this applicant from the same time have
+  the same fault. The number is as printed.
