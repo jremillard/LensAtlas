@@ -1,31 +1,30 @@
-# Zoom lens, 8 elements, 39.32 to 68.8 mm, f/5.6 to 8
+# Zoom lens, 8 elements, 39.32 to 120.63 mm, f/5.6 to 12.8
 
 - lens: US6608970B1/lens-table-4
 - source: US6608970B1
-- example: Lens table 4, in text.md
+- example: Numerical data 4 in text.md
 - type: zoom lens
 - elements: 8
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 39.32 to 68.8
-- f_number: 5.6 to 8
-- half_field_deg: not given
+- focal_length_mm: 39.32 to 120.63
+- f_number: 5.6 to 12.8
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom optical system and camera using the
-same". It has 8 elements and 2 aspheric surfaces. The focal length is 39.32 to 68.8 mm at f/5.6 to
-8. The table gives 2 positions.
+same". It has 8 elements and 2 aspheric surfaces. The focal length is 39.32 to 120.63 mm at f/5.6 to
+12.8. The table gives 3 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -34,15 +33,14 @@ same". It has 8 elements and 2 aspheric surfaces. The focal length is 39.32 to 6
 - Object at infinity.
 - Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d9 | d15 |
-|---|---|---|---|---|---|
-| 1 | 39.32 | 5.6 | not given | 10.41 | 8.007102 |
-| 2 | 68.8 | 8 | not given | 4.97 | 30.35908 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
+| position | focal length | F-number | d9 | d15 |
+|---|---|---|---|---|
+| 1 | 39.32 | 5.6 | 10.41 | 8.007102 |
+| 2 | 68.8 | 8 | 4.97 | 30.35908 |
+| 3 | 120.63 | 12.8 | 1.85 | 69.6855 |
 
 ## Prescription
 
@@ -75,15 +73,19 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 39.32 | mm | 0.157 | printed | lens table of Lens table 4 in text.md |
-| f_2 | focal length | position 2 | 68.8 | mm | 0.275 | printed | lens table of Lens table 4 in text.md |
+| f_1 | focal length | position 1 | 39.32 | mm | 0.157 | printed | Numerical data 4 in text.md |
+| f_2 | focal length | position 2 | 68.8 | mm | 0.275 | printed | Numerical data 4 in text.md |
+| f_3 | focal length | position 3 | 120.63 | mm | 0.483 | printed | Numerical data 4 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
+- The image height follows from Table 1 of the patent, where a space is divided by it (D12 / h). It
+  is that of 35 mm film.
+- D9 of the longest focal length is printed as 1.7. Used here: 1.85. With it the focal length is
+  120.6 mm and the total length of Table 1 follows, as printed. With 1.7 the focal length would be
+  125 mm. Example 5, with the same focal lengths, has 1.85.
+- The table was read by an AI from the text of the patent and traced before it was taken.
