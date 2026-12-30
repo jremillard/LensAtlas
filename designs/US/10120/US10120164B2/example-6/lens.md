@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.0436 behind surface 2, the middle of the space.
+- Stop: 0.0407 behind surface 2, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 25.1 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -59,7 +59,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | -0.2492 | 1.0204E-02 | -1.8084E-03 | -2.5169E-03 | -1.1229E-02 | -5.4588E-03 | -1.8856E-02 | -1.0701E-02 |
-| 2 | 0.0465 | -1.9186E-02 | 9.5127E-02 | -1.2991E-01 | 4.1485E-02 | -1.1564E-02 | 2.8741E-02 | -2.6093E-02 |
+| 2 | -17.1746 | -1.9186E-02 | 9.5127E-02 | -1.2991E-01 | 4.1485E-02 | -1.1564E-02 | 2.8741E-02 | -2.6093E-02 |
 | 3 | -37.5099 | 7.1485E-02 | 1.9485E-01 | -2.2473E-01 | 1.0552E-01 | 1.5941E-01 | -6.4055E-02 | -1.8828E-02 |
 | 4 | 4.6068 | 2.2907E-01 | -1.6428E-02 | 1.3331E+00 | -3.2953E+00 | 4.8237E+00 | -9.1326E-02 | 2.0156E+00 |
 | 5 | -194.4062 | -2.2992E-01 | 5.1879E-02 | -2.8252E-01 | 6.6241E-01 | 1.1281E+00 | -2.0786E+00 | -1.0094E+00 |

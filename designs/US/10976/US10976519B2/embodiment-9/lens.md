@@ -67,7 +67,7 @@ Materials are index / Abbe number.
 | 4 | -4.5772 | 3.033E-02 | -9.704E-03 | -8.9713E-02 | 1.7228E-01 | -1.247E-01 | 4.5437E-02 | -8.9282E-03 |
 | 5 | 93.5488 | 8.6057E-02 | -1.9225E-01 | 1.585E-01 | -7.591E-02 | 2.41E-02 | -5.2269E-03 | 7.462E-04 |
 | 6 | 57.7835 | 2.3913E-02 | -1.2474E-01 | 1.0673E-01 | -4.3169E-02 | 1.0024E-02 | -1.412E-03 | 1.1936E-04 |
-| 7 | -11.8311 | 2.3818E-02 | 2.7536E-02 | -1.1709E-01 | 3.3065E-01 | 5.3789E-01 | 5.3176E-01 | -3.0867E-01 |
+| 7 | -11.8311 | 2.3818E-02 | 2.7536E-02 | -1.1709E-01 | 3.3065E-01 | -5.3789E-01 | 5.3176E-01 | -3.0867E-01 |
 | 8 | 28.3841 | -4.6639E-02 | -2.6625E-02 | 4.7862E-02 | -5.8314E-02 | 3.2605E-02 | -9.0239E-03 | 1.2872E-03 |
 | 9 | 50.563 | -4.6338E-02 | -6.3351E-03 | 1.2735E-03 | -3.1164E-02 | 5.3415E-02 | -4.5121E-02 | 2.0236E-02 |
 | 10 | 68.6854 | -3.1677E-02 | 4.2822E-02 | -6.5431E-02 | 2.7783E-02 | -5.655E-03 | 6.3943E-04 | -4.1282E-05 |
@@ -111,3 +111,6 @@ Materials are index / Abbe number.
 - Focal length: the table gives 3.777 mm and the patent prints 3.82. The indices are printed with
   two decimals only, which explains the difference; real rays focus sharply at the printed image
   plane. The tolerance of the expected value is wide enough for this.
+- The patent prints A12 of surface 7 as 5.3789E-01. With -0.53789 the image of a point is 1.1 um
+  wide per mm of focal length in place of 143, so the printed number is a misprint. The table has
+  the corrected number.

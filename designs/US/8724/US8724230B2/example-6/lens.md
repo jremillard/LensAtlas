@@ -62,9 +62,9 @@ system". It has 5 elements and one aspheric surface. The focal length is 0.975 m
 
 Materials are index / Abbe number.
 
-| surface | K | A8 |
-|---|---|---|
-| 3 | 24.858 | -8.5837E+01 |
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 3 | 24.858 | -7.01E-01 | 1.8219E+01 | -8.5837E+01 |
 
 ## Expected results
 

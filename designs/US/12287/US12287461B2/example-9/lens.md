@@ -31,7 +31,7 @@ assembly". It has 7 elements and 14 aspheric surfaces. The focal length is 6.48 
 ## System
 
 - Object at infinity.
-- Stop: 0.05 behind surface 2, the middle of the space.
+- Stop: 0.3862 behind surface 2, as printed in the patent.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | -0.5289 | -7.5362E-04 | -6.1232E-04 | 3.1965E-04 | -2.219E-04 | 7.6587E-05 | -1.7029E-05 | 2.2931E-06 |
-| 2 | -0.2862 | 1.4558E-02 | -1.4365E-02 | 4.8663E-03 | -4.8548E-04 | -2.0605E-04 | 8.4578E-05 | -1.359E-05 |
+| 2 | -44.866 | 1.4558E-02 | -1.4365E-02 | 4.8663E-03 | -4.8548E-04 | -2.0605E-04 | 8.4578E-05 | -1.359E-05 |
 | 3 | 80.594 | 3.1435E-02 | -2.555E-02 | 1.0871E-02 | -2.0059E-03 | -5.1785E-05 | 9.7582E-05 | -1.9059E-05 |
 | 4 | -2.9929 | 2.6209E-02 | -2.0345E-02 | 8.0257E-03 | -5.5179E-04 | -5.717E-04 | 2.1885E-04 | -3.6397E-05 |
 | 5 | -4.879 | 1.0737E-02 | -6.2363E-03 | -1.4798E-03 | 2.5579E-03 | -1.0554E-03 | 2.2868E-04 | -2.7259E-05 |
@@ -84,14 +84,7 @@ Materials are index / Abbe number.
 | 4 | 2.9734E-06 | -9.646E-08 |
 | 5 | 1.5222E-06 | -2.1183E-08 |
 | 6 | -1.0239E-05 | 2.8658E-07 |
-| 7 | 0 | 0 |
-| 8 | 0 | 0 |
-| 9 | 0 | 0 |
-| 10 | 0 | 0 |
-| 11 | 0 | 0 |
 | 12 | 5.2462E-06 | 0 |
-| 13 | 0 | 0 |
-| 14 | 0 | 0 |
 
 ## Expected results
 

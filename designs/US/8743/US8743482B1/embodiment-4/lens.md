@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | 6 | -20 | -9.5698E-02 | 5.1539E-03 | -4.7372E-02 | 2.9776E-02 | -2.309E-02 | 5.2965E-03 | 0 |
 | 7 | 0.85448 | -1.125E-01 | 2.5204E-04 | -2.3921E-02 | 2.1476E-03 | -1.1293E-03 | 5.397E-04 | 0 |
 | 8 | -1 | -4.5807E-02 | -4.4139E-02 | 3.0636E-02 | -2.0473E-02 | -2.9306E-02 | 3.1706E-02 | -7.5426E-03 |
-| 9 | -5.3384 | -1.1181E-01 | 1.806E-02 | 4.1047E-03 | -9.4463E-04 | -3.2449E-04 | 7.9321E-04 | 2.0537E-04 |
+| 9 | -5.3384 | -1.1181E-01 | 1.806E-02 | 4.1047E-03 | -9.4463E-04 | -3.2449E-03 | 7.9321E-04 | 2.0537E-04 |
 | 10 | -1.8788 | 1.6537E-01 | -1.6568E-01 | 9.9757E-02 | -2.242E-02 | -3.3583E-03 | 1.9039E-03 | -2.2274E-04 |
 | 11 | -1.9818 | 1.1489E-01 | -6.2692E-02 | 8.6971E-03 | 5.9068E-03 | -5.7602E-04 | -9.217E-04 | 1.9183E-04 |
 | 12 | -20 | -1.2342E-01 | 4.7176E-02 | -2.6687E-02 | 1.1912E-02 | -2.8452E-03 | 3.6197E-04 | -1.9971E-05 |
@@ -89,3 +89,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints A12 of surface 9 as -3.2449E-04. With -0.0032449 the image of a point is 0.3 um
+  wide per mm of focal length in place of 80, so the printed number is a misprint. The table has the
+  corrected number.

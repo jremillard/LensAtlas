@@ -62,7 +62,7 @@ Materials are index / Abbe number.
 | 3 | 0 | 7.4005E-02 | -7.3221E-02 | 1.9838E-02 | 2.5006E-02 | 0 |
 | 4 | 14.763 | 2.4962E-02 | 1.1805E-02 | -1.7987E-02 | 1.034E-02 | 0 |
 | 5 | 0 | -6.9792E-02 | -7.6877E-03 | 3.2156E-02 | -3.1754E-02 | 0 |
-| 6 | 0 | 6.8123E-03 | -8.2799E-02 | 5.8992E-02 | -2.0776E-02 | 0 |
+| 6 | 0 | -6.8123E-03 | -8.2799E-02 | 5.8992E-02 | -2.0776E-02 | 0 |
 | 7 | -101.54 | -1.1014E-03 | -1.7923E-02 | -6.7548E-02 | 5.6115E-02 | -1.8166E-02 |
 | 8 | -7.9624 | 3.4197E-02 | -3.3333E-02 | 7.9714E-03 | -6.9532E-04 | 1.0098E-05 |
 | 9 | -10.389 | -9.0596E-02 | 2.2209E-02 | -3.7819E-03 | 5.0937E-04 | -4.6163E-05 |
@@ -82,3 +82,6 @@ Materials are index / Abbe number.
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 4.947 mm follows from the table.
+- The patent prints A4 of surface 6 as 6.8123E-03. With -0.0068123 the image of a point is 0.1 um
+  wide per mm of focal length in place of 4, so the printed number is a misprint. The table has the
+  corrected number.
