@@ -6,7 +6,7 @@
 - type: projection
 - elements: 10
 - surfaces: sphere, freeform XY polynomial, mirror, tilted and decentered
-- materials: index and Abbe number
+- materials: index
 - configurations: 1
 - object: finite
 - wavelength_um: 0.58756
@@ -33,8 +33,7 @@ cover glass are turned by 10 degrees to the lens group.
 - XY polynomial: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of the coefficients times x^m y^n,
   with c = 1/radius. The patent writes the coefficient of x^m y^n as Cmn; the surfaces have no
   base curve (radius infinity).
-- Index numbers are at the d line. The patent prints the Abbe number of these materials as 0, so
-  it is not known; 0 is written here.
+- Index numbers are at the d line. The patent prints 0 as the Abbe number, so it is not known.
 
 ## System
 
@@ -51,25 +50,25 @@ cover glass are turned by 10 degrees to the lens group.
 
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
-| 1 | sphere | infinity | 3 | 1.48927 / 0 | surface C1 in the patent |
+| 1 | sphere | infinity | 3 | 1.48927 | surface C1 in the patent |
 | 2 | coordinate break |  | 0 |  |  |
 | 3 | sphere | infinity | 49.71 | air | surface C2 in the patent |
 | 4 | coordinate break |  | 0 |  |  |
 | 5 | sphere | infinity | 1.2280835 | air | stop, surface Stop in the patent |
 | 6 | coordinate break |  | 0 |  |  |
-| 7 | sphere | 150.362 | 4.0016963 | 1.48915 / 0 | surface S1 in the patent |
+| 7 | sphere | 150.362 | 4.0016963 | 1.48915 | surface S1 in the patent |
 | 8 | coordinate break |  | 0 |  |  |
 | 9 | sphere | -50.012 | 3.005328 | air | surface S2 in the patent |
 | 10 | coordinate break |  | 0 |  |  |
-| 11 | sphere | -92.245 | 1.9892636 | 1.83932 / 0 | surface S3 in the patent |
+| 11 | sphere | -92.245 | 1.9892636 | 1.83932 | surface S3 in the patent |
 | 12 | coordinate break |  | 0 |  |  |
-| 13 | sphere | 68.215 | 5.0061761 | 1.51976 / 0 | surface S4 in the patent |
+| 13 | sphere | 68.215 | 5.0061761 | 1.51976 | surface S4 in the patent |
 | 14 | coordinate break |  | 0 |  |  |
 | 15 | sphere | -54.407 | 6.2852365 | air | surface S5 in the patent |
 | 16 | coordinate break |  | 0 |  |  |
-| 17 | sphere | 126.653 | 2.0008481 | 1.83932 / 0 | surface S6 in the patent |
+| 17 | sphere | 126.653 | 2.0008481 | 1.83932 | surface S6 in the patent |
 | 18 | coordinate break |  | 0 |  |  |
-| 19 | sphere | 84.514 | 8.0016561 | 1.48915 / 0 | surface S7 in the patent |
+| 19 | sphere | 84.514 | 8.0016561 | 1.48915 | surface S7 in the patent |
 | 20 | coordinate break |  | 0 |  |  |
 | 21 | sphere | -98.442 | 134.990656 | air | surface S8 in the patent |
 | 22 | coordinate break |  | 0 |  |  |
@@ -83,7 +82,7 @@ cover glass are turned by 10 degrees to the lens group.
 | 30 | coordinate break |  | 0 |  |  |
 | 31 | sphere | infinity |  |  | image |
 
-Materials are index / Abbe number.
+Materials are the index alone.
 
 | term | surface 23 | surface 25 | surface 27 | surface 29 |
 |---|---|---|---|---|

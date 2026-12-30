@@ -6,7 +6,7 @@
 - type: projection
 - elements: 7
 - surfaces: sphere, freeform XY polynomial, mirror, tilted and decentered
-- materials: index and Abbe number
+- materials: index
 - configurations: 1
 - object: finite
 - wavelength_um: 0.58756
@@ -33,8 +33,7 @@ to the light. The stop is on one of the mirrors.
 - XY polynomial: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of the coefficients times x^m y^n,
   with c = 1/radius. The patent writes the coefficient of x^m y^n as Cmn; the surfaces have no
   base curve (radius infinity).
-- Index numbers are at the d line. The patent prints the Abbe number of these materials as 0, so
-  it is not known; 0 is written here.
+- Index numbers are at the d line. The patent prints 0 as the Abbe number, so it is not known.
 
 ## System
 
@@ -50,7 +49,7 @@ to the light. The stop is on one of the mirrors.
 
 | surface | type | radius | thickness | material | remarks |
 |---|---|---|---|---|---|
-| 1 | sphere | infinity | 40 | 1.51633 / 0 | surface 1 in the patent |
+| 1 | sphere | infinity | 40 | 1.51633 | surface 1 in the patent |
 | 2 | sphere | infinity | 94.44 | air | surface 2 in the patent |
 | 3 | coordinate break |  | 0 |  |  |
 | 4 | XY polynomial | infinity | -56.5913421 | mirror | surface 3 in the patent |
@@ -69,7 +68,7 @@ to the light. The stop is on one of the mirrors.
 | 17 | coordinate break |  | 0 |  |  |
 | 18 | sphere | infinity |  |  | image |
 
-Materials are index / Abbe number.
+Materials are the index alone.
 
 | term | surface 4 | surface 6 | surface 10 | surface 12 | surface 14 | surface 16 |
 |---|---|---|---|---|---|---|
