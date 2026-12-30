@@ -61,19 +61,19 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
-| 1 | 0 | -3.6E-02 | 7E-03 | -6.3E-02 | 7.3E-02 | -6.3E-02 | 1.2E-02 |
+| 1 | 0 | -1.6E-02 | 7E-03 | -6.3E-02 | 7.3E-02 | -6.3E-02 | 1.2E-02 |
 | 2 | 0 | -1.41E-01 | 2.45E-01 | -3.69E-01 | 2.86E-01 | -1.25E-01 | 1.8E-02 |
 | 3 | 0 | -2.55E-01 | 5.26E-01 | -6.43E-01 | 4.74E-01 | -1.71E-01 | 2.1E-02 |
-| 4 | -10.054 | -1.2E-01 | 3.24E-01 | 3.54E-01 | 2.2E-01 | -4.8E-02 | 0 |
+| 4 | -10.034 | -1.2E-01 | 3.24E-01 | -3.54E-01 | 2.2E-01 | -4.8E-02 | 0 |
 | 5 | 0 | -1.03E-01 | 6E-03 | -2.8E-02 | 2.2E-02 | -2E-02 | 1.5E-02 |
-| 6 | 0 | -6.8E-02 | -2.6E-02 | 1.1E-02 | 1.8E-02 | 2.3E-02 | -9E-03 |
+| 6 | 0 | -6.8E-02 | -2.6E-02 | 1.1E-02 | -1.8E-02 | 2.3E-02 | -9E-03 |
 | 7 | -2.42 | -2.1E-02 | 3.2E-02 | -1.6E-02 | 1.1E-02 | 1E-03 | -1E-03 |
 | 8 | -0.992 | -1.8E-02 | 2.9E-02 | -1.1E-02 | -1E-03 | 2E-03 | 0 |
 | 9 | 0.398 | 6.7E-02 | 7E-03 | -2E-03 | 1E-03 | -1E-03 | 0 |
 | 10 | -0.449 | 4.1E-02 | 2.4E-02 | 5E-03 | -5E-03 | 0 | 0 |
 | 11 | 0 | -1.03E-01 | 4E-03 | 1.6E-02 | -1.1E-02 | 2E-03 | 0 |
 | 12 | 0 | -1.18E-01 | 2.8E-02 | -3E-03 | 0 | 0 | 0 |
-| 13 | -21.513 | -1.41E-01 | 2.5E-02 | 4E-03 | 1E-03 | 0 | 0 |
+| 13 | -21.513 | -1.41E-01 | 2.5E-02 | 4E-03 | -1E-03 | 0 | 0 |
 | 14 | -6.544 | -8.7E-02 | 2.6E-02 | -5E-03 | 0 | 0 | 0 |
 
 ## Expected results
@@ -88,5 +88,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The same example is printed in the sister patents US10018805B2 and US10241300B2, and the three
+  texts differ in single digits and signs. The trace decides: a sharp image needs A4 of surface 1
+  -0.016 (this patent: -0.036); K of surface 4 -10.034 (this patent: -10.054); A8 of surface 4
+  -0.354 (this patent: 0.354); A10 of surface 6 -0.018 (this patent: 0.018); A10 of surface 13
+  -0.001 (this patent: 0.001).
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
 - Focal length: 4.522 mm follows from the table.

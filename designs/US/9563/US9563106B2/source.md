@@ -18,3 +18,8 @@
 ## Lenses in this file
 
 - [example-1](example-1/lens.md)
+- [example-1-with-converter](example-1-with-converter/lens.md)
+- [example-2-with-converter](example-2-with-converter/lens.md)
+- [example-3-with-converter](example-3-with-converter/lens.md)
+- [example-4-with-converter](example-4-with-converter/lens.md)
+- [example-5-with-converter](example-5-with-converter/lens.md)

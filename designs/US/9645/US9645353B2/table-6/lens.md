@@ -18,7 +18,8 @@
 ## Description
 
 A camera lens by Tamron Co., Ltd. from the patent "Optical system and image pickup apparatus". It
-has 13 elements with spherical surfaces only. The focal length is 82.6 mm.
+has 13 elements with spherical surfaces only. The focal length is 82.6 mm at f/1.831, with a half
+field of 14.726 degrees.
 
 ## Conventions
 
