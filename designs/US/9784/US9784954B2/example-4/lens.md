@@ -84,9 +84,9 @@ makes the image 1.4 times larger.
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 36 | -1 | 8.25968E-07 | 1.00264E-09 | -1.93563E-12 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 36 | -1 | 8.25968E-07 | 1.00264E-09 | -1.93563E-12 | 2.7993E-14 |
 
 ## Expected results
 

@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 2.061
 - f_number: 2.4
+- half_field_deg: 64.48
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -32,7 +33,7 @@ same". It has 6 elements with 12 aspheric surfaces. The focal length is 2.061 mm
 - Object at infinity.
 - Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 64.48 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -84,4 +85,5 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table of conditions at the end of the patent prints the full field, 128.96 degrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.

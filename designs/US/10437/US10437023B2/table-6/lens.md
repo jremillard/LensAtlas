@@ -76,4 +76,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Up to about 8 degrees the image is sharp. Beyond that the calculated blur grows, to 0.5 mm at the
+  edge of the field. One of the aspheric terms of surface 8 or 9 is probably misprinted; which one
+  could not be proven.
 - The table was read by an AI from the text of the patent and traced before it was taken.

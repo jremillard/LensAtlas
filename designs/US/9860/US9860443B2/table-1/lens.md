@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 70
+- f_number: 3.5
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -30,7 +31,7 @@ one point, so the lens treats all directions alike and the image lies on a spher
 
 - Object at infinity.
 - Stop: surface 3.
-- F-number: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image: surface 6, sphere with the radius -70.256.
 
@@ -65,6 +66,7 @@ Materials are the glass names of the patent.
 
 ## Notes
 
+- F/3.5 is printed in the text above the table.
 - The table gives glass names, not indices. The indices here are those at 0.5876 µm from the
   catalogs (S-NBH8: Ohara, F_SILICA: Malitson 1965).
 - The table was read by an AI from the text of the patent and traced before it was taken.

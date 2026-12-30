@@ -10,6 +10,7 @@
 - configurations: 1
 - object: infinity
 - f_number: 1.71
+- half_field_deg: 60
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,7 +32,7 @@ all directions alike and the image lies on a sphere.
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter 1.803.
-- Field: not given in the text.
+- Half field: 60 degrees.
 - Image: surface 6, sphere with the radius -3.06122.
 
 ## Prescription
@@ -64,6 +65,7 @@ Materials are the glass names of the patent.
 
 ## Notes
 
+- A full field of 120 degrees is printed in the text.
 - The table gives glass names, not indices. The indices here are those at 0.5876 µm from the
   catalogs (POLYCARB: usual value of polycarbonate, LLF8: Ohara).
 - The patent calls it a lens of 3 mm focal length. From the table follows 3.06 mm, the printed
