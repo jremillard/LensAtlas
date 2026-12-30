@@ -34,7 +34,7 @@ axis is used.
 - Object at a distance of 480.649 from surface 1.
 - Stop: surface 3.
 - Numerical aperture at the object 0.025.
-- Field: object heights up to 103.
+- Field: object heights up to 102.
 - Image: surface 5, plane.
 
 ## Prescription
@@ -60,7 +60,7 @@ All surfaces are mirrors.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| magnification | magnification | object heights 101 to 103 | 0.25 |  | 0.004 | printed | text |
+| magnification | magnification | object heights 98 to 102 | 0.25 |  | 0.004 | printed | text |
 
 ## Printed but not compared
 
@@ -72,9 +72,10 @@ All surfaces are mirrors.
   calculated with the magnification.
 - Misprint: the conic constant of the aspheric mirror A(3) is printed as 6.006678. 3.006678 is used.
   Only so do the rays from the ring meet in one point.
-- Field: a narrow ring of the image.
+- Field: a narrow ring. The patent prints its middle radius and width at the image. At the object it
+  reaches from 98 to 102 mm.
 - Distances: the patent prints them in parts. Those of the table here are sums of the printed parts.
-- Real rays from the object heights 101 to 103 through the stop meet within 2.5 micrometer at the
-  printed image plane and within 0.058 micrometer 0.012 mm away from it. The printed radii are
-  rounded, which explains the shift. The magnification is 0.2499.
+- Real rays from the object heights 98 to 102 through the stop meet within 2.7 micrometer at the
+  printed image plane. At a plane 0.012 mm away from it the path difference is at most 0.13 of a
+  wavelength. The printed radii are rounded, which explains the shift. The magnification is 0.2499.
 - The table was read by an AI from the text of the patent and traced before it was taken.

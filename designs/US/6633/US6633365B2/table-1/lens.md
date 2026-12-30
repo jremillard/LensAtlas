@@ -31,7 +31,7 @@ A liquid between the lens and the wafer raises the numerical aperture.
 ## System
 
 - Object at a distance of 31.664788 from surface 1.
-- Stop: surface 41.
+- Stop: surface 42.
 - Numerical aperture at the object 0.2225.
 - Field: image heights up to 11.6.
 - Image plane at the printed distance, the last thickness.
@@ -80,8 +80,8 @@ A liquid between the lens and the wafer raises the numerical aperture.
 | 38 | 721.3971 | 36.502361 | air |  |
 | 39 | -169.78783 | 14 | 1.50839 |  |
 | 40 | -72641.42689 | 13.483698 | air | asphere |
-| 41 | -576.34104 | 38.438778 | 1.50839 | stop |
-| 42 | -221.09486 | 1 | air |  |
+| 41 | -576.34104 | 38.438778 | 1.50839 |  |
+| 42 | -221.09486 | 1 | air | stop |
 | 43 | -11327.06579 | 41.353623 | 1.50839 |  |
 | 44 | -363.414 | 3.793818 | air |  |
 | 45 | 1079.6564 | 48.373958 | 1.50839 | asphere |
@@ -132,8 +132,9 @@ The number in the material column is the index at 248.4 nm.
   calculated with the magnification.
 - Misprint: the term C_6 of surface 47 of the printed table is printed as 0.139807 x 10^-11.
   -0.139807 x 10^-11 is used. The path difference falls to that of the other table.
-- Stop: not marked in the text. A chief ray that is parallel to the axis at the wafer meets the axis
-  just behind surface 41, and that surface is taken.
+- Stop: not marked in the text. The chief ray of the edge of the field, if it is parallel to the
+  axis at the wafer, meets the axis inside a lens, 5.0 mm in front of surface 42. That surface is
+  taken.
 - Direction: the patent prints the table from the wafer to the mask. It is turned round here, so
   surface 1 is the last surface of the patent.
 - Field: the largest image height is 11.6 mm.

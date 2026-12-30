@@ -34,7 +34,7 @@ axis is used.
 - Object at a distance of 853.554 from surface 1.
 - Stop: surface 3.
 - Numerical aperture at the object 0.025.
-- Field: object heights up to 208.
+- Field: object heights up to 206.5.
 - Image: surface 5, plane.
 
 ## Prescription
@@ -60,7 +60,7 @@ All surfaces are mirrors.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| magnification | magnification | object heights 205 to 208 | 0.25 |  | 0.004 | printed | text |
+| magnification | magnification | object heights 201.5 to 206.5 | 0.25 |  | 0.004 | printed | text |
 
 ## Printed but not compared
 
@@ -70,8 +70,10 @@ All surfaces are mirrors.
 
 - Aperture: the patent gives the numerical aperture at the image, 0.1. The one at the object is
   calculated with the magnification.
-- Field: a narrow ring of the image.
+- Field: a narrow ring. The patent prints its middle radius and width at the image. At the object it
+  reaches from 201.5 to 206.5 mm.
 - Distances: the patent prints them in parts. Those of the table here are sums of the printed parts.
-- Real rays from the object heights 205 to 208 through the stop meet within 0.76 micrometer at the
-  printed image plane, and the magnification there is 0.2500, so the table is right.
+- Real rays from the object heights 201.5 to 206.5 through the stop meet within 0.8 micrometer at
+  the printed image plane. At a plane 0.004 mm away from it the path difference is at most 0.06 of a
+  wavelength. The magnification is 0.2500, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

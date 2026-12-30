@@ -28,7 +28,7 @@ from the patent "Exposure apparatus".
 ## System
 
 - Object at a distance of 66.958 from surface 1.
-- Stop: surface 34.
+- Stop: surface 35.
 - Numerical aperture at the object 0.12.
 - Field: image heights up to 25.95.
 - Image plane at the printed distance, the last thickness.
@@ -70,29 +70,30 @@ from the patent "Exposure apparatus".
 | 31 | 470.2886 | 23.902 | 1.61536 |  |
 | 32 | 82.5312 | 16.699 | air |  |
 | 33 | -210.5282 | 29.277 | 1.61298 |  |
-| 34 | 173.4522 | 25.554 | air | stop |
-| 35 | -161.8557 | 12.5 | 1.61298 |  |
-| 36 | -966.7899 | 27.185 | air |  |
-| 37 | -564.2941 | 16.575 | 1.61536 |  |
-| 38 | -188.0721 | 0.417 | air |  |
-| 39 | 542.4653 | 13.931 | 1.61536 |  |
-| 40 | -18771.98 | 0.417 | air |  |
-| 41 | 227.1766 | 29.254 | 1.48734 |  |
-| 42 | -237.4964 | 0.417 | air |  |
-| 43 | 217.3657 | 22.437 | 1.61536 |  |
-| 44 | -992.8784 | 7.486 | air |  |
-| 45 | -257.7989 | 12.5 | 1.61298 |  |
-| 46 | 117.9183 | 1.851 | air |  |
-| 47 | 120.6975 | 25.724 | 1.61535 |  |
-| 48 | 1294.79 | 0.417 | air |  |
-| 49 | 193.0318 | 32.321 | 1.48734 |  |
-| 50 | -587.1447 | 28.79 | air |  |
-| 51 | -811.6837 | 20.343 | 1.61536 |  |
-| 52 | -240.9737 | 22.422 | air |  |
-| 53 | -125.4616 | 12.5 | 1.61536 |  |
-| 54 | 152.5752 | 0.417 | air |  |
-| 55 | 76.9324 | 18.904 | 1.61536 |  |
-| 56 | 2095.86 | 24.679 | air |  |
+| 34 | 173.4522 | 19.71 | air |  |
+| 35 | infinity | 5.844 | air | stop |
+| 36 | -161.8557 | 12.5 | 1.61298 |  |
+| 37 | -966.7899 | 27.185 | air |  |
+| 38 | -564.2941 | 16.575 | 1.61536 |  |
+| 39 | -188.0721 | 0.417 | air |  |
+| 40 | 542.4653 | 13.931 | 1.61536 |  |
+| 41 | -18771.98 | 0.417 | air |  |
+| 42 | 227.1766 | 29.254 | 1.48734 |  |
+| 43 | -237.4964 | 0.417 | air |  |
+| 44 | 217.3657 | 22.437 | 1.61536 |  |
+| 45 | -992.8784 | 7.486 | air |  |
+| 46 | -257.7989 | 12.5 | 1.61298 |  |
+| 47 | 117.9183 | 1.851 | air |  |
+| 48 | 120.6975 | 25.724 | 1.61535 |  |
+| 49 | 1294.79 | 0.417 | air |  |
+| 50 | 193.0318 | 32.321 | 1.48734 |  |
+| 51 | -587.1447 | 28.79 | air |  |
+| 52 | -811.6837 | 20.343 | 1.61536 |  |
+| 53 | -240.9737 | 22.422 | air |  |
+| 54 | -125.4616 | 12.5 | 1.61536 |  |
+| 55 | 152.5752 | 0.417 | air |  |
+| 56 | 76.9324 | 18.904 | 1.61536 |  |
+| 57 | 2095.86 | 24.679 | air |  |
 
 The number in the material column is the index at 365 nm.
 
@@ -111,7 +112,8 @@ The number in the material column is the index at 365 nm.
 - Aperture: the patent gives the numerical aperture at the image, 0.3. The one at the object is
   calculated with the magnification.
 - Field: the image field has a diameter of 51.9 mm.
-- Stop: the text puts it in the air gap after surface 34. A chief ray that is parallel to the axis
-  at the image meets the axis there.
+- Stop: the text puts it in the air gap after surface 34, without a distance. The table here has it
+  19.71 mm behind that surface. This is calculated: there the chief ray of the edge of the field
+  meets the axis, if it leaves parallel to the axis at the image.
 - With NA 0.3 the path difference on the axis is 0.0058 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

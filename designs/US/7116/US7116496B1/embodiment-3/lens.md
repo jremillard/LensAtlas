@@ -34,7 +34,7 @@ prism and a group of lenses, turns back at a concave mirror and passes them agai
 - Object at a distance of 6.218 from surface 1.
 - Stop: surface 7.
 - Numerical aperture at the object 0.26.
-- Field: image heights up to 81.
+- Field: image heights up to 71.
 - Image: surface 14, plane.
 
 ## Prescription
@@ -83,7 +83,7 @@ material in front of it.
   plate of glass, as in the patent.
 - Index at 365 nm: calculated from the glass names of the table (BSM51Y, Fused Silica, PBL26Y). The
   lens is made for several lines of mercury.
-- Aperture and field: the patent gives ranges. The largest NA, 0.26, and the largest field height,
-  81 mm, are used; they do not go together.
+- Aperture and field: the patent gives ranges, and the largest NA belongs to the smallest field. NA
+  0.26 with field heights up to 71 mm is used.
 - With NA 0.26 the path difference on the axis is 0.045 of a wavelength, so the table is right.
 - The table was read by an AI from the text of the patent and traced before it was taken.

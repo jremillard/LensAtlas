@@ -108,6 +108,7 @@ material in front of it.
 - Aperture: the patent gives the numerical aperture at the image, 0.75. The one at the object is
   calculated with the magnification.
 - Magnification: the head of the table prints 1/4. The table gives 1/5.
-- With NA 0.75 the path difference on the axis is 1.8 wavelengths. The highest terms of the aspheric
-  surfaces are printed with three digits. At NA 0.7 it is 0.61.
+- With NA 0.75 the path difference on the axis is 1.8 wavelengths. The terms A10 of the aspheric
+  surfaces are printed with three digits only. Half a unit in the last digit of one of them changes
+  the path difference by up to 1.1 wavelengths, which explains it.
 - The table was read by an AI from the text of the patent and traced before it was taken.
