@@ -1,46 +1,44 @@
-# Zoom lens, 16 elements, 51.4 to 131.5 mm, f/3.5 to 3.51
+# Zoom lens, 16 elements, 51.35 to 131.5 mm, f/3.5 to 3.51
 
 - lens: US5760957A/embodiment-1
 - source: US5760957A
-- example: Embodiment 1, in text.md
+- example: Embodiment 1, Table 1 in text.md
 - type: zoom lens
 - elements: 16
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
 - object: infinity
-- focal_length_mm: 51.4 to 131.5
+- focal_length_mm: 51.35 to 131.5
 - f_number: 3.5 to 3.51
-- half_field_deg: 23.63
+- half_field_deg: 23.63 to 9.03
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens having the vibration-reduction
-function". It has 16 elements with spherical surfaces only. The focal length is 51.4 to 131.5 mm at
-f/3.5 to 3.51, with a half field of 23.63 degrees. The table gives 2 positions.
+function". It has 16 elements with spherical surfaces only. The focal length is 51.35 to 131.5 mm at
+f/3.5 to 3.51, with a half field of 23.63 to 9.03 degrees. The table gives 2 positions.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 14. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Half field: see the table.
+- Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d14 | d29 |
 |---|---|---|---|---|---|---|---|
-| 1 | 51.4 | 3.5 | 23.63 | 2.992 | 27.69 | 9.813 | 40.067556 |
-| 2 | 131.5 | 3.51 | not given | 35.463 | 2.814 | 2.218 | 40.067644 |
-
-The spaces d change between the positions. Their numbers are those of the surface before them.
+| 1 | 51.35 | 3.5 | 23.63 | 2.992 | 27.69 | 9.813 | 40 |
+| 2 | 131.5 | 3.51 | 9.03 | 35.463 | 2.814 | 2.218 | 40 |
 
 ## Prescription
 
@@ -82,17 +80,18 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 51.4 | mm | 0.206 | printed | lens table of Embodiment 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 40 | mm | 0.16 | printed | lens table of Embodiment 1 in text.md |
-| f_2 | focal length | position 2 | 131.5 | mm | 0.526 | printed | lens table of Embodiment 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 40 | mm | 0.16 | printed | lens table of Embodiment 1 in text.md |
+| f_1 | focal length | position 1 | 51.35 | mm | 0.205 | printed | Embodiment 1, Table 1 in text.md |
+| bf_1 | paraxial focus from the last surface | position 1 | 40 | mm | 0.3081 | printed | Embodiment 1, Table 1 in text.md |
+| f_2 | focal length | position 2 | 131.5 | mm | 0.526 | printed | Embodiment 1, Table 1 in text.md |
+| bf_2 | paraxial focus from the last surface | position 2 | 40 | mm | 0.789 | printed | Embodiment 1, Table 1 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it, at every position if there are several, and because another printed number
-  agrees or real rays focus.
+- The text puts the aperture stop between the third group and the fourth group, in the space behind
+  surface 14. Its distance is not printed.
+- The third group moves sideways to steady the picture.
+- The table was read by an AI from the text of the patent and traced before it was taken.

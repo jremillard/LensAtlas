@@ -2,37 +2,35 @@
 
 - lens: US6855110B2/lens-table-1
 - source: US6855110B2
-- example: Lens table 1, in text.md
+- example: Example 1 in text.md
 - type: endoscope objective
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 1
-- f_number: not given
-- half_field_deg: not given
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
-An endoscope objective by Olympus Optical Co., Ltd. from the patent "Endoscope apparatus". It has 4
-elements with spherical surfaces only. The focal length is 1 mm.
+An objective for the tip of a stereo endoscope, which also measures distances. Two of them share one
+image sensor.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 13.6896 from surface 1.
 - Stop: surface 7.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
-- Image plane at the printed distance, the last thickness.
+- F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
+- Field: not given in the text.
+- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
 
@@ -47,13 +45,14 @@ elements with spherical surfaces only. The focal length is 1 mm.
 | 7 | infinity | 0.1095 | air | stop |
 | 8 | 2.2431 | 0.8785 | 1.788 / 47.37 | element 4 |
 | 9 | infinity | 0.0329 | air |  |
-| 10 | infinity | 1.3142 | 1.514 / 75 |  |
+| 10 | infinity | 1.3142 | 1.514 / 75 | filter or cover glass |
 | 11 | infinity | 0.0329 | air |  |
-| 12 | infinity | 0.4381 | 1.883 / 40.76 |  |
+| 12 | infinity | 0.4381 | 1.883 / 40.76 | filter or cover glass |
 | 13 | infinity | 0.219 | air |  |
-| 14 | infinity | 0.8761 | 1.883 / 40.76 |  |
-| 15 | infinity | 0.3286 | 1.497 / 81.61 |  |
-| 16 | infinity | 0.0329 | air | to the image |
+| 14 | infinity | 0.8761 | 1.883 / 40.76 | filter or cover glass |
+| 15 | infinity | 0.3286 | 1.497 / 81.61 | filter or cover glass |
+| 16 | infinity | 0.0329 | air |  |
+| 17 | infinity | 0.0008550645 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,13 +60,16 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 1 | mm | 0.051 | printed | lens table of Lens table 1 in text.md |
+| f | focal length |  | 1 | mm | 0.004 | printed | Example 1 in text.md |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The table was read by a program and not by a person. The lens was taken because the printed focal
-  length follows from it. No other printed number was compared by the program.
+- The lengths are for a focal length of 1.
+- The endoscope has two such systems side by side for a stereo picture. The convex lens behind the
+  stop is shifted sideways by 0.3356 against the lenses in front of it, which brings both pictures
+  onto one image sensor. The table here is the lens without the shift.
+- The table was read by an AI from the text of the patent and traced before it was taken.
