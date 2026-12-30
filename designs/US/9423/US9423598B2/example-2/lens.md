@@ -1,25 +1,25 @@
-# Zoom lens, 21 elements, 72.097 to 193.975 mm, f/4.15
+# Zoom lens, 21 elements, 72.0971 to 193.9747 mm, f/4.153 to 4.1454
 
-- lens: US9423598B2/table-4
+- lens: US9423598B2/example-2
 - source: US9423598B2
-- example: Table 4, in text.md
+- example: Example 2, in text.md
 - type: zoom lens
 - elements: 21
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 72.097 to 193.975
-- f_number: 4.15
-- half_field_deg: 16.74 to 6.18
+- focal_length_mm: 72.0971 to 193.9747
+- f_number: 4.153 to 4.1454
+- half_field_deg: 16.7416 to 6.176
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by SONY CORPORATION from the patent "Zoom lens and optical apparatus". It has 21
-elements with spherical surfaces only. The focal length is 72.097 to 193.975 mm at f/4.15, with a
-half field of 16.74 to 6.18 degrees. The table gives 3 positions.
+elements with spherical surfaces only. The focal length is 72.0971 to 193.9747 mm at f/4.153 to
+4.1454, with a half field of 16.7416 to 6.176 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ half field of 16.74 to 6.18 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: 0.25 behind surface 23, the middle of the space.
+- Stop: surface 23.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,7 +69,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 20 | 26.4985 | 4.6 | 1.497 / 81.6 | element 12 |
 | 21 | 179.1786 | 1.25 | 1.90366 / 31.3 | element 13 |
 | 22 | 26.01049 | 4 | air |  |
-| 23 | 23 | 0.5 | air |  |
+| 23 | infinity | 0.5 | air |  |
 | 24 | 45.7937 | 2.8 | 1.497 / 81.6 | element 14 |
 | 25 | -443.3839 | d25 | air |  |
 | 26 | 115.4683 | 2.4 | 1.84666 / 23.8 | element 15 |
@@ -91,9 +91,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 72.0971 | mm | 0.288 | printed | lens table of Table 4 in text.md |
-| f_2 | focal length | position 2 | 104.9932 | mm | 0.42 | printed | lens table of Table 4 in text.md |
-| f_3 | focal length | position 3 | 193.9747 | mm | 0.776 | printed | lens table of Table 4 in text.md |
+| f_1 | focal length | position 1 | 72.0971 | mm | 0.288 | printed | lens table of Example 2 in text.md |
+| f_2 | focal length | position 2 | 104.9932 | mm | 0.42 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 193.9747 | mm | 0.776 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 

@@ -1,8 +1,8 @@
 # Miniature camera lens, 5 elements, 6.84 mm, f/2.8
 
-- lens: US9402032B2/table-5
+- lens: US9402032B2/embodiment-300
 - source: US9402032B2
-- example: Table 5, in text.md
+- example: Embodiment 300, in text.md
 - type: miniature camera lens
 - elements: 5
 - surfaces: even asphere
@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 6.84
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 22
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by Corephotonics Ltd. from the patent "Miniature telephoto lens assembly".
-It has 5 elements and 10 aspheric surfaces. The focal length is 6.84 mm at f/2.8.
+It has 5 elements and 10 aspheric surfaces. The focal length is 6.84 mm at f/2.8, with a half field
+of 22 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ It has 5 elements and 10 aspheric surfaces. The focal length is 6.84 mm at f/2.8
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 22 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,12 +74,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 6.84 | mm | 0.0274 | printed | lens table of Table 5 in text.md |
-| f_element1 | focal length of element 1 in air |  | 2.687 | mm | 0.0215 | printed | lens table of Table 5 in text.md |
-| f_element2 | focal length of element 2 in air |  | -6.016 | mm | 0.0481 | printed | lens table of Table 5 in text.md |
-| f_element3 | focal length of element 3 in air |  | -6.777 | mm | 0.0542 | printed | lens table of Table 5 in text.md |
-| f_element4 | focal length of element 4 in air |  | 8.026 | mm | 0.0642 | printed | lens table of Table 5 in text.md |
-| f_element5 | focal length of element 5 in air |  | -5.09 | mm | 0.0407 | printed | lens table of Table 5 in text.md |
+| f | focal length |  | 6.84 | mm | 0.0274 | printed | lens table of Embodiment 300 in text.md |
+| f_element1 | focal length of element 1 in air |  | 2.687 | mm | 0.0215 | printed | lens table of Embodiment 300 in text.md |
+| f_element2 | focal length of element 2 in air |  | -6.016 | mm | 0.0481 | printed | lens table of Embodiment 300 in text.md |
+| f_element3 | focal length of element 3 in air |  | -6.777 | mm | 0.0542 | printed | lens table of Embodiment 300 in text.md |
+| f_element4 | focal length of element 4 in air |  | 8.026 | mm | 0.0642 | printed | lens table of Embodiment 300 in text.md |
+| f_element5 | focal length of element 5 in air |  | -5.09 | mm | 0.0407 | printed | lens table of Embodiment 300 in text.md |
 
 ## Printed but not compared
 

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 7.75 to 158.92
 - f_number: 1.97 to 2.69
-- half_field_deg: not given
+- half_field_deg: 35.37 to 1.98
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by CANON KABUSHIKI KAISHA from the patent "Zoom lens and image pickup apparatus having
 the same". It has 25 elements and 2 aspheric surfaces. The focal length is 7.75 to 158.92 mm at
-f/1.97 to 2.69. The table gives 2 positions.
+f/1.97 to 2.69, with a half field of 35.37 to 1.98 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -32,15 +32,15 @@ f/1.97 to 2.69. The table gives 2 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 29 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 29.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d16 | d25 | d28 | d49 |
 |---|---|---|---|---|---|---|---|
-| 1 | 7.75 | 1.97 | not given | 2.54 | 52.94 | 4.85 | 8.561315 |
-| 2 | 158.92 | 2.69 | not given | 53.69 | 5.33 | 1.3 | 8.589566 |
+| 1 | 7.75 | 1.97 | 35.37 | 2.54 | 52.94 | 4.85 | 8.561315 |
+| 2 | 158.92 | 2.69 | 1.98 | 53.69 | 5.33 | 1.3 | 8.589566 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -100,15 +100,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 17 | -1423.17 | -1.70244E-05 | 2.42691E-05 | -8.87838E-07 | 2.07125E-08 | 3.54916E-09 | -2.99279E-10 | -2.03856E-11 |
-| 22 | 1.16467 | 1.52428E-05 | 4.03194E-10 | 6.95654E-07 | -6.72369E-08 | 3.41581E-09 | -6.80698E-10 | 1.2615E-10 |
-
-| surface | A10 | A11 | A12 |
-|---|---|---|---|
-| 17 | 1.82448E-12 | 6.48534E-14 | -5.10871E-15 |
-| 22 | -1.01218E-12 | -1.04016E-12 | 6.22703E-14 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 17 | -1423.17 | -1.70244E-05 | 2.42691E-05 | -8.87838E-07 | 2.07125E-08 | 3.54916E-09 | -2.99279E-10 | -2.03856E-11 | 1.82448E-12 | 6.48534E-14 | -5.10871E-15 |
+| 22 | 1.16467 | 1.52428E-05 | 4.03194E-10 | 6.95654E-07 | -6.72369E-08 | 3.41581E-09 | -6.80698E-10 | 1.2615E-10 | -1.01218E-12 | -1.04016E-12 | 6.22703E-14 |
 
 ## Expected results
 

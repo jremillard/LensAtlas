@@ -1,4 +1,4 @@
-# Zoom lens, 18 elements, 14.56 to 240.001 mm, f/3.64 to 6.55
+# Zoom lens, 18 elements, 14.56 to 240.0006 mm, f/3.64034 to 6.55286
 
 - lens: US9398201B2/embodiment-4
 - source: US9398201B2
@@ -9,9 +9,9 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 14.56 to 240.001
-- f_number: 3.64 to 6.55
-- half_field_deg: 39.64 to 2.56
+- focal_length_mm: 14.56 to 240.0006
+- f_number: 3.64034 to 6.55286
+- half_field_deg: 39.6355 to 2.5618
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Zoom lens
 system, interchangeable lens apparatus and camera system". It has 18 elements and 3 aspheric
-surfaces. The focal length is 14.56 to 240.001 mm at f/3.64 to 6.55, with a half field of 39.64 to
-2.56 degrees. The table gives 3 positions.
+surfaces. The focal length is 14.56 to 240.0006 mm at f/3.64034 to 6.55286, with a half field of
+39.6355 to 2.5618 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,7 +33,7 @@ surfaces. The focal length is 14.56 to 240.001 mm at f/3.64 to 6.55, with a half
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 14 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.

@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.16
 - f_number: 2.3
-- half_field_deg: not given
+- half_field_deg: 35.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens composed of five optical
-elements". It has 4 elements and 10 aspheric surfaces. The focal length is 3.16 mm at f/2.3.
+elements". It has 4 elements and 10 aspheric surfaces. The focal length is 3.16 mm at f/2.3, with a
+half field of 35.8 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ elements". It has 4 elements and 10 aspheric surfaces. The focal length is 3.16 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 35.8 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

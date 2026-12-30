@@ -1,8 +1,8 @@
 # Wide-angle lens, 9 elements, 5.74 mm, f/2.2
 
-- lens: US9709778B2/table-1
+- lens: US9709778B2/example-1
 - source: US9709778B2
-- example: Table 1, in text.md
+- example: Example 1, in text.md
 - type: wide-angle lens
 - elements: 9
 - surfaces: sphere, even asphere
@@ -33,7 +33,7 @@ mm at f/2.2, with a half field of 45.7 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.2 behind surface 9, the middle of the space.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 45.7 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -50,7 +50,7 @@ mm at f/2.2, with a half field of 45.7 degrees.
 | 6 | -14.203 | 0.166 | air | asphere |
 | 7 | -11.797 | 3 | 1.53172 / 48.84 | element 4 |
 | 8 | 8.032 | 0.4998 | air |  |
-| 9 | 9 | 0.4 | air |  |
+| 9 | infinity | 0.4 | air |  |
 | 10 | 8.2024 | 3.2 | 1.497 / 81.54 | element 5 |
 | 11 | -8.2024 | 0.1 | air |  |
 | 12 | -1721.5094 | 3.7326 | 1.497 / 81.54 | element 6 |
@@ -66,15 +66,15 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 5 | -63.350889 | 9.6949517E-04 | -3.2954332E-05 | 1.1950989E-06 | 1.1327541E-07 |
-| 6 | 6.9874619 | -5.2068302E-05 | 3.1563654E-05 | -3.1738709E-06 | 2.7159277E-07 |
+| 5 | -62.350889 | 9.6949517E-04 | -3.2954332E-05 | 1.1950989E-06 | 1.1327541E-07 |
+| 6 | 7.9874619 | -5.2068302E-05 | 3.1563654E-05 | -3.1738709E-06 | 2.7159277E-07 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.74 | mm | 0.023 | printed | lens table of Table 1 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 9.67 | mm | 0.0387 | printed | lens table of Table 1 in text.md |
+| f | focal length |  | 5.74 | mm | 0.023 | printed | lens table of Example 1 in text.md |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 9.67 | mm | 0.0387 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -85,3 +85,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- K: the patent prints KA, which is K + 1.

@@ -31,7 +31,7 @@ elements and 2 aspheric surfaces. The focal length is 4.64 mm.
 ## System
 
 - Object at infinity.
-- Stop: 0.25 behind surface 4, the middle of the space.
+- Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

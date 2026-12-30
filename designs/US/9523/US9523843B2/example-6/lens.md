@@ -1,8 +1,8 @@
 # Zoom lens, 21 elements, 18.561 to 291.425 mm, f/3.58 to 5.81
 
-- lens: US9523843B2/embodiment-3-lens-table-8
+- lens: US9523843B2/example-6
 - source: US9523843B2
-- example: Embodiment 3 lens table 8, in text.md
+- example: Example 6, in text.md
 - type: zoom lens
 - elements: 21
 - surfaces: sphere, even asphere
@@ -99,9 +99,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 18.5606 | mm | 0.0742 | printed | lens table of Embodiment 3 lens table 8 in text.md |
-| f_2 | focal length | position 2 | 104.651 | mm | 0.419 | printed | lens table of Embodiment 3 lens table 8 in text.md |
-| f_3 | focal length | position 3 | 291.425 | mm | 1.17 | printed | lens table of Embodiment 3 lens table 8 in text.md |
+| f_1 | focal length | position 1 | 18.5606 | mm | 0.0742 | printed | lens table of Example 6 in text.md |
+| f_2 | focal length | position 2 | 104.651 | mm | 0.419 | printed | lens table of Example 6 in text.md |
+| f_3 | focal length | position 3 | 291.425 | mm | 1.17 | printed | lens table of Example 6 in text.md |
 
 ## Printed but not compared
 
