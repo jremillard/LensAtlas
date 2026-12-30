@@ -19,22 +19,22 @@ There are **32,478 lenses** from 7,819 sources.
 
 | use | lenses | no aspheres | aspheric | elements | focal length (mm) |
 |---|---:|---:|---:|---|---|
-| **Phone and other miniature cameras** | 5,269 | 2 | 5,267 | 1 to 11 | 0.56 to 30 |
+| **Phone and other miniature cameras** | 5,273 | 2 | 5,271 | 1 to 11 | 0.56 to 30 |
 | &emsp;1 to 3 elements | 331 | 0 | 331 | 1 to 3 | 0.56 to 8.2 |
-| &emsp;4 elements | 645 | 0 | 645 | 4 | 0.81 to 30 |
+| &emsp;4 elements | 649 | 0 | 649 | 4 | 0.81 to 30 |
 | &emsp;5 elements | 1,484 | 0 | 1,484 | 5 | 0.94 to 10 |
 | &emsp;6 elements | 1,489 | 2 | 1,487 | 6 | 0.84 to 25 |
 | &emsp;7 elements | 823 | 0 | 823 | 7 | 1.5 to 9.6 |
 | &emsp;8 elements or more | 497 | 0 | 497 | 8 to 11 | 2.2 to 10 |
-| **Zoom lenses for cameras** | 10,644 | 2,769 | 7,875 | 1 to 37 | 0.27 to 2,945 |
-| &emsp;up to 3x | 5,293 | 1,760 | 3,533 | 1 to 32 | 0.47 to 1,700 |
+| **Zoom lenses for cameras** | 10,639 | 2,764 | 7,875 | 1 to 37 | 0.27 to 2,945 |
+| &emsp;up to 3x | 5,288 | 1,755 | 3,533 | 1 to 32 | 0.47 to 1,700 |
 | &emsp;3x to 6x | 2,654 | 601 | 2,053 | 3 to 30 | 0.4 to 980 |
 | &emsp;6x to 12x | 1,419 | 151 | 1,268 | 5 to 34 | 0.27 to 968 |
 | &emsp;over 12x | 1,278 | 257 | 1,021 | 7 to 37 | 0.73 to 2,945 |
-| **Camera lenses, normal field** | 4,404 | 2,205 | 2,199 | 1 to 45 | 0.12 to 3,000 |
+| **Camera lenses, normal field** | 4,405 | 2,210 | 2,195 | 1 to 45 | 0.12 to 3,000 |
 | &emsp;F-number not given | 226 | 116 | 110 | 1 to 23 | 1 to 250 |
 | &emsp;f/2 or faster | 1,625 | 785 | 840 | 2 to 32 | 0.12 to 300 |
-| &emsp;f/2 to f/4 | 2,035 | 979 | 1,056 | 1 to 37 | 0.19 to 400 |
+| &emsp;f/2 to f/4 | 2,036 | 984 | 1,052 | 1 to 37 | 0.19 to 400 |
 | &emsp;slower than f/4 | 518 | 325 | 193 | 1 to 45 | 1 to 3,000 |
 | **Wide-angle and fisheye** | 2,614 | 330 | 2,284 | 2 to 30 | 0.19 to 194 |
 | &emsp;full field 90 to 120 degrees | 1,507 | 125 | 1,382 | 2 to 30 | 0.19 to 194 |
