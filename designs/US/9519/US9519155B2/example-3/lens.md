@@ -34,7 +34,7 @@ manufacturing the optical system". It has 13 elements and one aspheric surface. 
 - Object at infinity.
 - Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d12 | d18 | d23 |
@@ -97,6 +97,8 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- A4 of surface 3: the patent prints 2.71636e-05. With that number rays don't focus. With the
-  opposite sign they do, at all positions, so the printed number is a misprint and -2.71636e-05 is
-  used.
+- The table prints a back focus of 54.0 mm for position 2. The lens gives 51.7 mm, and the printed
+  total length of 121.9 mm less the other spaces gives 51.8 mm too, so 54.0 is a misprint. It is not
+  used here.
+- A4 of surface 3 is printed as 2.71636E-05. With that number rays don't focus at positions 2 and 3;
+  with the opposite sign the blur is five to ten times smaller, so -2.71636E-05 is used here.

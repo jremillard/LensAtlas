@@ -7,7 +7,7 @@
 - elements: 14
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 2
 - object: infinity
 - focal_length_mm: 34
 - f_number: 1.44
@@ -19,7 +19,7 @@
 
 A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system and image pickup apparatus".
 It has 14 elements and 2 aspheric surfaces. The focal length is 34 mm at f/1.44, with a half field
-of 30.34 degrees.
+of 30.34 degrees. The table gives 2 positions.
 
 ## Conventions
 
@@ -31,11 +31,18 @@ of 30.34 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Object: see the table.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 30.34 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | object distance | d9 | d11 | d12 | d19 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 34 | 1.44 | 30.34 | infinity | 2.25 | 11.29 | 8.92 | 2 |
+| 2 | not given | not given | not given | 149.71 | 6.43 | 7.11 | 4.67 | 6.25 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,17 +56,17 @@ of 30.34 degrees.
 | 6 | -27.661 | 1.3 | 1.85478 / 24.8 | element 4 |
 | 7 | -54.624 | 0.19 | air |  |
 | 8 | 52.026 | 5.07 | 2.00069 / 25.5 | element 5 |
-| 9 | -946.627 | 2.25 | air |  |
+| 9 | -946.627 | d9 | air |  |
 | 10 | 95.124 | 1.5 | 1.77047 / 29.7 | element 6 |
-| 11 | 47.562 | 11.29 | air |  |
-| 12 | infinity | 8.92 | air | stop |
+| 11 | 47.562 | d11 | air |  |
+| 12 | infinity | d12 | air | stop |
 | 13 | -28.511 | 5.23 | 1.497 / 81.5 | element 7 |
 | 14 | -17.984 | 1 | 1.77047 / 29.7 | element 8 |
 | 15 | -246.706 | 2.42 | air |  |
 | 16 | 66.332 | 7.83 | 1.497 / 81.5 | element 9 |
 | 17 | -31.411 | 0.19 | air |  |
 | 18 | 171.715 | 5.5 | 1.854 / 40.4 | element 10, asphere |
-| 19 | -50.789 | 2 | air | asphere |
+| 19 | -50.789 | d19 | air | asphere |
 | 20 | 93.764 | 9.02 | 1.788 / 47.4 | element 11 |
 | 21 | -29.378 | 1.25 | 1.77047 / 29.7 | element 12 |
 | 22 | 36.043 | 8.36 | air |  |
@@ -80,8 +87,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 34 | mm | 0.136 | printed | lens table of Example 5 in text.md |
-| bf | paraxial focus from the last surface with power |  | 15.5 | mm | 0.062 | printed | lens table of Example 5 in text.md |
+| f_1 | focal length | position 1 | 34 | mm | 0.5 | printed | lens table of Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -92,5 +98,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 9, 11, 12, 19 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.
+- The patent prints -280 for the near object. Counted from surface 1 the image would be 2.9 mm off;
+  counted from the image plane, 130.29 mm behind surface 1, it falls on the printed plane. So the
+  object is 149.71 mm in front of surface 1.

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.7 to 188
 - f_number: 3.55 to 6.91
-- half_field_deg: 2
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Optical system, imaging apparatus and method for
 manufacturing the optical system". It has 17 elements and 2 aspheric surfaces. The focal length is
-18.7 to 188 mm at f/3.55 to 6.91, with a half field of 2 degrees. The table gives 3 positions.
+18.7 to 188 mm at f/3.55 to 6.91. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,14 +35,14 @@ manufacturing the optical system". It has 17 elements and 2 aspheric surfaces. T
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d26 | d32 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 18.7 | 3.55 | 2 | 1 | 23.9 | 0.9 | 1.8 | 38.651766 |
+| 1 | 18.7 | 3.55 | not given | 1 | 23.9 | 0.9 | 1.8 | 38.651766 |
 | 2 | 70 | 5.39 | not given | 36 | 8.3 | 0.9 | 1.8 | 72.235794 |
-| 3 | 188 | 6.91 | not given | 56.8 | 1 | 1.9 | 2.3 | 98.476192 |
+| 3 | 188 | 6.91 | not given | 57.3 | 1 | 1.9 | 2.3 | 96.829775 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -109,3 +109,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 187.216). The
   patent means something else, or the number was misread.
+- Space 5 of position 3 is printed as 56.8, the same number as in example 5. With it the focal
+  length is 187.2 mm instead of 188 and the back focus 98.5 instead of 96.6 mm, and the spaces do
+  not add up to the printed total length of 222.5 mm. With 57.3 all three fit, so 57.3 is used here.

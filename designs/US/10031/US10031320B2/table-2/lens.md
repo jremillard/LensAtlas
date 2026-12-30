@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 4 mm, f/1
+# Miniature camera lens, 6 elements, 4 mm, f/1.869
 
 - lens: US10031320B2/table-2
 - source: US10031320B2
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4
-- f_number: not given
-- half_field_deg: not given
+- f_number: 1.869
+- half_field_deg: 33.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Optical camera lens". It has
-6 elements and 12 aspheric surfaces. The focal length is 4 mm.
+6 elements and 12 aspheric surfaces. The focal length is 4 mm at f/1.869, with a half field of 33.2
+degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Optical c
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Stop: 0.254 behind surface 1, as printed in the patent.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 33.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -77,6 +78,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 4 | mm | 0.051 | printed | lens table of Table 2 in text.md |
+| ih | image height of the chief ray, magnitude | 33.2 deg | 2.619 | mm | 0.0786 | printed | lens table of Table 2 in text.md |
 
 ## Printed but not compared
 
@@ -87,4 +89,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The patent prints no F-number.
+- The F-number is the one the patent names for the invention as a whole, not next to the table.

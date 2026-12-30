@@ -1,25 +1,25 @@
-# Camera lens, 11 elements, 1.384 mm, f/1.97
+# Wide-angle lens, 11 elements, 1.384 mm, f/1.97092
 
 - lens: US9632290B2/example-1
 - source: US9632290B2
 - example: Example 1, in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 11
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1.384
-- f_number: 1.97
-- half_field_deg: not given
+- f_number: 1.97092
+- half_field_deg: 94
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent "Wide-angle
-lens system and imaging apparatus". It has 11 elements and 4 aspheric surfaces. The focal length is
-1.384 mm at f/1.97.
+A wide-angle lens by PANASONIC INTELLECTUAL PROPERTY MANAGEMENT CO., LTD. from the patent
+"Wide-angle lens system and imaging apparatus". It has 11 elements and 4 aspheric surfaces. The
+focal length is 1.384 mm at f/1.97092, with a half field of 94 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ lens system and imaging apparatus". It has 11 elements and 4 aspheric surfaces. 
 ## System
 
 - Object at infinity.
-- Stop: 0.67735 behind surface 8, the middle of the space.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 94 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -49,7 +49,7 @@ lens system and imaging apparatus". It has 11 elements and 4 aspheric surfaces. 
 | 6 | 5.5951 | 1.4555 | air | asphere |
 | 7 | 7.8314 | 1.4979 | 1.94595 / 18 | element 4 |
 | 8 | -12.6215 | 1.3547 | air |  |
-| 9 | infinity | 0.5 | air |  |
+| 9 | infinity | 0.5 | air | stop |
 | 10 | -42.1331 | 0.7 | 1.94595 / 18 | element 5 |
 | 11 | 4.4045 | 0.01 | 1.56732 / 42.8 | element 6 |
 | 12 | 4.4045 | 1.6019 | 1.497 / 81.6 | element 7 |

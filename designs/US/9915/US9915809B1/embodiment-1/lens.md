@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.852 mm, f/1
+# Miniature camera lens, 5 elements, 3.852 mm, f/2.082
 
 - lens: US9915809B1/embodiment-1
 - source: US9915809B1
@@ -10,15 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.852
-- f_number: 2.08
-- half_field_deg: not given
+- f_number: 2.082
+- half_field_deg: 39.985
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Optical camera lens". It has
-5 elements and 10 aspheric surfaces. The focal length is 3.852 mm at f/2.08.
+5 elements and 10 aspheric surfaces. The focal length is 3.852 mm at f/2.082, with a half field of
+39.985 degrees.
 
 ## Conventions
 
@@ -31,9 +32,9 @@ A miniature camera lens by AAC TECHNOLOGIES PTE. LTD. from the patent "Optical c
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.267 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 39.985 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -73,6 +74,7 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.852 | mm | 0.0154 | printed | lens table of Embodiment 1 in text.md |
+| ih | image height of the chief ray, magnitude | 39.985 deg | 3.261 | mm | 0.0978 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -83,5 +85,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- F-number: the patent prints the entrance pupil diameter, 1.85 mm. The focal length divided by it
-  is 2.08.
+- The F-number is the one the patent names for the invention as a whole, not next to the table.

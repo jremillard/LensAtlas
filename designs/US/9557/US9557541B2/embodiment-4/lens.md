@@ -32,7 +32,7 @@ f/1.47 to 3.8, with a half field of 34.2 to 1.38 degrees. The table gives 3 posi
 ## System
 
 - Object at infinity.
-- Stop: 0.175 behind surface 15, the middle of the space.
+- Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -63,7 +63,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 12 | 15.23 | 3.52 | 1.84666 / 23.78 | element 7 |
 | 13 | -15.23 | 0.6 | 1.7725 / 49.62 | element 8 |
 | 14 | 40.337 | d14 | air |  |
-| 15 | 15 | 0.35 | air |  |
+| 15 | infinity | 0.35 | air | stop |
 | 16 | 11.975 | 3.79 | 1.68997 / 53 | element 9, asphere |
 | 17 | -88.107 | 0.15 | air |  |
 | 18 | 14.11 | 1.83 | 1.58913 / 61.25 | element 10 |

@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 4 elements, 3.826 mm, f/2.8
+# Miniature camera lens, 4 elements, 3.826 mm, f/2.8
 
 - lens: US8400553B2/example-1
 - source: US8400553B2
 - example: Example 1, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 4
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 3.826
 - f_number: 2.8
-- half_field_deg: not given
+- half_field_deg: 36.15
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Panasonic Corporation from the patent "Image pickup lens and
-image pickup device using the same". It has 4 elements and 8 aspheric surfaces. The focal length is
-3.826 mm at f/2.8.
+A miniature camera lens by Panasonic Corporation from the patent "Image pickup lens and image pickup
+device using the same". It has 4 elements and 8 aspheric surfaces. The focal length is 3.826 mm at
+f/2.8, with a half field of 36.15 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ image pickup device using the same". It has 4 elements and 8 aspheric surfaces. 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 36.15 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

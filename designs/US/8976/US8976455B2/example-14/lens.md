@@ -1,4 +1,4 @@
-# Projection lens, 18 elements, 10 mm, f/2.48
+# Projection lens, 18 elements, 10 to 16.4 mm, f/2.48
 
 - lens: US8976455B2/example-14
 - source: US8976455B2
@@ -7,11 +7,11 @@
 - elements: 18
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 10
+- focal_length_mm: 10 to 16.4
 - f_number: 2.48
-- half_field_deg: 27.6
+- half_field_deg: 27.6 to 17.6
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A projection lens by Fujifilm Corporation from the patent "Variable-magnification projection optical
 system and projection display device". It has 18 elements with spherical surfaces only. The focal
-length is 10 mm at f/2.48, with a half field of 27.6 degrees.
+length is 10 to 16.4 mm at f/2.48, with a half field of 27.6 to 17.6 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,8 +33,16 @@ length is 10 mm at f/2.48, with a half field of 27.6 degrees.
 - Object at infinity.
 - Stop: surface 22.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 27.6 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d11 | d15 | d21 | d39 |
+|---|---|---|---|---|---|---|---|
+| 1 | 10 | 2.48 | 27.6 | 29.0713 | 4.2253 | 2.588 | 0.002204 |
+| 2 | 12.81 | 2.48 | not given | 20.5109 | 0.9012 | 14.4725 | 0.004257 |
+| 3 | 16.4 | 2.48 | 17.6 | 8.4379 | 0.3626 | 27.0842 | 0.004789 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,17 +58,17 @@ length is 10 mm at f/2.48, with a half field of 27.6 degrees.
 | 8 | 55.4508 | 1.4132 | air |  |
 | 9 | 40.3543 | 0.792 | 1.80518 / 25.42 | element 5 |
 | 10 | 22.1112 | 5.7069 | 1.7859 / 44.2 | element 6 |
-| 11 | -29.109 | 29.0713 | air |  |
+| 11 | -29.109 | d11 | air |  |
 | 12 | -14.2649 | 0.8034 | 1.7725 / 49.6 | element 7 |
 | 13 | -74.5529 | 0.7234 | air |  |
 | 14 | -40.2855 | 3.6185 | 1.60342 / 38.03 | element 8 |
-| 15 | -14.8838 | 4.2253 | air |  |
+| 15 | -14.8838 | d15 | air |  |
 | 16 | -325.3959 | 3.8751 | 1.497 / 81.54 | element 9 |
 | 17 | -20.6531 | 0.2041 | air |  |
 | 18 | -23.0649 | 0.8734 | 1.80518 / 25.42 | element 10 |
 | 19 | -50.0925 | 0.1294 | air |  |
 | 20 | 63.5801 | 2.1786 | 1.6968 / 55.53 | element 11 |
-| 21 | -70.4492 | 2.588 | air |  |
+| 21 | -70.4492 | d21 | air |  |
 | 22 | infinity | 0.1739 | air | stop |
 | 23 | -39.1251 | 0.5183 | 1.48749 / 70.23 | element 12 |
 | 24 | 23.1781 | 6.4538 | air |  |
@@ -77,7 +86,7 @@ length is 10 mm at f/2.48, with a half field of 27.6 degrees.
 | 36 | -20.6709 | 5.6825 | air |  |
 | 37 | infinity | 30.192 | 1.51633 / 64.14 |  |
 | 38 | infinity | 0.7775 | 1.50847 / 61.19 |  |
-| 39 | infinity | 0.002204 | air | to the image |
+| 39 | infinity | d39 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -85,7 +94,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10 | mm | 0.051 | printed | lens table of Example 14 in text.md |
+| f_1 | focal length | position 1 | 10 | mm | 0.04 | printed | lens table of Example 14 in text.md |
+| f_2 | focal length | position 2 | 12.81 | mm | 0.0512 | printed | lens table of Example 14 in text.md |
+| f_3 | focal length | position 3 | 16.4 | mm | 0.0656 | printed | lens table of Example 14 in text.md |
 
 ## Printed but not compared
 
@@ -96,5 +107,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 11, 15, 21 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

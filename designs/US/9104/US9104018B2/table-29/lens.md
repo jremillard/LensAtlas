@@ -1,25 +1,25 @@
-# Camera lens, 4 elements, 3.6 mm
+# Wide-angle lens, 4 elements, 3.6 mm, f/1.2
 
 - lens: US9104018B2/table-29
 - source: US9104018B2
 - example: Table 29, in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.6
-- f_number: not given
-- half_field_deg: 31.25
+- f_number: 1.2
+- half_field_deg: 60
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by Canon Kabushiki Kaisha from the patent "Imaging apparatus having a curved image
-surface". It has 4 elements with spherical surfaces only. The focal length is 3.6 mm, with a half
-field of 31.25 degrees.
+A wide-angle lens by Canon Kabushiki Kaisha from the patent "Imaging apparatus having a curved image
+surface". It has 4 elements with spherical surfaces only. The focal length is 3.6 mm at f/1.2, with
+a half field of 60 degrees.
 
 ## Conventions
 
@@ -31,8 +31,8 @@ field of 31.25 degrees.
 
 - Object at infinity.
 - Stop: surface 4.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 31.25 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 60 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

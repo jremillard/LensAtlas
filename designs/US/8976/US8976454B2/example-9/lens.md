@@ -1,4 +1,4 @@
-# Projection lens, 18 elements, 10 mm, f/2.5
+# Projection lens, 18 elements, 10 to 16.4 mm, f/2.5
 
 - lens: US8976454B2/example-9
 - source: US8976454B2
@@ -7,11 +7,11 @@
 - elements: 18
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 10
+- focal_length_mm: 10 to 16.4
 - f_number: 2.5
-- half_field_deg: 25.3
+- half_field_deg: 25.3 to 16
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A projection lens by Fujifilm Corporation from the patent "Variable-magnification projection optical
 system and projection display device". It has 18 elements with spherical surfaces only. The focal
-length is 10 mm at f/2.5, with a half field of 25.3 degrees.
+length is 10 to 16.4 mm at f/2.5, with a half field of 25.3 to 16 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,8 +33,16 @@ length is 10 mm at f/2.5, with a half field of 25.3 degrees.
 - Object at infinity.
 - Stop: surface 22.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 25.3 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d11 | d13 | d15 | d21 | d39 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 10 | 2.5 | 25.3 | 21.6386 | 2.5044 | 11.7104 | 0.3897 | 0.003441 |
+| 2 | 12.81 | 2.5 | not given | 12.3787 | 2.0625 | 9.3345 | 12.4674 | -0.009475 |
+| 3 | 16.4 | 2.5 | 16 | 3.532 | 2.0484 | 5.714 | 24.9486 | -0.027255 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,17 +58,17 @@ length is 10 mm at f/2.5, with a half field of 25.3 degrees.
 | 8 | 48.6226 | 2.9822 | air |  |
 | 9 | -73.607 | 0.7971 | 1.48749 / 70.23 | element 5 |
 | 10 | 62.6373 | 3.7971 | 1.8061 / 33.27 | element 6 |
-| 11 | -27.1619 | 21.6386 | air |  |
+| 11 | -27.1619 | d11 | air |  |
 | 12 | -21.3014 | 0.8085 | 1.48749 / 70.23 | element 7 |
-| 13 | 42.5918 | 2.5044 | air |  |
+| 13 | 42.5918 | d13 | air |  |
 | 14 | 55.207 | 6.9495 | 1.7859 / 44.2 | element 8 |
-| 15 | -34.1978 | 11.7104 | air |  |
+| 15 | -34.1978 | d15 | air |  |
 | 16 | 199.8885 | 3.261 | 1.51633 / 64.1 | element 9 |
 | 17 | -30.1092 | 0.1304 | air |  |
 | 18 | -28.275 | 0.879 | 1.7552 / 27.51 | element 10 |
 | 19 | -182.1918 | 3.4555 | air |  |
 | 20 | 91.3653 | 3.2603 | 1.497 / 81.54 | element 11 |
-| 21 | -43.7151 | 0.3897 | air |  |
+| 21 | -43.7151 | d21 | air |  |
 | 22 | infinity | 3.8397 | air | stop |
 | 23 | -30.5677 | 0.5216 | 1.51633 / 64.14 | element 12 |
 | 24 | 12.1529 | 0.1454 | air |  |
@@ -77,7 +86,7 @@ length is 10 mm at f/2.5, with a half field of 25.3 degrees.
 | 36 | -312.5146 | 5.7148 | air |  |
 | 37 | infinity | 30.3856 | 1.51633 / 64.14 |  |
 | 38 | infinity | 0.7825 | 1.50847 / 61.19 |  |
-| 39 | infinity | 0.003441 | air | to the image |
+| 39 | infinity | d39 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -85,7 +94,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10 | mm | 0.051 | printed | lens table of Example 9 in text.md |
+| f_1 | focal length | position 1 | 10 | mm | 0.04 | printed | lens table of Example 9 in text.md |
+| f_2 | focal length | position 2 | 12.81 | mm | 0.0512 | printed | lens table of Example 9 in text.md |
+| f_3 | focal length | position 3 | 16.4 | mm | 0.0656 | printed | lens table of Example 9 in text.md |
 
 ## Printed but not compared
 
@@ -96,5 +107,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 11, 13, 15, 21 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

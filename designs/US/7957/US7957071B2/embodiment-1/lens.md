@@ -1,8 +1,8 @@
 # Zoom lens, 7 elements, 5 to 20.04 mm, f/2.6 to 6.1
 
-- lens: US7957071B2/table-1
+- lens: US7957071B2/embodiment-1
 - source: US7957071B2
-- example: Table 1, in text.md
+- example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 7
 - surfaces: sphere, even asphere
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5 to 20.04
 - f_number: 2.6 to 6.1
-- half_field_deg: not given
+- half_field_deg: 41.4 to 11.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Hoya Corporation from the patent "Focus adjustment method of zoom lens system". It
-has 7 elements and 6 aspheric surfaces. The focal length is 5 to 20.04 mm at f/2.6 to 6.1. The table
-gives 3 positions.
+has 7 elements and 6 aspheric surfaces. The focal length is 5 to 20.04 mm at f/2.6 to 6.1, with a
+half field of 41.4 to 11.5 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,16 +32,16 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: behind surface 6, at the distance s6 in the table, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d6 | d11 | d13 | d17 |
-|---|---|---|---|---|---|---|---|
-| 1 | 5 | 2.6 | not given | 17.02 | 4.17 | 2.43 | 0.587966 |
-| 2 | 9.8 | 3.7 | not given | 7.06 | 9.83 | 2.09 | 0.589322 |
-| 3 | 20.04 | 6.1 | not given | 1.83 | 20.87 | 1.2 | 0.589927 |
+| position | focal length | F-number | half field (deg) | s6 | d6 | d11 | d13 | d17 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 5 | 2.6 | 41.4 | 16.42 | 17.02 | 4.17 | 2.43 | 0.587966 |
+| 2 | 9.8 | 3.7 | 22.6 | 6.46 | 7.06 | 9.83 | 2.09 | 0.589322 |
+| 3 | 20.04 | 6.1 | 11.5 | 1.23 | 1.83 | 20.87 | 1.2 | 0.589927 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -69,25 +69,25 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 3 | -1 | -1.2295E-03 | 4.8935E-05 | -6.0367E-07 |
-| 4 | -1 | -1.3418E-03 | 5.2036E-05 | -7.6764E-07 |
-| 7 | -1 | 1.3222E-05 | 1.3088E-05 | -1.2846E-06 |
-| 8 | -1 | 1.2167E-04 | 1.4282E-05 | -1.5874E-06 |
-| 12 | -1 | -8.4756E-05 | 4.8311E-05 | -4.4751E-07 |
-| 13 | -1 | 2.4053E-04 | 3.4834E-05 | 8.0658E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 3 | -1 | -1.2295E-03 | 4.8935E-05 | -6.0367E-07 |  |
+| 4 | -1 | -1.3418E-03 | 5.2036E-05 | -7.6764E-07 | 9.22E-10 |
+| 7 | -1 | 1.3222E-05 | 1.3088E-05 | -1.2846E-06 |  |
+| 8 | -1 | 1.2167E-04 | 1.4282E-05 | -1.5874E-06 |  |
+| 12 | -1 | -8.4756E-05 | 4.8311E-05 | -4.4751E-07 |  |
+| 13 | -1 | 2.4053E-04 | 3.4834E-05 | 8.0658E-07 | -3.2142E-08 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 5 | mm | 0.051 | printed | lens table of Table 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.59 | mm | 0.006 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 9.8 | mm | 0.051 | printed | lens table of Table 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.59 | mm | 0.006 | printed | lens table of Table 1 in text.md |
-| f_3 | focal length | position 3 | 20.04 | mm | 0.0802 | printed | lens table of Table 1 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.59 | mm | 0.01 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 5 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 0.59 | mm | 0.006 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 9.8 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 0.59 | mm | 0.006 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 20.04 | mm | 0.0802 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 0.59 | mm | 0.01 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -98,3 +98,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it 0.6 mm in front of surface 7. s6 in the table is d6 less 0.6 mm.

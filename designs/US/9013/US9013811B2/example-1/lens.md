@@ -32,7 +32,7 @@ same". It has 4 elements and 4 aspheric surfaces. The focal length is 6.414 mm.
 ## System
 
 - Object at infinity.
-- Stop: surface 12.
+- Stop: surface 3.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -43,7 +43,7 @@ same". It has 4 elements and 4 aspheric surfaces. The focal length is 6.414 mm.
 |---|---|---|---|---|
 | 1 | 9.9999 | 2.783 | 1.58913 / 61.14 | element 1 |
 | 2 | 2.6452 | 1.35 | air |  |
-| 3 | infinity | 0.608 | air |  |
+| 3 | infinity | 0.608 | air | stop |
 | 4 | 12.31 | 5.032 | 1.755 / 52.32 | element 2 |
 | 5 | -4.9054 | 0.55 | air |  |
 | 6 | 12.9255 | 1.262 | 1.6336 / 23.59 | element 3, asphere |
@@ -52,7 +52,7 @@ same". It has 4 elements and 4 aspheric surfaces. The focal length is 6.414 mm.
 | 9 | -6.6457 | 5.7253 | air | asphere |
 | 10 | infinity | 0.5 | 1.5168 / 64.2 |  |
 | 11 | infinity | 0.5 | air |  |
-| 12 | infinity | 0.000002 | air | stop, to the image |
+| 12 | infinity | 0.000002 | air | , to the image |
 
 Materials are index / Abbe number.
 

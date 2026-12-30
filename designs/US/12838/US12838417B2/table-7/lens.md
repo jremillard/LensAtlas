@@ -1,4 +1,4 @@
-# Wide-angle lens, 6 elements, 2.26 mm, f/2.27
+# Wide-angle lens, 6 elements, 2.26 mm, f/2
 
 - lens: US12838417B2/table-7
 - source: US12838417B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 2.26
-- f_number: 2.27
+- f_number: 2
 - half_field_deg: 91
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A wide-angle lens by Young Optics Inc. from the patent "Low thermal-drift optical lens". It has 6
-elements and 4 aspheric surfaces. The focal length is 2.26 mm at f/2.27, with a half field of 91
+elements and 4 aspheric surfaces. The focal length is 2.26 mm at f/2, with a half field of 91
 degrees.
 
 ## Conventions

@@ -1,4 +1,4 @@
-# Camera lens, 7 elements, 18.34 mm
+# Camera lens, 7 elements, 18.32 mm, f/2.82
 
 - lens: US9104010B2/example-4
 - source: US9104010B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 18.34
-- f_number: not given
-- half_field_deg: 35
+- focal_length_mm: 18.32
+- f_number: 2.82
+- half_field_deg: 38.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by RICOH COMPANY, LTD. from the patent "Imaging lens, imaging apparatus, and
-information device". It has 7 elements and 2 aspheric surfaces. The focal length is 18.34 mm, with a
-half field of 35 degrees.
+information device". It has 7 elements and 2 aspheric surfaces. The focal length is 18.32 mm at
+f/2.82, with a half field of 38.2 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ half field of 35 degrees.
 
 - Object at infinity.
 - Stop: surface 8.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 35.0 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 38.2 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 18.34 | mm | 0.0734 | printed | lens table of Example 4 in text.md |
+| f | focal length |  | 18.32 | mm | 0.0733 | printed | lens table of Example 4 in text.md |
 
 ## Printed but not compared
 

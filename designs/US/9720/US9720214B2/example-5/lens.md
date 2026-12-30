@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 46.033 to 244.108 mm, f/4.5 to 5.8
+# Zoom lens, 14 elements, 46.033 to 244.108 mm, f/4.503 to 5.803
 
 - lens: US9720214B2/example-5
 - source: US9720214B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 46.033 to 244.108
-- f_number: 4.5 to 5.8
-- half_field_deg: 13.22 to 2.54
+- f_number: 4.503 to 5.803
+- half_field_deg: 13.221 to 2.537
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Konica Minolta, Inc. from the patent "Zoom lens system, imaging optical device, and
 digital apparatus". It has 14 elements and 3 aspheric surfaces. The focal length is 46.033 to
-244.108 mm at f/4.5 to 5.8, with a half field of 13.22 to 2.54 degrees. The table gives 3 positions.
+244.108 mm at f/4.503 to 5.803, with a half field of 13.221 to 2.537 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,7 +33,7 @@ digital apparatus". It has 14 elements and 3 aspheric surfaces. The focal length
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 10 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -78,11 +79,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 14 | 0 | -1.6918E-05 | -1.6655E-07 |
-| 15 | 0 | 3.2039E-05 | -1.3989E-07 |
-| 26 | 0 | -7.9128E-05 | -1.1801E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 14 | 0 | -1.6918E-05 | -1.6655E-07 | 3.7966e-09 | -4.1683e-11 |
+| 15 | 0 | 3.2039E-05 | -1.3989E-07 | 3.4015e-09 | -4.1795e-11 |
+| 26 | 0 | -7.9128E-05 | -1.1801E-07 | -5.6666e-09 | 4.5083e-11 |
 
 ## Expected results
 

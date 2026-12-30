@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 3.611 mm, f/2.44
+# Zoom lens, 13 elements, 3.61 to 147 mm, f/2.44 to 5.88
 
 - lens: US8493666B2/example-1
 - source: US8493666B2
@@ -7,19 +7,19 @@
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 3.611
-- f_number: 2.44
-- half_field_deg: 42.03
+- focal_length_mm: 3.61 to 147
+- f_number: 2.44 to 5.88
+- half_field_deg: 42.03 to 1.51
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus with
-zoom lens". It has 13 elements and 4 aspheric surfaces. The focal length is 3.611 mm at f/2.44, with
-a half field of 42.03 degrees.
+zoom lens". It has 13 elements and 4 aspheric surfaces. The focal length is 3.61 to 147 mm at f/2.44
+to 5.88, with a half field of 42.03 to 1.51 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,10 +32,18 @@ a half field of 42.03 degrees.
 ## System
 
 - Object at infinity.
-- Stop: 0.09 behind surface 3, the middle of the space.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 42.03 degrees.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | half field (deg) | d5 | d11 | d12 | d20 | d22 | d25 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 3.61 | 2.44 | 42.03 | 0.5 | 28.1 | 14.64 | 1.79 | 3.94 | 7.77 |
+| 2 | 12.74 | 3.73 | 16.92 | 18.88 | 10.78 | 1.53 | 5.13 | 5.39 | 15.2 |
+| 3 | 147 | 5.88 | 1.51 | 72.12 | 0.99 | 2.04 | 18 | 17.68 | 7.68 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -45,14 +53,14 @@ a half field of 42.03 degrees.
 | 2 | 56.017 | 6.4 | 1.59282 / 68.6 | element 2 |
 | 3 | -363.559 | 0.18 | air |  |
 | 4 | 47.435 | 3.1 | 1.59282 / 68.6 | element 3 |
-| 5 | 108.741 | 0.5 | air |  |
+| 5 | 108.741 | d5 | air |  |
 | 6 | 135.649 | 0.7 | 1.883 / 40.8 | element 4, asphere |
 | 7 | 8.307 | 6.08 | air | asphere |
 | 8 | -32.885 | 0.7 | 1.7725 / 49.6 | element 5 |
 | 9 | 27.488 | 0.2 | air |  |
 | 10 | 18.026 | 1.9 | 1.92286 / 18.9 | element 6 |
-| 11 | 121.04 | 28.1 | air |  |
-| 12 | infinity | 14.64 | air |  |
+| 11 | 121.04 | d11 | air |  |
+| 12 | infinity | d12 | air | stop |
 | 13 | 9.867 | 3.9 | 1.55332 / 71.7 | element 7, asphere |
 | 14 | -61.033 | 1.04 | air | asphere |
 | 15 | 45.528 | 0.6 | 1.64769 / 33.8 | element 8 |
@@ -60,12 +68,12 @@ a half field of 42.03 degrees.
 | 17 | 13.322 | 0.7 | 1.804 / 46.6 | element 9 |
 | 18 | 8.552 | 2.55 | 1.48749 / 70.2 | element 10 |
 | 19 | -25.961 | 0.3 | air |  |
-| 20 | infinity | 1.79 | air |  |
+| 20 | infinity | d20 | air |  |
 | 21 | 49.5 | 0.7 | 1.48749 / 70.2 | element 11 |
-| 22 | 16.154 | 3.94 | air |  |
+| 22 | 16.154 | d22 | air |  |
 | 23 | 18.82 | 2.65 | 1.7859 / 44.2 | element 12 |
 | 24 | -31.873 | 0.6 | 1.94595 / 18 | element 13 |
-| 25 | -356.488 | 7.77 | air |  |
+| 25 | -356.488 | d25 | air |  |
 | 26 | infinity | 0.8 | 1.51633 / 64.1 |  |
 | 27 | infinity | 1 | air | to the image |
 
@@ -82,8 +90,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.611 | mm | 0.0144 | printed | lens table of Example 1 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 1 | mm | 0.051 | printed | lens table of Example 1 in text.md |
+| f_1 | focal length | position 1 | 3.61 | mm | 0.0144 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 12.74 | mm | 0.051 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 147 | mm | 0.588 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 
@@ -94,5 +103,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 5, 11, 12, 20, 22, 25, 27 of the patent is variable. The lens is given at
-  one setting only, the first that the patent prints.

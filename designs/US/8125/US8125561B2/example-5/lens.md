@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 5.11 to 13.45
 - f_number: 3.42 to 4.78
-- half_field_deg: not given
+- half_field_deg: 33.24 to 12.735
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Olympus Corporation from the patent "Zooming optical system and electronic image
 pickup apparatus using the same". It has 9 elements and 7 aspheric surfaces. The focal length is
-5.11 to 13.45 mm at f/3.42 to 4.78. The table gives 3 positions.
+5.11 to 13.45 mm at f/3.42 to 4.78, with a half field of 33.24 to 12.735 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,16 +33,16 @@ pickup apparatus using the same". It has 9 elements and 7 aspheric surfaces. The
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d9 | d12 | d16 | d18 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 5.11 | 3.42 | not given | 0.2 | 5.34 | 3.56 | 1.41 | 1.5 |
-| 2 | 8.3 | 4.04 | not given | 2.86 | 2.68 | 2.31 | 1.31 | 2.85 |
-| 3 | 13.45 | 4.78 | not given | 5.31 | 0.23 | 1 | 1.19 | 4.27 |
+| 1 | 5.11 | 3.42 | 33.24 | 0.2 | 5.34 | 3.56 | 1.41 | 1.5 |
+| 2 | 8.3 | 4.04 | 20.21 | 2.86 | 2.68 | 2.31 | 1.31 | 2.85 |
+| 3 | 13.45 | 4.78 | 12.735 | 5.31 | 0.23 | 1 | 1.19 | 4.27 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -60,7 +61,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | 10.011 | d9 | air |  |
 | 10 | 13.324 | 0.66 | 1.53071 / 55.69 | element 5, asphere |
 | 11 | infinity | 0.3 | air |  |
-| 12 | infinity | d12 | air |  |
+| 12 | infinity | d12 | air | stop |
 | 13 | 3.184 | 2.21 | 1.497 / 81.54 | element 6, asphere |
 | 14 | -8.821 | 1.11 | air |  |
 | 15 | -60.233 | 1.2 | 1.82114 / 24.06 | element 7 |

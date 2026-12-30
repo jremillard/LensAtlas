@@ -1,39 +1,42 @@
-# Telephoto lens, 4 elements, 3.905 mm, f/2.4
+# Miniature camera lens, 4 elements, 3.905 mm, f/2.4
 
 - lens: US9268115B2/embodiment-1
 - source: US9268115B2
 - example: Embodiment 1, in text.md
-- type: telephoto lens
+- type: miniature camera lens
 - elements: 4
-- surfaces: even asphere
+- surfaces: sphere, even asphere, diffractive
 - materials: model glass
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.905
 - f_number: 2.4
-- half_field_deg: 4
+- half_field_deg: 36.4
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A telephoto lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 4 elements and 8
-aspheric surfaces. The focal length is 3.905 mm at f/2.4, with a half field of 4 degrees.
+A miniature camera lens by KANTATSU CO., LTD. from the patent "Imaging lens". It has 4 elements and
+8 aspheric surfaces. The focal length is 3.905 mm at f/2.4, with a half field of 36.4 degrees.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Index and Abbe number are at the e line (546.07 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
+- Diffractive surface: it adds the optical path φ(r) = C2 r² + C4 r⁴ + ... + C14 r¹⁴ in mm at the
+  design wavelength of 546.07 nm, first order. A negative C2 focuses. The patent prints B2 to B14 in
+  waves; the C here are B times 0.00054607 mm.
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 4.0 degrees.
+- Half field: 36.4 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -62,7 +65,13 @@ Materials are index / Abbe number.
 | 5 | 4.9274 | -2.953E-02 | -3.1755E-02 | 8.0141E-01 | -2.4276E+00 | 2.7718E+00 | -1.0642E+00 | -6.3964E-02 |
 | 6 | -4.3207 | -2.5991E-01 | 2.7078E-01 | -2.4949E-01 | 1.1441E-01 | -9.1844E-03 | -1.2703E-02 | 3.2086E-03 |
 | 7 | 0 | -1.28E-01 | 5.2785E-02 | -1.0838E-02 | 9.1658E-04 | 0 | 0 | 0 |
-| 8 | -8.0394 | -1.0743E-01 | 5.0631E-02 | -1.9469E-02 | 4.8916E-03 | 0 | 0 | 0 |
+| 8 | -8.0394 | -1.0743E-01 | 5.0631E-02 | -1.9469E-02 | 4.8916E-03 | -8.1099E-04 | 8.1033E-05 | -3.9354E-06 |
+
+Diffractive surface:
+
+| surface | C2 | C4 | C6 | C8 | C10 | C12 | C14 |
+|---|---|---|---|---|---|---|---|
+| 5 | 2.56391E-04 | -3.02763E-02 | 6.53919E-02 | 1.73366E-01 | -8.23747E-01 | 1.06538E+00 | -4.62101E-01 |
 
 ## Expected results
 
@@ -76,6 +85,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Diffractive surface: the unit is not printed. B2 in waves of 546 nm gives the printed f/f_d of all
+  embodiments, for example 0.045 in embodiment 2.
+- Index line: the text names the e line for the Abbe numbers, and 1.51872 is BK7 at the e line.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

@@ -1,4 +1,4 @@
-# Zoom projection lens, 18 elements, 10 mm, f/2.49
+# Zoom projection lens, 18 elements, 10 to 16.4 mm, f/2.49
 
 - lens: US8693105B2/example-7
 - source: US8693105B2
@@ -7,11 +7,11 @@
 - elements: 18
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
+- configurations: 3
 - object: infinity
-- focal_length_mm: 10
+- focal_length_mm: 10 to 16.4
 - f_number: 2.49
-- half_field_deg: 27.6
+- half_field_deg: 27.6 to 17.5
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom projection lens by Fujifilm Corporation from the patent "Variable magnification optical
 system for projection and projection-type display apparatus". It has 18 elements with spherical
-surfaces only. The focal length is 10 mm at f/2.49, with a half field of 27.6 degrees.
+surfaces only. The focal length is 10 to 16.4 mm at f/2.49, with a half field of 27.6 to 17.5
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,8 +33,16 @@ surfaces only. The focal length is 10 mm at f/2.49, with a half field of 27.6 de
 - Object at infinity.
 - Stop: surface 24.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 27.6 degrees.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+
+| position | focal length | F-number | half field (deg) | d11 | d15 | d21 | d39 |
+|---|---|---|---|---|---|---|---|
+| 1 | 10 | 2.49 | 27.6 | 27.9979 | 5.0631 | 1.0333 | 0.001649 |
+| 2 | 12.81 | 2.49 | not given | 20.213 | 1.0422 | 12.8391 | 0.003674 |
+| 3 | 16.4 | 2.49 | 17.5 | 8.1069 | 0.6278 | 25.3596 | 0.00353 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -49,17 +58,17 @@ surfaces only. The focal length is 10 mm at f/2.49, with a half field of 27.6 de
 | 8 | 58.8265 | 1.2903 | air |  |
 | 9 | 44.9401 | 0.8287 | 1.76182 / 26.52 | element 5 |
 | 10 | 20.3125 | 5.8002 | 1.8061 / 40.92 | element 6 |
-| 11 | -31.0284 | 27.9979 | air |  |
+| 11 | -31.0284 | d11 | air |  |
 | 12 | -15.1858 | 0.8028 | 1.63854 / 55.38 | element 7 |
 | 13 | -132.6224 | 0.7126 | air |  |
 | 14 | -44.0024 | 4.1372 | 1.58144 / 40.75 | element 8 |
-| 15 | -16.4796 | 5.0631 | air |  |
+| 15 | -16.4796 | d15 | air |  |
 | 16 | -111.9759 | 3.1759 | 1.497 / 81.61 | element 9 |
 | 17 | -20.6819 | 0.5754 | air |  |
 | 18 | -22.9086 | 0.8028 | 1.76182 / 26.52 | element 10 |
 | 19 | -49.1414 | 0.1523 | air |  |
 | 20 | 49.3308 | 2.47 | 1.618 / 63.33 | element 11 |
-| 21 | -67.9405 | 1.0333 | air |  |
+| 21 | -67.9405 | d21 | air |  |
 | 22 | -44.29 | 4 | 1.48749 / 70.23 | element 12 |
 | 23 | 22.8154 | 1.2 | air |  |
 | 24 | infinity | 5.8245 | air | stop |
@@ -77,7 +86,7 @@ surfaces only. The focal length is 10 mm at f/2.49, with a half field of 27.6 de
 | 36 | -21.5389 | 5.5426 | air |  |
 | 37 | infinity | 30.1692 | 1.51633 / 64.14 |  |
 | 38 | infinity | 0.7769 | 1.50847 / 61.19 |  |
-| 39 | infinity | 0.001649 | air | to the image |
+| 39 | infinity | d39 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -85,7 +94,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 10 | mm | 0.051 | printed | lens table of Example 7 in text.md |
+| f_1 | focal length | position 1 | 10 | mm | 0.04 | printed | lens table of Example 7 in text.md |
+| f_2 | focal length | position 2 | 12.81 | mm | 0.0512 | printed | lens table of Example 7 in text.md |
+| f_3 | focal length | position 3 | 16.4 | mm | 0.0656 | printed | lens table of Example 7 in text.md |
 
 ## Printed but not compared
 
@@ -96,5 +107,3 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- The space after surface 11, 15, 21 of the patent is variable. The lens is given at one setting
-  only, the first that the patent prints.

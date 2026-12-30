@@ -1,4 +1,4 @@
-# Zoom lens, 15 elements, 46.103 to 244.329 mm, f/4.5 to 5.8
+# Zoom lens, 15 elements, 46.103 to 244.329 mm, f/4.505 to 5.8
 
 - lens: US9720214B2/example-4
 - source: US9720214B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 46.103 to 244.329
-- f_number: 4.5 to 5.8
-- half_field_deg: 6.6 to 1.27
+- f_number: 4.505 to 5.8
+- half_field_deg: 13.202 to 2.534
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom lens by Konica Minolta, Inc. from the patent "Zoom lens system, imaging optical device, and
 digital apparatus". It has 15 elements and 4 aspheric surfaces. The focal length is 46.103 to
-244.329 mm at f/4.5 to 5.8, with a half field of 6.6 to 1.27 degrees. The table gives 3 positions.
+244.329 mm at f/4.505 to 5.8, with a half field of 13.202 to 2.534 degrees. The table gives 3
+positions.
 
 ## Conventions
 
@@ -32,16 +33,16 @@ digital apparatus". It has 15 elements and 4 aspheric surfaces. The focal length
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 10 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d9 | d20 | d23 | d27 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 46.103 | 4.505 | 6.601 | 1.813 | 23.958 | 15.362 | 4.953 | 22.074274 |
-| 2 | 103.642 | 5.291 | 2.9785 | 40.834 | 6.963 | 12.066 | 9.043 | 19.33153 |
-| 3 | 244.329 | 5.8 | 1.267 | 59.661 | 2.848 | 1.997 | 8.692 | 46.03699 |
+| 1 | 46.103 | 4.505 | 13.202 | 1.813 | 23.958 | 15.362 | 4.953 | 22.074274 |
+| 2 | 103.642 | 5.291 | 5.957 | 40.834 | 6.963 | 12.066 | 9.043 | 19.33153 |
+| 3 | 244.329 | 5.8 | 2.534 | 59.661 | 2.848 | 1.997 | 8.692 | 46.03699 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,12 +80,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 |
-|---|---|---|---|
-| 14 | 0 | -1.2048E-05 | 1.1531E-08 |
-| 15 | 0 | 3.4169E-05 | 3.9983E-08 |
-| 24 | 0 | 5.4446E-05 | -9.1726E-08 |
-| 25 | 0 | 4.3505E-05 | 1.5019E-07 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 14 | 0 | -1.2048E-05 | 1.1531E-08 | 3.8744e-10 | -2.2519e-11 |
+| 15 | 0 | 3.4169E-05 | 3.9983E-08 | -1.1505e-10 | -2.1406e-11 |
+| 24 | 0 | 5.4446E-05 | -9.1726E-08 | -4.0074e-09 | -1.2023e-10 |
+| 25 | 0 | 4.3505E-05 | 1.5019E-07 | -1.1038e-08 | -5.5498e-11 |
 
 ## Expected results
 

@@ -32,7 +32,7 @@ f/3.81 to 5.26, with a half field of 31.45 to 8.69 degrees. The table gives 3 po
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 17, the image side of the cemented lens of the third group.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -60,12 +60,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 9 | 9.614 | 0.45 | 1.502411 / 68.8115 | element 4 |
 | 10 | 5.547 | 1.21 | 1.945945 / 17.9843 | element 5 |
 | 11 | 14.418 | d11 | air |  |
-| 12 | infinity | 0.3 | air | stop |
+| 12 | infinity | 0.3 | air |  |
 | 13 | 8.085 | 1.41 | 1.843155 / 40.2115 | element 6, asphere |
 | 14 | -29.789 | 0.1 | air | asphere |
 | 15 | 5.233 | 1.17 | 1.545552 / 63.9776 | element 7 |
 | 16 | -32.993 | 0.4 | 1.909583 / 30.8317 | element 8 |
-| 17 | 4.806 | d17 | air |  |
+| 17 | 4.806 | d17 | air | stop |
 | 18 | 6.647 | 2.14 | 1.611207 / 60.8045 | element 9, asphere |
 | 19 | -18.265 | 0.12 | air |  |
 | 20 | 8.943 | 2.23 | 1.495721 / 69.5055 | element 10 |

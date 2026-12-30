@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.7 to 188
 - f_number: 3.64 to 6.97
-- half_field_deg: 6
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Optical system, imaging apparatus and method for
 manufacturing the optical system". It has 17 elements and 2 aspheric surfaces. The focal length is
-18.7 to 188 mm at f/3.64 to 6.97, with a half field of 6 degrees. The table gives 3 positions.
+18.7 to 188 mm at f/3.64 to 6.97. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,12 +35,12 @@ manufacturing the optical system". It has 17 elements and 2 aspheric surfaces. T
 - Object at infinity.
 - Stop: surface 14.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d32 |
 |---|---|---|---|---|---|---|---|
-| 1 | 18.7 | 3.64 | 6 | 1 | 24.8 | 1.5 | 38.681313 |
+| 1 | 18.7 | 3.64 | not given | 1 | 24.8 | 1.5 | 38.681313 |
 | 2 | 70.1 | 5.6 | not given | 36 | 8.7 | 1.9 | 71.408454 |
 | 3 | 188 | 6.97 | not given | 56.8 | 1 | 3.7 | 93.644567 |
 

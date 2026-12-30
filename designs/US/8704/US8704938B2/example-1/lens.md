@@ -30,7 +30,7 @@ length is 9.99 mm at f/3.5.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.
@@ -45,7 +45,7 @@ length is 9.99 mm at f/3.5.
 | 4 | 3.2544 | 0.3997 | air |  |
 | 5 | 10.7443 | 0.4438 | 1.81067 / 41 | element 3 |
 | 6 | -6.5817 | 0.2367 | air |  |
-| 7 | infinity | 7.7389 | air | to the image |
+| 7 | infinity | 7.7389 | air | to the image, stop |
 
 Materials are index / Abbe number.
 

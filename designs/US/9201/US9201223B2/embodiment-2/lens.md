@@ -1,4 +1,4 @@
-# Camera lens, 6 elements, 22.99 mm
+# Camera lens, 6 elements, 22.99 mm, f/2.56
 
 - lens: US9201223B2/embodiment-2
 - source: US9201223B2
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 22.99
-- f_number: not given
-- half_field_deg: 32.7
+- f_number: 2.56
+- half_field_deg: 32.5
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A camera lens by RICOH COMPANY, LTD. from the patent "Imaging lens, camera and hand-held data
-terminal device". It has 6 elements and 2 aspheric surfaces. The focal length is 22.99 mm, with a
-half field of 32.7 degrees.
+terminal device". It has 6 elements and 2 aspheric surfaces. The focal length is 22.99 mm at f/2.56,
+with a half field of 32.5 degrees.
 
 ## Conventions
 
@@ -33,8 +33,8 @@ half field of 32.7 degrees.
 
 - Object at infinity.
 - Stop: surface 5.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Half field: 32.7 degrees.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 32.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

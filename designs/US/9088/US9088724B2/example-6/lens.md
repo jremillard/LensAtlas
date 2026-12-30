@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 4.56 to 113.66
 - f_number: 2.67 to 7.08
-- half_field_deg: 40.91 to 1.98
+- half_field_deg: 40.905 to 1.975
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by OLYMPUS CORPORATION from the patent "Zoom lens and image pickup apparatus using the
 same". It has 11 elements and 7 aspheric surfaces. The focal length is 4.56 to 113.66 mm at f/2.67
-to 7.08, with a half field of 40.91 to 1.98 degrees. The table gives 3 positions.
+to 7.08, with a half field of 40.905 to 1.975 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ to 7.08, with a half field of 40.91 to 1.98 degrees. The table gives 3 positions
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 12 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 12.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 8 | -15.325 | 0.4 | 1.7432 / 49.29 | element 4, asphere |
 | 9 | 18.414 | 0.09 | air |  |
 | 10 | 15.353 | 1.9 | 1.94595 / 17.98 | element 5 |
-| 11 | -91.881 | d11 | air |  |
+| 11 | -91.081 | d11 | air |  |
 | 12 | infinity | 1 | air | stop |
 | 13 | 6.731 | 2.3 | 1.59201 / 67.02 | element 6, asphere |
 | 14 | -26.537 | 0.1 | air | asphere |
@@ -108,3 +108,7 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_3` (calculated 113.05). The
   patent means something else, or the number was misread.
+- Radius 11 is printed as -91.881. With it the image moves by 0.19 mm between the positions and the
+  focal length of position 3 is 113.05 mm. With -91.081 the image stays in place within 0.015 mm,
+  the focal length is 113.67 mm (printed 113.66) and that of the second group -6.55 mm as printed,
+  so -91.081 is used here.
