@@ -75,12 +75,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | -81.05 | mm | -0.3222 | printed | lens table of Example 2 in text.md |
-| m | magnification of the picture of the imaging lens |  | -0.6 |  |  | printed | lens table of Example 2 in text.md |
+| f | focal length |  | -81.05 | mm | 0.3222 | printed | lens table of Example 2 in text.md |
 | bf | paraxial image from the last surface of the table |  | 17.33 | mm | 0.1 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
+- Printed magnification of the picture of the imaging lens: -0.6.
 - Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes

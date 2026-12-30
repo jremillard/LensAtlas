@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 9 | 0 | 4.79445E-07 | -2.54333E-10 | 3.69344E-13 |
+| 9 | 0 | -4.79445E-07 | -2.54333E-10 | 3.69344E-13 |
 | 10 | 0 | 3.41648E-06 | -2.47237E-09 | 2.27433E-12 |
 | 18 | 0 | -1.18783E-05 | -3.76022E-09 | 0 |
 
@@ -83,4 +83,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- **Lost sign and point:** A4 of surface 9 is printed as "479445e-007". It is read as -4.79445e-007:
+  only then the light meets (blur on the axis 0.01 mm; 0.59 mm with a plus sign).
 - The table was read by an AI from the text of the patent and traced before it was taken.

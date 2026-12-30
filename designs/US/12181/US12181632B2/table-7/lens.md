@@ -71,13 +71,14 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The tables were read by a program and not by a person. The lens was only taken because the printed
-  focal length follows from the table and real rays on the axis meet at the image plane.
+- The tables were read by a program and not by a person. The lens was only taken because real rays
+  on the axis meet at the image plane.
 - The table prints 0.05 for the last distance. There the rays do not meet: they come together 0.1161
   behind the last surface, and that distance is used here. The printed one may belong to another
   focus setting or be a misprint.
-- The patent rounds the indices to two decimals, so the focal length that follows from the table
-  (3.128 mm) can differ a little from the printed one.
+- **Printed focal length (`f`):** 3 mm. The table gives 2.128 mm in air. Measured inside the cover
+  glass (times its index 1.47) it is 3.128 mm, so the patent seems to give the focal length inside
+  the glass, as for the other lenses of this patent. The indices are rounded to two decimals.
 - Rays in the inner 75 percent of the aperture meet within 1.2 micrometers (rms). Rays at the edge
   of the full aperture do not meet: the aspheric terms are printed with few digits or the aperture
   is smaller in use.

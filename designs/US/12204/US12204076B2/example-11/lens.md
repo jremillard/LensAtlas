@@ -17,8 +17,8 @@
 
 ## Description
 
-A miniature camera lens by Corephotonics from a patent on folded telephoto lenses for telephones. It
-has 5 elements and 7 aspheric surfaces. The focal length is 14 mm at f/2.8, with a half field of 13
+A miniature camera lens by Apple from a patent on folded telephoto lenses for telephones. It has 5
+elements and 7 aspheric surfaces. The focal length is 14 mm at f/2.8, with a half field of 13
 degrees.
 
 ## Conventions
@@ -92,3 +92,4 @@ Materials are index / Abbe number.
 - The coefficients are printed with the curvature 1/R, which agrees with the radius.
 - Position 2 is the setting for a near object. Its focal length is not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.
+- Example 12 has the same lenses, with the stop in front of the first lens. It has no folder of its own.

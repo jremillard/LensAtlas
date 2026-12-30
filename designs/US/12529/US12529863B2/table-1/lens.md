@@ -1,8 +1,8 @@
-# Miniature camera lens, 5 elements, 3.75 mm
+# Miniature camera lens, 5 elements, 3.75 mm, f/1.63
 
 - lens: US12529863B2/table-1
 - source: US12529863B2
-- example: Table 1, TABLE-US-00001 in text.md
+- example: Table 1, in text.md
 - type: miniature camera lens
 - elements: 5
 - surfaces: sphere, even asphere
@@ -10,28 +10,30 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.75
+- f_number: 1.63
+- half_field_deg: not given
 - wavelength_um: 0.5876
-- reading: program
+- reading: AI
 
 ## Description
 
-A miniature camera lens by LG INNOTEK CO., LTD. from the patent "Camera device". It has 5 elements
-and 10 aspheric surfaces. The focal length is 3.75 mm.
+A miniature camera lens by LG Innotek from a patent on camera devices whose first lens carries a
+tilted stop. It has 5 elements and 10 aspheric surfaces. The focal length is 3.75 mm at f/1.63.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Index and Abbe number are at the d line (587.6 nm).
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given.
+- Stop: surface 1.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.198.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -48,12 +50,12 @@ and 10 aspheric surfaces. The focal length is 3.75 mm.
 | 8 | -0.939 | 0.238 | air | asphere |
 | 9 | -3.675 | 0.51 | 1.5343 / 55.656 | element 5, asphere |
 | 10 | 1.228 | 0.3 | air | asphere |
-| 11 | infinity | 0.11 | 1.5231 / 54.49 | filter or cover glass |
+| 11 | infinity | 0.11 | 1.5231 / 54.49 | filter |
 | 12 | infinity | 0.769 | air | to the image |
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A10 | A12 | A14 | A16 | A18 | A20 | A22 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 0.145620396 | -1.133467E-02 | 5.4343409E-02 | -8.9025866E-01 | 7.714147645E+00 | -3.67999294E+01 | 9.939775715E+01 | -1.52268711E+02 | 1.234129637E+02 | -4.11214772E+01 |
 | 2 | 0 | -1.179992E-01 | 4.33457783E-01 | -4.3895759E+00 | 2.076668616E+01 | -5.74543464E+01 | 9.283862194E+01 | -8.09662938E+01 | 2.948502877E+01 | 0 |
@@ -70,16 +72,20 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 3.75 | mm | 0.015 | printed | TABLE-US-00001 or the text next to it |
+| f | focal length |  | 3.75 | mm | 0.015 | printed | lens table of Table 1 in text.md |
+| f_e1 | focal length of element 1 |  | 4.174 | mm | 0.042 | printed | table 1 |
+| f_e2 | focal length of element 2 |  | -9.46 | mm | 0.095 | printed | table 1 |
+| f_e3 | focal length of element 3 |  | 38.015 | mm | 0.38 | printed | table 1 |
+| f_e4 | focal length of element 4 |  | 1.86 | mm | 0.019 | printed | table 1 |
+| f_e5 | focal length of element 5 |  | -1.657 | mm | 0.017 | printed | table 1 |
 
 ## Printed but not compared
 
-- Other numbers and all plots: not read. See [text.md](../text.md) and the PDF.
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
 
 ## Notes
 
-- The tables were read by a program and not by a person. The lens was only taken because the printed
-  focal length follows from the table and real rays on the axis meet at the image plane.
-- Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
-  numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
-  7, 8, 9, 10, 13, 14.
+- Table 2 names the aspheric terms A, B, D, E, F, G, H, I, J and has no C. D is the 8th power: only
+  so the image is sharp; with the 10th power for D it is not.
+- F-number: the text prints F/d1 = 1.63, focal length by width of the stop.
+- The table was read by an AI from the text of the patent and traced before it was taken.

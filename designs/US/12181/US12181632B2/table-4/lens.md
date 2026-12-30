@@ -60,6 +60,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
+| f | focal length |  | 1.62 | mm | 0.0085 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 
@@ -70,7 +71,8 @@ Materials are index / Abbe number.
 - The three lenses are glued. The stop is the glued surface between lens 1 and lens 2.
 - The printed total length 1.9 mm ends at the rear face of the cover glass, so the picture lies
   there.
-- **Printed focal length:** 1.62 mm. The table gives 1.088 mm in air. Measured inside the cover
-  glass (times its index 1.47) it is 1.599 mm, 1.3 % from the printed number, so the patent seems to
-  give the focal length inside the glass. Real rays meet sharply on the rear face of the glass.
+- **Printed focal length (`f`):** 1.62 mm. The table gives 1.088 mm in air. Measured inside the
+  cover glass (times its index 1.47) it is 1.599 mm, 1.3 % from the printed number, so the patent
+  seems to give the focal length inside the glass. Real rays meet sharply on the rear face of the
+  glass.
 - The table was read by an AI from the text of the patent and traced before it was taken.

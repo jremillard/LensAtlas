@@ -17,9 +17,8 @@
 
 ## Description
 
-A telephoto lens by Corephotonics from a patent on folded telephoto lenses for telephones. It has 5
-elements and 8 aspheric surfaces. The focal length is 10 mm at f/2.8, with a half field of 12
-degrees.
+A telephoto lens by Apple from a patent on folded telephoto lenses for telephones. It has 5 elements
+and 8 aspheric surfaces. The focal length is 10 mm at f/2.8, with a half field of 12 degrees.
 
 ## Conventions
 
