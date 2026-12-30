@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 7 elements, 1.073 mm, f/4.03
+# Wide-angle lens, 7 elements, 1.073 mm, f/4.03
 
 - lens: US8576501B2/example-22
 - source: US8576501B2
 - example: Example 22, in text.md
-- type: optical disc lens or collimator
+- type: wide-angle lens
 - elements: 7
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Wide-angle optical
+A wide-angle lens by Konica Minolta Opto, Inc. from the patent "Wide-angle optical
 system, image pickup lens device, monitor camera, and digital apparatus". It has 7 elements and 11
 aspheric surfaces. The focal length is 1.073 mm at f/4.03, with a half field of 98.25 degrees.
 
@@ -32,7 +32,7 @@ aspheric surfaces. The focal length is 1.073 mm at f/4.03, with a half field of 
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 98.252 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -55,7 +55,7 @@ aspheric surfaces. The focal length is 1.073 mm at f/4.03, with a half field of 
 | 12 | -1.122 | 1.032 | 1.632 / 23.41 | element 6, asphere |
 | 13 | 12.081 | 0.1 | air | asphere |
 | 14 | 3.788 | 1.111 | 1.53048 / 55.72 | element 7, asphere |
-| 15 | -11.37 | 0.4 | air |  |
+| 15 | -11.37 | 0.4 | air | asphere |
 | 16 | infinity | 0.5 | 1.5168 / 64.2 |  |
 | 17 | infinity | 0.1 | air | to the image |
 
@@ -74,6 +74,7 @@ Materials are index / Abbe number.
 | 12 | 0 | -1.7291E-01 | 6.1696E-01 | -2.8678E-01 | 1.0266E-02 |
 | 13 | 0 | -4.5045E-02 | 1.0183E-01 | -9.3934E-03 | -9.652E-03 |
 | 14 | 0 | -3.2399E-02 | 2.2703E-03 | 4.0425E-03 | -6.0866E-04 |
+| 15 | 0 | -1.7582E-02 | 2.6262E-03 | -2.7336E-03 | 7.6944E-04 |
 
 ## Expected results
 

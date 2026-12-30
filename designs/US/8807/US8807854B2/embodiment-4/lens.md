@@ -1,8 +1,8 @@
 # Camera lens, 9 elements, 32 mm, f/1.23
 
-- lens: US8807854B2/table-12
+- lens: US8807854B2/embodiment-4
 - source: US8807854B2
-- example: Table 12, in text.md
+- example: Embodiment 4, in text.md
 - type: camera lens
 - elements: 9
 - surfaces: sphere
@@ -69,8 +69,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 32 | mm | 0.128 | printed | lens table of Table 12 in text.md |
-| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 12.63 | mm | 0.0505 | printed | lens table of Table 12 in text.md |
+| f | focal length |  | 32 | mm | 0.128 | printed | lens table of Embodiment 4 in text.md |
+| bf | paraxial focus from the last surface with power, plane plates counted as thickness / index |  | 12.63 | mm | 0.0505 | printed | lens table of Embodiment 4 in text.md |
 
 ## Printed but not compared
 

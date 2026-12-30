@@ -1,8 +1,8 @@
 # Zoom lens, 10 elements, 10.3 to 29.1 mm, f/3.64 to 5.85
 
-- lens: US8807854B2/table-1
+- lens: US8807854B2/embodiment-1
 - source: US8807854B2
-- example: Table 1, in text.md
+- example: Embodiment 1, in text.md
 - type: zoom lens
 - elements: 10
 - surfaces: sphere, even asphere
@@ -90,13 +90,13 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 10.3 | mm | 0.051 | printed | lens table of Table 1 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 20.01 | mm | 0.08 | printed | lens table of Table 1 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 39.495 deg, position 1 | 7.96 | mm | 0.159 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 18.75 | mm | 0.075 | printed | lens table of Table 1 in text.md |
-| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 29.36 | mm | 0.117 | printed | lens table of Table 1 in text.md |
-| f_3 | focal length | position 3 | 29.1 | mm | 0.116 | printed | lens table of Table 1 in text.md |
-| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 40.81 | mm | 0.163 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 10.3 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 20.01 | mm | 0.08 | printed | lens table of Embodiment 1 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 39.495 deg, position 1 | 7.96 | mm | 0.159 | printed | lens table of Embodiment 1 in text.md |
+| f_2 | focal length | position 2 | 18.75 | mm | 0.075 | printed | lens table of Embodiment 1 in text.md |
+| bf_2 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 2 | 29.36 | mm | 0.117 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 29.1 | mm | 0.116 | printed | lens table of Embodiment 1 in text.md |
+| bf_3 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 3 | 40.81 | mm | 0.163 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 

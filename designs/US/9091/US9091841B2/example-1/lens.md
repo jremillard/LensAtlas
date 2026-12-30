@@ -1,8 +1,8 @@
 # Zoom lens, 18 elements, 81.6 to 392 mm, f/4.59 to 5.77
 
-- lens: US9091841B2/table-1
+- lens: US9091841B2/example-1
 - source: US9091841B2
-- example: Table 1, in text.md
+- example: Example 1, in text.md
 - type: zoom lens
 - elements: 18
 - surfaces: sphere
@@ -87,12 +87,12 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 81.6 | mm | 0.326 | printed | lens table of Table 1 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 52.4 | mm | 0.21 | printed | lens table of Table 1 in text.md |
-| f_2 | focal length | position 2 | 240 | mm | 0.96 | printed | lens table of Table 1 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 61.6 | mm | 0.246 | printed | lens table of Table 1 in text.md |
-| f_3 | focal length | position 3 | 392 | mm | 1.57 | printed | lens table of Table 1 in text.md |
-| bf_3 | paraxial focus from the last surface of the table | position 3 | 81.7 | mm | 0.327 | printed | lens table of Table 1 in text.md |
+| f_1 | focal length | position 1 | 81.6 | mm | 0.326 | printed | lens table of Example 1 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 52.4 | mm | 0.21 | printed | lens table of Example 1 in text.md |
+| f_2 | focal length | position 2 | 240 | mm | 0.96 | printed | lens table of Example 1 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 61.6 | mm | 0.246 | printed | lens table of Example 1 in text.md |
+| f_3 | focal length | position 3 | 392 | mm | 1.57 | printed | lens table of Example 1 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 81.7 | mm | 0.327 | printed | lens table of Example 1 in text.md |
 
 ## Printed but not compared
 

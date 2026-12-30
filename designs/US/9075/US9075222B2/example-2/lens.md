@@ -1,15 +1,15 @@
-# Camera lens, 6 elements, 28.803 mm, f/2.88
+# Camera lens, 6 elements, 28.919 mm, f/2.88
 
-- lens: US9075222B2/example-4-lens-table-4
+- lens: US9075222B2/example-2
 - source: US9075222B2
-- example: Example 4 lens table 4, in text.md
+- example: Example 2, in text.md
 - type: camera lens
 - elements: 6
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
 - object: infinity
-- focal_length_mm: 28.803
+- focal_length_mm: 28.919
 - f_number: 2.88
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by FUJIFILM CORPORATION from the patent "Imaging lens and imaging apparatus". It has 6
-elements with spherical surfaces only. The focal length is 28.803 mm at f/2.88.
+elements with spherical surfaces only. The focal length is 28.919 mm at f/2.88.
 
 ## Conventions
 
@@ -38,19 +38,19 @@ elements with spherical surfaces only. The focal length is 28.803 mm at f/2.88.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 16.8064 | 0.81 | 1.688931 / 31.07 | element 1 |
-| 2 | 7.1745 | 4 | 1.882997 / 40.76 | element 2 |
-| 3 | 28.8045 | 2.5 | air |  |
+| 1 | 17.8764 | 0.81 | 1.688931 / 31.07 | element 1 |
+| 2 | 10.9986 | 2.5 | 1.882997 / 40.76 | element 2 |
+| 3 | 52.4303 | 2.5 | air |  |
 | 4 | infinity | 4 | air | stop |
-| 5 | -9.7455 | 0.81 | 1.84666 / 23.78 | element 3 |
-| 6 | 28.7151 | 4.2 | 1.903658 / 31.32 | element 4 |
-| 7 | -12.0227 | 2.7 | air |  |
-| 8 | -7.6415 | 1 | 1.622992 / 58.16 | element 5 |
-| 9 | -12.6468 | 1.06 | air |  |
-| 10 | 40.1368 | 4.6 | 1.712995 / 53.87 | element 6 |
-| 11 | -61.2506 | 2.5 | air |  |
+| 5 | -12.8644 | 1.2 | 1.92286 / 20.88 | element 3 |
+| 6 | 18.68 | 4.56 | 1.903658 / 31.32 | element 4 |
+| 7 | -11.4424 | 3.6 | air |  |
+| 8 | -8.2051 | 1 | 1.622992 / 58.16 | element 5 |
+| 9 | -22.7057 | 1.07 | air |  |
+| 10 | 39.1563 | 3.8 | 1.903658 / 31.32 | element 6 |
+| 11 | -180.3179 | 2.5 | air |  |
 | 12 | infinity | 2.8 | 1.55 / 55 |  |
-| 13 | infinity | 6.537532 | air | to the image |
+| 13 | infinity | 7.323728 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 28.803 | mm | 0.115 | printed | lens table of Example 4 lens table 4 in text.md |
+| f | focal length |  | 28.919 | mm | 0.116 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 

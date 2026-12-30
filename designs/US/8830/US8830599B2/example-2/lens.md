@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 18.3
 - f_number: 2.51
-- half_field_deg: 19
+- half_field_deg: 38
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A camera lens by Ricoh Company, Ltd. from the patent "Image-forming lens, and camera device and
 portable information terminal device with the image-forming lens". It has 9 elements and 2 aspheric
-surfaces. The focal length is 18.3 mm at f/2.51, with a half field of 19 degrees.
+surfaces. The focal length is 18.3 mm at f/2.51, with a half field of 38 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ surfaces. The focal length is 18.3 mm at f/2.51, with a half field of 19 degrees
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 19.0 degrees.
+- Half field: 38 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -44,7 +44,7 @@ surfaces. The focal length is 18.3 mm at f/2.51, with a half field of 19 degrees
 | 1 | 19.9 | 1.2 | 1.5891 / 61.2 | element 1 |
 | 2 | 9.52 | 4.8 | air | asphere |
 | 3 | -20.2 | 0.8 | 1.497 / 81.5 | element 2 |
-| 4 | infinity | 0.1 | air |  |
+| 4 | infinity | 0.1 | air | stop |
 | 5 | 24.32 | 3.2 | 1.883 / 40.8 | element 3 |
 | 6 | -19.09 | 0.8 | 1.8081 / 22.8 | element 4 |
 | 7 | -76.21 | 2.2 | air |  |
@@ -85,3 +85,5 @@ Materials are index / Abbe number.
 - The field is the one the patent names for the invention as a whole, not next to the table.
 - The space after surface 8, 16 of the patent is variable. The lens is given at one setting only,
   the first that the patent prints.
+- The half field is the least one the text names for these examples (38 degrees or more), not one
+  printed next to the table.
