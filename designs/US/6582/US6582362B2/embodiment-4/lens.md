@@ -77,4 +77,6 @@ Materials are index / Abbe number.
 - The patent scales all lengths so that the image height is 1 mm.
 - d13 is printed as -1.0322. Used here: +1.0322. With it the image lies within 0.04 mm of the last
   surface in both settings, where the image sensor is. With minus it would lie 1.4 mm behind it.
+- The heading of the table prints the object distances 10.80 and 1.08, the table itself 11.00 and
+  1.20. The table is used.
 - The table was read by an AI from the text of the patent and traced before it was taken.

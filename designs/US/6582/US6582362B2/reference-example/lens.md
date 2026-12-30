@@ -87,4 +87,6 @@ Materials are index / Abbe number.
 - The index of surface 11 is printed as 0.1862, the thickness of the same line. Used here: 1.69680,
   the index of the other glass with the Abbe number 55.53. With it both printed focal lengths and
   both image positions follow.
+- The heading of the table prints the shorter focal length as 1.6, the table itself as 1.06. The
+  lens has 1.06.
 - The table was read by an AI from the text of the patent and traced before it was taken.

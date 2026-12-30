@@ -11,6 +11,7 @@
 - object: finite
 - focal_length_mm: 111.6 to 117
 - f_number: 2.6
+- half_field_deg: 10.5
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -31,7 +32,7 @@ positions.
 - The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 10. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: 10.5 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial image.
 
 | position | focal length | object distance | F-number | d6 | d9 | d14 |
@@ -82,4 +83,6 @@ Materials are index / Abbe number.
 - The lens focuses by moving its second group (surfaces 7 to 9). The object distances of positions 2
   and 3 are calculated from the printed spaces. The magnifications printed for them follow, and
   position 3 is about 1 m from the film, as the patent says.
+- The diaphragm stands in front of surface 10. Its distance is not printed.
+- The field is the one the patent gives for its lenses in general, a full angle of about 21 degrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.

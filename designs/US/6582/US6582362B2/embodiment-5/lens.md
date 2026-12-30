@@ -37,7 +37,7 @@ to focus on the near object.
 
 | position | focal length | object distance | F-number | half field (deg) | d6 | d9 | d10 |
 |---|---|---|---|---|---|---|---|
-| 1 | 1.04 | 11 | 7.83 | 43.25 | 1.28 | 0.31 | 1.002221 |
+| 1 | 1.04 | 11 | 7.83 | 43.25 | 1.28 | 1.31 | 0.002221 |
 | 2 | 0.88 | 1 | 7.53 | 44.35 | 0.47 | 2.11 | 0.0009786351 |
 
 ## Prescription
@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - The patent scales all lengths so that the image height is 1 mm.
-- D9 of the normal setting is printed as 0.31. It must be 1.31: the image then lies on the sensor,
+- D9 of the normal setting is printed as 0.31. Used here: 1.31. The image then lies on the sensor,
   and the sum of the two spaces stays the same (2.59 and 2.58), as it must when only the front
   lenses move.
 - The table was read by an AI from the text of the patent and traced before it was taken.

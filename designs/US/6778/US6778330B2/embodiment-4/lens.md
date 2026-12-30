@@ -1,9 +1,9 @@
-# Zoom lens, 4 elements, 36.884 to 37.145 mm, f/4
+# Telephoto lens, 4 elements, 36.884 to 37.145 mm, f/4
 
 - lens: US6778330B2/embodiment-4
 - source: US6778330B2
 - example: Embodiment 4 in text.md
-- type: zoom lens
+- type: telephoto lens
 - elements: 4
 - surfaces: sphere
 - materials: model glass
@@ -17,7 +17,7 @@
 
 ## Description
 
-A zoom lens by PENTAX Corporation from the patent "Focusing apparatus of a telescopic lens system".
+A telescope objective by PENTAX Corporation from the patent "Focusing apparatus of a telescopic lens system".
 It has 4 elements with spherical surfaces only. The focal length is 36.884 to 37.145 mm at f/4, with
 a half field of 4.4 degrees. The table gives 4 positions.
 
