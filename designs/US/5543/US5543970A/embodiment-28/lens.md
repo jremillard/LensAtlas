@@ -66,7 +66,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 6 | 0 | -1.3308E-04 | 0 | -4.7409E-08 |
+| 6 | 0 | -1.3308E-04 | -2.9752E-07 | -4.7409E-08 |
 | 10 | 0 | -8.026E-05 | 4.5467E-07 | -1.1358E-08 |
 | 12 | 0 | -1.799E-05 | 1.2314E-07 | -3.0259E-09 |
 
@@ -84,6 +84,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The second term of surface 6, -0.29752 x 10^-6, is labeled A8 like the third; it is A6.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.025 mm of the axis, after refocusing.
+  within 0.016 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -71,8 +71,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 13 | 1.9535 | -2.3095E-02 | -3.06E-03 | -1.9363E-03 | -4.5636E-05 |
-| 17 | -4.7076 | -5.8418E-03 | -2.0602E-03 | -5.3147E-03 | -4.6424E-03 |
+| 13 | 1.9535 | -2.3095E-02 | -3.06E-03 | -1.9363E-03 | 4.5636E-04 |
+| 17 | -4.7076 | -5.8418E-03 | -2.0602E-03 | -5.3147E-03 | -4.6424E-04 |
 
 ## Expected results
 
@@ -88,11 +88,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The last aspheric term of surface 13 is printed as 4.5636 x 10^-4, which blurs the picture (6.8
-  thousandths of the focal length). It must be much smaller; with -4.5636 x 10^-5 the blur is 0.8
-  thousandths, without the term 1.0. The first is used.
+- The last aspheric term of surface 17 is printed as -4.6424 x 10^-3. With 10^-4, as in the sister
+  examples 18 to 20, the light meets well in the middle and three times better at the edge of the
+  picture at the short end, and the term of surface 13 can stay as printed.
 - The lens is given for a shortest focal length of 1 mm. Real sizes follow by multiplying all
   lengths.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.00082 mm of the axis, after refocusing.
+  within 0.0036 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

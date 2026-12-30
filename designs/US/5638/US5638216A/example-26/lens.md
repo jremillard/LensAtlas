@@ -89,6 +89,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Another reading of the misprint of surface 18 is as sharp: K = 2.6967 as printed and A4 = +5.8794
+  x 10^-3 instead of minus, which is close to examples 15 and 24. The rays cannot tell which one is
+  right.
 - The conic constant of surface 18 is printed as 2.6967 without a power of ten. With 2.6967 x 10^-1
   the light meets thirteen times better, so that is used.
 - The lens is given for a shortest focal length of 1 mm. Real sizes follow by multiplying all

@@ -32,7 +32,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 8. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -73,6 +73,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent does not say where the stop is. For the drawings surface 8, in the rear of the front
+  lens group, was chosen by tracing: from there the light for the edge of the picture passes the
+  lens best.
 - The last printed distance of surface 5 from its sphere, 0.4099 at a height of 23.2, does not fit
   the printed terms (0.4027); all others do.
 - The field is told once for the whole invention: about 64 degrees.

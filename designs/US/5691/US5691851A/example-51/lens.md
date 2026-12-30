@@ -76,7 +76,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 3 | 0 | -1.522E-06 | 0 |
+| 3 | 0 | 1.522E-06 | 0 |
 | 15 | -14.98 | 8.561E-06 | 8.532E-08 |
 
 ## Expected results
@@ -93,6 +93,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A4 of surface 3 is printed as -1.522 x 10^-6. With the plus sign the light meets fifty times
+  better at the long end and two to three times better at the edge of the picture at the short end,
+  so that is used.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.11 mm of the axis, after refocusing.
+  within 0.011 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

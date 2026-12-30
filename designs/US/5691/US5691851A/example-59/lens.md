@@ -39,9 +39,9 @@ degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d2 | d4 | d6 | d9 | d11 | d13 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 28.84 | 3.46 | 36.9 | 1.98 | 3.94 | 2.86 | 1.16 | 16.95 | 6.339349 |
-| 2 | 51.85 | not given | not given | 2.66 | 9.24 | 6.21 | 3.33 | 5.44 | 36.84104 |
-| 3 | 90.01 | 9 | 13.5 | 4.17 | 0.81 | 7.57 | 6.25 | 3.37 | 66.36017 |
+| 1 | 28.84 | 3.46 | 36.9 | 1.98 | 3.94 | 2.86 | 1.16 | 16.95 | 6.356893 |
+| 2 | 51.85 | not given | not given | 2.66 | 9.24 | 6.21 | 3.33 | 5.44 | 36.89849 |
+| 3 | 90.01 | 9 | 13.5 | 4.17 | 0.81 | 7.57 | 6.25 | 3.37 | 66.5377 |
 
 ## Prescription
 
@@ -49,7 +49,7 @@ degrees. The table gives 3 positions.
 |---|---|---|---|---|
 | 1 | -65.83 | 1.3 | 1.49699 / 81.6 | element 1 |
 | 2 | 249.68 | d2 | air | asphere |
-| 3 | -691.61 | 1.6 | 1.496 / 81.6 | element 2 |
+| 3 | -691.61 | 1.6 | 1.49699 / 81.6 | element 2 |
 | 4 | 54.33 | d4 | air | asphere |
 | 5 | 13.16 | 2.5 | 1.51633 / 64.2 | element 3, asphere |
 | 6 | -993.17 | d6 | air |  |
@@ -86,6 +86,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- With the printed aspheric terms the picture is not sharp at the long end (0.2 mm wide on the axis, 0.4
+  to 0.9 mm off it). A4 of surface 5 is printed as 0 without a power of ten, so a number may be lost
+  there; it could not be found.
+- The index of the second element is printed as "1.496.99"; it is 1.49699, as for the first element.
+  The radius of surface 11 is printed as "-15 54", without its point.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.05 mm of the axis, after refocusing.
+  within 0.1 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -75,8 +75,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 19 | -0.676 | 1.7138E-08 | 7.38E-08 | -1.15E-09 |
-| 22 | 0 | 1.69E-05 | 3.53E-08 | -1.8E-08 |
+| 19 | -0.676 | 1.7138E-05 | 7.38E-08 | -1.15E-09 |
+| 22 | 0 | 1.69E-05 | 3.53E-08 | -1.8E-10 |
 
 ## Expected results
 
@@ -92,6 +92,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Two powers of ten are not as printed. A4 of surface 19 is printed as 1.7138 x 10^-8; with 10^-5
+  the light in the middle of the picture meets twenty-five times better at the long end. A8 of
+  surface 22 is printed as -1.80 x 10^-8, with which no light reaches the edge of the picture; with
+  10^-10 the edge is sharp at both ends.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.068 mm of the axis, after refocusing.
+  within 0.012 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.
