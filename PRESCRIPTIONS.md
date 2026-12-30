@@ -43,10 +43,10 @@ of curvature and c = 1/R.
 
 | form | lenses | share | sources | published |
 |---|---:|---:|---:|---:|
-| Spheres and planes, nothing else | 8,304 | 28% | 2,594 | 1894 to 2026 |
-| Conic constant, on any surface | 14,389 | 48% | 3,634 | 1974 to 2026 |
-| Even powers of r | 19,868 | 66% | 4,743 | 1975 to 2026 |
-| Odd powers of r | 1,391 | 5% | 382 | 1986 to 2026 |
+| Spheres and planes, nothing else | 8,300 | 28% | 2,591 | 1894 to 2026 |
+| Conic constant, on any surface | 14,392 | 48% | 3,635 | 1974 to 2026 |
+| Even powers of r | 19,872 | 66% | 4,744 | 1975 to 2026 |
+| Odd powers of r | 1,390 | 5% | 381 | 1986 to 2026 |
 | Forbes Qcon | 26 | under 1% | 5 | 2023 to 2026 |
 | Forbes Qbfs | 1 | under 1% | 1 | 2024 |
 | XY polynomial | 688 | 2% | 170 | 1983 to 2026 |
@@ -87,8 +87,8 @@ polynomials, Zernike terms and off-axis conics.
 | 2000 to 2004 | 722 | 6 | 1,488 | 14 | 227 | 0 | 307 | 2,764 |
 | 2005 to 2009 | 416 | 17 | 1,289 | 69 | 107 | 0 | 127 | 2,025 |
 | 2010 to 2014 | 532 | 5 | 2,926 | 182 | 9 | 0 | 10 | 3,664 |
-| 2015 to 2019 | 723 | 9 | 4,184 | 659 | 21 | 0 | 59 | 5,655 |
-| 2020 to 2024 | 527 | 3 | 3,520 | 250 | 15 | 3 | 114 | 4,432 |
+| 2015 to 2019 | 723 | 8 | 4,185 | 659 | 21 | 0 | 59 | 5,655 |
+| 2020 to 2024 | 523 | 4 | 3,524 | 249 | 15 | 3 | 114 | 4,432 |
 | since 2025 | 253 | 0 | 1,337 | 143 | 0 | 24 | 35 | 1,792 |
 
 <!-- end of kinds -->
@@ -111,8 +111,8 @@ terms count as the power they contain. "Middle lens" is the median: half of the 
 | 2000 to 2004 | 737 | 820 | 346 | 27 | 19 | 2 | r<sup>10</sup> | r<sup>26</sup> | 3 |
 | 2005 to 2009 | 337 | 796 | 319 | 83 | 39 | 0 | r<sup>10</sup> | r<sup>20</sup> | 4 |
 | 2010 to 2014 | 402 | 1,258 | 846 | 557 | 61 | 2 | r<sup>10</sup> | r<sup>40</sup> | 6 |
-| 2015 to 2019 | 596 | 1,008 | 1,159 | 1,795 | 364 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
-| 2020 to 2024 | 218 | 449 | 402 | 1,211 | 1,510 | 111 | r<sup>16</sup> | r<sup>30</sup> | 12 |
+| 2015 to 2019 | 596 | 1,008 | 1,160 | 1,795 | 364 | 0 | r<sup>14</sup> | r<sup>20</sup> | 8 |
+| 2020 to 2024 | 218 | 449 | 401 | 1,213 | 1,512 | 111 | r<sup>16</sup> | r<sup>30</sup> | 12 |
 | since 2025 | 69 | 242 | 304 | 201 | 385 | 338 | r<sup>16</sup> | r<sup>30</sup> | 8 |
 
 <!-- end of orders -->
@@ -127,7 +127,7 @@ highest power of the middle lens for each kind of lens. Cells with fewer than 10
 | miniature camera lens |  |  |  |  | r<sup>10</sup> | r<sup>12</sup> | r<sup>16</sup> | r<sup>16</sup> | r<sup>20</sup> | r<sup>22</sup> |
 | zoom lens |  | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>12</sup> |
 | wide-angle and fisheye |  |  |  | r<sup>10</sup> |  | r<sup>10</sup> | r<sup>10</sup> | r<sup>14</sup> | r<sup>20</sup> | r<sup>20</sup> |
-| camera lens, normal field | r<sup>6</sup> | r<sup>10</sup> | r<sup>8</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>16</sup> | r<sup>14</sup> |
+| camera lens, normal field | r<sup>6</sup> | r<sup>10</sup> | r<sup>8</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>10</sup> | r<sup>14</sup> | r<sup>14</sup> |
 
 <!-- end of uses -->
 
@@ -140,10 +140,10 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | owner | aspheric lenses | middle lens | above r<sup>20</sup> | odd powers | use a conic constant |
 |---|---:|---:|---:|---:|---:|
 | Largan | 3,370 | r<sup>16</sup> | 332 | 5 | 99% |
-| Olympus | 3,018 | r<sup>10</sup> | 0 | 2 | 43% |
+| Olympus | 3,019 | r<sup>10</sup> | 0 | 2 | 43% |
 | Canon | 2,876 | r<sup>10</sup> | 0 | 209 | 59% |
 | Fujifilm and Fujinon | 1,555 | r<sup>14</sup> | 2 | 1,038 | 63% |
-| AAC and Raytech | 1,511 | r<sup>18</sup> | 39 | 0 | 100% |
+| AAC and Raytech | 1,514 | r<sup>18</sup> | 39 | 0 | 100% |
 | Konica Minolta | 1,252 | r<sup>12</sup> | 1 | 26 | 46% |
 | Nikon | 1,203 | r<sup>10</sup> | 0 | 24 | 64% |
 | Panasonic | 642 | r<sup>12</sup> | 0 | 0 | 53% |
@@ -151,7 +151,7 @@ Owners with at least 100 aspheric lenses. Companies that merged or changed their
 | Kantatsu | 351 | r<sup>16</sup> | 0 | 0 | 95% |
 | Samsung | 337 | r<sup>14</sup> | 50 | 0 | 87% |
 | Hoya and Pentax | 313 | r<sup>8</sup> | 0 | 12 | 35% |
-| Sunny | 291 | r<sup>20</sup> | 5 | 1 | 96% |
+| Sunny | 291 | r<sup>20</sup> | 5 | 0 | 96% |
 | Sony | 270 | r<sup>10</sup> | 0 | 21 | 52% |
 | Zeiss | 216 | r<sup>10</sup> | 5 | 0 | 56% |
 | others | 2,881 | r<sup>10</sup> | 21 | 52 | 75% |
@@ -193,10 +193,10 @@ Round aspheres that packages handle wrong more often than others:
 | An r<sup>3</sup> term | 1,039 | [US6424468B1 embodiment-4](designs/US/6424/US6424468B1/embodiment-4/lens.md) |
 | An r<sup>2</sup> term, which changes the focal length | 51 | [US4015897A example-8](designs/US/4015/US4015897A/example-8/lens.md) |
 | An r<sup>1</sup> term, a point in the middle | 0 |  |
-| Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,282 | [US10012819B2 embodiment-2](designs/US/10012/US10012819B2/embodiment-2/lens.md) |
-| Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,327 | [US8238037B2 example-2](designs/US/8238/US8238037B2/example-2/lens.md) |
-| A conic constant above 50 or below -50 | 5,178 | [US10302906B2 embodiment-2](designs/US/10302/US10302906B2/embodiment-2/lens.md) |
-| Aspheric terms, but no conic constant other than 0 | 6,282 | [US4270837A fig-3](designs/US/4270/US4270837A/fig-3/lens.md) |
+| Even powers above r<sup>16</sup>, the last one of Zemax's Even Asphere | 2,285 | [US10012819B2 embodiment-2](designs/US/10012/US10012819B2/embodiment-2/lens.md) |
+| Odd powers, and some above r<sup>8</sup>, the last one of Zemax's Odd Asphere | 1,326 | [US8238037B2 example-2](designs/US/8238/US8238037B2/example-2/lens.md) |
+| A conic constant above 50 or below -50 | 5,179 | [US10302906B2 embodiment-2](designs/US/10302/US10302906B2/embodiment-2/lens.md) |
+| Aspheric terms, but no conic constant other than 0 | 6,283 | [US4270837A fig-3](designs/US/4270/US4270837A/fig-3/lens.md) |
 
 | record | value | lens |
 |---|---:|---:|
