@@ -72,5 +72,7 @@ Materials are index / Abbe number.
 ## Notes
 
 - At the edge of the field the rays spread over 0.2 mm, much more than in the other three examples.
-  No single misprint explains it.
+  The best single change is A4 of
+  surface 5 ten times as large (2.227175 x 10^-2): 0.07 mm. That is not proven, so the printed value
+  is kept.
 - The table was read by an AI from the text of the patent and traced before it was taken.
