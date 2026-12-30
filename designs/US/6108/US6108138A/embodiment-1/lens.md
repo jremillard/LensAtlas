@@ -29,7 +29,7 @@ within a micrometer or two, so it is glued to the laser.
   then about x, then about the new y, then about the new z ("tilts first": the reverse). A
   positive tilt about x turns the z axis towards -y, about y towards +x.
 - The patent gives curvatures; the radii here are 1/curvature.
-- x is the direction in which the light of the laser is wide, y the one in which it is narrow.
+- x is the direction in which the light of the laser is narrow, y the one in which it is wide.
 - Refractive index is at the wavelength of the laser, which the text does not name; 780 nm is
   assumed.
 
@@ -61,6 +61,8 @@ within a micrometer or two, so it is glued to the laser.
 
 ## Notes
 
+- The lens widens the narrow direction by its index n and narrows the wide one by 1/n. The text
+  names numerical apertures of about 0.13 (x) and 0.40 (y) at the laser and 0.20 behind the lens.
 - Both directions seem to come from one point: -1.2437 mm (x) and -1.2418 mm (y) in front of the
   last surface, calculated from the printed curvatures. So the beam leaves without astigmatism.
 - Seen from the laser, surface 1 is hit in x at the distance R (1 + n) = 0.0795 mm. There a circle

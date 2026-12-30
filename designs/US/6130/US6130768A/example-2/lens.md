@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 1
 - object: infinity
+- half_field_deg: 42
 - wavelength_um: 0.655
 - reading: AI
 
@@ -37,7 +38,7 @@ the drum.
 - Object at infinity.
 - Stop: 52.35 in front of surface 1.
 - F-number: not given in the text. No expected value depends on it. Use F/50 for drawings.
-- Field: not given in the text.
+- Half field: 42 degrees.
 - Image: surface 5, plane.
 
 ## Prescription
