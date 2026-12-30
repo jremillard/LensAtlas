@@ -1,0 +1,71 @@
+# Endoscope objective F/2.12, field 120 degrees
+
+- lens: US5119238A/embodiment-1
+- source: US5119238A
+- example: Embodiment 1, in text.md
+- type: endoscope objective
+- elements: 4
+- surfaces: sphere, conic
+- materials: model glass
+- configurations: 1
+- object: finite
+- f_number: 2.12
+- half_field_deg: 60.0
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A wide lens for the tip of an endoscope, with one aspheric surface behind the stop that takes away
+much of the barrel distortion. By Olympus.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of 15 from surface 1.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
+- Half field: 60.0 degrees.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0.5797 | 1.51633 / 64.15 |  |
+| 2 | infinity | 0.9697 | 1.72916 / 54.68 |  |
+| 3 | -1.4844 | 0.1932 | air |  |
+| 4 | infinity | 1.0771 | 1.56384 / 60.69 |  |
+| 5 | -0.7176 | 0.1932 | air | asphere |
+| 6 | 3.1282 | 0.6803 | 1.51633 / 64.15 |  |
+| 7 | infinity | 0 | air |  |
+
+Materials are index / Abbe number.
+
+| surface | K |
+|---|---|
+| 5 | -1.8791 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length | object at infinity | 1 | mm | 0.004 | printed | Embodiment 1 |
+| image_height | image height | half field 60 degrees | 1.1787 | mm | 0.0059 | printed | Embodiment 1 |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The patent prints this lens scaled to a focal length of 1. The unit is called mm here.
+- The image lies on or very close to the last surface, where the bundle of glass fibers begins.
+- The table was read by an AI from the text of the patent and traced before it was taken.
