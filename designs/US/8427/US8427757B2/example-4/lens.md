@@ -109,6 +109,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- At the two longer focal lengths the table gives 15.44 and 48.74 instead of 15.64 and 48.95, and an
-  image up to 0.6 behind the printed place. The focal lengths of the groups and the sum of the
-  spaces agree with the patent, so the spaces themselves are not exact.
+- **Doubtful values** `f_2`, `f_3` (calculated 15.4356 and 48.7386). At the two longer focal
+  lengths the table gives 15.44 and 48.74 instead of 15.64 and 48.95, and an image up to 0.6 behind
+  the printed place. The focal lengths of the groups and the sum of the spaces agree with the
+  patent, so the spaces themselves are not exact.
