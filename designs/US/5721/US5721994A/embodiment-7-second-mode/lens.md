@@ -1,0 +1,68 @@
+# Date printing lens of a camera, 1 element, 0.7x
+
+- lens: US5721994A/embodiment-7-second-mode
+- source: US5721994A
+- example: Embodiment 7, second mode in text.md
+- type: relay lens
+- elements: 1
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 8.9458
+- magnification: 0.7
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A small lens by Olympus that copies the date from a display on the film, 0.7 times its size. It is
+made of plastic. A mirror face inside the long lens turns the light; it is drawn straight here. In
+the second mode the lens works for the other picture size of the camera.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The patent prints the conic constant P as 1 for a sphere. K here is P - 1.
+
+## System
+
+- Object at a distance of 13.9 from surface 1.
+- Stop: surface 1.
+- F-number 5.7 (effective, on the side of the film).
+- Field: not given in the text.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | infinity | 0.2 | air | stop |
+| 2 | 5.245 | 12.96 | 1.48993 / 57.66 | element 1 |
+| 3 | -4.999 | 7.94 | air | to the image, asphere |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 |
+|---|---|---|---|---|
+| 3 | -1.1002 | 1.5806E-03 | -7.7505E-04 | 4.2236E-04 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| bf | paraxial image from the last surface |  | 7.94 | mm | 0.08 | printed | Embodiment 7, second mode in text.md |
+| m | magnification |  | -0.7 |  | 0.0084 | printed | Embodiment 7, second mode in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- Distance from object to film: 35 mm, as printed.
+- The table was read by an AI from the text of the patent and traced before it was taken.
