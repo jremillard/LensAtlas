@@ -68,7 +68,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
 | 3 | 6.727 | -1.6855E-04 | -1.0574E-06 | -9.4838E-09 | -7.2298E-11 | 0 |
-| 8 | 7.4399 | 7.9041E-06 | 4.5234E-07 | -1.7238E-10 | 6.0203E-11 | -3.1965E-14 |
+| 8 | 7.4399 | 7.9041E-05 | 4.5234E-07 | -1.7238E-10 | 6.0203E-11 | -3.1965E-14 |
 
 ## Expected results
 
@@ -84,6 +84,10 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: surface 8, A4. The patent prints 7.9041E-06, and this file uses 7.9041E-05
+  (another power of ten). Of all changes of one number it makes the picture sharpest: on the axis
+  the blur falls from 116 to 12 micrometers at position 2 and from 480 to 13 at position 3, and it
+  falls over the whole field too.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
