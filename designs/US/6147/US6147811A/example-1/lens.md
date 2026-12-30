@@ -41,9 +41,9 @@ against the color error. By Canon.
 
 | position | focal length | magnification | object distance | d4 | d11 | d15 |
 |---|---|---|---|---|---|---|
-| 1 | 50 | -0.1913 | 271.9 | 25.07 | 20.83 | 35.52 |
-| 2 | 63.58 | -0.2683 | 272.43 | 10.13 | 18.07 | 53.72 |
-| 3 | 77.72 | -0.3807 | 261.94 | 0.8 | 16.75 | 75.47 |
+| 1 | 50 | -0.1889 | 275.55 | 25.07 | 20.83 | 35.52 |
+| 2 | 63.88 | -0.2659 | 275.05 | 10.13 | 18.07 | 53.72 |
+| 3 | 77.72 | -0.3779 | 263.95 | 0.8 | 16.75 | 75.47 |
 
 ## Prescription
 
@@ -75,16 +75,17 @@ Materials are index / Abbe number.
 
 | surface | C2 | C4 | C6 |
 |---|---|---|---|
-| 10 | -0.00020388 | 1.9893E-07 | -2.7225E-09 |
+| 10 | -1.89488E-04 | 1.84888E-07 | -2.53032E-09 |
 
 ## Expected results
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 50 | mm | 0.2 | printed | First Numerical Example in text.md |
-| f_2 | focal length | position 2 | 63.58 | mm | 0.2 | printed | First Numerical Example in text.md |
+| f_2 | focal length | position 2 | 63.88 | mm | 0.2 | printed | First Numerical Example in text.md |
 | f_3 | focal length | position 3 | 77.72 | mm | 0.2 | printed | First Numerical Example in text.md |
 | g1 | focal length, group 1 (surfaces 1 to 4) |  | -73.514 | mm | 0.03 | printed | First Numerical Example |
+| g2 | focal length, group 2 (surfaces 5 to 11) |  | 46.142 | mm | 0.09 | printed | First Numerical Example |
 | g3 | focal length, group 3 (surfaces 12 to 15) |  | 221.92 | mm | 0.1 | printed | First Numerical Example |
 
 ## Printed but not compared
@@ -93,12 +94,16 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The formula of the phase is not in the text. Read as path in mm, positive with the light: only so
-  does the lens focus on the image surface, within 0.03 mm at all three settings and with a blur of
-  0.01 mm. The focal length of the second group then is 46.097, printed 46.142.
-- The patent prints 406.98 between object and image. With the cover glass on the sensor the sharp
-  image needs 403.3, 404.4 and 405.0. The object distances and magnifications here are calculated
-  for a sharp image; the patent prints the magnifications -0.19 and -0.38 for the ends.
+- The formula of the phase is not in the text. The sister patent US6542301B1 prints it: path in mm,
+  positive with the light. The coefficients are printed for the d line (587.56 nm): with them scaled
+  to the e line by 546.07/587.56 = 0.92941, the printed focal lengths of the whole lens and of the
+  second group (46.142) follow, and the image lies on the printed plane within 0.03 mm at all
+  settings. Divide by 0.92941 for the printed values.
+- The object distance is the printed distance of 406.98 between object and image less the length of
+  the lens. An earlier version of this file had other distances, because it took the phase for the e
+  line.
+- The focal length of position 2 is printed 63.58. The sister patent US6542301B1 prints 63.88 for the
+  same lens, and the table gives 63.87, so 63.88 is used.
 - The aperture given is that of position 1. The effective F-number at the sensor is 6.08 at all settings; the stop diameters are 10.0, 12.5
   and 15.84 mm. The text joins them to ".phi.15.84".
 - The table was read by an AI from the text of the patent and traced before it was taken.
