@@ -27,7 +27,7 @@ has 8 elements with spherical surfaces only. The focal length is 1 mm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 0.0826 behind surface 8, the middle of the space.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -70,4 +70,5 @@ Materials are index / Abbe number.
 - Misprint corrected: the space behind surface 8 (the place of the stop) is printed as 0.0652 and
   taken as 0.1652. The focal length is then 0.9972 instead of 1.0324, and the printed image distance
   and the printed focal length of the first four elements follow.
+- Stop: the text says that it is behind the first four elements. The middle of the space is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

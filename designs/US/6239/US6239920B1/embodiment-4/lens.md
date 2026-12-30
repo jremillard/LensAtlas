@@ -87,4 +87,7 @@ Materials are index / Abbe number.
 
 - The focal lengths are printed with one decimal; the table gives values up to 1.6 % longer, as in
   the other embodiments.
+- On the axis the light is spread over about 0.1 mm at f/2.2 with the printed aspheric terms, ten
+  times as much as in embodiments 5 and 7 at their smaller apertures. A term may be misprinted; no
+  single change makes it sharp.
 - The table was read by an AI from the text of the patent and traced before it was taken.
