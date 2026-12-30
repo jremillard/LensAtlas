@@ -84,6 +84,9 @@ Materials are index / Abbe number.
 | f_1 | focal length | position 1 | 58.01 | mm | 0.232 | printed | lens table of Lens table 2 in text.md |
 | f_2 | focal length | position 2 | 133.7 | mm | 0.535 | printed | lens table of Lens table 2 in text.md |
 | f_3 | focal length | position 3 | 238 | mm | 0.952 | printed | lens table of Lens table 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 40.04 | mm | 0.16 | printed | lens table of Lens table 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 51.47 | mm | 0.206 | printed | lens table of Lens table 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 56.85 | mm | 0.227 | printed | lens table of Lens table 2 in text.md |
 
 ## Printed but not compared
 

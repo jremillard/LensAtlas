@@ -11,14 +11,15 @@
 - object: infinity
 - focal_length_mm: 1
 - f_number: not given
-- half_field_deg: not given
+- half_field_deg: 29.8
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom projection lens by Fujinon Corporation from the patent "Projecting zoom lens and projection
-display device". It has 10 elements and 4 aspheric surfaces. The focal length is 1 mm.
+display device". It has 10 elements and 4 aspheric surfaces. The focal length is 1 mm, with a half
+field of 29.8 degrees.
 
 ## Conventions
 
@@ -33,7 +34,7 @@ display device". It has 10 elements and 4 aspheric surfaces. The focal length is
 - Object at infinity.
 - Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Half field: 29.8 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -65,19 +66,19 @@ display device". It has 10 elements and 4 aspheric surfaces. The focal length is
 
 Materials are index / Abbe number.
 
-| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 |
-|---|---|---|---|---|---|---|---|---|
-| 3 | 0 | 5.6616E-02 | 3.2669E-01 | -6.7798E-01 | 8.3947E-01 | 4.3344E-01 | -1.4825E+00 | -1.4743E+00 |
-| 4 | 0 | 1.4255E-01 | -3.3629E-01 | 8.4327E-01 | -6.5992E-01 | -4.4818E-01 | -1.2257E-03 | -5.9949E-01 |
-| 12 | 0 | 0 | 1.6971E+00 | 0 | 0 | 0 | 0 | 0 |
-| 13 | 0 | 0 | 1.8856E+00 | 0 | 0 | 0 | 0 | 0 |
+| surface | K | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 3 | 0 | 5.6616E-02 | 3.2669E-01 | -6.7798E-01 | 8.3947E-01 | 4.3344E-01 | -1.4825E+00 | -1.4743E+00 | 2.2586E+00 |
+| 4 | 0 | 1.4255E-01 | -3.3629E-01 | 8.4327E-01 | -6.5992E-01 | -4.4818E-01 | -1.2257E-03 | -5.9949E-01 | 9.7137E-01 |
+| 12 | 0 | 0 | 1.6971E+00 | 0 | -1.0461E+01 | 0 | 4.7201E+01 | 0 | -1.2447E+02 |
+| 13 | 0 | 0 | 1.8856E+00 | 0 | -1.0669E+01 | 0 | 5.0897E+01 | 0 | -1.5069E+02 |
 
-| surface | A10 |
+| surface | A12 |
 |---|---|
-| 3 | 2.2586E+00 |
-| 4 | 9.7137E-01 |
-| 12 | 0 |
-| 13 | 0 |
+| 3 | 0 |
+| 4 | 0 |
+| 12 | 1.4257E+02 |
+| 13 | 2.0234E+02 |
 
 ## Expected results
 

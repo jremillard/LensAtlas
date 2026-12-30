@@ -69,7 +69,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | 0 | 2.0631E-05 | 4.2621E-08 | -6.239E-11 | 3.771E-13 |
+| 3 | -1 | 2.0631E-05 | 4.2621E-08 | -6.239E-11 | 3.771E-13 |
 
 ## Expected results
 
@@ -91,3 +91,7 @@ Materials are index / Abbe number.
   patent means something else, or the number was misread.
 - The space after surface 7, 12, 18 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- Conic of surface 3: the table prints 1 for the conical coefficient, which would be a sphere (K =
+  0) in the equation of the patent. With it the lens is far from sharp at the long focal lengths.
+  With K = -1 all positions are sharp. Example 11, whose surface 3 is alike, prints 0, which is K =
+  -1.

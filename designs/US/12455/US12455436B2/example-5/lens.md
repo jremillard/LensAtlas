@@ -8,7 +8,7 @@
 - surfaces: even asphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 0.567
 - f_number: 2.82
 - half_field_deg: 58.98
@@ -31,8 +31,8 @@ a half field of 58.98 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: 0.0425 behind surface 7, the middle of the space.
+- Object at a distance of 50 from surface 1.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 58.975 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -51,7 +51,7 @@ a half field of 58.98 degrees.
 | 8 | 0.8009 | 0.154 | 1.5229 / 50.3 | element 4, asphere |
 | 9 | infinity | 0.3 | 1.5168 / 64.2 |  |
 | 10 | infinity | 0.537 | 1.5168 / 64.2 |  |
-| 11 | infinity | 0.013973 | air | to the image |
+| 11 | infinity | 0.020386 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -77,3 +77,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The printed back focus of 0.02 mm holds for the object at 50 mm; calculated: 0.020386 mm. It is not in
+  the table above, because the focus for an object at infinity is another one.

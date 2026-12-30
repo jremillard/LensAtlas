@@ -83,7 +83,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|
 | 1 | 16.6085 | 1.79431E-06 | 6.80079E-10 | -1.86415E-13 | -8.67549E-16 | 1.6129E-18 |
 | 2 | -1.2161 | -7.04903E-06 | -1.23127E-08 | -1.85973E-11 | -5.29912E-14 | 2.795E-16 |
-| 4 | 0 | 2.47716E-05 | 2.95962E-08 | -1.5856E-13 | -1.5856E-13 | -2.042E-15 |
+| 4 | -1 | 2.47716E-05 | 2.95962E-08 | -1.5856E-13 | -1.5856E-13 | -2.042E-15 |
 
 ## Expected results
 
@@ -106,5 +106,7 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 26.3784). The
-  patent means something else, or the number was misread.
+- Surface 4: the patent prints the same number, -1.58560E-13, for A8 and A10. A8 is probably a
+  misprint: the other examples have 1.3E-10 to 1.7E-10, and with about 1.3E-10 the lens is sharp at
+  the edge of the field at every position. As printed, the edge at position 1 is not sharp and the
+  image height does not follow. The printed number is kept.

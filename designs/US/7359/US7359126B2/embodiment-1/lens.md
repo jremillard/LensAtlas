@@ -10,8 +10,8 @@
 - configurations: 4
 - object: infinity
 - focal_length_mm: 1 to 1.8
-- f_number: 3.59
-- half_field_deg: not given
+- f_number: 2.5 to 3.59
+- half_field_deg: 30.8 to 18.2
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,8 @@
 
 A zoom projection lens by Fujinon Corporation from the patent "Projection zoom lens and projection
 display device which uses same". It has 15 elements with spherical surfaces only. The focal length
-is 1 to 1.8 mm at f/3.59. The table gives 4 positions.
+is 1 to 1.8 mm at f/2.5 to 3.59, with a half field of 30.8 to 18.2 degrees. The table gives 4
+positions.
 
 ## Conventions
 
@@ -31,16 +32,17 @@ is 1 to 1.8 mm at f/3.59. The table gives 4 positions.
 
 - Object at infinity.
 - Stop: not marked. Surface 16 is the only plane surface in air, so it is taken as the stop.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
+  for drawings.
+- Field: not given in the lens table for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d8 | d11 | d16 | d19 | d26 | d31 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 3.59 | not given | 0.7721 | 0.8993 | 1.0828 | 0.0214 | 0.0162 | 0.003191 |
-| 2 | 1.215 | 3.59 | not given | 0.6748 | 0.3278 | 1.0783 | 0.371 | 0.3396 | 0.003293 |
-| 3 | 1.48 | 3.59 | not given | 0.5532 | 0.016 | 0.8846 | 0.9149 | 0.4228 | 0.003808 |
-| 4 | 1.8 | 3.59 | not given | 0.374 | 0.0707 | 0.4719 | 1.6926 | 0.1823 | 0.004587 |
+| 1 | 1 | 2.5 | 30.8 | 0.7721 | 0.8993 | 1.0828 | 0.0214 | 0.0162 | 0.003191 |
+| 2 | 1.215 | not given | not given | 0.6748 | 0.3278 | 1.0783 | 0.371 | 0.3396 | 0.003293 |
+| 3 | 1.48 | not given | not given | 0.5532 | 0.016 | 0.8846 | 0.9149 | 0.4228 | 0.003808 |
+| 4 | 1.8 | 3.59 | 18.2 | 0.374 | 0.0707 | 0.4719 | 1.6926 | 0.1823 | 0.004587 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -107,3 +109,5 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `bf_1` (calculated 2.64775),
   `bf_2` (calculated 2.64785), `bf_3` (calculated 2.64837). The patent means something else, or the
   number was misread.
+- F-numbers and half fields are from the text about the aberration plots. It gives those of the two
+  ends of the zoom range only.
