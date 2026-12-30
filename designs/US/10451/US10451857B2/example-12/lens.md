@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
 - Field: not given in the lens table for every position.
@@ -63,7 +63,7 @@ degrees. The table gives 3 positions.
 | 13 | 295.716 | 7.93 | air |  |
 | 14 | 18.937 | 4.74 | 1.52249 / 59.8 |  |
 | 15 | -139.1 | 0.3 | air |  |
-| 16 | infinity | d16 | air |  |
+| 16 | infinity | d16 | air | stop |
 | 17 | -87.887 | 1.6 | 1.8061 / 33.3 |  |
 | 18 | 11.428 | 5.35 | 1.497 / 81.6 |  |
 | 19 | -52.339 | 1.9 | air |  |
