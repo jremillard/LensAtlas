@@ -1,0 +1,20 @@
+# Aspherical lens and optical instrument using the same
+
+- source: US7365916B2
+- kind: patent
+- country: US
+- number: 7365916
+- inventor: Haruo Sato and others
+- owner: Nikon Corporation
+- published: 2008-04-29
+- language: English
+- text: text.md, complete
+- rights: published US patent. The text is not covered by the MIT license.
+
+## Links
+
+- [PDF at the US patent office](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7365916)
+
+## Lenses in this file
+
+- [example-2](example-2/lens.md)
