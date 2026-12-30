@@ -1,0 +1,65 @@
+# Lens that prints the date on film in a camera, 5.1 mm, 1 to 1
+
+- lens: US6507710B1/example-4
+- source: US6507710B1
+- example: Example 4 in text.md
+- type: projection lens
+- elements: 1
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 5.1
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A single plastic lens by Fuji Photo Film for a one-time-use camera. It projects a tiny display with
+the date onto the film, about 1 to 1. The front face is spherical, the rear face aspheric.
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- The index and the Abbe number are those of the d line.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of 8.86 from surface 1.
+- Stop: 3 in front of surface 1.
+- Aperture: 0.77 mm diameter at the stop.
+- Field: not given in the text.
+- Image plane: at the paraxial focus of the table, compared below with the printed distance.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 10.937 | 2 | 1.492 / 57.5 | plastic |
+| 2 | -3.059 | 10.14027 | air | asphere |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 2 | 0 | 6.18245E-03 | 1.68492E-04 | -2.09958E-05 | 8.16094E-06 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| f | focal length |  | 5.1 | mm | 0.0204 | printed | text before the table in text.md |
+| bf | paraxial image distance |  | 10.14 | mm | 0.0406 | printed | table in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- Surface 0, the object, is a small liquid crystal display (long side 3.0 mm, its center 2.00 mm
+  beside the axis). The image is about the same size.
+- The table was read by an AI from the text of the patent and traced before it was taken.
