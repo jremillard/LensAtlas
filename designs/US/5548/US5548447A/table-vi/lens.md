@@ -30,7 +30,7 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 5.4 behind surface 8, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 34.4 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -68,6 +68,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the diaphragm D stands between the front group of four lenses and the rear group of three.
+  The place in the space is not printed.
 - Table VI prints the radii R_3 and R_11 without their minus sign and R_13 with a minus sign. Claim
   8 prints the same lens with the right signs; the focal length, the printed total length of 109.63
   mm and the printed ratios f/f4 = 2.32, f/f5 = 0.96 and f/f67 = -0.93 prove them.

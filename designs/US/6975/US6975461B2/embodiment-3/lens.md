@@ -91,6 +91,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints fB = 0.00 for all positions. By calculation the image lies 0.8 mm behind the
+  last glass at all of them, so it was not compared.
 - The patent puts the diaphragm 0.9 mm in front of its surface 10. Here it has a row of its own,
   surface 10, and the numbers of all surfaces behind it are one higher than in the patent.
 - K of the aspheric surface is printed with its power of ten torn off (-0.10000 x ... 10^-1). It was

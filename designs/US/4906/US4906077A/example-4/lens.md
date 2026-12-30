@@ -30,7 +30,7 @@ f/3.6 to 6.9, with a half field of 30.6 to 17.8 degrees. The table gives 3 posit
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -78,6 +78,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text only says that in zoom lenses of this kind the first lens group includes the
+  diaphragm. Behind that group is a guess; the image is sharp over the field with it.
 - The radius of surface 1 is printed as 18.226. With 18.266, two digits exchanged, the focal
   lengths, the back focus at all positions and the condition values f_1G/f_1a = 0.011 and f_s/f_1 =
   0.390 follow (0.013 and 0.393 with the printed number).

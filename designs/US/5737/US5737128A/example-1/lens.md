@@ -1,10 +1,10 @@
-# Zoom lens, 23 elements, 9 to 117 mm, f/1.7 to 2
+# Zoom lens, 24 elements, 9 to 117 mm, f/1.7 to 2
 
 - lens: US5737128A/example-1
 - source: US5737128A
 - example: Example 1 in text.md
 - type: zoom lens
-- elements: 23
+- elements: 24
 - surfaces: sphere
 - materials: model glass
 - configurations: 5
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens device with inner focusing method".
-It has 23 elements with spherical surfaces only. The focal length is 9 to 117 mm at f/1.7 to 2, with
+It has 24 elements with spherical surfaces only. The focal length is 9 to 117 mm at f/1.7 to 2, with
 a half field of 31.45 to 2.7 degrees. The table gives 5 positions.
 
 ## Conventions
@@ -38,11 +38,11 @@ a half field of 31.45 to 2.7 degrees. The table gives 5 positions.
 
 | position | focal length | F-number | half field (deg) | d10 | d18 | d21 | d42 |
 |---|---|---|---|---|---|---|---|
-| 1 | 9 | 1.7 | 31.45 | 0.88 | 47.01 | 5.4 | 2.714854 |
-| 2 | 18 | not given | not given | 20.42 | 24.56 | 8.31 | 2.710961 |
-| 3 | 36 | not given | not given | 33.62 | 9.78 | 9.88 | 2.719114 |
-| 4 | 72 | not given | not given | 42.45 | 3.3 | 7.54 | 2.709462 |
-| 5 | 117 | 2 | 2.7 | 46.47 | 4.71 | 2.1 | 2.712479 |
+| 1 | 9 | 1.7 | 31.45 | 0.88 | 47.01 | 5.4 | 8.244675 |
+| 2 | 18 | not given | not given | 20.42 | 24.56 | 8.31 | 8.240782 |
+| 3 | 36 | not given | not given | 33.62 | 9.78 | 9.88 | 8.248934 |
+| 4 | 72 | not given | not given | 42.45 | 3.3 | 7.54 | 8.239283 |
+| 5 | 117 | 2 | 2.7 | 46.47 | 4.71 | 2.1 | 8.242299 |
 
 ## Prescription
 
@@ -88,7 +88,7 @@ a half field of 31.45 to 2.7 degrees. The table gives 5 positions.
 | 38 | 38.47 | 4.22 | 1.60548 / 60.7 | element 22 |
 | 39 | 1675.041 | 4.1 | air |  |
 | 40 | infinity | 30 | 1.60718 / 38 | element 23 |
-| 41 | infinity | 16.2 | air |  |
+| 41 | infinity | 16.2 | 1.51825 / 64.2 | element 24 |
 | 42 | infinity | d42 | air | to the image |
 
 Materials are index / Abbe number.
@@ -109,6 +109,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 41 is the front face of a second glass block (n24 = 1.51825, 16.2 mm thick). The paragraph
+  number "(53)" stands in the middle of its line in the text, so it was read as air at first.
 - Index: the printed refractive indices are those of the e line (546.1 nm), for example 1.51825 for
   BK7. The Abbe numbers are those of the d line.
 - The patent prints the F-number and the field only for both ends.

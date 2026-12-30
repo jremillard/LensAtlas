@@ -32,7 +32,7 @@ to 6.9, with a half field of 30.6 to 17.7 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 7. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -84,5 +84,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text only says that in zoom lenses of this kind the first lens group includes the
+  diaphragm. Behind that group is a guess; the image is sharp over the field with it.
 - The index of the second element is printed as "1,76182".
 - The table was read by an AI from the text of the patent and traced before it was taken.

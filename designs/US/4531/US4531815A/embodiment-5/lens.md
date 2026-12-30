@@ -1,4 +1,4 @@
-# Laser disc objective, 3 elements, 1 mm, f/1
+# Laser disc objective, 3 elements, 1 mm
 
 - lens: US4531815A/embodiment-5
 - source: US4531815A
@@ -10,26 +10,27 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- f_number: 1
+- numerical_aperture: 0.5
 - wavelength_um: 0.78
 - reading: AI
 
 ## Description
 
 A laser disc objective by Nippon Kogaku K. K. from the patent "Objective lens". It has 3 elements
-with spherical surfaces only. The focal length is 1 mm at f/1.
+with spherical surfaces only. The focal length is 1 mm, with a numerical aperture of 0.5.
 
 ## Conventions
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- - The index is at 0.78 um. The Abbe number is that of the d line (587.6 nm).
+- The index is at 0.78 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
+- Entrance pupil diameter: 2 × focal length × numerical aperture = 1. The patent prints the
+  numerical aperture, 0.5, and no F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 

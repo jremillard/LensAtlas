@@ -30,7 +30,7 @@ spherical surfaces only. The focal length is 7.76 to 72.4 mm at f/1.4 to 1.5, wi
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 16. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -90,4 +90,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not place it. Surface 16, the front of the fixed rear group, is a guess: with
+  it the full field gets through the lens at both ends.
 - The table was read by an AI from the text of the patent and traced before it was taken.

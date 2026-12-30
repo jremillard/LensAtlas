@@ -33,7 +33,7 @@ system". It has 2 elements and 2 aspheric surfaces. The focal length is 24.81 mm
 - Object at a distance of 243.979 from surface 1.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 12.1.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

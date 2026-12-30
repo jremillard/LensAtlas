@@ -30,7 +30,7 @@ half field of 37 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 4. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -65,6 +65,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not place it. Only from surface 3 to 5 on does the full field get through the
+  lens; the text speaks of a "positive lens just before the diaphragm", which is surface 4 here.
 - The patent prints no drawing of this embodiment.
 - The printed back focus 1.309 is 0.007 longer than the table gives (1.3022), and the focal length
   is 0.997. A rounded number in the table can make this difference.

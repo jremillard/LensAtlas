@@ -30,7 +30,7 @@ half field of 11.66 to 4.09 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 12. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -86,6 +86,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts the aperture stop S between the third and the fourth lens group, near the
+  fourth, which begins with surface 12. The distance is not printed.
 - **Leading digits are lost in the text of the patent:** the radius of surface 19 is printed as
   1.194. All tens and hundreds were tried; only 1121.194 gives the three focal lengths and the three
   back focal lengths to about 0.01 mm.

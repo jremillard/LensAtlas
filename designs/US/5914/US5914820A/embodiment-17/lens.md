@@ -1,4 +1,4 @@
-# Zoom lens, 14 elements, 55 to 82.5 mm, f/3.02 to 2.5
+# Zoom lens, 14 elements, 55 to 82.5 mm, f/2.5 to 3.02
 
 - lens: US5914820A/embodiment-17
 - source: US5914820A
@@ -10,14 +10,14 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 55 to 82.5
-- f_number: 3.02 to 2.5
+- f_number: 2.5 to 3.02
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 14 elements with
-spherical surfaces only. The focal length is 55 to 82.5 mm at f/3.02 to 2.5. The table gives 3
+spherical surfaces only. The focal length is 55 to 82.5 mm at f/2.5 to 3.02. The table gives 3
 positions.
 
 ## Conventions

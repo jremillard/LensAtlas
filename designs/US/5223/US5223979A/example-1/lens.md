@@ -30,7 +30,7 @@ spherical surfaces only. The focal length is 7.22 to 67.9 mm at f/1.2 to 1.4, wi
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 17. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -96,6 +96,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not place it. Surface 17, the front of the fixed rear group, is a guess: with
+  it the full field gets through the lens at both ends.
 - The index of the element between surfaces 13 and 14 is printed as 1.6980 with the Abbe number
   55.5; all other elements of this Abbe number have 1.69680.
 - The Abbe number 55.5 behind surface 2, which is an air space, belongs to no glass.

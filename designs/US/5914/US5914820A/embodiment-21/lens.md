@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 48.3 to 72.5 mm, f/2.97 to 2.5
+# Zoom lens, 13 elements, 48.3 to 72.5 mm, f/2.5 to 2.97
 
 - lens: US5914820A/embodiment-21
 - source: US5914820A
@@ -10,14 +10,14 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 48.3 to 72.5
-- f_number: 2.97 to 2.5
+- f_number: 2.5 to 2.97
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Minolta Co., Ltd. from the patent "Zoom lens system". It has 13 elements and 1
-aspheric surface. The focal length is 48.3 to 72.5 mm at f/2.97 to 2.5. The table gives 3 positions.
+aspheric surface. The focal length is 48.3 to 72.5 mm at f/2.5 to 2.97. The table gives 3 positions.
 
 ## Conventions
 

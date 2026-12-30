@@ -31,7 +31,7 @@ and 1 aspheric surface. The focal length is 100 mm at f/2.8, with a half field o
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 8. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 32 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -69,6 +69,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says "a stop is indicated at SR", in the drawing. Its place is not in the text;
+  behind the fourth lens is a guess.
 - Surface 9 uses odd and even powers; the printed sag differences at 0.7 and 0.5 of the radius
   (condition values) prove the coefficients.
 - The table was read by an AI from the text of the patent and traced before it was taken.

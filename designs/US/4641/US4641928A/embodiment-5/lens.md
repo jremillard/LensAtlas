@@ -30,7 +30,7 @@ elements with spherical surfaces only. The focal length is 70 to 210 mm at f/4, 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 17. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -84,6 +84,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text does not place it. Surface 17, in the fourth lens group, is a guess: with it the
+  full field gets through the lens at both ends and the image is sharp.
 - **Doubtful values:** a ray tracer gives other values than these: `f_2` (calculated 208). All group
   focal lengths and the back focus are met, and the printed half angle at this end is larger than in
   Embodiments 4 and 6, which agrees with 208 mm.
