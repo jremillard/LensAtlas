@@ -1,0 +1,74 @@
+# Relay lens of an endoscope, 1:1, NA 0.105, two rods and a lens between them
+
+- lens: US5142410A/embodiment-30
+- source: US5142410A
+- example: Embodiment 30, in text.md
+- type: relay lens
+- elements: 3
+- surfaces: sphere, even asphere
+- materials: model glass
+- configurations: 1
+- object: finite
+- magnification: -1
+- numerical_aperture: 0.105
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+A relay lens for a stiff endoscope, by Olympus. It hands the picture on through the narrow tube at
+the same size. It has two equal glass rods and a single negative lens halfway between them. Some
+surfaces are aspheric. From the patent "Image relaying optical system".
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+- The entrance pupil is at infinity, as printed: the chief rays leave the object parallel to the
+  axis.
+
+## System
+
+- Object at a distance of 6.5574 from surface 1.
+- Stop: not given in the text. Use surface 3. No expected value depends on it.
+- Numerical aperture at the object 0.105.
+- Field: object heights up to 1.8.
+- Image plane at the printed distance, the last thickness.
+
+## Prescription
+
+| surface | radius | thickness | material | remarks |
+|---|---|---|---|---|
+| 1 | 45.977 | 32.7869 | 1.69680 / 55.52 |  |
+| 2 | -8.639 | 8.1967 | air | asphere |
+| 3 | -8 | 4.918 | 1.53256 / 45.91 | asphere |
+| 4 | 8 | 8.1967 | air | asphere |
+| 5 | 8.639 | 32.7869 | 1.69680 / 55.52 | asphere |
+| 6 | -45.977 | 6.5574 | air |  |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 | A6 |
+|---|---|---|---|
+| 2 | 0 | 4.2326E-04 | -8.0779E-07 |
+| 3 | 0 | 1.8017E-03 | -5.2174E-05 |
+| 4 | 0 | -1.8017E-03 | 5.2174E-05 |
+| 5 | 0 | -4.2326E-04 | 8.0779E-07 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| image | paraxial image distance from the last surface |  | 6.5574 | mm | 0.02 | printed | text: the lens is symmetric, so the picture lies as far behind it as the object in front |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The patent prints the image height. The magnification is -1, so the object has the same height.
+- The table was read by an AI from the text of the patent and traced before it was taken.
