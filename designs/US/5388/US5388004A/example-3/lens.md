@@ -7,7 +7,7 @@
 - elements: 13
 - surfaces: sphere
 - materials: model glass
-- configurations: 3
+- configurations: 6
 - object: infinity
 - focal_length_mm: 4.63 to 55.07
 - f_number: 2.06 to 2.5
@@ -30,17 +30,20 @@ table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d16 | d21 | d23 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 4.63 | 2.06 | 34.97 | 0.6 | 21.76 | 1.4 | 7.22 | 5.77 | 1.995721 |
-| 2 | 15.51 | not given | not given | 11.79 | 10.57 | 2.59 | 3.45 | 8.34 | 2.00001 |
-| 3 | 55.07 | 2.5 | 3.1 | 19.36 | 3 | 5.5 | 4.31 | 4.57 | 2.002485 |
+| position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d16 | d21 | d23 | object distance |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 4.63 | 2.06 | 34.97 | 0.6 | 21.76 | 1.4 | 7.22 | 5.77 | 1.995721 | infinity |
+| 2 | 15.51 | not given | not given | 11.79 | 10.57 | 2.59 | 3.45 | 8.34 | 2.00001 | infinity |
+| 3 | 55.07 | 2.5 | 3.1 | 19.36 | 3 | 5.5 | 4.31 | 4.57 | 2.002485 | infinity |
+| 4 | 4.6305 | not given | not given | 0.6 | 21.76 | 1.4 | 7.2 | 5.78 | 2.0069 | 1000 |
+| 5 | 16.064 | not given | not given | 11.79 | 10.57 | 2.59 | 1.85 | 8.71 | 2.00709 | 1000 |
+| 6 | 54.999 | not given | not given | 19.36 | 3 | 5.5 | 1.5 | 7.38 | 2.00244 | 1000 |
 
 ## Prescription
 
@@ -87,4 +90,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - The text places the diaphragm between the second and the third lens group, without a number.
+- The last positions are the printed spaces for an object at 1 m. Their focal lengths are
+  calculated.
 - The table was read by an AI from the text of the patent and traced before it was taken.

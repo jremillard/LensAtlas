@@ -1,4 +1,4 @@
-# Camera lens with an auxiliary lens for panorama pictures, 25.5 mm, f/4.0
+# Camera lens with an auxiliary lens for panorama pictures, 25.5 mm, f/4
 
 - lens: US5315331A/embodiment-1
 - source: US5315331A
@@ -30,7 +30,7 @@ mm at f/4, with a half field of 37.2 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 8. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 37.2 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -68,4 +68,6 @@ Materials are index / Abbe number.
 
 - Surfaces 1 to 8 are the master lens OL1. The other surfaces are the auxiliary lens, which is put
   behind it for panorama pictures.
+- The text says that the light passes the photographing lens and then the diaphragm S. So the stop
+  lies behind the master lens (surface 8); the distance is only drawn.
 - The table was read by an AI from the text of the patent and traced before it was taken.

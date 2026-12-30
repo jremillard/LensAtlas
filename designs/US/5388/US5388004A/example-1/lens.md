@@ -7,7 +7,7 @@
 - elements: 13
 - surfaces: sphere
 - materials: model glass
-- configurations: 3
+- configurations: 5
 - object: infinity
 - focal_length_mm: 4.63 to 54.8
 - f_number: 1.85 to 2.26
@@ -30,17 +30,19 @@ table gives 3 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d16 | d21 | d23 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 4.63 | 1.85 | 34.845 | 0.6 | 24.4 | 1 | 6.21 | 6.12 | 2.004067 |
-| 2 | 14.67 | not given | not given | 11.79 | 12.71 | 1.5 | 3.4 | 8.93 | 1.997565 |
-| 3 | 54.8 | 2.26 | 3.11 | 19.36 | 3 | 3.64 | 5.94 | 6.4 | 1.995909 |
+| position | focal length | F-number | half field (deg) | d5 | d10 | d14 | d16 | d21 | d23 | object distance |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 4.63 | 1.85 | 34.845 | 0.6 | 24.4 | 1 | 6.21 | 6.12 | 2.004067 | infinity |
+| 2 | 14.67 | not given | not given | 11.79 | 12.71 | 1.5 | 3.4 | 8.93 | 1.997565 | infinity |
+| 3 | 54.8 | 2.26 | 3.11 | 19.36 | 3 | 3.64 | 5.94 | 6.4 | 1.995909 | infinity |
+| 4 | 4.6283 | not given | not given | 0.6 | 24.4 | 1 | 6.19 | 6.14 | 2.00508 | 1000 |
+| 5 | 54.995 | not given | not given | 19.36 | 3 | 3.64 | 3.12 | 9.21 | 1.99234 | 1000 |
 
 ## Prescription
 
@@ -89,4 +91,7 @@ Materials are index / Abbe number.
 - The text places the diaphragm between the second and the third lens group, without a number.
 - d5 of the last position is printed as 49.36. Used here: 19.36, as in example 2. The focal length
   54.80 needs it.
+- The last positions are the printed spaces for an object at 1 m. Their focal lengths are
+  calculated. The middle one (d16 = 3.38, d21 = 8.95) is left out: with it the image would move by
+  0.18 mm, while the others stay within 0.01 mm, so one of its numbers is a misprint.
 - The table was read by an AI from the text of the patent and traced before it was taken.
