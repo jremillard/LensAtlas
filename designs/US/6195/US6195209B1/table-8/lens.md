@@ -69,7 +69,7 @@ Index at 587.6 nm: ACRYLIC 1.49174, LAC8 1.71300, FD6 1.80518, FCD1 1.49700, NBF
 | surface | K | A4 | A6 | A8 | A10 | A12 | A14 |
 |---|---|---|---|---|---|---|---|
 | 1 | 0 | 9.224E-05 | -4.1721E-07 | 2.5954E-10 | 6.5126E-12 | -2.9931E-14 | 4.4923E-17 |
-| 2 | -0.1644 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2 | -0.1644 | 3.0646E-05 | 4.8714E-07 | -8.0516E-09 | -3.5004E-11 | 5.8691E-13 | -1.8014E-15 |
 | 15 | 0 | 2.3562E-05 | 7.3015E-09 | 1.0779E-10 | -5.4851E-14 | -4.0961E-15 | 1.9036E-17 |
 
 ## Expected results
@@ -87,9 +87,11 @@ Index at 587.6 nm: ACRYLIC 1.49174, LAC8 1.71300, FD6 1.80518, FCD1 1.49700, NBF
 
 - The object is the screen. All numbers are printed by the patent: distance and height of the
   object, the size of the stop and the distance of the picture.
-- The picture is put at the printed distance, which is not the paraxial focus but the best place for
-  the whole picture. The paraxial focus is 0.03 mm behind it.
+- The picture is put at the printed distance, which is not the paraxial focus but the best place
+  for the whole picture. The paraxial focus is 0.03 mm behind it.
+- Misprint: the term A8 of surface 2 is printed as "-8.0S16E-09". It is read as -8.0516E-09; with
+  it the picture is sharp up to the edge.
 - The index of each named glass was checked with the powers of the single lenses that the patent
-  prints. The conic constants, aspheric terms and stop were checked with rays on the axis and at the
-  edge of the picture.
+  prints. The conic constants, aspheric terms and stop were checked with rays on the axis and at
+  the edge of the picture.
 - The table was read by an AI from the text of the patent and traced before it was taken.

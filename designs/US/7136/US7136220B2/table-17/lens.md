@@ -110,7 +110,7 @@ material in front of it.
 | 32 | 0 | 2.23694733E-09 | -1.121118E-12 | 4.82955102E-17 | -8.78536507E-22 | 2.21694481E-26 |
 | 36 | 0 | 1.28171825E-08 | 3.67590616E-13 | -2.33985769E-17 | -2.02129247E-22 | -3.59444322E-26 |
 | 43 | 0 | 2.72386542E-08 | -2.06072032E-12 | 1.1275627E-16 | -3.57576742E-21 | 8.75972852E-26 |
-| 51 | 0 | 5.29485036E-08 | 2.55632939E-12 | -7.84971549E-16 | 8.73094078E-20 | 3.83247032E-24 |
+| 51 | 0 | 5.29485036E-08 | 2.55632939E-12 | -7.84971549E-16 | 8.73094078E-20 | -3.83247032E-24 |
 
 ## Expected results
 
@@ -127,9 +127,12 @@ material in front of it.
 - Aperture: the patent gives the numerical aperture at the image, 0.85. The one at the object is
   calculated with the magnification.
 - Field: 26 mm x 7 mm on the wafer. Half the diagonal is 13.46 mm.
-- Straight drawing: the patent folds the light with a beam splitter cube and a mirror. The table is
-  drawn straight, so they are plane mirror rows without the angle.
-- Stop: the table does not mark it. Surface 40 is the plane at which the other tables of the patent
-  print the aperture stop.
-- With NA 0.85 the path difference on the axis is 0.34 of a wavelength, so the table is right.
+- Straight drawing: the patent folds the light with a beam splitter cube and a mirror. The table
+  is drawn straight, so they are plane mirror rows without the angle.
+- Stop: the table does not mark it. Surface 40 is the plane at which the other tables of the
+  patent print the aperture stop.
+- Misprint: the patent prints the term A12 of surface 51 without a minus sign. -3.83247032E-24 is
+  used. The whole picture is sharp with it (rays traced from object points up to the edge); as
+  printed it is blurred away from the axis.
+- With NA 0.85 the path difference on the axis is 0.02 of a wavelength (0.34 as printed).
 - The table was read by an AI from the text of the patent and traced before it was taken.
