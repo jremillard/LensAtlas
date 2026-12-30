@@ -9,6 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: finite
+- half_field_deg: 33.541 to 8.746
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -29,10 +30,9 @@ as the bare eye sees it.
 ## System
 
 - Object at a distance of 3000 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
-  of 4 mm for drawings.
-- Field: not given in the text.
+- Stop: 17.0491 behind surface 15, as printed in the patent.
+- Aperture: 4 mm diameter at the stop.
+- Half field: see the table.
 - Image plane: none, the light leaves the finder for the eye. The last thickness is the eye relief,
   and the last surface is the pupil of the eye.
 
@@ -94,6 +94,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The stop is the pupil of the eye at the eyepoint; the table prints its diameter, 4.000 mm.
 - Calculated for an object at infinity: magnifications 0.530, 1.006, 2.076 in the positions 1 to 3;
   the light reaches the eye with -1.11 to 0.03 diopters. The picture is upside down in the
   calculation (minus sign); the prism of the real finder turns it upright. For an object at 3 m it

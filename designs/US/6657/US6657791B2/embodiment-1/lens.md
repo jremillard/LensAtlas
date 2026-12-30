@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 13 | -2.64412 | -3.37097E-05 | 3.51536E-06 | -3.99235E-08 | 3.54098E-11 |
-| 14 | -0.85343 | 1.30765E-04 | 2.02729E-06 | -2.44765E-08 | 1.07089E-10 |
+| 14 | -0.5343 | 1.30765E-04 | 2.02729E-06 | -2.44765E-08 | 1.07089E-10 |
 
 Diffractive terms, in mm of light path at 0.5876 µm:
 
@@ -93,10 +93,12 @@ Diffractive terms, in mm of light path at 0.5876 µm:
 
 ## Notes
 
+- K of surface 14 is printed as -8.5343. Used here: -0.5343, one digit changed; the other
+  embodiments have -0.55 and -0.50. With it the light at 87 mm falls within 0.03 mm on the axis and
+  0.22 mm at the edge of the picture; with -0.85343 it is 0.07 and 0.9 mm, with the printed value
+  nothing is sharp. With a minus sign for C4 of the same surface, as in the other three embodiments,
+  it would be sharper still (0.01 and 0.07 mm); the printed sign is kept.
 - The patent prints the F-number and the field only for the two ends.
 - The diffractive surfaces were tested by tracing: with their C2 the three printed focal lengths
   follow.
-- K of surface 14 is printed as -8.5343. Used here: -0.85343, as the other embodiments have about
-  -0.5 written with e-01. With the printed value the light at the long end is spread over 18 mm
-  along the axis, with this one 0.8 mm.
 - The table was read by an AI from the text of the patent and traced before it was taken.

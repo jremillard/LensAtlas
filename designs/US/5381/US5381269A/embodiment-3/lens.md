@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 35.01 to 79.87
 - f_number: 16 to 8.31
+- half_field_deg: 32 to 14
 - wavelength_um: 0.5461
 - reading: AI
 
 ## Description
 
 A zoom lens by Eastman Kodak Company from the patent "Zoom lens". It has 4 elements and 1 aspheric
-surface. The focal length is 35.01 to 79.87 mm at f/16 to 8.31. The table gives 3 positions.
+surface. The focal length is 35.01 to 79.87 mm at f/16 to 8.31, with a half field of 32 to 14
+degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -34,14 +36,14 @@ surface. The focal length is 35.01 to 79.87 mm at f/16 to 8.31. The table gives 
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Half field: see the table.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | d2 | d8 |
-|---|---|---|---|---|
-| 1 | 79.87 | 16 | 2.766 | 64.72 |
-| 2 | 52.93 | 11.4 | 8.072 | 46.02 |
-| 3 | 35.01 | 8.31 | 16.113 | 33.6 |
+| position | focal length | F-number | d2 | d8 | half field (deg) |
+|---|---|---|---|---|---|
+| 1 | 79.87 | 16 | 2.766 | 64.72 | 14 |
+| 2 | 52.93 | 11.4 | 8.072 | 46.02 | not given |
+| 3 | 35.01 | 8.31 | 16.113 | 33.6 | 32 |
 
 ## Prescription
 
@@ -79,6 +81,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text prints the field of 32 to 14 degrees for a "fourth embodiment"; the patent has three, and
+  focal lengths and F-numbers are those of this one.
 - The indices have three decimals only, so the focal lengths are 0.15 to 0.6 % longer than printed.
 - The patent also prints the best focus in front of the paraxial one ("best focus"); the real rays
   show the same.

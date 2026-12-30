@@ -1,4 +1,4 @@
-# Zoom lens for a copying machine, 8 elements, magnification 0.64 to 1.414
+# Zoom lens for a copying machine, 8 elements, magnification 0.64 to 1.414, f/6.3
 
 - lens: US4805999A/table-5
 - source: US4805999A
@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 4
-- object: infinity
+- object: finite
 - focal_length_mm: 203.32 to 215.29
 - f_number: 6.3
 - wavelength_um: 0.5876

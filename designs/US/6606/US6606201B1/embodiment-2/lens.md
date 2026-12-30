@@ -1,4 +1,4 @@
-# Zoom lens for a projector, 10 elements, 21 to 17.5 mm
+# Zoom lens for a projector, 10 elements, 21 to 17.5 mm, f/2.25 to 2
 
 - lens: US6606201B1/embodiment-2
 - source: US6606201B1
@@ -32,7 +32,7 @@ positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -55,7 +55,7 @@ positions.
 | 6 | -48.931 | 8.174 | air |  |
 | 7 | 29.57 | 2.954 | 1.75 / 25.14 | element 4 |
 | 8 | 62.412 | d8 | air |  |
-| 9 | infinity | 4.5 | air |  |
+| 9 | infinity | 4.5 | air | stop |
 | 10 | 335.161 | 2.5 | 1.75 / 25.14 | element 5 |
 | 11 | 29.305 | 5.045 | 1.6935 / 50.29 | element 6 |
 | 12 | -50.749 | d12 | air |  |

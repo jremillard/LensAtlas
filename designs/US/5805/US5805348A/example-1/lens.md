@@ -1,4 +1,4 @@
-# Printer lens, 5 elements, 118.5 to 132.4 mm, f/9.73, for prints about 2 times larger
+# Printer lens, 5 elements, 118.5 to 132.4 mm, f/9.73, for prints about 2 times larger, f/9.73
 
 - lens: US5805348A/example-1
 - source: US5805348A
@@ -8,9 +8,10 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 5
-- object: infinity
+- object: finite
 - focal_length_mm: 118.54 to 132.43
 - f_number: 9.73
+- half_field_deg: 16
 - wavelength_um: 0.5461
 - reading: AI
 
@@ -18,7 +19,7 @@
 
 A copying lens by Eastman Kodak Company from the patent "Lens system with reduced sensitivities and
 a method of manufacturing". It has 5 elements with spherical surfaces only. The focal length is
-118.54 to 132.43 mm at f/9.73. The table gives 5 positions.
+118.54 to 132.43 mm at f/9.73, with a half field of 16 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -31,18 +32,18 @@ a method of manufacturing". It has 5 elements with spherical surfaces only. The 
 
 - Object at infinity.
 - Stop: surface 4.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Aperture: see the table.
+- Half field: see the table.
 - Image plane: the last thickness is the calculated paraxial image. The printed distance is an
   expected result.
 
-| position | focal length | magnification | object distance | d6 | d10 |
-|---|---|---|---|---|---|
-| 1 | 125.5 | -0.4817 | 388.68 | 0.649 | 172.7838 |
-| 2 | 118.54 | -0.41408 | 409 | 1.3 | 152.3888 |
-| 3 | 123.23 | -0.45683 | 396.21 | 0.853 | 165.6679 |
-| 4 | 127.22 | -0.50302 | 382.37 | 0.5 | 178.5403 |
-| 5 | 132.43 | -0.57471 | 363.99 | 0.07 | 197.4039 |
+| position | focal length | magnification | object distance | d6 | d10 | image height | stop diameter |
+|---|---|---|---|---|---|---|---|
+| 1 | 125.5 | -0.4817 | 388.68 | 0.649 | 172.7838 | 53.5 | 12.26 |
+| 2 | 118.54 | -0.41408 | 409 | 1.3 | 152.3888 | 46.1 | 11.62 |
+| 3 | 123.23 | -0.45683 | 396.21 | 0.853 | 165.6679 | 50.8 | 12.05 |
+| 4 | 127.22 | -0.50302 | 382.37 | 0.5 | 178.5403 | 55.9 | 12.42 |
+| 5 | 132.43 | -0.57471 | 363.99 | 0.07 | 197.4039 | 63.7 | 12.89 |
 
 ## Prescription
 
@@ -87,6 +88,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text prints a half field of 16 degrees; the table gives the image heights and the stop
+  diameters of table 1B.
 - One space (d6, "A" in the patent) sets the focal length and the magnification; object and image
   keep their total distance. The first position is the nominal one.
 - The indices have three decimals only, so the lengths are 0.3 % longer than printed.

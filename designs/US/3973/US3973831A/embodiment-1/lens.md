@@ -8,7 +8,7 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 3
-- object: infinity
+- object: finite
 - focal_length_mm: 100.86 to 153.99
 - wavelength_um: 0.5876
 - reading: AI

@@ -8,7 +8,7 @@
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 5
-- object: infinity
+- object: finite
 - focal_length_mm: 77 to 147
 - wavelength_um: 0.5876
 - reading: AI
@@ -30,8 +30,8 @@ elements and 1 aspheric surface. The focal length is 77 to 147 mm. The table giv
 
 - Object at infinity.
 - Stop: surface 15.
-- Aperture: numerical aperture 0.0833.
-- Field: not given in the text.
+- Aperture: 40 mm diameter at the stop.
+- Field: object heights up to 8.89.
 - Image plane: the last thickness is the paraxial image of the object. The patent prints 240 mm.
 
 | position | focal length | magnification | object distance | d4 | d8 | d14 | d15 |

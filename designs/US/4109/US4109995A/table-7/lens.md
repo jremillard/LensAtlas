@@ -32,7 +32,7 @@ It has 3 elements and 2 aspheric surfaces. The focal length is 50 mm at f/3.5, w
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 7.7505 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -61,6 +61,8 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 50 | mm | 0.325 | printed | Table 7 in text.md |
 | bf | paraxial focus from the last surface |  | 34 | mm | 0.6 | printed | Table 7 in text.md |
+| element_1 | focal length of element 1 |  | 28.95 | mm | 0.116 | printed | Table 7 in text.md |
+| element_3 | focal length of element 3 |  | 44.18 | mm | 0.177 | printed | Table 7 in text.md |
 
 ## Printed but not compared
 
@@ -68,6 +70,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop between the two concave surfaces that face each other and prints no
+  distance.
 - The table prints -29.90 for the focal length of element 2; its radii give -25.24. The number is
   not used.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -30,7 +30,7 @@ spherical surfaces only. The focal length is 62.4 mm.
 - Object at a distance of 15.9 from surface 1.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - F-number: not given in the text. No expected value depends on it. Use F/20 for drawings.
-- Field: not given in the text.
+- Field: object heights up to 11.35.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -63,6 +63,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The patent prints the field number 22.7, the diameter of the picture that is relayed. At 1.90
+  times it gives 43.1 mm, the diagonal of 35 mm film.
 - The object is the picture that the telescope objective makes in the air, at the printed distance
   d0 in front of surface 1. The lens is moved to change from looking to photography; the
   magnification 1.90 is that for photography.

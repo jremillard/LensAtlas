@@ -32,7 +32,7 @@ of 29 to 2.8 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given in the text. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -90,6 +90,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Surface 11 as the stop is a choice, not from the patent: with it the picture is sharp up to the
+  edge, with the first surface as the stop it is not.
 - The F-number of 1.4 is told for the wide end; the patent prints none for the other positions, and
   no image distance.
 - Indices marked with a star in the patent belong to plastics.

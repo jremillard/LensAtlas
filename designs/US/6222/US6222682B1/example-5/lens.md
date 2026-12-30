@@ -63,6 +63,8 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 3.82 | mm | 0.0153 | printed | Example 5 in text.md |
 | bf | paraxial focus from the last surface |  | 3.5295 | mm | 0.02292 | printed | Example 5 in text.md |
+| element_1 | focal length of element 1 |  | -12.25 | mm | 0.049 | printed | Example 5 in text.md |
+| element_2 | focal length of element 2 |  | 3.63 | mm | 0.0145 | printed | Example 5 in text.md |
 
 ## Printed but not compared
 
@@ -70,5 +72,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text prints the focal length of the first lens as 12.25 mm without its minus sign; the table
+  gives -12.25 mm.
 - The text prints the field as "60.80"; it is read as 60.8 degrees.
 - The table was read by an AI from the text of the patent and traced before it was taken.

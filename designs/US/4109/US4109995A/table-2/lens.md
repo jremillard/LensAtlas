@@ -30,7 +30,7 @@ field of 22 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 2.192 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 22 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -54,6 +54,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 23.5 | mm | 0.15275 | printed | Table 2 in text.md |
 | bf | paraxial focus from the last surface |  | 18.3 | mm | 0.282 | printed | Table 2 in text.md |
+| element_1 | focal length of element 1 |  | 20.24 | mm | 0.081 | printed | Table 2 in text.md |
+| element_2 | focal length of element 2 |  | -14.92 | mm | 0.0597 | printed | Table 2 in text.md |
+| element_3 | focal length of element 3 |  | 17.23 | mm | 0.0742 | printed | Table 2 in text.md |
 
 ## Printed but not compared
 
@@ -61,6 +64,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop between the two concave surfaces that face each other and prints no
+  distance.
 - The text prints 25.5 mm for the focal length. The printed curvatures C = F / R (4.15, 2.03, 4.99
   ...) all give F = 23.5, and the table gives 23.58. So 23.5 is used.
 - The table prints 14.90 for the index of element 3; 1.490 is used.

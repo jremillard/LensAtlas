@@ -32,7 +32,7 @@ It has 3 elements and 3 aspheric surfaces. The focal length is 20 mm at f/3.7, w
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 4.376 behind surface 2, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -62,6 +62,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 20 | mm | 0.13 | printed | Table 11 in text.md |
 | bf | paraxial focus from the last surface |  | 17.2 | mm | 0.24 | printed | Table 11 in text.md |
+| element_1 | focal length of element 1 |  | 37.32 | mm | 0.149 | printed | Table 11 in text.md |
+| element_2 | focal length of element 2 |  | -8.02 | mm | 0.0321 | printed | Table 11 in text.md |
+| element_3 | focal length of element 3 |  | 7.53 | mm | 0.0301 | printed | Table 11 in text.md |
 
 ## Printed but not compared
 
@@ -69,6 +72,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop between the two concave surfaces that face each other and prints no
+  distance.
 - This lens is the reverse form: the patent numbers its surfaces from the image side. Here they are
   numbered from the object side, so surface 1 is R6 of the table with the opposite sign.
 - The table prints K = 1.0895 for S1. Used here: -1.0895. All other strong first surfaces of the

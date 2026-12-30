@@ -26,9 +26,8 @@ elements and shows the scene 0.42 times as large as the bare eye sees it.
 ## System
 
 - Object at a distance of 3000 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
-  of 4 mm for drawings.
+- Stop: 15 behind surface 8, as printed in the patent.
+- Aperture: 3 mm diameter at the stop.
 - Field: not given in the text.
 - Image plane: none, the light leaves the finder for the eye. The last thickness is the eye relief,
   and the last surface is the pupil of the eye.
@@ -55,6 +54,10 @@ Materials are index / Abbe number.
 | angular_magnification | angular magnification | paraxial | 0.42 |  | 0.006 | printed | Embodiment 2 in text.md |
 | fo | focal length of the objective, surfaces 1 to 4 |  | -17.7 | mm | 0.03 | printed | Table 5 in text.md |
 | fe | focal length of the eyepiece, surfaces 5 to 8 |  | 42.86 | mm | 0.05 | printed | Table 5 in text.md |
+| element_1 | focal length of element 1 |  | -29.4 | mm | 0.118 | printed | Table 5 in text.md |
+| element_2 | focal length of element 2 |  | -50.83 | mm | 0.203 | printed | Table 5 in text.md |
+| element_3 | focal length of element 3 |  | 58.0 | mm | 0.304 | printed | Table 5 in text.md |
+| element_4 | focal length of element 4 |  | 135.59 | mm | 0.542 | printed | Table 5 in text.md |
 
 ## Printed but not compared
 
@@ -62,6 +65,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The stop is the pupil of the eye ("eye ring"), printed with a diameter of 3 mm.
 - Calculated for an object at infinity: magnification 0.422; the light reaches the eye with -1.14
   diopters. For an object at 3 m it is -1.20 diopters.
 - The patent prints -1.2 diopters for an object at 3 m, a lens length of 36.5 mm and an eye relief

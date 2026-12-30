@@ -29,7 +29,7 @@ surfaces only. The focal length is 50 mm at f/2, with a half field of 23.2 degre
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 5. No expected value depends on it.
+- Stop: 3.148 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 23.2 degrees.
 - Image plane at the printed distance, the last thickness.

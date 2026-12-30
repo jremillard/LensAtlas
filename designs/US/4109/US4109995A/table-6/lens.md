@@ -32,7 +32,7 @@ of 20 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: 7.7325 behind surface 4, the middle of the space.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -61,6 +61,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f | focal length |  | 50.1 | mm | 0.32565 | printed | Table 6 in text.md |
 | bf | paraxial focus from the last surface |  | 32.43 | mm | 0.6012 | printed | Table 6 in text.md |
+| element_1 | focal length of element 1 |  | 26.99 | mm | 0.122 | printed | Table 6 in text.md |
+| element_2 | focal length of element 2 |  | -24.94 | mm | 0.0998 | printed | Table 6 in text.md |
+| element_3 | focal length of element 3 |  | 48.37 | mm | 0.193 | printed | Table 6 in text.md |
 
 ## Printed but not compared
 
@@ -68,4 +71,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text puts the stop between the two concave surfaces that face each other and prints no
+  distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.
