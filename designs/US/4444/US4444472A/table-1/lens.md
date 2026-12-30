@@ -89,6 +89,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The patent marks no stop. Surface 15 is the plane surface in air in front of the rear group, so it
-  is taken as the stop.
+- Stop: the text puts the diaphragm in front of the fixed rear group, which begins with a negative
+  group. Surface 15 is the plane surface in air at this place, so it is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

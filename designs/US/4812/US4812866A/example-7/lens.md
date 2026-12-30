@@ -32,7 +32,7 @@ meniscus with two holes behind it that cut off the bad rays at the edge. Its fro
 - Object at infinity.
 - Stop: surface 4.
 - Aperture: 3.8577 mm diameter at the stop.
-- Field: not given in the text.
+- Field: image heights up to 21.6.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription
@@ -67,4 +67,5 @@ Materials are index / Abbe number.
 - The focal length from the table is 0.7 % shorter than the printed one in all examples of the
   patent. The printed index 1.494757 is that of green light; with the d-line index of acrylic
   (1.4915) the printed focal length follows.
+- Field: half the diagonal of the picture of 24 x 36 mm, which the text names.
 - The table was read by an AI from the text of the patent and traced before it was taken.

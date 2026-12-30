@@ -28,7 +28,7 @@ over the whole picture.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 13.
 - Aperture: not given in the text. No expected value depends on it. Use F/20 for drawings.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -93,5 +93,6 @@ Materials are index / Abbe number.
 - The indexes of the first two groups are printed with one digit less than in Table 1 and the radius
   of surface 9 as 15.291 instead of 15.921. With exactly these numbers the printed focal lengths
   follow.
-- The place of the stop is not in the table.
+- Stop: the text puts the diaphragm in front of the fixed rear group, which begins with a negative
+  group. Surface 13 is the plane surface in air at this place, as in Table 1, so it is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.
