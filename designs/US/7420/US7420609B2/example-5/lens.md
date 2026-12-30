@@ -1,9 +1,9 @@
-# Optical disc lens or collimator, 3 elements, 5.4 mm, f/2.88
+# Miniature camera lens, 3 elements, 5.4 mm, f/2.88
 
 - lens: US7420609B2/example-5
 - source: US7420609B2
 - example: Example 5, in text.md
-- type: optical disc lens or collimator
+- type: miniature camera lens
 - elements: 3
 - surfaces: even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 5.4
 - f_number: 2.88
-- half_field_deg: 3
+- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-An optical disc lens or collimator by Konica Minolta Opto, Inc. from the patent "Image pick-up lens,
-image pick-up unit, and mobile terminal provided with this image pick-up unit". It has 3 elements
-and 6 aspheric surfaces. The focal length is 5.4 mm at f/2.88, with a half field of 3 degrees.
+A miniature camera lens by Konica Minolta Opto, Inc. from the patent "Image pick-up lens, image
+pick-up unit, and mobile terminal provided with this image pick-up unit". It has 3 elements and 6
+aspheric surfaces. The focal length is 5.4 mm at f/2.88.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ and 6 aspheric surfaces. The focal length is 5.4 mm at f/2.88, with a half field
 - Object at infinity.
 - Stop: surface 3.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 3.0 degrees.
+- Field: image heights up to 3.3.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

@@ -1,4 +1,4 @@
-# Zoom lens, 19 elements, 17.56 to 82.5 mm, f/4.1
+# Zoom lens, 19 elements, 17.56 to 82.5 mm, f/4.1 to 5.8
 
 - lens: US7304805B2/example-1
 - source: US7304805B2
@@ -10,8 +10,8 @@
 - configurations: 3
 - object: infinity
 - focal_length_mm: 17.56 to 82.5
-- f_number: 4.1
-- half_field_deg: 37.9
+- f_number: 4.1 to 5.8
+- half_field_deg: 37.9 to 9.4
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
 including the same". It has 19 elements and one aspheric surface. The focal length is 17.56 to 82.5
-mm at f/4.1, with a half field of 37.9 degrees. The table gives 3 positions.
+mm at f/4.1 to 5.8, with a half field of 37.9 to 9.4 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,16 @@ mm at f/4.1, with a half field of 37.9 degrees. The table gives 3 positions.
 
 - Object at infinity.
 - Stop: surface 15.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d14 | d15 | d21 | d26 | d32 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 17.56 | 4.1 | 37.9 | 1.89 | 14.12 | 3.33 | 1.32 | 9.28 | 39.004622 |
-| 2 | 24.6 | 4.1 | not given | 7.79 | 10.94 | 2.3 | 3.45 | 7.15 | 42.221908 |
-| 3 | 82.5 | 4.1 | not given | 29.18 | 1.5 | 2.83 | 9.24 | 1.36 | 51.324769 |
+| 2 | 24.6 | not given | not given | 7.79 | 10.94 | 2.3 | 3.45 | 7.15 | 42.221908 |
+| 3 | 82.5 | 5.8 | 9.4 | 29.18 | 1.5 | 2.83 | 9.24 | 1.36 | 51.324769 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 

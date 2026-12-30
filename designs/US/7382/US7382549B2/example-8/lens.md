@@ -1,4 +1,4 @@
-# Zoom lens, 9 elements, 6.5 to 20.1 mm, f/2.8 to 3.4
+# Zoom lens, 9 elements, 6.5 to 62.6 mm, f/2.8 to 4.4
 
 - lens: US7382549B2/example-8
 - source: US7382549B2
@@ -7,10 +7,10 @@
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 6.5 to 20.1
-- f_number: 2.8 to 3.4
+- focal_length_mm: 6.5 to 62.6
+- f_number: 2.8 to 4.4
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Zoom lens and imaging system incorporating it".
-It has 9 elements and 4 aspheric surfaces. The focal length is 6.5 to 20.1 mm at f/2.8 to 3.4. The
-table gives 2 positions.
+It has 9 elements and 4 aspheric surfaces. The focal length is 6.5 to 62.6 mm at f/2.8 to 4.4. The
+table gives 3 positions.
 
 ## Conventions
 
@@ -34,13 +34,14 @@ table gives 2 positions.
 - Object at infinity.
 - Stop: surface 10.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 3.6.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d3 | d9 | d15 | d17 |
 |---|---|---|---|---|---|---|---|
 | 1 | 6.5 | 2.8 | not given | 0.9 | 27 | 8 | 3.8 |
 | 2 | 20.1 | 3.4 | not given | 17 | 9.1 | 10.3 | 7.3 |
+| 3 | 62.6 | 4.4 | not given | 26.3 | 1.5 | 27.2 | 3.6 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -83,8 +84,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6.5 | mm | 0.051 | printed | lens table of Example 8 in text.md |
+| f_1 | focal length | position 1 | 6.5 | mm | 0.052 | printed | lens table of Example 8 in text.md |
 | f_2 | focal length | position 2 | 20.1 | mm | 0.0804 | printed | lens table of Example 8 in text.md |
+| f_3 | focal length | position 3 | 62.6 | mm | 0.501 | printed | lens table of Example 8 in text.md |
 
 ## Printed but not compared
 

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 17.51 to 82.45
 - f_number: 4.1 to 5.77
-- half_field_deg: 9.1 to 37.7
+- half_field_deg: 37.7 to 9.1
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens system and image pickup apparatus
 having the same". It has 18 elements and 2 aspheric surfaces. The focal length is 17.51 to 82.45 mm
-at f/4.1 to 5.77, with a half field of 9.1 to 37.7 degrees. The table gives 3 positions.
+at f/4.1 to 5.77, with a half field of 37.7 to 9.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,16 +33,16 @@ at f/4.1 to 5.77, with a half field of 9.1 to 37.7 degrees. The table gives 3 po
 
 - Object at infinity.
 - Stop: surface 15.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
-- Field: not given in the lens table for every position.
+- F-number: not given in the text for every position. No expected value depends on it. Use F/4 for
+  drawings.
+- Field: not given in the text for every position.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d14 | d21 | d26 | d32 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 17.51 | 4.1 | 9.1 | 2.6 | 19.38 | 1.47 | 9.94 | 36.956104 |
+| 1 | 17.51 | 4.1 | 37.7 | 2.6 | 19.38 | 1.47 | 9.94 | 36.956104 |
 | 2 | not given | not given | not given | 19.38 | 7.27 | 6.61 | 4.8 | 45.312249 |
-| 3 | 82.45 | 5.77 | 37.7 | 35.18 | 1.69 | 9.64 | 1.77 | 48.111412 |
+| 3 | 82.45 | 5.77 | 9.1 | 35.18 | 1.69 | 9.64 | 1.77 | 48.111412 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -107,3 +107,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The patent prints no focal length for position 2.
+- The patent prints the two fields in the reverse order: "2w = 18.2 to 75.40" for 17.51 to 82.45 mm.
+  It prints 35 mm for position 2. The printed spaces give 40.6 mm, with the lens in focus.
