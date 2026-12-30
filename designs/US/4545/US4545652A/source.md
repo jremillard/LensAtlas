@@ -22,3 +22,4 @@
 - [appendix-1c](appendix-1c/lens.md)
 - [appendix-1d](appendix-1d/lens.md)
 - [appendix-1e](appendix-1e/lens.md)
+- [appendix-1f](appendix-1f/lens.md)
