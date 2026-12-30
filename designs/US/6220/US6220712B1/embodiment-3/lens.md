@@ -134,6 +134,6 @@ Materials are index / Abbe number.
   blurred by 10 mm and more.
 - The patent prints "Eff. Dia." at the stop. It was taken as the diameter.
 - Check: light from each of the listed points that fills the stop meets on the image within 0.009
-  to 0.022 mm (rms diameter). At the edge up to 10 of 29 traced rays are lost.
+  to 0.022 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
   taken.

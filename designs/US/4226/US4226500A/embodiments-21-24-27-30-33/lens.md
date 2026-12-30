@@ -3,7 +3,7 @@
 - lens: US4226500A/embodiments-21-24-27-30-33
 - source: US4226500A
 - example: Embodiments 21, 24, 27, 30, 33, TABLE 2
-- type: scanning
+- type: laser scanning lens, folded
 - elements: 1
 - surfaces: sphere, mirror
 - materials: model glass

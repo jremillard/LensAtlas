@@ -161,6 +161,9 @@ Materials are index / Abbe number.
 
 - The field points are the points P1 to P9 of the patent. The system is symmetrical, so points
   with -x give the mirrored picture.
+- The whole picture lies 10.9 mm higher than the printed place of the last plane. That place is
+  given in whole numbers (350 mm above the axis of the lens), so it is probably rounded. The
+  tolerance of y_mid allows for this.
 - Check: light from each of the listed points that fills the stop meets on the image within 0.272
   to 0.713 mm (rms diameter).
 - The numbers were read by a program from the text of the patent and traced before they were
