@@ -34,7 +34,7 @@ parts. The focal length is 3.974 mm at f/2.88.
 - Object at infinity.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 2.5.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

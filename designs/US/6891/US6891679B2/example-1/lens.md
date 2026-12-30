@@ -34,7 +34,7 @@ parts. The focal length is 3.688 mm at f/2.88, with the lens focused on an objec
 - Object at a distance of 50 from surface 1.
 - Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: image heights up to 2.5.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription

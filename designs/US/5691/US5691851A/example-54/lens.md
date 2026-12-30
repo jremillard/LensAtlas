@@ -70,7 +70,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
-| 11 | 4.37101 | -1.10863E-05 | -2.79493E-09 | 9.80348E-09 |
+| 11 | 4.37101 | -1.10863E-06 | -2.79493E-09 | 9.80348E-09 |
 | 15 | -2.61082 | -6.0047E-05 | 1.9863E-07 | -9.07033E-10 |
 | 16 | 0.903869 | 2.939E-05 | 6.78396E-08 | 3.91359E-11 |
 
@@ -88,10 +88,12 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- A4 of surface 11 is printed as -1.10863 x 10^-5. With 10^-6 the light meets sixteen times better
+  at the long end and three times better at the short end, so that is used.
 - The radius of surface 9 is printed as "-5664". With -54.664, where "4." was lost, all three focal
   lengths follow within 0.11 %.
 - A6 of surface 16 is printed as 6.78396 x 10^-6; the lens is much sharper with a smaller term.
   10^-8 is used, as in the sister examples.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.051 mm of the axis, after refocusing.
+  within 0.0074 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

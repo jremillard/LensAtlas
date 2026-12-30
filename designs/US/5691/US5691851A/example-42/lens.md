@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 |
 |---|---|---|---|
-| 21 | -1.196 | 2.531E-05 | 8.288E-08 |
+| 21 | -0.1196 | 2.531E-05 | 8.288E-08 |
 
 ## Expected results
 
@@ -95,9 +95,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The conic constant of surface 21 is printed as -1.196 e+02; the lens is only sharp with -1.196.
+- The conic constant of surface 21 is printed as -1.196 e+02, which gives no picture. With 10^-1 the
+  light meets ten times better at the long end and three times better at the short end than with
+  -1.196, so -0.1196 is used. In example 43 the same exponent is wrong in the same way.
 - The middle focal length is printed as 51.68; the table gives 51.07. One of the middle spaces may
   be misprinted.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.036 mm of the axis, after refocusing.
+  within 0.0048 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.

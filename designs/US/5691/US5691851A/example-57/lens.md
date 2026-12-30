@@ -17,7 +17,7 @@
 
 ## Description
 
-A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 11 elements and 2 aspheric
+A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 11 elements and 4 aspheric
 surfaces. The focal length is 29.02 to 102.93 mm at f/4.3 to 9.06, with a half field of 36.7 to
 11.85 degrees. The table gives 3 positions.
 
@@ -49,8 +49,8 @@ surfaces. The focal length is 29.02 to 102.93 mm at f/4.3 to 9.06, with a half f
 |---|---|---|---|---|
 | 1 | 116.6 | 2.9 | 1.846659 / 23.8 | element 1 |
 | 2 | -133.737 | d2 | air |  |
-| 3 | -38.396 | 1.2 | 1.743198 / 49.3 | element 2 |
-| 4 | 31.715 | d4 | air |  |
+| 3 | -38.396 | 1.2 | 1.743198 / 49.3 | element 2, asphere |
+| 4 | 31.715 | d4 | air | asphere |
 | 5 | 16.188 | 1.8 | 1.834 / 37.2 | element 3 |
 | 6 | 17.832 | 3.65 | 1.58913 / 61.2 | element 4 |
 | 7 | -17.609 | 1 | 1.755199 / 27.5 | element 5 |
@@ -72,6 +72,8 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 |
 |---|---|---|---|---|
+| 3 | 0.0424469 | 1.352843E-06 | 5.73837E-09 | 8.67295E-12 |
+| 4 | -0.547589 | 7.02788E-06 | -1.35496E-08 | 4.21134E-10 |
 | 10 | 2.23721 | -5.06631E-05 | -3.083E-07 | 4.80718E-10 |
 | 13 | -3.70488 | -6.7489E-05 | 2.51964E-07 | 6.44437E-10 |
 
@@ -93,5 +95,5 @@ Materials are index / Abbe number.
   follow within 0.07 %.
 - The index of the first element is printed as 1.1846659; it is 1.846659.
 - Check with real rays: at the printed F-numbers all light from the middle of the picture meets
-  within 0.044 mm of the axis, after refocusing.
+  within 0.0032 mm of the axis, after refocusing.
 - The table was read by an AI from the text of the patent and traced before it was taken.
