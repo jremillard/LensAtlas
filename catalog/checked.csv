@@ -35767,3 +35767,170 @@ US/RE29/USRE29856E/alignment,ok,,
 US/RE29/USRE29856E/printing,ok,,
 US/RE40/USRE40582E/example-6,corrected,yes,misprint: A10 is positive (rays focus to 0.006 instead of 0.23 mm). Same lens as example 8
 US/RE40/USRE40582E/example-8,corrected,yes,A10 was missing; field from the text. Same lens as example 6
+US/5737/US5737128A/example-1,corrected,missing glass,second glass block (n24) was read as air; sharp at both ends now
+US/6069/US6069743A/example-11,corrected,Abbe number,Abbe number of element 3 was missing
+US/6633/US6633437B1/example-4,corrected,Abbe number,Abbe number of element 8 was missing
+US/4258/US4258985A/embodiment-3,corrected,stop,stop is told in the text
+US/4258/US4258985A/embodiment-4,corrected,stop,stop is told in the text
+US/5548/US5548447A/table-vi,corrected,stop,stop is told in the text
+US/5442/US5442486A/embodiment-1,corrected,stop for drawings,stop is told in the text
+US/5442/US5442486A/embodiment-4,corrected,stop for drawings,stop is told in the text
+US/5508/US5508847A/embodiment-1,corrected,stop for drawings,stop is told in the text
+US/5508/US5508847A/embodiment-4,corrected,stop for drawings,stop is told in the text
+US/5321/US5321553A/embodiment-5,corrected,stop for drawings,stop is told in the text
+US/4509/US4509833A/example-6,corrected,stop for drawings,stop is told in the text
+US/4509/US4509833A/example-7,corrected,stop for drawings,stop is told in the text
+US/4815/US4815829A/embodiment-4,corrected,stop for drawings,stop is told in the text
+US/4815/US4815829A/embodiment-5,corrected,stop for drawings,stop is told in the text
+US/4815/US4815829A/embodiment-6,corrected,stop for drawings,stop is told in the text
+US/4906/US4906077A/example-3,corrected,stop for drawings,stop for drawings
+US/4906/US4906077A/example-4,corrected,stop for drawings,stop for drawings
+US/4906/US4906077A/example-5,corrected,stop for drawings,stop for drawings
+US/4477/US4477154A/example-1,corrected,stop for drawings,stop for drawings
+US/4477/US4477154A/example-2,corrected,stop for drawings,stop for drawings
+US/4203/US4203653A/embodiment-2,corrected,stop for drawings,stop for drawings
+US/4641/US4641928A/embodiment-4,corrected,stop for drawings,stop for drawings
+US/4641/US4641928A/embodiment-5,corrected,stop for drawings,stop for drawings
+US/4641/US4641928A/embodiment-6,corrected,stop for drawings,stop for drawings
+US/5223/US5223979A/example-1,corrected,stop for drawings,stop for drawings
+US/5223/US5223979A/example-3,corrected,stop for drawings,stop for drawings
+US/5677/US5677798A/embodiment-1,corrected,field,image height Y = 12.1 is printed
+US/5677/US5677798A/embodiment-8,corrected,field,image height Y = 12.1 is printed
+US/5677/US5677798A/embodiment-13,corrected,field,image height Y = 12 is printed
+US/5970/US5970266A/embodiment-1,corrected,aperture,pupil diameter is printed
+US/5970/US5970266A/embodiment-2,corrected,aperture,pupil diameter is printed
+US/5970/US5970266A/embodiment-3,corrected,aperture,pupil diameter is printed
+US/5970/US5970266A/embodiment-4,corrected,aperture,pupil diameter is printed
+US/4531/US4531815A/embodiment-4,corrected,aperture,"the patent prints N.A. = 0.5, not an F-number"
+US/4531/US4531815A/embodiment-5,corrected,aperture,"the patent prints N.A. = 0.5, not an F-number"
+US/4531/US4531815A/embodiment-6,corrected,aperture,"the patent prints N.A. = 0.5, not an F-number"
+US/5914/US5914820A/embodiment-4,corrected,F-numbers in the header,F-numbers in the header stood in the opposite order to the focal lengths
+US/5914/US5914820A/embodiment-14,corrected,F-numbers in the header,F-numbers in the header stood in the opposite order to the focal lengths
+US/5914/US5914820A/embodiment-17,corrected,F-numbers in the header,F-numbers in the header stood in the opposite order to the focal lengths
+US/5914/US5914820A/embodiment-21,corrected,F-numbers in the header,F-numbers in the header stood in the opposite order to the focal lengths
+US/6069/US6069743A/example-1,corrected,back focus,printed back focus was not compared
+US/6069/US6069743A/example-2,corrected,back focus,printed back focus was not compared
+US/6975/US6975461B2/embodiment-3,corrected,note,printed fB = 0.00 noted
+US/6975/US6975461B2/embodiment-5,corrected,note,printed fB = 0.00 noted
+US/4269/US4269477A/example-2,ok,,
+US/4269/US4269477A/example-3,ok,,
+US/4324/US4324458A/example-1,ok,,
+US/4324/US4324458A/example-3,ok,,
+US/4525/US4525036A/example-13,ok,,
+US/4525/US4525036A/example-8,ok,,
+US/4643/US4643536A/example-1-with-master-lens,ok,,
+US/4643/US4643536A/example-2-with-master-lens,ok,,
+US/4643/US4643536A/example-3-with-master-lens,ok,,
+US/4824/US4824226A/embodiment-6,ok,,
+US/4824/US4824226A/embodiment-8,ok,,
+US/4824/US4824226A/embodiment-9,ok,,
+US/4838/US4838669A/embodiment-13,ok,,
+US/4892/US4892397A/example-1,ok,,
+US/4892/US4892397A/example-2,ok,,
+US/4991/US4991942A/example-1,ok,,
+US/4991/US4991942A/example-3,ok,,
+US/5071/US5071235A/embodiment-6,ok,,
+US/5071/US5071235A/embodiment-7,ok,,
+US/5078/US5078481A/embodiment-6,ok,,
+US/5078/US5078481A/embodiment-7,ok,,
+US/5134/US5134524A/example-15,ok,,
+US/5134/US5134524A/example-5,ok,,
+US/5455/US5455714A/embodiment-2,ok,,
+US/5528/US5528429A/embodiment-2,ok,,
+US/5528/US5528429A/embodiment-5,ok,,
+US/5546/US5546236A/embodiment-11,ok,,
+US/5546/US5546236A/embodiment-5,ok,,
+US/5572/US5572277A/example-1,ok,,
+US/5579/US5579172A/table-11,ok,,
+US/5579/US5579172A/table-3,ok,,
+US/5606/US5606461A/embodiment-2,ok,,
+US/5606/US5606461A/embodiment-3,ok,,
+US/5606/US5606461A/embodiment-4,ok,,
+US/5625/US5625497A/table-2,ok,,
+US/5625/US5625497A/table-5,ok,,
+US/5640/US5640276A/example-3,ok,,
+US/5640/US5640276A/example-4,ok,,
+US/5646/US5646779A/embodiment-4,ok,,
+US/5646/US5646779A/embodiment-6,ok,,
+US/5663/US5663837A/lens-table-4,ok,,
+US/5663/US5663837A/lens-table-5,ok,,
+US/5666/US5666233A/example-1,ok,,
+US/5666/US5666233A/example-2,ok,,
+US/5710/US5710670A/table-i,ok,,
+US/5710/US5710670A/table-ii,ok,,
+US/5710/US5710670A/table-iii,ok,,
+US/5737/US5737128A/example-3,ok,,
+US/5737/US5737128A/example-4,ok,,
+US/5760/US5760967A/example-12,ok,,
+US/5760/US5760967A/example-8,ok,,
+US/5760/US5760970A/embodiment-6,ok,,
+US/5781/US5781349A/example-1,ok,,
+US/5781/US5781349A/example-3,ok,,
+US/5812/US5812326A/table-1,ok,,
+US/5812/US5812326A/table-3,ok,,
+US/5812/US5812326A/table-7,ok,,
+US/5870/US5870231A/embodiment-2,ok,,
+US/5870/US5870231A/embodiment-3,ok,,
+US/5870/US5870231A/embodiment-7,ok,,
+US/5870/US5870231A/embodiment-8,ok,,
+US/5875/US5875057A/embodiment-2,ok,,
+US/5875/US5875057A/embodiment-3,ok,,
+US/5930/US5930043A/example-1,ok,,
+US/5930/US5930043A/example-2,ok,,
+US/5930/US5930043A/example-3,ok,,
+US/5930/US5930043A/example-4,ok,,
+US/5933/US5933283A/example-2,ok,,
+US/5933/US5933283A/example-5,ok,,
+US/5933/US5933283A/example-6,ok,,
+US/5973/US5973854A/embodiment-2,ok,,
+US/5973/US5973854A/embodiment-7,ok,,
+US/6069/US6069743A/example-9,ok,,
+US/6124/US6124984A/embodiment-2,ok,,
+US/6124/US6124984A/embodiment-5,ok,,
+US/6124/US6124984A/embodiment-6,ok,,
+US/6124/US6124984A/embodiment-7,ok,,
+US/6191/US6191896B1/example-1,ok,,
+US/6191/US6191896B1/example-2,ok,,
+US/6191/US6191896B1/example-5,ok,,
+US/6191/US6191896B1/example-6,ok,,
+US/6307/US6307684B1/embodiment-2,ok,,
+US/6307/US6307684B1/embodiment-3,ok,,
+US/6320/US6320704B1/example-1,ok,,
+US/6320/US6320704B1/example-3,ok,,
+US/6320/US6320704B1/example-5,ok,,
+US/6333/US6333824B1/embodiment-1,ok,,
+US/6333/US6333824B1/embodiment-2,ok,,
+US/6333/US6333824B1/embodiment-3,ok,,
+US/6333/US6333824B1/embodiment-8,ok,,
+US/6349/US6349002B1/embodiment-6,ok,,
+US/6349/US6349002B1/embodiment-7,ok,,
+US/6351/US6351332B1/embodiment-12,ok,,
+US/6404/US6404561B1/example-4,ok,,
+US/6404/US6404561B1/example-5,ok,,
+US/6404/US6404561B1/example-6,ok,,
+US/6449/US6449433B2/example-5,ok,,
+US/6449/US6449433B2/example-6,ok,,
+US/6515/US6515805B2/example-1,ok,,
+US/6515/US6515805B2/example-4,ok,,
+US/6515/US6515805B2/example-5,ok,,
+US/6515/US6515805B2/example-6,ok,,
+US/6515/US6515805B2/example-7,ok,,
+US/6515/US6515805B2/example-8,ok,,
+US/6552/US6552857B2/embodiment-10,ok,,
+US/6552/US6552857B2/embodiment-21,ok,,
+US/6552/US6552857B2/embodiment-6,ok,,
+US/6606/US6606202B2/example-2,ok,,
+US/6606/US6606202B2/example-7,ok,,
+US/6633/US6633437B1/example-3,ok,,
+US/6754/US6754009B2/embodiment-2,ok,,
+US/6754/US6754009B2/embodiment-3,ok,,
+US/6809/US6809882B2/embodiment-1,ok,,
+US/6809/US6809882B2/embodiment-3,ok,,
+US/6839/US6839186B2/embodiment-1,ok,,
+US/6839/US6839186B2/embodiment-4,ok,,
+US/6922/US6922285B2/example-1,ok,,
+US/6922/US6922285B2/example-3,ok,,
+US/6922/US6922285B2/example-4,ok,,
+US/6965/US6965481B2/embodiment-1,ok,,
+US/6965/US6965481B2/embodiment-4,ok,,
+US/6965/US6965481B2/embodiment-5,ok,,
