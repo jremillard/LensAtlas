@@ -7,8 +7,8 @@
 - elements: 13
 - surfaces: sphere
 - materials: model glass
-- configurations: 2
-- object: infinity
+- configurations: 3
+- object: infinity and finite
 - focal_length_mm: 50 to 135
 - f_number: 3.5
 - half_field_deg: 24.3 to 8.8
@@ -19,7 +19,7 @@
 
 A zoom lens by Nippon Kogaku K. K. from the patent "Zoom lens system capable of very close range
 photography". It has 13 elements with spherical surfaces only. The focal length is 50 to 135 mm at
-f/3.5, with a half field of 24.3 to 8.8 degrees. The table gives 2 positions.
+f/3.5, with a half field of 24.3 to 8.8 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -29,16 +29,17 @@ f/3.5, with a half field of 24.3 to 8.8 degrees. The table gives 2 positions.
 
 ## System
 
-- Object at infinity.
+- The object distance from surface 1 changes: see the table.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: see the table.
+- Field: not given in the text for every position.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | half field (deg) | d5 | d11 | d14 | d23 |
-|---|---|---|---|---|---|---|
-| 1 | 50 | 24.3 | 1.762 | 32.445 | 7.286 | 40.454 |
-| 2 | 135 | 8.8 | 37.798 | 3.146 | 0.55 | 40.454 |
+| position | focal length | half field (deg) | object distance | d5 | d11 | d14 | d23 |
+|---|---|---|---|---|---|---|---|
+| 1 | 50 | 24.3 | infinity | 1.762 | 32.445 | 7.286 | 40.454 |
+| 2 | 135 | 8.8 | infinity | 37.798 | 3.146 | 0.55 | 40.454 |
+| 3 | not given | not given | 424.276 | 6.45 | 35.681 | 9.05 | 40.454 |
 
 ## Prescription
 
@@ -88,6 +89,7 @@ Materials are index / Abbe number.
 - One misprint of the patent text is corrected here: the thickness of surface 19 is 35.507, the
   patent text has 25.507. With this number the printed focal lengths and the printed back focus of
   40.454 follow.
-- The table also gives a close range setting with the spaces 6.45, 35.681 and 9.05. With an object
-  0.6 m from the film the image then lies 40.23 behind the last surface.
+- Position 3 is the setting for very close objects, "R = 0.6 m". R is taken as the distance from the
+  object to the image, so the object distance is 424.276. The image then lies 40.23 behind the last
+  surface, the printed distance is 40.454.
 - The table was read by an AI from the text of the patent and traced before it was taken.

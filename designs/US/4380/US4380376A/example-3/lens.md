@@ -11,13 +11,15 @@
 - object: infinity
 - focal_length_mm: 36 to 103
 - f_number: 3.5
+- half_field_deg: 30
 - wavelength_um: 0.5876
 - reading: AI
 
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom objective". It has 13 elements with
-spherical surfaces only. The focal length is 36 to 103 mm at f/3.5. The table gives 3 positions.
+spherical surfaces only. The focal length is 36 to 103 mm at f/3.5, with a half field of 30 degrees.
+The table gives 3 positions.
 
 ## Conventions
 
@@ -30,14 +32,14 @@ spherical surfaces only. The focal length is 36 to 103 mm at f/3.5. The table gi
 - Object at infinity.
 - Stop: not given in the text. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the text.
+- Field: not given in the text for every position.
 - Image plane at the printed distance, the last thickness.
 
-| position | focal length | d6 | d13 | d24 |
-|---|---|---|---|---|
-| 1 | 36 | 0.15 | 32.612 | 50.804 |
-| 2 | 61 | 15.15 | 16.095 | 56.322 |
-| 3 | 103 | 33.15 | 0.885 | 48.531 |
+| position | focal length | d6 | d13 | d24 | half field (deg) |
+|---|---|---|---|---|---|
+| 1 | 36 | 0.15 | 32.612 | 50.804 | 30 |
+| 2 | 61 | 15.15 | 16.095 | 56.322 | not given |
+| 3 | 103 | 33.15 | 0.885 | 48.531 | not given |
 
 ## Prescription
 
@@ -87,6 +89,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Field: the text gives a full angle of at least 60 degrees at the shortest focal length for the
+  lenses of this invention.
 - One misprint of the patent text is corrected here: the radius of surface 17 is -213.79195, the
   patent text has -231.79195. With this number the printed back focus follows at all three
   positions.

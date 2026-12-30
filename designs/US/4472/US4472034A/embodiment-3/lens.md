@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 1
-- wavelength_um: 0.5876
+- wavelength_um: 0.78
 - reading: AI
 
 ## Description
@@ -23,7 +23,7 @@ length is 1 mm.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- The index is at 0.78 um. The Abbe number is that of the d line (587.6 nm).
 
 ## System
 

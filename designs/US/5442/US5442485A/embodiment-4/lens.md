@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 29.379 to 131.192
 - f_number: 4.65 to 5.8
-- half_field_deg: 36.36 to 19.08
+- half_field_deg: 36.36 to 9.36
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It has 17 elements and
 1 aspheric surface. The focal length is 29.379 to 131.192 mm at f/4.65 to 5.8, with a half field of
-36.36 to 19.08 degrees. The table gives 3 positions.
+36.36 to 9.36 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -41,7 +41,7 @@ A zoom lens by Olympus Optical Co., Ltd. from the patent "Zoom lens system". It 
 |---|---|---|---|---|---|---|---|---|
 | 1 | 29.379 | 4.65 | 36.36 | 0.904 | 17.107 | 14.907 | 4.254 | 38.93913 |
 | 2 | 62.548 | 5.1 | 19.08 | 13.243 | 9.933 | 6.289 | 2.808 | 61.47527 |
-| 3 | 131.192 | 5.8 | not given | 30.063 | 4.512 | 1 | 1 | 82.53466 |
+| 3 | 131.192 | 5.8 | 9.36 | 30.063 | 4.512 | 1 | 1 | 82.53466 |
 
 ## Prescription
 
@@ -102,6 +102,6 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- Field: the patent prints 2ω = 8.72 degrees for position 3. It does not fit the focal length (the
-  other examples have about 18.7) and is left out.
+- Misprint corrected: the patent text has 2ω = 8.72 degrees for position 3. A digit is lost. The
+  other three examples have 18.72 at the same focal length, a half field of 9.36.
 - The table was read by an AI from the text of the patent and traced before it was taken.

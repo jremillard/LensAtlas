@@ -35,8 +35,8 @@ spherical surfaces only. The focal length is 36 to 67.9 mm at f/2.8. The table g
 
 | position | focal length | d6 | d17 |
 |---|---|---|---|
-| 1 | 36 | 50.771 | 44.99756 |
-| 2 | 67.9 | 1.057 | 65.75347 |
+| 1 | 36 | 50.771 | 45.49852 |
+| 2 | 67.9 | 1.057 | 66.26731 |
 
 ## Prescription
 
@@ -51,12 +51,12 @@ spherical surfaces only. The focal length is 36 to 67.9 mm at f/2.8. The table g
 | 7 | 156.575 | 5.5 | 1.62041 / 60.27 | element 4 |
 | 8 | -207.315 | 0.1 | air |  |
 | 9 | 36.804 | 3.86 | 1.62041 / 60.27 | element 5 |
-| 10 | 213.479 | 3.83 | air |  |
+| 10 | 213.479 | 3.38 | air |  |
 | 11 | 36.804 | 7.5 | 1.62041 / 60.27 | element 6 |
 | 12 | -45.12 | 1.51 | 1.757 / 47.87 | element 7 |
 | 13 | 129.016 | 3.62 | air |  |
 | 14 | 3329.514 | 1.48 | 1.7847 / 26.22 | element 8 |
-| 15 | 24.486 | 5.527 | air |  |
+| 15 | 24.486 | 5.5 | air |  |
 | 16 | -612.618 | 4.34 | 1.8044 / 39.58 | element 9 |
 | 17 | -42.041 | d17 | air | to the image |
 
@@ -77,8 +77,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- One misprint of the patent text is corrected here: the thickness of surface 15 is 5.527, the
-  patent text has 24.486, which is the radius of the next surface. This thickness is calculated from
-  the printed focal length of the rear group.
+- Two misprints of the description are corrected here. The thickness of surface 10 is 3.38, as the
+  claims print it; the description has 3.83. The thickness of surface 15 is 5.5; the description has
+  24.486, which is the radius of the next surface. This thickness is calculated from the printed
+  focal length of the rear group, 49.856, which then follows exactly.
 - The radius of surface 14 is printed as "33.29.514". It is read as 3329.514.
 - The table was read by an AI from the text of the patent and traced before it was taken.
