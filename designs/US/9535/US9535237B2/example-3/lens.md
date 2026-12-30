@@ -104,3 +104,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The space after surface 10, 17, 22 of the patent is variable. The lens is given at one setting
   only, the first that the patent prints.
+- The patent prints two more settings (111.6 and 495.6 mm). With its spaces the image moves by 1 and
+  20 mm, so a number of the table is wrong. No single digit was found that explains it. The lens is
+  made for infrared light from 1050 to 1700 nm; the indices are those of the d line.

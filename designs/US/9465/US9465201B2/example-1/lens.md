@@ -32,7 +32,7 @@ elements and 4 aspheric surfaces. The focal length is 10.313 mm.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 5 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 5.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Field: not given in the lens table.
 - Image plane at the printed distance, the last thickness.

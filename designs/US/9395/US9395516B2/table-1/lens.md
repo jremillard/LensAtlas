@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Nikon Corporation from the patent "Imaging device". It has 2 elements with
-spherical surfaces only. The patent prints no focal length; the table gives 49.89 mm.
+spherical surfaces only. The patent prints no focal length; the table gives 49.92 mm.
 
 ## Conventions
 
@@ -41,9 +41,9 @@ spherical surfaces only. The patent prints no focal length; the table gives 49.8
 | 1 | infinity | 1 | 1.5168 / 63.9 |  |
 | 2 | infinity | 14 | air |  |
 | 3 | infinity | 1 | 1.5168 / 63.9 |  |
-| 4 | infinity | 0.01 | air |  |
+| 4 | infinity | 0.01 | 1.6 | adhesive |
 | 5 | infinity | 1.3 | 1.5168 / 63.9 | element 1 |
-| 6 | -11.013 | 0.01 | air |  |
+| 6 | -11.013 | 0.01 | 1.6 | adhesive |
 | 7 | -11.013 | 1 | 1.834 / 37.2 | element 2 |
 | 8 | -17.3464 | 49.61 | air |  |
 | 9 | infinity | 0.7 | 1.5168 / 63.9 |  |
@@ -64,4 +64,6 @@ Materials are index / Abbe number.
 ## Notes
 
 - The table was read by a program and not by a person. The patent prints no focal length for this example. The lens was taken because real rays focus sharply at the image plane that the printed distances give.
-- Focal length: 49.89 mm follows from the table.
+- Focal length: 49.92 mm follows from the table.
+- Surfaces 4 and 6 are layers of adhesive with an index of 1.6. The patent prints no Abbe number for
+  them.

@@ -58,7 +58,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 | A12 |
 |---|---|---|---|---|---|---|
-| 2 | -0.747 | 1.159E-04 | 3.424E-07 | 1.676E-08 | -7.124E-08 | -1.838E-12 |
+| 2 | -0.747 | 1.159E-04 | 3.424E-07 | 1.676E-08 | -7.124E-10 | -1.838E-12 |
 | 6 | 0 | -1.285E-04 | 1.061E-08 | -3.409E-08 | 1.263E-09 | 0 |
 | 12 | 0 | -6.106E-05 | -3.633E-07 | -2.844E-09 | -6.295E-11 | -1.212E-14 |
 | 13 | -0.235 | 7.658E-05 | 8.896E-09 | 5.568E-09 | -1.874E-11 | -9.4E-14 |
@@ -80,3 +80,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f` (calculated 14.3714). The
   patent means something else, or the number was misread.
+- A10 of surface 2 is printed with the power E-08. The power E-10 is used here: real rays then focus
+  over the whole field, and with E-08 they do not.

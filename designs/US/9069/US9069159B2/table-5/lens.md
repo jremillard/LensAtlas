@@ -33,7 +33,7 @@ and 5 aspheric surfaces. The focal length is 5.15 to 14.56 mm. The table gives 3
 - Object at infinity.
 - Stop: surface 7.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 4.07.
 - Image plane at the printed distance, the last thickness.
 
 | position | focal length | F-number | half field (deg) | d6 | d13 | d15 |
@@ -72,9 +72,9 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|---|
 | 5 | -0.067727194 | 8.93028E-04 | -9.6964E-05 | 2.86381E-05 | -4.29759E-06 | 3.53802E-07 | -1.42766E-08 | 2.18704E-10 |
 | 8 | -0.001581346 | -1.142905E-03 | 1.75638E-04 | -9.60038E-05 | 2.55674E-05 | -3.99166E-06 | 2.75482E-07 | 1.78878E-09 |
-| 9 | 0 | -3.46092E-05 | -7.11964E-05 | 1.21875E-04 | -6.04308E-05 | 1.28349E-05 | -9.77908E-07 | 2.18704E-10 |
-| 13 | 0 | 2.307479E-03 | 3.77905E-04 | -1.54326E-04 | 3.19407E-05 | -7.48753E-07 | -1.78854E-07 | 2.18704E-10 |
-| 15 | 0 | 4.08082E-04 | -5.35629E-05 | 3.27124E-06 | -3.99887E-08 | -4.38902E-09 | 1.40744E-10 | 2.18704E-10 |
+| 9 | 0 | -3.46092E-05 | -7.11964E-05 | 1.21875E-04 | -6.04308E-05 | 1.28349E-05 | -9.77908E-07 | 0 |
+| 13 | 0 | 2.307479E-03 | 3.77905E-04 | -1.54326E-04 | 3.19407E-05 | -7.48753E-07 | -1.78854E-07 | 0 |
+| 15 | 0 | 4.08082E-04 | -5.35629E-05 | 3.27124E-06 | -3.99887E-08 | -4.38902E-09 | 1.40744E-10 | 0 |
 
 ## Expected results
 
@@ -98,3 +98,5 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The positions were added in the second check: the printed focal length follows from the spaces at
   each of them.
+- A16 of surfaces 9, 13 and 15 is printed as 0 in Table 6. An earlier version of this file had the
+  value of surface 5 there.

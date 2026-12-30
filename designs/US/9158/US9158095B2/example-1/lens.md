@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.67
-- f_number: not given
+- f_number: 2.1
 - half_field_deg: 31.5
 - wavelength_um: 0.5876
 - reading: program
@@ -32,8 +32,8 @@ degrees.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: surface 2.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 31.5 degrees.
 - Image plane at the printed distance, the last thickness.
 
@@ -42,7 +42,7 @@ degrees.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 1.385 | 0.7 | 1.51 / 57.3 | element 1, asphere |
-| 2 | infinity | 0.5 | 1.52 / 55 |  |
+| 2 | infinity | 0.5 | 1.52 / 55 | stop |
 | 3 | infinity | 0.05 | 1.6 / 30 | element 2 |
 | 4 | 4.145 | 0.698 | air | asphere |
 | 5 | 47.391 | 1.136 | 1.69 / 31.3 | element 3, asphere |
@@ -76,3 +76,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent prints the same aspheric terms A4 to A10 for surfaces 5 and 6. This is probably a
+  misprint; they are kept as printed.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 6.7 mm, f/1.86
+# Miniature camera lens, 6 elements, 6.7 mm, f/1.89
 
 - lens: US9547151B2/embodiment-1
 - source: US9547151B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 6.7
-- f_number: 1.86
-- half_field_deg: not given
+- f_number: 1.89
+- half_field_deg: 34.23
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by Samsung Electronics Co., Ltd. from the patent "Imaging lens system and
 electronic apparatus employing the same". It has 6 elements and 9 aspheric surfaces. The focal
-length is 6.7 mm at f/1.86.
+length is 6.7 mm at f/1.89.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ length is 6.7 mm at f/1.86.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 2.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 34.23 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -42,7 +42,7 @@ length is 6.7 mm at f/1.86.
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 3.162 | 1.323 | 1.544 / 56.09 | element 1, asphere |
-| 2 | -13.554 | 0.112 | air | asphere |
+| 2 | -13.554 | 0.112 | air | stop, asphere |
 | 3 | 7.434 | 0.5 | 1.643 / 22.4 | element 2, asphere |
 | 4 | 3.012 | 0.796 | air | asphere |
 | 5 | -15.922 | 0.8 | 1.544 / 56.09 | element 3, asphere |
@@ -85,3 +85,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- F-number and half field are from Table 12 of the patent, which lists all five embodiments.

@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: not given
-- f_number: not given
+- f_number: 2.8
 - half_field_deg: 20.9
 - wavelength_um: 0.5876
 - reading: program
@@ -31,8 +31,8 @@ producing stereoscopic images". It has 5 elements and 8 aspheric surfaces. The p
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Stop: 0.75 behind surface 6, the middle of the space.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: 20.9 degrees.
 - Image plane at the printed distance, the last thickness.
 

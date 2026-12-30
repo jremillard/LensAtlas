@@ -97,14 +97,14 @@ Materials are index / Abbe number.
 | 24 | 0 | -2.6668083E-05 | 4.485358E-07 | -1.8442559E-07 | 3.3004366E-08 | -1.1887222E-09 | -2.3680588E-10 | -5.9327223E-13 |
 | 25 | 0 | 2.2688209E-05 | -5.8731599E-06 | 9.5151875E-07 | -2.1896649E-08 | -5.5312058E-09 | -2.149671E-10 | 4.5232924E-11 |
 
-| surface | A11 | A12 |
-|---|---|---|
-| 6 | -1.5085872E-14 | -2.4538433E-15 |
-| 7 | 1.0933062E-11 | 1.0514807E-13 |
-| 15 | 2.4503446E-12 | -1.0307497E-13 |
-| 16 | -4.4304671E-13 | -8.9132478E-15 |
-| 24 | 3.1048661E-12 | 1.2826795E-13 |
-| 25 | 3.0325523E-12 | 8.4353665E-14 |
+| surface | A11 | A12 | A13 | A14 | A15 | A16 |
+|---|---|---|---|---|---|---|
+| 6 | -1.5085872E-14 | -2.4538433E-15 | -8.8199888E-17 | 3.7889786E-18 | 5.6209193E-19 | -1.932898E-20 |
+| 7 | 1.0933062E-11 | 1.0514807E-13 | -7.5718025E-14 | -2.6708549E-15 | 5.723064E-16 | -1.6695622E-17 |
+| 15 | 2.4503446E-12 | -1.0307497E-13 | 0 | 0 | 0 | 0 |
+| 16 | -4.4304671E-13 | -8.9132478E-15 | 0 | 0 | 0 | 0 |
+| 24 | 3.1048661E-12 | 1.2826795E-13 | -6.6033389E-15 | -3.3045541E-15 | -4.1085542E-17 | 2.1330614E-17 |
+| 25 | 3.0325523E-12 | 8.4353665E-14 | 3.4395677E-15 | -3.8506298E-15 | -4.8917476E-16 | 5.3939655E-17 |
 
 ## Expected results
 
@@ -128,3 +128,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - The positions were added in the second check: the printed focal length follows from the spaces at
   each of them.
+- The text prints A13 to A16 with two values for three surfaces and does not say which surfaces they
+  belong to. They are given here for surfaces 6 and 7, and 24 and 25: with these the rays focus over
+  the whole field, with the other choices they do not.

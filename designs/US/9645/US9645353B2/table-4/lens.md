@@ -1,4 +1,4 @@
-# Telephoto lens, 13 elements, 86.875 mm, f/1.45
+# Telephoto lens, 13 elements, 86.875 mm, f/1.836
 
 - lens: US9645353B2/table-4
 - source: US9645353B2
@@ -10,15 +10,15 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 86.875
-- f_number: 1.45
-- half_field_deg: 10.76
+- f_number: 1.836
+- half_field_deg: 13.958
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A telephoto lens by Tamron Co., Ltd. from the patent "Optical system and image pickup apparatus". It
-has 13 elements with spherical surfaces only. The focal length is 86.875 mm at f/1.45, with a half
+has 13 elements with spherical surfaces only. The focal length is 86.875 mm at f/1.836.45, with a half
 field of 10.76 degrees.
 
 ## Conventions
@@ -32,7 +32,7 @@ field of 10.76 degrees.
 - Object at infinity.
 - Stop: surface 15.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 10.759 degrees.
+- Half field: 13.958 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
