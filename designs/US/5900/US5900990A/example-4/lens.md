@@ -31,7 +31,7 @@ for the long focal lengths.. One lens is made of plastic.
 ## System
 
 - Object at infinity.
-- Stop: not given in the table. Use surface 4. No expected value depends on it.
+- Stop: not given. Use surface 4. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
