@@ -30,7 +30,7 @@ spherical surfaces only. The focal length is 24.7 to 47 mm at f/4 to 7.61, with 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 11. No expected value depends on it.
+- Stop: not given. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts it at the image side in the first lens group. It does not say at what
+  distance, so surface 11 next to it is used.
 - The text prints the thickness of surface 7 as "3 30" (taken as 3.30) and calls the last surface 15
   a second time (17 here).
 - The table was read by an AI from the text of the patent and traced before it was taken.

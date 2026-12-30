@@ -32,7 +32,7 @@ field of 36.7 to 21.8 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: not given. Use surface 1. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -76,6 +76,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the aperture stop is immediately in front of the first lens. The text does not say at what
+  distance, so surface 1 next to it is used.
 - Misprint corrected: the space d2 at the middle position is 11.25, the patent text has 13.250. With
   it the printed focal length of 37.386 mm and back focus of 19.886 mm follow.
 - The patent calls the aspheric terms A2 to A5. They belong to the powers 4, 6, 8 and 10: with them

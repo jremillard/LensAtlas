@@ -30,7 +30,7 @@ elements and 2 aspheric surfaces. The focal length is 24.3 mm at f/4.62.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 7.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
@@ -71,6 +71,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts an aperture between the front and the rear lens unit. Surface 7 is the plane
+  row of the table in this space.
 - Misprint corrected: the radius of the first surface is -14.775, the patent text has -14.175. With
   it the printed focal length of 24.3 mm follows, and the ratios of table 10: length over focal
   length 1.104 and back focus over focal length 0.441. The light from the axis then is sharp.

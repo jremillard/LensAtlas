@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 38.8046 to 183.3269
 - f_number: 3.93 to 11
-- half_field_deg: 14.75 to 3.29
+- half_field_deg: 29.5 to 6.58
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length optical system". It has 11
 elements and 1 aspheric surface. The focal length is 38.8046 to 183.3269 mm at f/3.93 to 11, with a
-half field of 14.75 to 3.29 degrees. The table gives 4 positions.
+half field of 29.5 to 6.58 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -39,10 +39,10 @@ half field of 14.75 to 3.29 degrees. The table gives 4 positions.
 
 | position | focal length | F-number | half field (deg) | d3 | d7 | d9 | d15 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 38.8046 | 3.93 | 14.75 | 1.507 | 2.7339 | 4.801 | 21.1065 | 7.911 |
-| 2 | 75.3471 | 6.26 | 7.74 | 13.1188 | 4.163 | 3.3719 | 12.0517 | 29.3939 |
-| 3 | 125.5762 | 8.55 | 4.74 | 23.2186 | 5.4403 | 2.0946 | 7.1695 | 51.6425 |
-| 4 | 183.3269 | 11 | 3.29 | 28.7528 | 6.2791 | 1.2558 | 3.893 | 76.1403 |
+| 1 | 38.8046 | 3.93 | 29.5 | 1.507 | 2.7339 | 4.801 | 21.1065 | 7.911 |
+| 2 | 75.3471 | 6.26 | 15.48 | 13.1188 | 4.163 | 3.3719 | 12.0517 | 29.3939 |
+| 3 | 125.5762 | 8.55 | 9.48 | 23.2186 | 5.4403 | 2.0946 | 7.1695 | 51.6425 |
+| 4 | 183.3269 | 11 | 6.58 | 28.7528 | 6.2791 | 1.2558 | 3.893 | 76.1403 |
 
 ## Prescription
 
@@ -95,5 +95,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Half field: the patent prints "2 omega = 29.5 to 6.58", but these are half angles. The whole angle
+  at 183 mm would give an image height of 10.5 mm. As half angles they give 20.9 to 22.0 mm at all
+  positions, the half diagonal of 35 mm film, and the text names image heights up to 15 mm.
 - The text prints the space behind surface 3 as "D33"; it is D3 of the table of spaces.
 - The table was read by an AI from the text of the patent and traced before it was taken.

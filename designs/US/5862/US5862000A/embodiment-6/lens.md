@@ -67,5 +67,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text speaks of a field angle of about 64 degrees for these lenses, a half field of about 32
+  degrees. No number is printed for this example.
+- Stop: the text puts the aperture stop between the second and the third lens element. As a second
+  possibility it names the space between the third and the fourth.
 - The text prints the term A8 as "-1.6111 x 8^-9". Taken as -1.6111E-9.
 - The table was read by an AI from the text of the patent and traced before it was taken.

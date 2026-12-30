@@ -65,6 +65,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The text speaks of a half viewing angle of about 20 degrees for these lenses. No number is printed
+  for this example.
 - The patent prints the magnification -0.168 but no object distance. The object distance and the
   last thickness are calculated from it.
 - The table was read by an AI from the text of the patent and traced before it was taken.

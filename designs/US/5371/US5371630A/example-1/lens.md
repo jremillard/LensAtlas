@@ -30,7 +30,7 @@ to 4.6 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 21. No expected value depends on it.
+- Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -94,6 +94,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that the flat plate in the fourth lens group stands at the position of the
+  diaphragm.
 - Misprint corrected: the space d11 at the short end is 16.57, the patent text has 16.97. With it d5
   + d11 + d13 is 21.31 at all three positions, the printed focal length of 6.20 mm follows and the
   image stays in place.

@@ -30,7 +30,7 @@ half field of 31 to 17.65 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 9. No expected value depends on it.
+- Stop: 1 behind surface 9, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -77,6 +77,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text says that in all the examples it is 1.0 mm behind the forward lens group.
 - Misprint corrected: the radii of surfaces 10 and 13 are negative, -51.931 and -188.918. The text
   of the patent has lost both minus signs. Only with both do the printed focal lengths follow at all
   three positions, and the printed telephoto ratio of 0.96.

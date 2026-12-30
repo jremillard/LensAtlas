@@ -30,7 +30,7 @@ of 40.45 to 25.05 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 11. No expected value depends on it.
+- Stop: not given. Use surface 11. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -82,6 +82,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts it at the image side in the first lens group. It does not say at what
+  distance, so surface 11 next to it is used.
 - Misprint corrected: the index of element 6 is 1.51680, the patent text has 1.51860 with the Abbe
   number 64.1. With 1.51680, the glass with this Abbe number, the printed focal lengths and back
   focus follow.
