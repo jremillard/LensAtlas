@@ -1,14 +1,14 @@
 # Eyepiece, 4 elements, 10.85 mm
 
-- lens: US5969873A/lens-table-12
+- lens: US5969873A/numerical-example-12
 - source: US5969873A
-- example: Lens table 12, in text.md
+- example: Numerical example 12, in text.md
 - type: eyepiece
 - elements: 4
 - surfaces: sphere
 - materials: model glass
 - configurations: 1
-- object: infinity
+- object: finite
 - focal_length_mm: 10.85
 - f_number: not given
 - half_field_deg: 30
@@ -29,11 +29,11 @@ length is 10.85 mm, with a half field of 30 degrees.
 
 ## System
 
-- Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
+- Object at a distance of -4.0613 from surface 1. It is a virtual one: the light runs towards it.
+- Stop: surface 8.
+- Aperture: 2.8 mm diameter at the stop.
 - Half field: 30.0 degrees.
-- Image plane at the printed distance, the last thickness.
+- Image plane: none, the light leaves nearly parallel. The last surface is the pupil of the eye.
 
 ## Prescription
 
@@ -45,7 +45,8 @@ length is 10.85 mm, with a half field of 30 degrees.
 | 4 | 15.063 | 7.5 | 1.62299 / 58.2 | element 3 |
 | 5 | -14.807 | 0.2 | air |  |
 | 6 | 12.899 | 5.06 | 1.62299 / 58.2 | element 4 |
-| 7 | 216.78 | 10.8 | air | to the image |
+| 7 | 216.78 | 10.8 | air |  |
+| 8 | infinity |  | air | pupil of the eye, stop |
 
 Materials are index / Abbe number.
 
@@ -61,5 +62,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table runs from the observed plane to the eye. The object distance is not printed; it is
+  calculated so that the light leaves parallel.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.

@@ -1,8 +1,8 @@
 # Telephoto lens, 4 elements, 37.06 mm, f/4
 
-- lens: US6735385B2/embodiment-3-lens-table-6
+- lens: US6735385B2/embodiment-5
 - source: US6735385B2
-- example: Embodiment 3 lens table 6, in text.md
+- example: Embodiment 5, in text.md
 - type: telephoto lens
 - elements: 4
 - surfaces: sphere

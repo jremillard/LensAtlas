@@ -1,15 +1,15 @@
-# Zoom lens, 17 elements, 28.99 to 203.99 mm, f/4.1 to 5.9
+# Zoom lens, 17 elements, 29 to 203.95 mm, f/4.1 to 5.9
 
-- lens: US5585969A/lens-table-2
+- lens: US5585969A/embodiment-2
 - source: US5585969A
-- example: Lens table 2, in text.md
+- example: Second numerical embodiment, in text.md
 - type: zoom lens
 - elements: 17
 - surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 28.99 to 203.99
+- focal_length_mm: 29 to 203.95
 - f_number: 4.1 to 5.9
 - half_field_deg: 36.75 to 6.05
 - wavelength_um: 0.5876
@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens". It has 17 elements and 2 aspheric
-surfaces. The focal length is 28.99 to 203.99 mm at f/4.1 to 5.9, with a half field of 36.75 to 6.05
+surfaces. The focal length is 29 to 203.95 mm at f/4.1 to 5.9, with a half field of 36.75 to 6.05
 degrees. The table gives 3 positions.
 
 ## Conventions
@@ -40,9 +40,9 @@ degrees. The table gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d5 | d13 | d19 | d22 | d30 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 28.99 | 4.1 | 36.75 | 1.81 | 18.74 | 1.31 | 11.53 | 39.42096 |
-| 2 | 50 | not given | not given | 14.28 | 13.74 | 2.68 | 8.48 | 47.188505 |
-| 3 | 203.99 | 5.9 | 6.05 | 35.54 | 1.5 | 6.38 | 1.49 | 63.001504 |
+| 1 | 29 | 4.1 | 36.75 | 1.81 | 18.74 | 1.31 | 11.53 | 39.42096 |
+| 2 | 49.99 | not given | not given | 14.28 | 13.74 | 2.68 | 8.48 | 47.188505 |
+| 3 | 203.95 | 5.9 | 6.05 | 35.54 | 1.5 | 6.38 | 1.49 | 63.001504 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -92,9 +92,9 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 28.99 | mm | 0.116 | printed | lens table of Lens table 2 in text.md |
-| f_2 | focal length | position 2 | 50 | mm | 0.2 | printed | lens table of Lens table 2 in text.md |
-| f_3 | focal length | position 3 | 203.99 | mm | 0.816 | printed | lens table of Lens table 2 in text.md |
+| f_1 | focal length | position 1 | 29 | mm | 0.116 | printed | lens table of Lens table 2 in text.md |
+| f_2 | focal length | position 2 | 49.99 | mm | 0.2 | printed | lens table of Lens table 2 in text.md |
+| f_3 | focal length | position 3 | 203.95 | mm | 0.816 | printed | lens table of Lens table 2 in text.md |
 
 ## Printed but not compared
 

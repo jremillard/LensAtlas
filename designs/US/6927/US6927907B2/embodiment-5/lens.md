@@ -1,9 +1,9 @@
-# Telephoto lens, 5 elements, 19.33 mm
+# Eyepiece, 5 elements, 19.33 mm
 
 - lens: US6927907B2/embodiment-5
 - source: US6927907B2
 - example: Embodiment 5, in text.md
-- type: telephoto lens
+- type: eyepiece
 - elements: 5
 - surfaces: sphere
 - materials: model glass
@@ -17,8 +17,8 @@
 
 ## Description
 
-A telephoto lens by PENTAX Corporation from the patent "Viewing device". It has 5 elements with
-spherical surfaces only. The focal length is 19.33 mm, with a half field of 11.55 degrees.
+An eyepiece by PENTAX Corporation from the patent "Viewing device". It has 5 elements with spherical
+surfaces only. The focal length is 19.33 mm, with a half field of 11.55 degrees.
 
 ## Conventions
 
@@ -29,7 +29,7 @@ spherical surfaces only. The focal length is 19.33 mm, with a half field of 11.5
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
 - Half field: 11.55 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -38,14 +38,15 @@ spherical surfaces only. The focal length is 19.33 mm, with a half field of 11.5
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 42 | 1.7 | 1.74077 / 27.8 | element 1 |
-| 2 | 16.5 | 7.5 | 1.58913 / 61.2 | element 2 |
-| 3 | -22 | 1.5 | air |  |
-| 4 | 53 | 4.5 | 1.49176 / 57.4 | element 3 |
-| 5 | -39 | 11.89 | air |  |
-| 6 | infinity | 3.8 | 1.51633 / 64.1 | element 4 |
-| 7 | -35 | 3.8 | 1.51633 / 64.1 | element 5 |
-| 8 | infinity | -2.129658 | air | to the image |
+| 1 | infinity | 16.5 | air | pupil of the eye, stop |
+| 2 | 42 | 1.7 | 1.74077 / 27.8 | element 1 |
+| 3 | 16.5 | 7.5 | 1.58913 / 61.2 | element 2 |
+| 4 | -22 | 1.5 | air |  |
+| 5 | 53 | 4.5 | 1.49176 / 57.4 | element 3 |
+| 6 | -39 | 11.89 | air |  |
+| 7 | infinity | 3.8 | 1.51633 / 64.1 | element 4 |
+| 8 | -35 | 3.8 | 1.51633 / 64.1 | element 5 |
+| 9 | infinity | -2.129658 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -61,5 +62,7 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- The table runs from the eye to the reticle. The reticle is on the curved cemented surface inside
+  the glass plate, close to the calculated focus.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it. No other printed number was compared by the program.
