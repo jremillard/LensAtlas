@@ -32,7 +32,7 @@ degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 15. No expected value depends on it.
+- Stop: not given. Use surface 15. No expected value depends on it.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -101,6 +101,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts it immediately in front of the third lens unit. It does not say at what
+  distance, so surface 15 next to it is used.
 - Misprint corrected: the radius of surface 16 is -22.666, the patent text has lost the minus sign.
   Only with it do the printed focal lengths and back focus follow at all three positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.

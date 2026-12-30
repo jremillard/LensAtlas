@@ -39,7 +39,7 @@ elements with spherical surfaces only. The focal length is 41.4 mm at f/4.2.
 |---|---|---|---|---|
 | 1 | 14.9797 | 3.0523 | 1.6968 / 55.52 | element 1 |
 | 2 | 49.9217 | 1.651 | air |  |
-| 3 | -43.5413 | 1.177 | 1.78472 / 25.17 | element 2 |
+| 3 | -43.5413 | 1.177 | 1.78472 / 25.71 | element 2 |
 | 4 | 48.9441 | 2.7464 | air |  |
 | 5 | 63.3544 | 3.1692 | 1.70154 / 41.24 | element 3 |
 | 6 | -33.4777 | 0.3413 | air |  |
@@ -67,6 +67,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Misprint corrected: the Abbe number of element 2 is 25.71, the table with the auxiliary lens group
+  has 25.17. The table of the same lens without this group has 25.71. The focal length does not
+  depend on it.
 - Embodiment 1 with the auxiliary lens group (surfaces 8 to 11 here) put in behind the stop.
 - Misprint corrected: the radius of surface 10 (R3 of the auxiliary group) is -7.96, the patent text
   has -7.76. With it the printed focal length of 41.4 mm follows, and the image falls 25.21 mm

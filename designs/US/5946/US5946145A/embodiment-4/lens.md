@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 39.1404 to 185.6034
 - f_number: 3.88 to 11.03
-- half_field_deg: 14.45 to 3.255
+- half_field_deg: 28.9 to 6.51
 - wavelength_um: 0.5876
 - reading: AI
 
@@ -19,7 +19,7 @@
 
 A zoom lens by Nikon Corporation from the patent "Variable focal length optical system". It has 11
 elements and 1 aspheric surface. The focal length is 39.1404 to 185.6034 mm at f/3.88 to 11.03, with
-a half field of 14.45 to 3.255 degrees. The table gives 4 positions.
+a half field of 28.9 to 6.51 degrees. The table gives 4 positions.
 
 ## Conventions
 
@@ -39,10 +39,10 @@ a half field of 14.45 to 3.255 degrees. The table gives 4 positions.
 
 | position | focal length | F-number | half field (deg) | d3 | d7 | d9 | d15 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 39.1404 | 3.88 | 14.45 | 1.52 | 3.1692 | 4.4308 | 20.7598 | 7.9804 |
-| 2 | 76.0013 | 6.18 | 7.68 | 13.6819 | 4.2974 | 3.3026 | 11.9921 | 29.6382 |
-| 3 | 126.6695 | 8.71 | 4.72 | 22.0757 | 5.3942 | 2.2058 | 7.2574 | 54.4074 |
-| 4 | 185.6034 | 11.03 | 3.255 | 28.6921 | 6.3333 | 1.2667 | 4.18 | 78.3845 |
+| 1 | 39.1404 | 3.88 | 28.9 | 1.52 | 3.1692 | 4.4308 | 20.7598 | 7.9804 |
+| 2 | 76.0013 | 6.18 | 15.36 | 13.6819 | 4.2974 | 3.3026 | 11.9921 | 29.6382 |
+| 3 | 126.6695 | 8.71 | 9.44 | 22.0757 | 5.3942 | 2.2058 | 7.2574 | 54.4074 |
+| 4 | 185.6034 | 11.03 | 6.51 | 28.6921 | 6.3333 | 1.2667 | 4.18 | 78.3845 |
 
 ## Prescription
 
@@ -95,6 +95,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Half field: the patent prints "2 omega = 28.9 to 6.51", but these are half angles. The whole angle
+  at 186 mm would give an image height of 10.6 mm. As half angles they give 20.9 to 22.0 mm at all
+  positions, the half diagonal of 35 mm film, and the text names image heights up to 15 mm.
 - Misprint corrected: the index of the lens between surfaces 4 and 5 is 1.8042, the patent text has
   1.83500. With it all four printed focal lengths, all four back focus values and the printed focal
   length of the second lens group, -318.41 mm, follow. The Abbe number 42.97 is kept as printed; it

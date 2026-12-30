@@ -30,7 +30,7 @@ with spherical surfaces only. The focal length is 5 to 60.2 mm at f/1.2 to 1.6, 
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 21. No expected value depends on it.
+- Stop: surface 20.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -94,6 +94,8 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- Stop: the text puts it between the two parts of the fourth lens group, where the flat plate
+  stands.
 - Misprint corrected: the shortest focal length is 5.00 mm, the patent text has 5.50. The lens table
   gives 5.00 with the printed back focus, and the half field of 29.9 degrees fits only this value.
 - The table was read by an AI from the text of the patent and traced before it was taken.
