@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and image pickup apparatus using the
-same". It has 8 elements and 9 aspheric surfaces. The focal length is 4.37 to 25.1 mm at f/2.6 to
+same". It has 8 elements and 10 aspheric surfaces. The focal length is 4.37 to 25.1 mm at f/2.6 to
 6.63, with a half field of 46.78 to 8.36 degrees. The table gives 3 positions.
 
 ## Conventions

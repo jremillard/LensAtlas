@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Samsung Electronics Co., Ltd. from the patent "Lens system and image capturing device
-having the same". It has 10 elements and 6 aspheric surfaces. The focal length is 4.450 to 41.830 mm
+having the same". It has 10 elements and 8 aspheric surfaces. The focal length is 4.450 to 41.830 mm
 at f/3.156 to 5.710, with a half field of 41.231 to 5.327 degrees.
 
 ## Conventions

@@ -18,7 +18,7 @@
 ## Description
 
 A zoom lens by Canon Kabushiki Kaisha from the patent "Zoom lens and image pickup apparatus
-including the same". It has 28 elements and 4 aspheric surfaces. The focal length is 4.5 to 63 mm at
+including the same". It has 28 elements and 3 aspheric surfaces. The focal length is 4.5 to 63 mm at
 f/1.9 to 2.8, with a half field of 50.71 to 4.99 degrees. The table gives 5 positions.
 
 ## Conventions
@@ -37,13 +37,13 @@ f/1.9 to 2.8, with a half field of 50.71 to 4.99 degrees. The table gives 5 posi
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | half field (deg) | d20 | d29 | d32 | d53 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 4.5 | 1.9 | 50.71 | not given | 0.46 | 41.33 | 11.7 | 7.890335 |
-| 2 | 9.45 | 1.9 | 30.20 | not given | 20.65 | 18.38 | 14.46 | 7.889858 |
-| 3 | 18 | 1.9 | 16.99 | not given | 32.39 | 6.39 | 14.71 | 7.889082 |
-| 4 | 32.4 | 1.9 | 9.63 | not given | 39.66 | 2.74 | 11.09 | 7.887722 |
-| 5 | 63 | 2.8 | 4.99 | not given | 44.52 | 7.92 | 1.05 | 7.927166 |
+| position | focal length | F-number | half field (deg) | d20 | d29 | d32 | d53 |
+|---|---|---|---|---|---|---|---|
+| 1 | 4.5 | 1.9 | 50.71 | 0.46 | 41.33 | 11.7 | 7.890335 |
+| 2 | 9.45 | 1.9 | 30.20 | 20.65 | 18.38 | 14.46 | 7.889858 |
+| 3 | 18 | 1.9 | 16.99 | 32.39 | 6.39 | 14.71 | 7.889082 |
+| 4 | 32.4 | 1.9 | 9.63 | 39.66 | 2.74 | 11.09 | 7.887722 |
+| 5 | 63 | 2.8 | 4.99 | 44.52 | 7.92 | 1.05 | 7.927166 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -52,7 +52,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
 | 1 | 497.51526 | 2.5 | 1.7725 / 49.5 | element 1, asphere |
-| 2 | 32.22262 | 17.10285 | air | asphere |
+| 2 | 32.22262 | 17.10285 | air |  |
 | 3 | 202.46621 | 1.85 | 1.696797 / 55.53 | element 2 |
 | 4 | 67.56483 | 11.16361 | air |  |
 | 5 | -106.12685 | 1.75 | 1.696797 / 55.53 | element 3 |
@@ -61,10 +61,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 8 | 991.67473 | 3.16436 | air |  |
 | 9 | -441.08762 | 5.01983 | 1.603112 / 60.64 | element 5 |
 | 10 | -100.73364 | 8.09313 | air | asphere |
-| 11 | 2227.68601 | 8.41372 | 1.43875 / 94.99 | element 6, asphere |
+| 11 | 2227.68601 | 8.41372 | 1.43875 / 94.99 | element 6 |
 | 12 | -62.7157 | 1.65 | 1.654115 / 39.7 | element 7 |
 | 13 | -155.24757 | 0.15 | air | asphere |
-| 14 | 144.53792 | 1.65 | 1.84666 / 23.78 | element 8, asphere |
+| 14 | 144.53792 | 1.65 | 1.84666 / 23.78 | element 8 |
 | 15 | 59.0765 | 11.78733 | 1.43875 / 94.99 | element 9 |
 | 16 | -208.43782 | 0.18 | air |  |
 | 17 | 160.71909 | 11.28965 | 1.496999 / 81.54 | element 10 |

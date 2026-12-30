@@ -18,7 +18,7 @@
 ## Description
 
 A camera lens by Fujinon Corporation from the patent "Imaging lens and imaging apparatus using
-imaging lens". It has 8 elements and 6 aspheric surfaces. The focal length is 3.67 mm.
+imaging lens". It has 8 elements and 8 aspheric surfaces. The focal length is 3.67 mm.
 
 ## Conventions
 
