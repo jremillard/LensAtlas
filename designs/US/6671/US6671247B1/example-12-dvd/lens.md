@@ -33,7 +33,7 @@ covers. Here with light of 650 nm.
 ## System
 
 - Object at a distance of 22.524 from surface 1.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Numerical aperture at the object 0.06618.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -42,7 +42,7 @@ covers. Here with light of 650 nm.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 2.5321 | 2.489 | 1.49529 | element 1, diffractive, asphere |
+| 1 | 2.5321 | 2.489 | 1.49529 | element 1, stop, diffractive, asphere |
 | 2 | 17.6737 | 1.106 | air | asphere |
 | 3 | 1.1134 | 1.034 | 1.58037 | element 2, asphere |
 | 4 | -199.389 | 0.2011 | air | asphere |

@@ -33,7 +33,7 @@ covers. Here with light of 400 nm.
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 1. No expected value depends on it.
+- Stop: surface 1.
 - Entrance pupil diameter 3.92.
 - Field: not given in the text.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -42,7 +42,7 @@ covers. Here with light of 400 nm.
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 2.5445 | 3.121 | 1.50767 | element 1, diffractive, asphere |
+| 1 | 2.5445 | 3.121 | 1.50767 | element 1, stop, diffractive, asphere |
 | 2 | 30.1804 | 0.1 | air | asphere |
 | 3 | 1.3476 | 1.222 | 1.60039 | element 2, asphere |
 | 4 | 7.7991 | 0.478 | air | asphere |
