@@ -1,0 +1,75 @@
+# Eyepiece of a display worn on the head, beam splitter prism with concave mirror, 24.9 mm
+
+- lens: US5812100A/example-4
+- source: US5812100A
+- example: Example 4 in text.md
+- type: headset eyepiece
+- elements: 3
+- surfaces: sphere, even asphere, mirror
+- materials: model glass
+- configurations: 1
+- object: finite
+- focal_length_mm: 24.93
+- wavelength_um: 0.5876
+- reading: AI
+
+## Description
+
+An eyepiece by Olympus from the patent "Image display apparatus". The light of a small display
+enters a prism, goes through a half mirror, comes back from a concave mirror and turns at the half
+mirror to the eye. The focal length is 24.9 mm (calculated).
+
+## Conventions
+
+- Lengths in mm. A radius is positive if its center of curvature is to the right.
+- Thickness is the distance to the next surface along z. It is negative after an odd number of
+  mirrors.
+- Refractive index is at the d line (587.6 nm), and so is the Abbe number.
+- Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
+  distance from the axis. K is the usual conic constant (0 is a sphere).
+
+## System
+
+- Object at a distance of -1000 from surface 1.
+- Stop: surface 1.
+- Aperture: 4 mm diameter at the stop.
+- Field: not given in the text.
+- Image: surface 6, plane.
+
+## Prescription
+
+| surface | type | radius | thickness | material | remarks |
+|---|---|---|---|---|---|
+| 1 | sphere | infinity | 20 | air | pupil of the eye |
+| 2 | sphere | 63.81664 | 17 | 1.5254 / 56.3 | front of the prism |
+| 3 | sphere | infinity | -14 | mirror | half mirror |
+| 4 | sphere | 79.69406 | 24 | mirror | concave mirror |
+| 5 | even asphere | infinity | 4.622182 | air | asphere, to the image |
+| 6 | sphere | infinity |  |  | image |
+
+Materials are index / Abbe number.
+
+| surface | K | A4 |
+|---|---|---|
+| 5 | -1 | 3.9858E-05 |
+
+## Expected results
+
+| id | quantity | conditions | value | unit | tolerance | evidence | where |
+|---|---|---|---|---|---|---|---|
+| image_distance | distance of the display behind the last surface |  | 4.622182 | mm | 0.27 | printed | Example 4 in text.md |
+
+## Printed but not compared
+
+- Other numbers and the curves of the plots: not read. See [text.md](../text.md) and the PDF.
+
+## Notes
+
+- The table runs from the eye to the display, as the patent prints it. The picture is seen 1 m in
+  front of the eye: the light converges behind the pupil, so the object distance is -1000.
+- The half mirror stands at 41 degrees. Here the light path is drawn straight, with the half mirror
+  as a plane mirror across it; this does not change the picture.
+- The light goes through the half mirror again between surfaces 4 and 5.
+- The paraxial image lies 4.396 mm behind the last surface; the display stands 4.622 mm behind it, a
+  compromise for the whole field.
+- The table was read by an AI from the text of the patent and traced before it was taken.
