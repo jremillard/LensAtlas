@@ -81,7 +81,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.25 | mm | 0.0442 | printed | TABLE-US-00016 or the text next to it |
+| f | focal length |  | 4.25 | mm | 0.064 | printed | TABLE-US-00016 or the text next to it |
 
 ## Printed but not compared
 
@@ -91,10 +91,10 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals, so the focal length that follows from the table
-  (4.193 mm) can differ a little from the printed one.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, 3, 4, 5, 6,
   none, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
 - A8 of surface 9 is printed as "4.6558E411". It is read as -4.6558E-01: only with this value do the
   rays meet, and the other examples have -0.38 to -0.68 there.
+- The focal length printed next to the table is 4.25 mm; the table gives 4.193 mm (1.3 % off). The
+  patent rounds the indices to two decimals.

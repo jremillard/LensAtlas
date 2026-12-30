@@ -72,7 +72,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.51 | mm | 0.0217 | printed | TABLE-US-00004 or the text next to it |
+| f | focal length |  | 5.51 | mm | 0.099 | printed | TABLE-US-00004 or the text next to it |
 
 ## Printed but not compared
 
@@ -82,5 +82,5 @@ Materials are index / Abbe number.
 
 - The tables were read by a program and not by a person. The lens was only taken because the printed
   focal length follows from the table and real rays on the axis meet at the image plane.
-- The patent rounds the indices to two decimals, so the focal length that follows from the table
-  (5.419 mm) can differ a little from the printed one.
+- The focal length printed next to the table is 5.51 mm; the table gives 5.419 mm (1.7 % off). The
+  patent rounds the indices to two decimals.

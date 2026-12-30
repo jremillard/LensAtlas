@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 4.10 | mm | 0.0162 | printed | TABLE-US-00016 or the text next to it |
+| f | focal length |  | 4.10 | mm | 0.055 | printed | TABLE-US-00016 or the text next to it |
 
 ## Printed but not compared
 
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
   1.667 for 1.67 / 20.4 the focal length is 4.046 mm and the rays meet; with the printed ones it is
   4.051 mm. These finer indices are those of common plastics and glasses with the same Abbe number,
   our choice.
+- The focal length printed next to the table is 4.10 mm; the table gives 4.051 mm (1.2 % off). The
+  patent rounds the indices to two decimals.

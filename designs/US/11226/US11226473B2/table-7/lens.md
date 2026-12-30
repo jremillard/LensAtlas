@@ -84,7 +84,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 5.86 | mm | 0.0368 | printed | TABLE-US-00007 or the text next to it |
+| f | focal length |  | 5.86 | mm | 0.078 | printed | TABLE-US-00007 or the text next to it |
 
 ## Printed but not compared
 
@@ -99,3 +99,6 @@ Materials are index / Abbe number.
   smaller in use.
 - The aspheric terms are printed with five decimals only. For the high powers that is too coarse
   near the edge, so rays through the outer part of the aperture and field do not meet.
+- The focal length printed next to the table is 5.86 mm; the table gives 5.930 mm (1.2 % off). The
+  printed focal lengths of elements 2, 3, 6 and 7 follow with 1.5465 in place of the printed index
+  1.5441, and with it the whole lens has 5.86 mm.

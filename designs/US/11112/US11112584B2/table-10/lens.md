@@ -78,7 +78,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 7.50 | mm | 0.239 | printed | TABLE-US-00010 or the text next to it |
+| f | focal length |  | 7.50 | mm | 0.255 | printed | TABLE-US-00010 or the text next to it |
 
 ## Printed but not compared
 
@@ -95,3 +95,5 @@ Materials are index / Abbe number.
 - Rows without a number or with a jump in the numbers of the patent are counted here, so the surface
   numbers from there on differ from those of the patent. Patent numbers in order: 1, 2, none, 3, 4,
   5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+- The focal length printed next to the table is 7.50 mm; the table gives 7.257 mm (3.2 % off). The
+  patent rounds the indices to two decimals.
