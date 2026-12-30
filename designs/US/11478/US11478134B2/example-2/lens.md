@@ -32,9 +32,9 @@ is 3.01 mm at f/4.7.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 65.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Field: image heights up to 2.53.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -165,3 +165,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Folding prisms: the patent turns surfaces 72, 73, 87 and 88 by 45 degrees. They are mirrors or
+  cemented faces in prisms of one glass, and the file gives the light path unfolded. Surface 71 is
+  decentered by -0.14; the file leaves that out.

@@ -1,4 +1,4 @@
-# Miniature camera lens, 6 elements, 5.942 mm, f/1
+# Miniature camera lens, 6 elements, 5.942 mm, f/2.8
 
 - lens: US11460669B2/embodiment-3
 - source: US11460669B2
@@ -10,16 +10,16 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 5.942
-- f_number: 1
-- half_field_deg: not given
+- f_number: 2.8
+- half_field_deg: 24.2
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A miniature camera lens by AAC Optics Solutions Pte. Ltd. from the patent "Camera optical lens
-including six lenses of +- +- refractive powers". It has 6 elements and 11 aspheric surfaces. The
-focal length is 5.942 mm at f/1.
+including six lenses of +- +- refractive powers". It has 6 elements and 12 aspheric surfaces. The
+focal length is 5.942 mm at f/2.8, with a half field of 24.2 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ focal length is 5.942 mm at f/1.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
-- Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Stop: 0.38 behind surface 1, as printed in the patent.
+- Entrance pupil diameter 2.118.
+- Half field: 24.2 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -52,7 +52,7 @@ focal length is 5.942 mm at f/1.
 | 9 | -5.834 | 0.368 | 1.64 / 23.54 | element 5, asphere |
 | 10 | -4.193 | 0.759 | air | asphere |
 | 11 | -3.877 | 0.829 | 1.545 / 55.81 | element 6, asphere |
-| 12 | -15.003 | 0.261 | air |  |
+| 12 | -15.003 | 0.261 | air | asphere |
 | 13 | infinity | 0.11 | 1.5168 / 64.17 |  |
 | 14 | infinity | 0.309 | air | to the image |
 
@@ -71,6 +71,7 @@ Materials are index / Abbe number.
 | 9 | 8.6758 | -1.7321E-03 | 8.5594E-02 | -5.3772E-02 | 1.4123E-02 | -1.3347E-03 | 0 | 0 |
 | 10 | -62.279 | -1.2316E-01 | 1.627E-01 | -7.6943E-02 | 1.6961E-02 | -1.4545E-03 | 0 | 0 |
 | 11 | -52.355 | -2.1616E-01 | 1.7188E-01 | -9.5549E-02 | 3.3091E-02 | -6.3803E-03 | 6.393E-04 | -2.6928E-05 |
+| 12 | -2.9865E+15 | -1.0980E-01 | 3.8948E-02 | -3.4959E-03 | -6.2131E-03 | 2.9711E-03 | -5.5273E-04 | 3.8479E-05 |
 
 ## Expected results
 
@@ -88,3 +89,5 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
+- F-number: the patent prints only the entrance pupil diameter.
+- Surface 12: the patent prints K = -2.9865E+15. It makes the surface nearly flat outside the axis.

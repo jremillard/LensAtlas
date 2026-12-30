@@ -1,4 +1,4 @@
-# Endoscope objective, 10 elements, 1.18 to 1.35 mm, f/4.67 to 5.14
+# Endoscope objective, 10 elements, 1.18 to 1.35 mm, f/4.668 to 5.144
 
 - lens: US11751754B2/example-3
 - source: US11751754B2
@@ -8,9 +8,9 @@
 - surfaces: sphere
 - materials: model glass
 - configurations: 2
-- object: infinity
+- object: finite
 - focal_length_mm: 1.18 to 1.35
-- f_number: 4.67 to 5.14
+- f_number: 4.668 to 5.144
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -19,7 +19,7 @@
 
 An endoscope objective by OLYMPUS CORPORATION from the patent "Objective optical system, image
 pickup apparatus, endoscope and endoscope system". It has 10 elements with spherical surfaces only.
-The focal length is 1.18 to 1.35 mm at f/4.67 to 5.14. The table gives 2 positions.
+The focal length is 1.18 to 1.35 mm at f/4.668 to 5.144. The table gives 2 positions.
 
 ## Conventions
 
@@ -29,16 +29,16 @@ The focal length is 1.18 to 1.35 mm at f/4.67 to 5.14. The table gives 2 positio
 
 ## System
 
-- Object at infinity.
-- Stop: not marked. Surface 9 is the only plane surface in air, so it is taken as the stop.
+- The object distance from surface 1 changes: see the table.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: image heights up to 1.2.
+- Image plane at the printed distance, the last thickness.
 
-| position | focal length | F-number | half field (deg) | d8 | d12 | d19 |
+| position | focal length | F-number | half field (deg) | object distance | d8 | d12 |
 |---|---|---|---|---|---|---|
-| 1 | 1.18 | 4.668 | not given | 1.89287 | 0.2525 | -0.063831 |
-| 2 | 1.35 | 5.144 | not given | 0.3152 | 1.83017 | -0.576601 |
+| 1 | 1.18 | 4.668 | not given | 20 | 1.89287 | 0.2525 |
+| 2 | 1.35 | 5.144 | not given | 2.1 | 0.3152 | 1.83017 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -64,7 +64,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 16 | -2.7662 | 0.3366 | 1.95906 / 17.47 | element 10 |
 | 17 | -3.592 | 1.0222 | air |  |
 | 18 | infinity | 6.2581 | 1.51633 / 64.14 |  |
-| 19 | infinity | d19 | air | to the image |
+| 19 | infinity | 0 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -72,8 +72,8 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 1.18 | mm | 0.006 | printed | lens table of Example 3 in text.md |
-| f_2 | focal length | position 2 | 1.35 | mm | 0.006 | printed | lens table of Example 3 in text.md |
+| f_1 | focal length | position 1 | 1.18 | mm | 0.005 | printed | lens table of Example 3 in text.md |
+| f_2 | focal length | position 2 | 1.35 | mm | 0.0054 | printed | lens table of Example 3 in text.md |
 
 ## Printed but not compared
 
@@ -84,3 +84,4 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The patent puts the image on the last surface of the table.

@@ -34,7 +34,7 @@ aspheric surfaces. The focal length is 16.45 to 48.5 mm at f/3.67 to 6.52, with 
 ## System
 
 - Object at infinity.
-- Stop: 1.05 behind surface 9, the middle of the space.
+- Stop: surface 9.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -59,7 +59,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 6 | 16.0234 | 1 | 1.83441 / 37.28 | element 4, asphere |
 | 7 | 11.8242 | 3.3 | 1.755 / 52.33 | element 5 |
 | 8 | 46.9472 | 1.5 | air |  |
-| 9 | 9 | 2.1 | air |  |
+| 9 | infinity | 2.1 | air | stop |
 | 10 | 10.4476 | 0.7 | 1.953747 / 32.32 | element 6 |
 | 11 | 7.2259 | 4 | 1.496997 / 81.61 | element 7 |
 | 12 | -29.7417 | 1.4 | air |  |
@@ -105,3 +105,4 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `ih_1` (calculated 13.7043). The
   patent means something else, or the number was misread.
+- Surface 9 is the plane stop. The file had its number, 9, as radius.
