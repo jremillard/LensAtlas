@@ -64,7 +64,7 @@ Materials are index / Abbe number.
 | 4 | -1.2197 | -2.555E-02 | 1.168E-02 | -4.839E-03 | 1.154E-03 | -1.348E-04 | 0 |
 | 5 | 0 | -7.349E-03 | 2.208E-03 | -5.325E-05 | 6.891E-05 | -2.073E-05 | 0 |
 | 6 | 0 | -8.877E-04 | -5.675E-04 | -4.947E-04 | 2.066E-04 | -8.508E-06 | 0 |
-| 7 | 0.1031 | 2.76E-02 | 1.404E-03 | -1.48E-04 | 3.618E-05 | -4.414E-06 | 0 |
+| 7 | 0.1031 | 2.76E-02 | -1.404E-03 | -1.48E-04 | 3.618E-05 | -4.414E-06 | 0 |
 | 8 | -2.3623 | 1.73E-03 | 1.125E-03 | 1.111E-05 | -4.242E-05 | 1.621E-06 | 1.555E-07 |
 | 9 | 0.8808 | -1.622E-02 | 1.204E-03 | -3.666E-05 | 0 | 0 | 0 |
 | 10 | -5.5167 | -7.31E-03 | 5.922E-04 | -4.202E-05 | 1.567E-06 | -2.419E-08 | 0 |
@@ -91,3 +91,6 @@ Materials are index / Abbe number.
   agrees or real rays focus.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
   -9.27036). The patent means something else, or the number was misread.
+- The patent prints A6 of surface 7 as 1.404e-003. With -0.001404 the image of a point is 2.4 um
+  wide per mm of focal length in place of 96, so the printed number is a misprint. The table has the
+  corrected number.

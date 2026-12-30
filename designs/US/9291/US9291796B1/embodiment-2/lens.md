@@ -61,7 +61,7 @@ Materials are index / Abbe number.
 | 3 | 50.9 | -3.12E-01 | -1.69E+00 | 9.16E+00 | -1.45E+01 | 7E+00 | 0 |
 | 4 | 3.21 | 7.7E-02 | -7.96E-01 | 2.89E+00 | -3.34E+00 | 1.39E+00 | 0 |
 | 5 | 6.87 | 2.96E-01 | -4.31E-01 | 6.82E-01 | -6.32E-01 | 2.86E-01 | 0 |
-| 6 | -4.33 | -2.45E-01 | 3.51E-01 | -3.93E-03 | 4.19E-01 | -1.66E-01 | 0 |
+| 6 | -4.33 | -2.45E-01 | 3.51E-01 | -3.93E-01 | 4.19E-01 | -1.66E-01 | 0 |
 | 7 | -0.49 | -3.71E-01 | 1.36E-01 | 4.72E-03 | -1.03E-02 | 1.55E-03 | -1.3E-05 |
 | 8 | -4.72 | -1.71E-01 | 7.71E-02 | -2.46E-02 | 3.65E-03 | -1.3E-04 | -2.68E-06 |
 
@@ -81,3 +81,6 @@ Materials are index / Abbe number.
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
+- The patent prints A8 of surface 6 as -3.93E-03. With -0.393 the image of a point is 1.7 um wide
+  per mm of focal length in place of 174, so the printed number is a misprint. The table has the
+  corrected number.
