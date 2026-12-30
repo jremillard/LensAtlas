@@ -88,8 +88,6 @@ Materials are index / Abbe number.
 
 - The table has a last row "IMG" with 0.059 mm. It belongs to the image space: the picture is sharp
   at 0.345 + 0.059 mm behind the filter.
-- The table has a last row "IMG" with 0.047 mm. It belongs to the image space: the picture is sharp
-  at 0.303 + 0.047 mm behind the filter.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
