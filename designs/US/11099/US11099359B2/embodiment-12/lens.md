@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.91 mm
+# Miniature camera lens, 5 elements, 3.91 mm, f/1.88
 
 - lens: US11099359B2/embodiment-12
 - source: US11099359B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.91
-- f_number: not given
+- f_number: 1.88
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by ZHEJIANG SUNNY OPTICAL CO., LTD from the patent "Optical imaging lens
-assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.91 mm.
+assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.91 mm at f/1.88.
 
 ## Conventions
 
@@ -32,8 +32,8 @@ assembly". It has 5 elements and 12 aspheric surfaces. The focal length is 3.91 
 
 - Object at infinity.
 - Stop: 0.4001 behind surface 1, as printed in the patent.
-- F-number: not given in the lens table. No expected value depends on it. Use F/4 for drawings.
-- Field: not given in the lens table.
+- Entrance pupil diameter: focal length divided by F-number.
+- Field: image heights up to 3.4.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 ## Prescription

@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 135 to 405.001 mm, f/5.6
+# Zoom lens, 13 elements, 135 to 405 mm, f/5.6
 
 - lens: US5272564A/embodiment-3
 - source: US5272564A
@@ -9,7 +9,7 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 135 to 405.001
+- focal_length_mm: 135 to 405
 - f_number: 5.6
 - half_field_deg: not given
 - wavelength_um: 0.5876
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens of internal focusing system". It has 13
-elements with spherical surfaces only. The focal length is 135 to 405.001 mm at f/5.6. The table
-gives 3 positions.
+elements with spherical surfaces only. The focal length is 135 to 405 mm at f/5.6. The table gives
+3 positions.
 
 ## Conventions
 
@@ -30,16 +30,16 @@ gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
 - Field: not given in the lens table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d7 | d12 | d15 | d23 |
 |---|---|---|---|---|---|---|---|
-| 1 | 135 | 5.6 | not given | 4.219 | 57.577 | -0.053 | 88.444306 |
-| 2 | 270 | 5.6 | not given | 65.516 | 33.792 | -0.106 | 88.440591 |
-| 3 | 405.001 | 5.6 | not given | 85.949 | 10.006 | -0.16 | 88.435454 |
+| 1 | 135 | 5.6 | not given | 4.219 | 57.577 | 40.202 | 88.444306 |
+| 2 | 270 | 5.6 | not given | 65.516 | 33.792 | 2.69 | 88.440591 |
+| 3 | 405.001 | 5.6 | not given | 85.949 | 10.006 | 6.044 | 88.435454 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -90,3 +90,6 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts the aperture stop on the object side of the fourth lens group, without a
+  distance. So the front surface of that group is taken. A second, fixed stop stands inside the
+  group.

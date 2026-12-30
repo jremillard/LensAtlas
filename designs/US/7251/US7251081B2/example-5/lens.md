@@ -1,4 +1,4 @@
-# Zoom lens, 12 elements, 6.78 to 77.6 mm, f/2.6 to 5.4
+# Zoom lens, 12 elements, 6.75 to 77.6 mm, f/2.6 to 5.4
 
 - lens: US7251081B2/example-5
 - source: US7251081B2
@@ -9,16 +9,15 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 6.78 to 77.6
+- focal_length_mm: 6.75 to 77.6
 - f_number: 2.6 to 5.4
-- half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens system". It has 12 elements and one
-aspheric surface. The focal length is 6.78 to 77.6 mm at f/2.6 to 5.4. The table gives 3 positions.
+aspheric surface. The focal length is 6.75 to 77.6 mm at f/2.6 to 5.4. The table gives 3 positions.
 
 ## Conventions
 
@@ -35,12 +34,12 @@ aspheric surface. The focal length is 6.78 to 77.6 mm at f/2.6 to 5.4. The table
 - Stop: surface 11.
 - F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
   for drawings.
-- Field: not given in the lens table.
+- Field: image heights up to 3.75.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d10 | d15 | d20 | d26 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 6.78 | 2.6 | not given | 2.0738 | 23.72235 | 8.3891 | 2.95227 | 1.479688 |
+| 1 | 6.75 | 2.6 | not given | 2.0738 | 23.72235 | 8.3891 | 2.95227 | 1.479688 |
 | 2 | 28 | not given | not given | 16.32382 | 8.13082 | 3.70034 | 17.69181 | 1.48005 |
 | 3 | 77.6 | 5.4 | not given | 25.17225 | 1.27118 | 2.18059 | 29.46637 | 1.480666 |
 
@@ -87,7 +86,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f_1 | focal length | position 1 | 6.78 | mm | 0.0271 | printed | lens table of Example 5 in text.md |
+| f_1 | focal length | position 1 | 6.75 | mm | 0.0271 | printed | lens table of Example 5 in text.md |
 | f_2 | focal length | position 2 | 28 | mm | 0.112 | printed | lens table of Example 5 in text.md |
 | f_3 | focal length | position 3 | 77.6 | mm | 0.31 | printed | lens table of Example 5 in text.md |
 
@@ -100,5 +99,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `f_1` (calculated 6.75113). The
-  patent means something else, or the number was misread.
+- The heading prints 6.75 as the shortest focal length, the table of the spaces 6.78. The table of
+  the lens gives 6.751.

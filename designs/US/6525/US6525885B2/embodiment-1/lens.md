@@ -1,4 +1,4 @@
-# Zoom lens, 13 elements, 7.51 to 12.5 mm, f/2.62
+# Zoom lens, 13 elements, 7.51 to 12.5 mm, f/2.62 to 3.4
 
 - lens: US6525885B2/embodiment-1
 - source: US6525885B2
@@ -7,10 +7,10 @@
 - elements: 13
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 7.51 to 12.5
-- f_number: 2.62
+- focal_length_mm: 7.51 to 21.33
+- f_number: 2.62 to 3.4
 - half_field_deg: 32.8 to 12.6
 - wavelength_um: 0.5876
 - reading: program
@@ -18,8 +18,8 @@
 ## Description
 
 A zoom lens by Ricoh Company, Ltd. from the patent "Zoom lens, camera and portable information
-terminal device". It has 13 elements and 3 aspheric surfaces. The focal length is 7.51 to 12.5 mm at
-f/2.62, with a half field of 32.8 to 12.6 degrees. The table gives 2 positions.
+terminal device". It has 13 elements and 3 aspheric surfaces. The focal length is 7.51 to 21.33 mm
+at f/2.62 to 3.4, with a half field of 32.8 to 12.6 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -33,15 +33,15 @@ f/2.62, with a half field of 32.8 to 12.6 degrees. The table gives 2 positions.
 
 - Object at infinity.
 - Stop: surface 12.
-- F-number: not given in the lens table for every position. No expected value depends on it. Use F/4
-  for drawings.
+- Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d5 | d11 | d12 | d18 | d21 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 7.51 | 2.62 | 32.8 | 1.4 | 11.19 | 5.805 | 4.935 | 6.31176 |
-| 2 | 12.5 | not given | 12.6 | 6.44 | 6.15 | 3.348 | 7.392 | 6.263492 |
+| 1 | 7.51 | 2.62 | 32.8 | 1.4 | 11.19 | 5.805 | 4.935 | 6.311760 |
+| 2 | 12.5 | not given | not given | 6.44 | 6.15 | 3.348 | 7.392 | 6.263492 |
+| 3 | 21.33 | 3.4 | 12.6 | 11.48 | 1.11 | 1.644 | 9.096 | 6.169609 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -73,11 +73,11 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 |
-|---|---|---|---|---|
-| 6 | 0 | 1.5274E-04 | -1.32245E-06 | 1.09498E-08 |
-| 13 | -6.26756 | 1.83557E-04 | -1.9103E-06 | -5.84921E-08 |
-| 21 | 3.66661 | 1.65329E-04 | -2.65988E-06 | 8.32392E-08 |
+| surface | K | A4 | A6 | A8 | A10 |
+|---|---|---|---|---|---|
+| 6 | 0 | 1.5274E-04 | -1.32245E-06 | 1.09498E-08 | -4.24043E-11 |
+| 13 | -6.26756 | 1.83557E-04 | -1.9103E-06 | -5.84921E-08 | 1.97434E-09 |
+| 21 | 3.66661 | 1.65329E-04 | -2.65988E-06 | 8.32392E-08 | -1.47477E-09 |
 
 ## Expected results
 
@@ -85,6 +85,7 @@ Materials are index / Abbe number.
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 7.51 | mm | 0.03 | printed | lens table of Embodiment 1 in text.md |
 | f_2 | focal length | position 2 | 12.5 | mm | 0.051 | printed | lens table of Embodiment 1 in text.md |
+| f_3 | focal length | position 3 | 21.33 | mm | 0.0853 | printed | lens table of Embodiment 1 in text.md |
 
 ## Printed but not compared
 
@@ -92,6 +93,9 @@ Materials are index / Abbe number.
 
 ## Notes
 
+- `f_3` is 21.096 in the trace, printed 21.33 in the table of the spaces and 20.91 in the line above
+  the lens table. `f_1` and `f_2` are 0.3 % longer than printed. No single misprint explains all
+  three, so the table stays as printed.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.

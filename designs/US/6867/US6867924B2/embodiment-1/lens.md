@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 52.5 to 202.556 mm, f/2.85 to 3.55
+# Zoom lens, 16 elements, 52.5 to 202.56 mm, f/2.85 to 3.55
 
 - lens: US6867924B2/embodiment-1
 - source: US6867924B2
@@ -9,17 +9,17 @@
 - materials: model glass
 - configurations: 3
 - object: infinity
-- focal_length_mm: 52.5 to 202.556
+- focal_length_mm: 52.5 to 202.56
 - f_number: 2.85 to 3.55
-- half_field_deg: not given
+- half_field_deg: 12.2 to 3.1
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Corporation from the patent "Large-aperture telephoto zoom lens". It has 16
-elements with spherical surfaces only. The focal length is 52.5 to 202.556 mm at f/2.85 to 3.55. The
-table gives 3 positions.
+elements with spherical surfaces only. The focal length is 52.5 to 202.56 mm at f/2.85 to 3.55,
+with a half field of 12.2 to 3.1 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -32,14 +32,14 @@ table gives 3 positions.
 - Object at infinity.
 - Stop: surface 24.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
 | position | focal length | F-number | half field (deg) | d6 | d10 | d17 | d23 | d32 | d34 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 52.5 | 2.85 | not given | 12.058 | 1.08 | 25.469 | 1 | 30.765 | 3.385075 |
-| 2 | 101.126 | 2.92 | not given | 56.76 | 3.436 | 16.37 | 5.909 | 30.956 | 7.384153 |
-| 3 | 202.556 | 3.55 | not given | 77.751 | 3.693 | 1 | 1 | 55.233 | 3.38253 |
+| 1 | 52.5 | 2.85 | 12.2 | 12.058 | 1.08 | 25.469 | 1 | 30.765 | 0.997127 |
+| 2 | 101.126 | 2.92 | 6.25 | 56.76 | 3.436 | 16.37 | 5.909 | 30.956 | 4.996205 |
+| 3 | 202.556 | 3.55 | 3.1 | 77.751 | 3.693 | 1 | 1 | 55.233 | 0.994582 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -79,7 +79,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 | 30 | -50.112 | 12.344 | air |  |
 | 31 | -28.15 | 1.88 | 1.83481 / 42.72 | element 16 |
 | 32 | -48.734 | d32 | air |  |
-| 33 | infinity | 1 | 4 / 64.14 |  |
+| 33 | infinity | 4 | 1.51633 / 64.14 |  |
 | 34 | infinity | d34 | air | to the image |
 
 Materials are index / Abbe number.

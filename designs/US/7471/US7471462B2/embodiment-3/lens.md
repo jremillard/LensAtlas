@@ -91,4 +91,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- The focal lengths printed above the spaces, 56.9, 131.2 and 241.2, belong to another example.
 - The patent prints no focal length for position 2.

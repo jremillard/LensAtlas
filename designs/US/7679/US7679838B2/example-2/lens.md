@@ -12,7 +12,7 @@
 - focal_length_mm: 6.12 to 17.81
 - f_number: 2.94 to 5.41
 - half_field_deg: 30.12 to 11.27
-- wavelength_um: 0.4358
+- wavelength_um: 0.5876
 - reading: program
 
 ## Description
@@ -25,14 +25,14 @@ same". It has 5 elements and 6 aspheric surfaces. The focal length is 6.12 to 17
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Materials are the refractive index at 0.4358 um (the Abbe numbers are at the d line).
+- Index and Abbe number are at the d line (587.6 nm).
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -88,3 +88,5 @@ The spaces d change between the positions. Their numbers are those of the surfac
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Stop: the text puts it between the vertex and the edge of the front surface of the second lens
+  unit. So the front surface of that unit, surface 4, is taken.

@@ -30,7 +30,7 @@ with a half field of 1.59 degrees.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 13 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 13.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: 1.59 degrees.
 - Image plane at the printed distance, the last thickness.

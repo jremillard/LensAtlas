@@ -71,7 +71,7 @@ Materials are index / Abbe number.
 | 3 | 14.1682 | -2.15469E-04 | -3.38084E-06 | -5.67767E-08 | -1.90293E-11 | 0 |
 | 4 | 12.277 | 1.49718E-04 | 1.58088E-06 | -6.22027E-08 | 2.57354E-09 | 0 |
 | 10 | -75.7405 | 1.49179E-04 | -8.45179E-07 | 1.42341E-07 | -4.16982E-09 | 6.14528E-11 |
-| 11 | -50.0383 | 2.91217E-04 | -1.35441E-05 | 5.91198E-07 | -1.40109E-08 | 1.47158E-10 |
+| 11 | -500.383 | 2.91217E-04 | -1.35441E-05 | 5.91198E-07 | -1.40109E-08 | 1.47158E-10 |
 
 ## Expected results
 
@@ -92,3 +92,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- K of surface 11: the patent prints -50.0383. With that number rays don't focus. With -500.383 they
+  do, at all positions, so the printed number is a misprint and -500.383 is used.

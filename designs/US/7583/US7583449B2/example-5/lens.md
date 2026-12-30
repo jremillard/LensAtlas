@@ -125,5 +125,7 @@ Diffractive surface:
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- **Doubtful values** `f_1`, `f_2`, `f_3` (calculated 9.76662, 235.433 and 391.744 without the
+  diffractive surface): they follow from the table only with the diffractive surface.
 - The program had filed the coefficients of the diffractive surface as aspheric terms of another
   surface. With them on surface 21 the printed focal lengths and the image distance come out.

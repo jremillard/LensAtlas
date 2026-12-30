@@ -1,9 +1,9 @@
-# Camera lens, 9 elements, 10.21 mm, f/3.5
+# Wide-angle lens, 9 elements, 10.21 mm, f/3.5
 
 - lens: US11927723B2/example-3
 - source: US11927723B2
 - example: Example 3, in text.md
-- type: camera lens
+- type: wide-angle lens
 - elements: 9
 - surfaces: sphere, even asphere
 - materials: model glass
@@ -11,15 +11,15 @@
 - object: infinity
 - focal_length_mm: 10.21
 - f_number: 3.5
-- half_field_deg: not given
+- half_field_deg: 69.58
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
-A camera lens by CANON KABUSHIKI KAISHA from the patent "Optical system, image pickup apparatus,
+A wide-angle lens by CANON KABUSHIKI KAISHA from the patent "Optical system, image pickup apparatus,
 in-vehicle system, and moving apparatus". It has 9 elements and 5 aspheric surfaces. The focal
-length is 10.21 mm at f/3.5.
+length is 10.21 mm at f/3.5, with a half field of 69.58 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ length is 10.21 mm at f/3.5.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 8 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 8.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 69.58 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -87,3 +87,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
+- Field: the patent prints 27 degrees as paraxial and 69.58 degrees as actual half angle. The image
+  height is 5.20.

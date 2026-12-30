@@ -32,7 +32,7 @@ of 4.45 to 12.5 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: surface 5.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -68,15 +68,10 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 |
-|---|---|---|---|---|---|---|---|---|
-| 7 | 0 | 4.9893E-05 | -4.5445E-05 | 3.8446E-05 | -1.193E-05 | 2.2894E-06 | -2.7422E-07 | 1.995E-08 |
-| 8 | 0 | 4.0672E-04 | -4.6538E-05 | 4.5668E-05 | -1.4694E-05 | 2.926E-06 | -3.6195E-07 | 2.7067E-08 |
-
-| surface | A18 | A20 |
-|---|---|---|
-| 7 | -8.0674E-10 | 1.3912E-11 |
-| 8 | -1.1185E-09 | 1.9572E-11 |
+| surface | K | A4 | A6 | A8 | A10 | A12 | A14 | A16 | A18 | A20 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 0 | 4.9893E-05 | -4.5445E-05 | 3.8446E-05 | -1.193E-05 | 2.2894E-06 | -2.7422E-07 | 1.995E-08 | -8.0674E-10 | 1.3912E-11 |
+| 8 | 0 | 4.0672E-04 | -4.6538E-05 | 4.5668E-05 | -1.4694E-05 | 2.926E-06 | -3.6195E-07 | 2.7067E-08 | -1.1185E-09 | 1.9572E-11 |
 
 ## Expected results
 

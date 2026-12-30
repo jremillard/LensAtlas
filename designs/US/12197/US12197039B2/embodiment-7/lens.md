@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 | 13 | -5.6500 | -1.1307E-02 | -4.4616E-04 | -4.3686E-04 | 1.3900E-04 | -1.7513E-05 | 1.1706E-06 | -4.2174E-08 |
 | 14 | 0 | 6.3836E-03 | -3.4475E-03 | 2.0125E-04 | 4.4659E-05 | -9.1660E-06 | 7.6218E-07 | -3.3818E-08 |
 | 15 | -1.3105 | 3.3108E-05 | -1.4162E-03 | 3.1543E-04 | -2.8388E-05 | 1.4206E-06 | -4.2922E-08 | 7.8140E-10 |
-| 16 | 12.8082 | -9.7345E-03 | 3.5550E-04 | 1.1909E-05 | -3.5129E-06 | 2.3581E-07 | -5.7364E-09 | -8.0818E-11 |
+| 16 | 0 | -9.7345E-03 | 3.5550E-04 | 1.1909E-05 | -3.5129E-06 | 2.3581E-07 | -5.7364E-09 | -8.0818E-11 |
 
 | surface | A18 | A20 |
 |---|---|---|
@@ -118,3 +118,4 @@ Materials are index / Abbe number.
 - Minus signs: the text has lost the minus signs of A14 of surface 9. The terms next to them change
   their sign from one to the next, and only with the minus signs do real rays reach one focus over
   the full aperture (within 0.07 mm instead of millimeters)
+- K is used as printed. The formula of the patent has (1 + K), so it is the usual conic constant.

@@ -1,4 +1,4 @@
-# Zoom lens, 6 elements, 8.14 to 13.37 mm, f/2.88 to 3.83
+# Zoom lens, 6 elements, 8.14 to 23.52 mm, f/2.88 to 5.53
 
 - lens: US7656590B2/example-10
 - source: US7656590B2
@@ -7,19 +7,19 @@
 - elements: 6
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 3
+- configurations: 5
 - object: infinity
-- focal_length_mm: 8.14 to 13.37
-- f_number: 2.88 to 3.83
-- half_field_deg: 32.23 to 16.11
+- focal_length_mm: 8.14 to 23.52
+- f_number: 2.88 to 5.53
+- half_field_deg: 32.225 to 10.965
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Olympus Imaging Corp. from the patent "Zoom lens and imaging apparatus". It has 6
-elements and 7 aspheric surfaces. The focal length is 8.14 to 13.37 mm at f/2.88 to 3.83, with a
-half field of 32.23 to 16.11 degrees. The table gives 3 positions.
+elements and 7 aspheric surfaces. The focal length is 8.14 to 23.52 mm at f/2.88 to 5.53, with a
+half field of 32.225 to 10.965 degrees. The table gives 5 positions.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ half field of 32.23 to 16.11 degrees. The table gives 3 positions.
 ## System
 
 - Object at infinity.
-- Stop: not marked. Surface 4 is the only plane surface in air, so it is taken as the stop.
+- Stop: surface 4.
 - Entrance pupil diameter: focal length divided by F-number.
 - Half field: see the table.
 - Image plane at the printed distance, the last thickness.
@@ -40,8 +40,10 @@ half field of 32.23 to 16.11 degrees. The table gives 3 positions.
 | position | focal length | F-number | half field (deg) | d3 | d8 | d10 | d12 |
 |---|---|---|---|---|---|---|---|
 | 1 | 8.14 | 2.88 | 32.225 | 13.36 | 1.58 | 2.33 | 4.38 |
-| 2 | 10.42 | 3.3 | 32.225 | 9.92 | 4.13 | 2.29 | 3.81 |
-| 3 | 13.37 | 3.83 | 16.1125 | 7.08 | 6.12 | 3.1 | 3.41 |
+| 2 | 10.42 | 3.3 | 24.575 | 9.92 | 4.13 | 2.29 | 3.81 |
+| 3 | 13.37 | 3.83 | 18.985 | 7.08 | 6.12 | 3.1 | 3.41 |
+| 4 | 18.09 | 4.63 | 14.09 | 4.25 | 8.16 | 4.91 | 3.21 |
+| 5 | 23.52 | 5.53 | 10.965 | 2.28 | 10.54 | 6.6 | 3.15 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -71,10 +73,10 @@ Materials are index / Abbe number.
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
 | 1 | -3.208 | 1.45834E-05 | 9.31907E-06 | -2.35085E-07 | 2.17381E-09 |
-| 2 | -3.058 | -9.88721E-05 | 2.22517E-05 | -4.94745E-07 | 4.62753E-09 |
+| 2 | -3.058 | -9.88721E-05 | 2.22517E-05 | -4.94745E-07 | 0 |
 | 3 | 0 | -2.95854E-05 | 1.64938E-05 | -4.19469E-07 | 4.62753E-09 |
 | 5 | -1.749 | 6.63921E-04 | -1.17196E-05 | -1.16625E-06 | 3.08705E-08 |
-| 6 | 0 | 3.37846E-04 | -2.69871E-05 | 0 | 1.40308E-08 |
+| 6 | 0 | 3.37846E-04 | -2.69871E-05 | 0 | 0 |
 | 10 | 0 | 6.52998E-05 | 3.66885E-07 | -4.92201E-07 | 1.40308E-08 |
 | 12 | -5.146 | -2.75156E-04 | 1.08356E-06 | 4.53615E-08 | -5.01467E-10 |
 
@@ -83,10 +85,12 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 8.14 | mm | 0.0326 | printed | lens table of Example 10 in text.md |
-| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 6.01 | mm | 0.024 | printed | lens table of Example 10 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 32.225 deg, position 1 | 4.55 | mm | 0.091 | printed | lens table of Example 10 in text.md |
 | f_2 | focal length | position 2 | 10.42 | mm | 0.0417 | printed | lens table of Example 10 in text.md |
 | f_3 | focal length | position 3 | 13.37 | mm | 0.0535 | printed | lens table of Example 10 in text.md |
+| f_4 | focal length | position 4 | 18.09 | mm | 0.0724 | printed | lens table of Example 10 in text.md |
+| f_5 | focal length | position 5 | 23.52 | mm | 0.0941 | printed | lens table of Example 10 in text.md |
+| bf_1 | paraxial focus from the last surface with power, plane plates counted as thickness / index | position 1 | 6.01 | mm | 0.024 | printed | lens table of Example 10 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 32.225 deg, position 1 | 4.55 | mm | 0.091 | printed | lens table of Example 10 in text.md |
 
 ## Printed but not compared
 

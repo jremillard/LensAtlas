@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 18.5 to 70.5 mm, f/3.58 to 5.44
+# Zoom lens, 16 elements, 18.5 to 137.2 mm, f/3.58 to 5.85
 
 - lens: US11635603B2/example-2
 - source: US11635603B2
@@ -7,11 +7,11 @@
 - elements: 16
 - surfaces: sphere, even asphere
 - materials: model glass
-- configurations: 2
+- configurations: 3
 - object: infinity
-- focal_length_mm: 18.5 to 70.5
-- f_number: 3.58 to 5.44
-- half_field_deg: 39.05 to 11.21
+- focal_length_mm: 18.5 to 137.2
+- f_number: 3.58 to 5.85
+- half_field_deg: 39.05 to 5.785
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,8 +19,8 @@
 
 A zoom lens by Nikon Corporation from the patent "Variable power optical system, optical apparatus
 and manufacturing method for variable power optical system". It has 16 elements and 3 aspheric
-surfaces. The focal length is 18.5 to 70.5 mm at f/3.58 to 5.44, with a half field of 39.05 to 11.21
-degrees. The table gives 2 positions.
+surfaces. The focal length is 18.5 to 137.2 mm at f/3.58 to 5.85, with a half field of 39.05 to
+5.785 degrees. The table gives 3 positions.
 
 ## Conventions
 
@@ -39,10 +39,11 @@ degrees. The table gives 2 positions.
 - Half field: see the table.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
 
-| position | focal length | F-number | half field (deg) | d1 | d5 | d12 | d14 | d23 | d28 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | 18.5 | 3.58 | 39.05 | 2 | 1.5 | 2.837 | 24.771 | 10.025 | 38.020873 |
-| 2 | 70.5 | 5.44 | 11.21 | 2.837 | 26.692 | 4.356 | 7.722 | 5.509 | 74.547117 |
+| position | focal length | F-number | half field (deg) | d5 | d12 | d14 | d23 | d28 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 18.5 | 3.58 | 39.05 | 1.5 | 2.837 | 24.771 | 10.025 | 38.020873 |
+| 2 | 70.5 | 5.44 | 11.21 | 26.692 | 4.356 | 7.722 | 5.509 | 74.582099 |
+| 3 | 137.2 | 5.85 | 5.785 | 40.261 | 7.527 | 3 | 5 | 82.02042 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -50,7 +51,7 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 215.0175 | d1 | 1.84666 / 23.78 | element 1 |
+| 1 | 215.0175 | 2 | 1.84666 / 23.78 | element 1 |
 | 2 | 64.9243 | 8.1 | 1.59319 / 67.9 | element 2 |
 | 3 | -376.0612 | 0.1 | air |  |
 | 4 | 53.578 | 5.984 | 1.816 / 46.62 | element 3 |
@@ -92,10 +93,12 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f_1 | focal length | position 1 | 18.5 | mm | 0.074 | printed | lens table of Example 2 in text.md |
-| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.02 | mm | 0.152 | printed | lens table of Example 2 in text.md |
-| ih_1 | image height of the chief ray, magnitude | 39.05 deg, position 1 | 14.25 | mm | 0.285 | printed | lens table of Example 2 in text.md |
 | f_2 | focal length | position 2 | 70.5 | mm | 0.282 | printed | lens table of Example 2 in text.md |
-| bf_2 | paraxial focus from the last surface of the table | position 2 | 74.58 | mm | 0.298 | printed | lens table of Example 2 in text.md |
+| f_3 | focal length | position 3 | 137.2 | mm | 0.549 | printed | lens table of Example 2 in text.md |
+| bf_1 | paraxial focus from the last surface of the table | position 1 | 38.02 | mm | 0.15208 | printed | lens table of Example 2 in text.md |
+| bf_2 | paraxial focus from the last surface of the table | position 2 | 74.58 | mm | 0.29832 | printed | lens table of Example 2 in text.md |
+| bf_3 | paraxial focus from the last surface of the table | position 3 | 82.02 | mm | 0.32808 | printed | lens table of Example 2 in text.md |
+| ih_1 | image height of the chief ray, magnitude | 39.05 deg, position 1 | 14.25 | mm | 0.285 | printed | lens table of Example 2 in text.md |
 
 ## Printed but not compared
 

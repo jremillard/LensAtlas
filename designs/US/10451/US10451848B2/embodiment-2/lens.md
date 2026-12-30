@@ -1,4 +1,4 @@
-# Miniature camera lens, 7 elements, 4.024 mm, f/1
+# Miniature camera lens, 7 elements, 4.024 mm, f/2.05
 
 - lens: US10451848B2/embodiment-2
 - source: US10451848B2
@@ -10,7 +10,7 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 4.024
-- f_number: 1
+- f_number: 2.05
 - half_field_deg: not given
 - wavelength_um: 0.5876
 - reading: program
@@ -18,7 +18,7 @@
 ## Description
 
 A miniature camera lens by AAC Technologies Pte. Ltd. from the patent "Camera optical lens". It has
-7 elements and 14 aspheric surfaces. The focal length is 4.024 mm at f/1.
+7 elements and 14 aspheric surfaces. The focal length is 4.024 mm at f/2.05.
 
 ## Conventions
 

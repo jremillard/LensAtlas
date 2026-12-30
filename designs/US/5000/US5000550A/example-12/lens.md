@@ -5,7 +5,7 @@
 - example: Example 12, in text.md
 - type: zoom lens
 - elements: 16
-- surfaces: sphere, odd asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -49,13 +49,13 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 | surface | radius | thickness | material | remarks |
 |---|---|---|---|---|
-| 1 | 70 | 2.1 | 1.7725 / 49.6 | element 1 |
+| 1 | 70 | 2.1 | 1.7725 / 49.6 | element 1, asphere |
 | 2 | 21.341 | 8.8 | air |  |
 | 3 | 125.838 | 4.1 | 1.63636 / 35.4 | element 2 |
 | 4 | -116.274 | 2.6 | air |  |
 | 5 | -62.43 | 1.6 | 1.883 / 40.8 | element 3 |
 | 6 | 42.18 | 3.48 | air |  |
-| 7 | 48.77 | 3.5 | 1.84666 / 23.9 | element 4, asphere |
+| 7 | 48.77 | 3.5 | 1.84666 / 23.9 | element 4 |
 | 8 | 735.622 | d8 | air |  |
 | 9 | 68.692 | 1.2 | 1.84666 / 23.9 | element 5 |
 | 10 | 24.402 | 4.8 | 1.6516 / 58.5 | element 6 |
@@ -81,9 +81,9 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A5 | A6 | A7 |
+| surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 7 | 0 | 5.49373E-06 | -1.18567E-09 | 1.43724E-12 | 1.33815E-15 |
+| 1 | 0 | 5.49373E-06 | -1.18567E-09 | 1.43724E-12 | 1.33815E-15 |
 
 ## Expected results
 

@@ -5,7 +5,7 @@
 - example: Embodiment 4, in text.md
 - type: zoom lens
 - elements: 6
-- surfaces: sphere, odd asphere, even asphere
+- surfaces: sphere, even asphere
 - materials: model glass
 - configurations: 3
 - object: infinity
@@ -65,12 +65,12 @@ The spaces d change between the positions. Their numbers are those of the surfac
 
 Materials are index / Abbe number.
 
-| surface | K | A4 | A6 | A8 | A10 |
-|---|---|---|---|---|---|
-| 3 | -0.16689 | -3.37964E-06 | -4.18889E-08 | 3.57489E-10 | -3.91696E-12 |
-| 7 | -0.97484 | -8.62646E-07 | 1.66534E-06 | -9.15615E-08 | 1.95259E-09 |
-| 9 | -0.31011 | 5.5029E-05 | -1.40617E-06 | 8.81296E-08 | -1.85552E-09 |
-| 11 | -0.45746 | -4.63952E-05 | 1.01851E-07 | -1.03655E-09 | 3.01739E-12 |
+| surface | K | A4 |
+|---|---|---|
+| 3 | -0.16689 | -3.37964E-06 |
+| 7 | -0.97484 | -8.62646E-07 |
+| 9 | -0.31011 | 5.5029E-05 |
+| 11 | -0.45746 | -4.63952E-05 |
 
 ## Expected results
 

@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 42.51 to 31.1
 - f_number: 2.5
-- half_field_deg: 27.37 to 20.74
+- half_field_deg: 20.74 to 27.37
 - wavelength_um: 0.5876
 - reading: program
 
@@ -37,9 +37,9 @@ gives 3 positions.
 
 | position | focal length | F-number | half field (deg) | d12 | d18 | d22 |
 |---|---|---|---|---|---|---|
-| 1 | 42.51 | 2.5 | 27.37 | 64.135 | 68.375 | 4.016 |
+| 1 | 42.51 | 2.5 | 20.74 | 64.135 | 68.375 | 4.016 |
 | 2 | 36.8 | 2.5 | 23.63 | 87.52 | 36.046 | 12.96 |
-| 3 | 31.1 | 2.5 | 20.74 | 119.446 | 4.048 | 13.031 |
+| 3 | 31.1 | 2.5 | 27.37 | 119.446 | 4.048 | 13.031 |
 
 The spaces d change between the positions. Their numbers are those of the surface before them.
 
@@ -108,4 +108,5 @@ Materials are index / Abbe number.
   real rays focus at the image plane.
 - A second AI compared the numbers with the text of the patent and corrected: half field.
 - Field: the drawings print the tangent of the angle at the outermost rays, 0.5176, 0.4375 and
-  0.3787. The angles are calculated from it.
+  0.3787. The angles are calculated from it. The largest one belongs to the wide-angle end
+  (position 3): only then is the image height the same, 16.1 mm, at all positions.

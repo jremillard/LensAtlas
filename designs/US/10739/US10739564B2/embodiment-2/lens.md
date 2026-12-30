@@ -1,4 +1,4 @@
-# Miniature camera lens, 5 elements, 3.367 mm, f/1
+# Miniature camera lens, 5 elements, 3.367 mm, f/1.8
 
 - lens: US10739564B2/embodiment-2
 - source: US10739564B2
@@ -10,8 +10,8 @@
 - configurations: 1
 - object: infinity
 - focal_length_mm: 3.367
-- f_number: 1
-- half_field_deg: not given
+- f_number: 1.8
+- half_field_deg: 40.605
 - wavelength_um: 0.5876
 - reading: program
 
@@ -19,7 +19,7 @@
 
 A miniature camera lens by AAC Communication Technologies (Changzhou) Co., Ltd. from the patent
 "Camera optical lens". It has 5 elements and 10 aspheric surfaces. The focal length is 3.367 mm at
-f/1.
+f/1.8, with a half field of 40.6 degrees.
 
 ## Conventions
 
@@ -32,9 +32,9 @@ f/1.
 ## System
 
 - Object at infinity.
-- Stop: not given. Use surface 1. No expected value depends on it.
+- Stop: 0.381 behind surface 1, as printed in the patent.
 - Entrance pupil diameter: focal length divided by F-number.
-- Field: not given in the lens table.
+- Half field: 40.605 degrees.
 - Image plane at the printed distance, the last thickness.
 
 ## Prescription
@@ -90,3 +90,5 @@ Materials are index / Abbe number.
 - **Doubtful values:** a ray tracer gives other values than these: `f_element2` (calculated
   -9.79091). The patent means something else, or the number was misread.
 - The F-number is the one the patent names for the invention as a whole, not next to the table.
+- Aperture: the F-number is calculated from the printed entrance pupil diameter of 1.87 mm. Field:
+  the text gives a full field of 81.21 degrees.

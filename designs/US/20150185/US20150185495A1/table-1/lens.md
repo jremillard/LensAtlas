@@ -79,7 +79,7 @@ Materials are index / Abbe number.
 
 | surface | K | A4 | A6 | A8 | A10 |
 |---|---|---|---|---|---|
-| 3 | -2 | 2.55993E-05 | 4.63315E-08 | -2.476E-11 | 6.32636E-13 |
+| 3 | -1 | 2.55993E-05 | 4.63315E-08 | -2.476E-11 | 6.32636E-13 |
 
 ## Expected results
 
@@ -104,3 +104,5 @@ Materials are index / Abbe number.
   Reiley, downloaded 2026-12-28. Prepared by Bill Claff (photonstophotos.net). See NOTICE.md. All
   numbers in this file are the printed ones. The printed focal length follows from them.
 - An AI read the variable spaces from the text of the patent.
+- The patent prints kappa = -1 for surface 3. Its equation has 1 - kappa, but rays focus only if -1
+  is K itself, so that is used.

@@ -1,4 +1,4 @@
-# Zoom lens, 16 elements, 20.676 mm, f/3.5
+# Zoom lens, 16 elements, 20.676 mm, f/3.5 to 4.2
 
 - lens: US5978150A/table-18
 - source: US5978150A
@@ -7,18 +7,20 @@
 - elements: 16
 - surfaces: sphere
 - materials: model glass
-- configurations: 1
-- object: infinity
+- configurations: 2
+- object: finite
 - focal_length_mm: 20.676
-- f_number: 3.5
-- half_field_deg: 20.68
+- f_number: 3.5 to 4.2
+- half_field_deg: not given
+- magnification: -0.0226 to -0.1356
 - wavelength_um: 0.5876
 - reading: program
 
 ## Description
 
 A zoom lens by Nikon Corporation from the patent "Zoom lens". It has 16 elements with spherical
-surfaces only. The focal length is 20.676 mm at f/3.5, with a half field of 20.68 degrees.
+surfaces only. The focal length is 20.676 mm at f/3.5 to 4.2. It is used at a magnification of
+-0.0226 to -0.1356. The table gives 2 positions.
 
 ## Conventions
 
@@ -28,11 +30,18 @@ surfaces only. The focal length is 20.676 mm at f/3.5, with a half field of 20.6
 
 ## System
 
-- Object at infinity.
+- Object at a distance of 850.0002 from surface 1.
 - Stop: surface 16.
 - Entrance pupil diameter: focal length divided by F-number.
-- Half field: 20.6756 degrees.
-- Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
+- Field: not given in the lens table.
+- Image plane at the printed distance, the last thickness.
+
+| position | focal length | F-number | magnification | d5 | d10 | d15 | d16 | d21 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 20.6756 | 3.5 | -0.0226 | 4.54497 | 64.64386 | 2.43229 | 3.15047 | 18.79476 |
+| 2 | not given | 4.2 | -0.1356 | 31.92859 | 7.82052 | 31.87202 | 9.27069 | 12.67454 |
+
+The spaces d change between the positions. Their numbers are those of the surface before them.
 
 ## Prescription
 
@@ -42,30 +51,30 @@ surfaces only. The focal length is 20.676 mm at f/3.5, with a half field of 20.6
 | 2 | 52.62 | 7.5 | 1.61272 / 58.54 | element 2 |
 | 3 | -863.5284 | 0.3 | air |  |
 | 4 | 49.8381 | 5 | 1.61272 / 58.54 | element 3 |
-| 5 | 135.6045 | 4.54497 | air |  |
+| 5 | 135.6045 | d5 | air |  |
 | 6 | 79.4647 | 1.8 | 1.7335 / 51.09 | element 4 |
 | 7 | 24.6165 | 6.8 | air |  |
 | 8 | -67.4478 | 1.5 | 1.7335 / 51.09 | element 5 |
 | 9 | 27.607 | 4.5 | 1.860741 / 23.01 | element 6 |
-| 10 | 99.676 | 64.64386 | air |  |
+| 10 | 99.676 | d10 | air |  |
 | 11 | 241.5064 | 5 | 1.49782 / 82.52 | element 7 |
 | 12 | -29.86 | 2 | 1.804581 / 25.2 | element 8 |
 | 13 | -49.3631 | 0.3 | air |  |
 | 14 | 54.6371 | 3.6 | 1.518601 / 69.98 | element 9 |
-| 15 | -113.6091 | 2.43229 | air |  |
-| 16 | infinity | 3.15047 | air | stop |
+| 15 | -113.6091 | d15 | air |  |
+| 16 | infinity | d16 | air | stop |
 | 17 | 181.9856 | 1.5 | 1.620409 / 60.14 | element 10 |
 | 18 | 47.3957 | 3 | air |  |
 | 19 | -22.8011 | 1.5 | 1.6172 / 54.01 | element 11 |
 | 20 | 23.897 | 3.6 | 1.804581 / 25.5 | element 12 |
-| 21 | 164.2025 | 18.79476 | air |  |
+| 21 | 164.2025 | d21 | air |  |
 | 22 | 2769.5356 | 3.5 | 1.76684 / 46.8 | element 13 |
 | 23 | -37.7169 | 0.3 | air |  |
 | 24 | 207.17 | 5 | 1.49782 / 82.52 | element 14 |
 | 25 | -25.666 | 1.3 | 1.804581 / 25.5 | element 15 |
 | 26 | -84.0862 | 0.3 | air |  |
 | 27 | 57.6312 | 4 | 1.49782 / 82.52 | element 16 |
-| 28 | -252.313 | 50.777901 | air | to the image |
+| 28 | -252.313 | 51.2448 | air | to the image |
 
 Materials are index / Abbe number.
 
@@ -73,8 +82,7 @@ Materials are index / Abbe number.
 
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
-| f | focal length |  | 20.67557 | mm | 0.0827 | printed | lens table of Table 18 in text.md |
-| bf | paraxial focus from the last surface of the table |  | 51.2448 | mm | 0.205 | printed | lens table of Table 18 in text.md |
+| f_1 | focal length | position 1 | 20.6756 | mm | 0.0827 | printed | lens table of Table 18 in text.md |
 
 ## Printed but not compared
 
@@ -85,7 +93,5 @@ Materials are index / Abbe number.
 - The table was read by a program and not by a person. The lens was taken because the printed focal
   length follows from it, at every position if there are several, and because another printed number
   agrees or real rays focus.
-- **Doubtful values:** a ray tracer gives other values than these: `bf` (calculated 50.7779). The
-  patent means something else, or the number was misread.
-- The space after surface 5, 10, 15, 16, 21 of the patent is variable. The lens is given at one
-  setting only, the first that the patent prints.
+- The printed magnification at the short end, -0.226, is a misprint for -0.0226, which follows
+  from the object distance.
