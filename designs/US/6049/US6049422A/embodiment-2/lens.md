@@ -30,7 +30,7 @@ the patent "Optical system for non-flexible endoscopes".
 ## System
 
 - Object at a distance of 30 from surface 1.
-- Stop: not given in the text. Use surface 5. No expected value depends on it.
+- Stop: 3.7192 behind surface 5, as printed in the patent.
 - Numerical aperture at the object 0.0066.
 - Half field: 40 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -89,4 +89,5 @@ Materials are index / Abbe number.
   and both pictures lie within 0.001 mm of the printed places (0.012 mm off with 1.6).
 - The printed numerical aperture, 0.045, is that of the light at the second picture. With the
   magnification of 0.1458 this is 0.0066 at the object.
+- Stop: the text calls it an imaginary stop inside the prism, 3.7192 mm behind surface 5.
 - The table was read by an AI from the text of the patent and traced before it was taken.

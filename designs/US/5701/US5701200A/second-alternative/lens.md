@@ -33,7 +33,7 @@ an endoscope".
 ## System
 
 - Object at a distance of 2.175 from surface 1, in a medium 1.586 / 30.3.
-- Stop: not given in the text. Use surface 8. No expected value depends on it.
+- Stop: 2.175 behind surface 8, the middle of the space.
 - F-number 6.5 (focal length divided by entrance pupil diameter).
 - Field: not given in the text.
 - Image plane: in the middle of the last lens, as the text says.
@@ -101,4 +101,7 @@ Materials are index / Abbe number.
 - The F-number is that of the light inside the relay.
 - The patent prints k4 = -1.047 here. That is k4 of the other two or nearly so. The group is
   symmetrical (r4 = -r1, k3 = k2), so k4 = k1 = -21.023 is taken.
+- Stop: the relay has no diaphragm of its own. The text says that images of the pupil lie inside
+  lenses along the relay, where the bundle of rays is widest. In this symmetric portion that is
+  the middle, halfway between the two pictures.
 - The table was read by an AI from the text of the patent and traced before it was taken.

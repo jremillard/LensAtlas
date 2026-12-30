@@ -31,7 +31,7 @@ microfilm projection apparatus".
 
 - The object distance from surface 1 changes: see the table.
 - Stop: surface 1.
-- Aperture: not given in the text. No expected value depends on it. Use F/4 for drawings.
+- Entrance pupil diameter 12.
 - Field: not given in the text.
 - Image plane at the printed distance, the last thickness.
 
@@ -81,9 +81,11 @@ Materials are index / Abbe number.
 
 ## Notes
 
-- The effective F-numbers are 4, 3.4, 3. They are on the side of the film and not used as an input.
+- The effective F-numbers are 4, 3.4, 3. They are on the side of the film.
 - The object distances are not printed. They are calculated from the printed magnifications, which
   have only two digits.
 - The index of the film holder is not printed. It is taken as 1.5. The film then lies on its back at
   all three positions.
+- Aperture: calculated from the printed effective F-numbers, the magnifications and the object
+  distances: 11.8 to 12.0 mm at the stop, which is surface 1, at all three positions.
 - The table was read by an AI from the text of the patent and traced before it was taken.

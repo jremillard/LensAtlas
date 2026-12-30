@@ -29,15 +29,14 @@ OPTICAL LENS SYSTEM".
 
 - Object at infinity.
 - Stop: not given in the text. Use surface 12. No expected value depends on it.
-- Aperture: not given in the text. No expected value depends on it. Use an entrance pupil of 5 mm
-  for drawings.
-- Field: not given in the text.
+- Aperture: see the table.
+- Half field: see the table.
 - Image plane: none, the light leaves nearly parallel.
 
-| position | d5 | d10 |
-|---|---|---|
-| 1 | 2.3 | 25.462 |
-| 2 | 23.7 | 3.667 |
+| position | entrance pupil diameter | half field (deg) | d5 | d10 |
+|---|---|---|---|---|
+| 1 | 5.556 | 19.29 | 2.3 | 25.462 |
+| 2 | 16.667 | 6.65 | 23.7 | 3.667 |
 
 ## Prescription
 
@@ -79,4 +78,9 @@ Materials are index / Abbe number.
 - The indices n6 and n7 stand in the rows of R10 and R12, which are air. They belong to the lenses 6
   (surface 9) and 7 (surface 11).
 - The space d12 to the half mirror behind the lens is 6.319 and 6.714. It is not needed here.
+- Aperture and field: the text combines the attachment with a lens of 15.5 mm to focal lengths of
+  10 to 30 mm at F/1.8 with a largest image height of 3.5 mm. The entrance pupil is the focal
+  length divided by 1.8, the half field the angle whose tangent is 3.5 mm divided by the focal
+  length.
+- The stop of the camera stands behind the half mirror. Its distance is not printed.
 - The table was read by an AI from the text of the patent and traced before it was taken.

@@ -33,7 +33,7 @@ an endoscope".
 ## System
 
 - Object at a distance of 3.4 from surface 1, in a medium 1.49 / 57.2.
-- Stop: not given in the text. Use surface 8. No expected value depends on it.
+- Stop: 3.4 behind surface 8, the middle of the space.
 - F-number 7.14 (focal length divided by entrance pupil diameter).
 - Field: not given in the text.
 - Image plane: in the middle of the last lens, as the text says.
@@ -99,4 +99,7 @@ Materials are index / Abbe number.
   last surface. The middle of the lens is at 3.4 mm. The refraction at the cement is very weak, so
   the third decimal of the index moves the picture by millimeters.
 - The F-number is that of the light inside the relay.
+- Stop: the relay has no diaphragm of its own. The text says that images of the pupil lie inside
+  lenses along the relay, where the bundle of rays is widest. In this symmetric portion that is
+  the middle, halfway between the two pictures.
 - The table was read by an AI from the text of the patent and traced before it was taken.

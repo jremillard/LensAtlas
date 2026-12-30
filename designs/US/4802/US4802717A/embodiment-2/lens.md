@@ -30,7 +30,7 @@ telescope".
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 9. No expected value depends on it.
+- Stop: surface 9.
 - Aperture: see the table.
 - Half field: see the table.
 - Image plane: none, the light leaves nearly parallel.
@@ -87,4 +87,6 @@ Materials are index / Abbe number.
 - Field: the longer side of the picture. Printed are 2.22 degrees at 6 times and 27.3 degrees at 0.5
   times, both full angles. The other two are the printed exit field of 13.6 degrees divided by the
   magnification. The stop is said to stand beside the last lens.
+- Stop: the text says that the stop S1 is mounted next to the rear zoom lens and moves with it,
+  without a distance. The front of that lens is taken.
 - The table was read by an AI from the text of the patent and traced before it was taken.

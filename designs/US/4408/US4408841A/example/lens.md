@@ -30,7 +30,7 @@ the patent "Variable power lens system for copying".
 ## System
 
 - The object distance from surface 1 changes: see the table.
-- Stop: not given in the text. Use surface 7. No expected value depends on it.
+- Stop: 6.315 behind surface 5, the middle of the space.
 - F-number 5.6 (focal length divided by entrance pupil diameter).
 - Half field: 16.3 degrees.
 - Image plane: the patent does not print its distance. The last thickness is the paraxial focus.
@@ -90,4 +90,6 @@ Materials are index / Abbe number.
   the difference.
 - Aperture: the patent prints numerical apertures of 0.0544 to 0.0370. They follow from F/5.6 and
   are for the side of the picture.
+- Stop: the text puts the stop diaphragm between the two positive meniscus lenses, surfaces 4 to
+  7, without a distance.
 - The table was read by an AI from the text of the patent and traced before it was taken.

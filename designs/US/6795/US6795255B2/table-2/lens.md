@@ -31,7 +31,7 @@ objective".
 ## System
 
 - Object at infinity.
-- Stop: not given in the text. Use surface 9. No expected value depends on it.
+- Stop: 0.1 behind surface 4, the middle of the space.
 - F-number 1.9 (focal length divided by entrance pupil diameter).
 - Half field: 13.2 degrees.
 - Image plane at the printed distance, the last thickness.
@@ -73,4 +73,6 @@ Materials are index / Abbe number.
   surface behind it.
 - The picture side is curved: the text says "curved object field" and gives no radius. The picture
   here is flat.
+- Stop: the text puts the diaphragm between lenses 2 and 3. Seen from the film it then appears 166
+  mm away (calculated within 1 mm), as the text prints for the pupil (LEP = 166 mm).
 - The table was read by an AI from the text of the patent and traced before it was taken.
