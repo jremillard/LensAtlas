@@ -11,6 +11,7 @@
 - object: infinity
 - focal_length_mm: 1.27
 - f_number: 3.2
+- half_field_deg: 32.59
 - wavelength_um: 0.546
 - reading: AI
 
@@ -24,7 +25,7 @@ both faces are strongly aspheric to flatten the picture.
 
 - Lengths in mm. A radius is positive if its center of curvature is to the right.
 - Thickness is the distance to the next surface.
-- Refractive index is at 546 nm.
+- Refractive index and Abbe number are for the d line (587.6 nm). The main wavelength is 546 nm.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 
@@ -70,4 +71,7 @@ Materials are index / Abbe number.
   the half field are blurred over 2.2, 3.4, 6.6, 9.4 micrometers rms, so all aspheric terms are
   right.
 - The coefficients A to J of the patent belong to the 4th to 20th order.
+- The table calls the index nd, and the plots are for 546 nm. With the index at 546 nm that follows
+  from the Abbe number (about 1.636 for the lens) the focal length and the printed last thickness
+  come out within 0.001 mm; with 1.633 itself the focal length is 0.5 percent longer.
 - The table was read by an AI from the text of the patent and traced before it was taken.

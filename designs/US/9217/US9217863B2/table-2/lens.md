@@ -26,13 +26,14 @@ Both elements are plastic toroids.
 - y runs along the scan line, x across it. y is positive on the side of the light source.
 - Toroid: the first radius is in the YZ plane (along the scan line), the second in the XZ plane. The
   terms of the aspheric table are for the YZ plane, with r = y. The curve across the line, z = c x²
-  / (1 + sqrt(1 - c² x²)) with c = 1/Rs(y), is added parallel to the axis.
+  / (1 + sqrt(1 - c² x²)) with c = 1/Rs(y), is measured in the plane that contains the normal of the
+  curve along the scan line.
 - Refractive index is at 670 nm, the wavelength of the laser.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
-- The radius across the scan line changes along it: Rs(y) = Rs (1 + D2 y² + D4 y⁴ + D6 y⁶ + ...).
-  The radius cell has Rs, the value on the axis. D2s and so on are for positive y, D2e and so on for
-  negative y.
+- The curvature across the scan line changes along it. For surface 3: 1/Rs(y) = 1/Rs + D2 y² + D4 y⁴
+  + D6 y⁶ + ... For surface 4: Rs(y) = Rs (1 + D2 y² + D4 y⁴ + D6 y⁶ + ...). The radius cell has Rs,
+  the value on the axis. D2s and so on are for positive y, D2e and so on for negative y.
 - Aspheric terms and K are for positive y. A4e and so on, and Ke, are for negative y.
 
 ## System
@@ -94,10 +95,10 @@ Change of the radius across the scan line:
   ends of the line lie 167.5 mm from the middle, as the scanning width of 335 mm asks.
 - Surface 4: D6 on the side opposite to the light source is printed as 2.83271E+12. It is taken as
   2.83271E-12, like its partner 2.15646E-12.
-- Not solved: on the side opposite to the light source the light comes together far behind the drum
-  across the line (31 mm at 24 degrees, much more at the end). D2 of surface 4 on that side,
-  1.25282E-04, looks too large: a value near 7.25E-05, close to its partner 7.00884E-05, would bring
-  the light to the drum. Both tables of the patent print 1.25282E-04, so it is kept.
+- The text gives the change of the radius (formula 8) for the first face of the second lens and the
+  change of the curvature (formula 10) for its last face. The two are exchanged: only with the
+  curvature for surface 3 and the radius for surface 4 is the light across the line sharp, with all
+  printed numbers.
 - Tables 5A and 5B repeat the lens with 126.67 mm in place of 126.74 mm to the drum and an f-theta
   coefficient of 200.18 mm.
 - The stop is the face of the turning mirror (polygon), at the printed distance in front of the
@@ -105,7 +106,7 @@ Change of the radius across the scan line:
   angle.
 - Check over the scan of -48 to 48 degrees with a ray trace that includes all terms, for a beam that
   is parallel along the scan line and has its line focus at the mirror: along the scan line the
-  focus is 2.8 to 13.2 mm in front of the drum, across it 1.9 mm in front of the drum to 752.0 mm
+  focus is 2.8 to 13.2 mm in front of the drum, across it 4.0 mm in front of the drum to 0.1 mm
   behind it. The beam lands 167.51 and 167.53 mm from the middle at the two ends of the line.
 - The light comes to the lens slightly divergent, not parallel; that brings the focus along the line
   onto the drum.

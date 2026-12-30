@@ -28,7 +28,8 @@ be small.
 - y runs along the scan line, x across it. y is positive on the side of the light source.
 - Toroid: the first radius is in the YZ plane (along the scan line), the second in the XZ plane. The
   terms of the aspheric table are for the YZ plane, with r = y. The curve across the line, z = c x²
-  / (1 + sqrt(1 - c² x²)) with c = 1/Rs(y), is added parallel to the axis.
+  / (1 + sqrt(1 - c² x²)) with c = 1/Rs(y), is measured in the plane that contains the normal of the
+  curve along the scan line.
 - Refractive index is at 790 nm, the wavelength of the laser.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
@@ -88,10 +89,10 @@ Change of the radius across the scan line:
 - The scan is not symmetric to the axis of the lens: the mirror turns 21.2 degrees to the side of
   the light source and 10.6 degrees to the other side, so the light goes from -21.2 to 42.4 degrees.
   The head names the larger angle.
-- Not solved: with the numbers as printed the light is sharp along the line, but across the line it
-  comes together far behind the drum, up to 290 mm at the end of the scan. Some number of the curves
-  across the line (D2 to D10, or a radius r) seems to be misprinted in the text. No change of one
-  number repairs it, so the numbers are kept as printed. The page image should be compared.
+- The text does not say in which plane the curve across the line lies. Measured in the plane of the
+  normal, the light across the line comes together 1.8 to 5.8 mm behind the drum over the whole
+  scan; added parallel to the axis it would be up to 250 mm off. For the two other lenses of this
+  patent both ways give nearly the same.
 - The distance between the lenses is printed as "-1.870E+01". It is taken as +18.7 mm: then the
   printed focal length follows within 0.7 percent and the light is sharp along the line.
 - The index is printed as 1.524.
@@ -103,8 +104,8 @@ Change of the radius across the scan line:
   with the printed place of the axis and the printed size of the polygon.
 - Check over the scan of -21.2 to 42.4 degrees with a ray trace that includes all terms, for a beam
   that is parallel along the scan line and has its line focus at the mirror: along the scan line the
-  focus is 1.4 mm in front of the drum to 1.8 mm behind it, across it 5.7 to 286.3 mm behind the
-  drum. The beam lands 139.95 and 69.93 mm from the middle at the two ends of the line.
+  focus is 1.2 mm in front of the drum to 1.8 mm behind it, across it 1.8 to 5.8 mm behind the drum.
+  The beam lands 139.95 and 69.93 mm from the middle at the two ends of the line.
 - Across the line the drum is the image of the mirror face with a magnification of 3.15 in the
   middle.
 - The table was read by an AI from the text of the patent and traced before it was taken.

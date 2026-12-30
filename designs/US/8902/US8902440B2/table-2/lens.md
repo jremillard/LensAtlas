@@ -11,7 +11,7 @@
 - object: infinity
 - focal_length_mm: 250
 - half_field_deg: 39.12
-- wavelength_um: 0.00068
+- wavelength_um: 0.68
 - reading: AI
 
 ## Description
@@ -29,7 +29,7 @@ out the errors of a tilted polygon face.
   terms of the aspheric table are for the YZ plane, with r = y. The curve across the line, z = c x²
   / (1 + sqrt(1 - c² x²)) with c = 1/Rs(y), is measured in the plane that contains the normal of the
   curve along the scan line.
-- Refractive index is at 0.68 nm, the wavelength of the laser.
+- Refractive index is at 680 nm, the wavelength of the laser.
 - Asphere: z = c r² / (1 + sqrt(1 - (1+K) c² r²)) + sum of A_n r^n, where c = 1/radius and r is the
   distance from the axis. K is the usual conic constant (0 is a sphere).
 - The radius across the scan line changes along it: Rs(y) = Rs (1 + D2 y² + D4 y⁴ + D6 y⁶ + ...).
@@ -44,7 +44,7 @@ out the errors of a tilted polygon face.
 - Aperture: not given in the text. No expected value depends on it. Use an entrance pupil diameter
   of 4 for drawings.
 - Half field: 39.12 degrees.
-- Wavelengths: 0.00068 um. The main one is 0.00068 um.
+- Wavelengths: 0.68 um. The main one is 0.68 um.
 - Image: surface 5, plane.
 
 ## Prescription

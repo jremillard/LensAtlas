@@ -11,6 +11,7 @@
 - object: finite
 - focal_length_mm: 1.858154
 - f_number: 2.413
+- half_field_deg: 40.05
 - wavelength_um: 0.5461
 - reading: AI
 
@@ -71,6 +72,8 @@ Materials are index / Abbe number.
 | id | quantity | conditions | value | unit | tolerance | evidence | where |
 |---|---|---|---|---|---|---|---|
 | f | focal length at 546.1 nm |  | 1.858154 | mm | 0.0004 | printed | table 1, effective focal length |
+| magnification | lateral magnification |  | -0.00379459 |  | 0.00002 | printed | table 1, paraxial magnification |
+| ih | image height of the chief ray, magnitude | 40.05 deg | 1.542 | mm | 0.005 | printed | table 1, 100% IH |
 
 ## Printed but not compared
 
